@@ -12,11 +12,12 @@
 - Finding apps: many makers' pages can't be found by the app's name; search the words of their README, and look at a maker's other repositories. Makers move: when a file is no longer found, look for the new page.
 - `find.yml` runs `tools/find.py` every day: searches GitHub for repositories worked on lately (by words, English and Hebrew; the topic `kosher-apps`; all makers in the list) and writes those with an APK to `new.txt` on the `new-apps` branch, the newest first, each once. Nothing is added by itself: someone reads the maker's page, looks at the file, and writes the entry. A developer can also fill in the "Suggest an app" form (issues). The forums aren't searched: their robots.txt asks programs not to.
 - `tools/look.txt` (makers or repositories): `look.yml` prints what their newest releases hold, to `found.txt` on the `look` branch. Nothing is added by itself. It also lists the apps in F-Droid that have to do with Yiddishkeit.
-- Only files from the makers' own pages on GitHub, or free ones as above. Not APKMirror (doesn't allow other apps to download) or Uptodown (terms forbid it), and no copies uploaded by others.
+- Only files from the makers' own pages on GitHub, free ones as above, or files that a maker gives on their own website. Not APKMirror (doesn't allow other apps to download), Uptodown, APKPure or Aptoide (terms), and no copies uploaded by others.
+- From a maker's own website: `play: true` + `direct: true` (stores before 211 then still show it as only in Google Play), `site`, `released`, `cert` and `url`. The host must be in `Net.HOSTS`. Such a file isn't looked at by the list's runs, only when its `url` changes: look now and then on the maker's page for a new one, and make the entry on a computer that has the file (second argument of `make_catalog.py`: a folder with `<id>.apk`).
 
 ## Files (app/src/main/java/org/kosherapps)
 
-- `Net.java`: https only, only GitHub's hosts, redirects checked too. A broken download goes on where it stopped.
+- `Net.java`: https only, only GitHub's hosts and Google Drive's download host, redirects checked too. A broken download goes on where it stopped.
 - `Catalog.java`, `App.java`: the list (the newer of the one inside the APK and the downloaded one), search (`match`: 0 name, 1 maker, 2 description, 3 details; `sound` evens out spellings: Kalj = CalJ), comparing versions.
 - `Phone.java`: whether an app fits (Android version, processor, Google Play there), what is installed. `state`: some makers (also our Kivy apps) never change the version number; then the installed file's SHA-256 is compared with the list's.
 - `Installer.java`: download, check (package, certificate, not older), PackageInstaller. An app on the phone with another certificate (e.g. from Google Play) is not updated from here (`OTHER`).

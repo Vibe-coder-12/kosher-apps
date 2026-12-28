@@ -3713,10 +3713,16 @@
    "notes": [
     "Has adverts",
     "Some of it has to be paid for",
-    "Shows music videos, and pictures and videos from the singers"
+    "Shows music videos, and pictures and videos from the singers",
+    "Google Drive, where the file is, doesn't check files of this size for viruses"
    ],
    "play": true,
-   "package": "com.lomdaat.apps.music"
+   "package": "com.lomdaat.apps.music",
+   "direct": true,
+   "site": "jusic.co",
+   "released": "2026-12-20",
+   "url": "https://drive.usercontent.google.com/download?id=1dZtDJZuMYXOPt8jaiM-xzg0Sf-7jsLi8&export=download&confirm=t",
+   "cert": "75af3a820f0cdd66a1891b38d2d39af7ea71898c4d45520904579c5bcc3154fa"
   },
   {
    "id": "kikar-hashabbat",

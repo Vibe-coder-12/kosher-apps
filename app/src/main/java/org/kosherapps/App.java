@@ -24,6 +24,8 @@ final class App {
     String credit;
     /** The day the newest version came out, such as 2026-12-28. */
     String released;
+    /** The maker's own website, if the file comes from there and not from GitHub. */
+    String site;
     String url, version, sha256, cert, icon;
     long code, size;
     int min, target;
@@ -55,7 +57,8 @@ final class App {
         a.section = o.getString("section");
         a.about = o.getString("about");
         a.pkg = o.getString("package");
-        a.play = o.optBoolean("play");
+        a.play = o.optBoolean("play") && !o.optBoolean("direct");     // both: stores before 211 can't download it
+        a.site = o.optString("site");
         a.keypad = o.optBoolean("keypad");
         a.credit = o.optString("credit");
         a.released = o.optString("released");

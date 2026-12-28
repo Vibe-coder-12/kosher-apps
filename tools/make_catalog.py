@@ -260,7 +260,7 @@ def look(tools, apk):
 
 def make(app, old, tools, ready):
     base = {k: app[k] for k in ('id', 'name', 'other', 'maker', 'section', 'about', 'more', 'credit', 'notes', 'keypad') if k in app}
-    if app.get('play'):
+    if app.get('play') and not app.get('direct'):
         return dict(base, play=True, package=app['package']), None
     before = old.get(app['id'])
     if before:      # what was found out about the file, without the words of apps.json, which may have been taken out
@@ -270,6 +270,12 @@ def make(app, old, tools, ready):
     try:
         rel, file, second = address(app)
         base.update(news(rel, app))
+        if app.get('direct'):       # from the maker's own website: looked at by hand, not again by every run
+            base.update({k: app[k] for k in ('play', 'direct', 'site', 'released') if k in app})
+            if before and (before.get('url'), before.get('cert')) == (app['url'], app['cert']):
+                got = dict(before, **base)
+                own_icon(app, got)
+                return got, None
         url, digest = file['browser_download_url'], (file.get('digest') or '').removeprefix('sha256:')
         same = not second or 'second' in before and (second.get('digest') or '').removeprefix('sha256:') == before['second']['sha256'] if before else False
         if digest and same and (digest, app.get('cert')) == (before.get('sha256'), before.get('cert')):

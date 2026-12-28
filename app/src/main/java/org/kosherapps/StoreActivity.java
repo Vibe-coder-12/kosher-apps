@@ -1032,7 +1032,7 @@ public class StoreActivity extends Activity {
         }
         all.add(new String[]{"Without a touch screen", a.keypad ? "Works with keys" : "Not known"});
         facts(all);
-        note("Developer: " + a.maker + (a.credit.isEmpty() ? "" : "\n" + a.credit) + "\nComes from " + (a.play ? "Google Play" : "the developer's page on GitHub: " + a.page())
+        note("Developer: " + a.maker + (a.credit.isEmpty() ? "" : "\n" + a.credit) + "\nComes from " + (a.play ? "Google Play" : a.site.isEmpty() ? "the developer's page on GitHub: " + a.page() : "the developer's own website: " + a.site)
                 + "\nAndroid's name for it: " + a.pkg);
     }
 

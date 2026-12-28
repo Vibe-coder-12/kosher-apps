@@ -7310,10 +7310,51 @@
    "notes": [
     "Has adverts",
     "Some of it has to be paid for",
-    "Shows music videos, and pictures and videos from the singers"
+    "Shows music videos, and pictures and videos from the singers",
+    "Google Drive, where the file is, doesn't check files of this size for viruses"
    ],
    "play": true,
-   "package": "com.lomdaat.apps.music"
+   "direct": true,
+   "site": "jusic.co",
+   "released": "2026-12-20",
+   "url": "https://drive.usercontent.google.com/download?id=1dZtDJZuMYXOPt8jaiM-xzg0Sf-7jsLi8&export=download&confirm=t",
+   "package": "com.lomdaat.apps.music",
+   "code": 149,
+   "version": "0.20.49",
+   "min": 26,
+   "target": 36,
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+   ],
+   "size": 22903206,
+   "sha256": "7537f27ebcda4e6ae31c3c658f7f59489ba658d097b45c316f58017871e3f41d",
+   "permissions": [
+    "ACCESS_ADSERVICES_AD_ID",
+    "ACCESS_ADSERVICES_ATTRIBUTION",
+    "ACCESS_NETWORK_STATE",
+    "ACCESS_WIFI_STATE",
+    "AD_SERVICES_CONFIG",
+    "FOREGROUND_SERVICE",
+    "FOREGROUND_SERVICE_DATA_SYNC",
+    "FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+    "INTERNET",
+    "POST_NOTIFICATIONS",
+    "READ_EXTERNAL_STORAGE",
+    "RECEIVE_BOOT_COMPLETED",
+    "RECORD_AUDIO",
+    "USE_BIOMETRIC",
+    "USE_FINGERPRINT",
+    "WAKE_LOCK",
+    "WRITE_EXTERNAL_STORAGE"
+   ],
+   "features": [
+    "android.hardware.microphone"
+   ],
+   "icon": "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",
+   "cert": "75af3a820f0cdd66a1891b38d2d39af7ea71898c4d45520904579c5bcc3154fa"
   },
   {
    "id": "kikar-hashabbat",
