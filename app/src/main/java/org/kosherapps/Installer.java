@@ -53,7 +53,7 @@ final class Installer {
                 case DOWNLOADING: return "Downloading, " + (all > 0 ? Math.min(100, done * 100 / all) : 0) + "%";
                 case CHECKING: return "Checking the file";
                 case INSTALLING: return "Installing";
-                case ASKING: return "Waiting for your answer to Android's question";
+                case ASKING: return "Android is asking whether to install it";
                 case DONE: return "Installed";
                 default: return problem;
             }
@@ -111,7 +111,7 @@ final class Installer {
         File dir = new File(c.getCacheDir(), "apk"), file = new File(dir, a.id + ".apk"), base = new File(dir, a.id + "-base.apk");
         dir.mkdirs();
         try {
-            if (dir.getUsableSpace() < a.size * 5 / 2) throw new Problem("Not enough room on the phone: free about " + Math.max(1, (a.size * 5 / 2 - dir.getUsableSpace()) >> 20) + " MB first");
+            if (dir.getUsableSpace() < a.size * 5 / 2) throw new Problem("There is not enough space on the phone. Free up about " + Math.max(1, (a.size * 5 / 2 - dir.getUsableSpace()) >> 20) + " MB and try again.");
             j.step = DOWNLOADING;
             changed();
             long[] told = {0};
@@ -140,12 +140,12 @@ final class Installer {
         } catch (Problem e) {
             fail(j, e.getMessage());
         } catch (Net.Refused e) {
-            fail(j, e.code == 404 ? "The developer has taken this file away" : "The developer's site did not answer properly. Try again later");
+            fail(j, e.code == 404 ? "The developer has removed this file." : "The developer's website is not working at the moment. Try again later.");
         } catch (IOException e) {
             if (j.stop) jobs.remove(a.id, j);
-            else fail(j, "The download did not work. Check the connection and try again");
+            else fail(j, "The download failed. Check your internet connection and try again.");
         } catch (RuntimeException e) {
-            fail(j, "This phone does not allow installing apps from here");
+            fail(j, "This phone does not allow apps to be installed from here.");
         } finally {
             file.delete();
             base.delete();
@@ -167,7 +167,7 @@ final class Installer {
 
     /** Takes the base APK out of a bundle, to look at it. The list knows what is in this very file, not in another. */
     private static void base(App a, File file, File to) throws Problem, IOException {
-        if (!Phone.hash(file).equals(a.sha256)) throw new Problem("The developer has just changed this file. Try again tomorrow");
+        if (!Phone.hash(file).equals(a.sha256)) throw new Problem("The developer has just changed this file, and the new one has not been checked yet. Try again tomorrow.");
         try (ZipFile z = new ZipFile(file)) {
             for (App.Part p : a.parts) {
                 if (!p.split.isEmpty()) continue;
@@ -192,11 +192,11 @@ final class Installer {
     /** The right app, signed by the maker in the list, and not older than the one on the phone. */
     private static void check(Context c, App a, File whole, File file) throws Problem, IOException {
         PackageInfo i = c.getPackageManager().getPackageArchiveInfo(file.getPath(), 0);
-        if (i == null) throw new Problem("The file did not arrive properly. Try again");
-        if (!a.pkg.equals(i.packageName)) throw new Problem("Not installed: the file is not the app it should be");
-        if (!Phone.certificates(c, a.pkg, file).contains(a.cert)) throw new Problem("Not installed: the file is not signed by the app's developer");
+        if (i == null) throw new Problem("The download was damaged. Try again.");
+        if (!a.pkg.equals(i.packageName)) throw new Problem("Not installed, for your safety: the file is a different app from the one in the list.");
+        if (!Phone.certificates(c, a.pkg, file).contains(a.cert)) throw new Problem("Not installed, for your safety: the file was not signed by the app's developer.");
         PackageInfo own = Phone.info(c, a.pkg);
-        if (own != null && Phone.code(own) > Phone.code(i)) throw new Problem("The phone already has a newer one");
+        if (own != null && Phone.code(own) > Phone.code(i)) throw new Problem("Your phone already has a newer version.");
         // The maker's newest file may already be another than the one in the list: don't offer the listed one again
         String h = Phone.hash(whole);
         if (!h.equals(a.sha256)) Phone.prefs(c).edit().putString("skip:" + a.pkg, a.sha256).apply();
@@ -273,7 +273,7 @@ final class Installer {
                     j.question = i.getParcelableExtra(Intent.EXTRA_INTENT);
                     j.step = ASKING;
                     if (screen != null) ask(c, j);
-                    else Updates.tell(c, j.app.name + " is ready to install", "Open Kosher Apps to answer Android's question");
+                    else Updates.tell(c, j.app.name + " is ready to install", "Open Kosher Apps to finish installing it");
                     break;
                 case PackageInstaller.STATUS_SUCCESS:
                     j.step = DONE;
@@ -282,19 +282,19 @@ final class Installer {
                     jobs.remove(id, j);     // the person said no
                     break;
                 case PackageInstaller.STATUS_FAILURE_STORAGE:
-                    fail(j, "Not enough room on the phone");
+                    fail(j, "There is not enough space on the phone.");
                     break;
                 case PackageInstaller.STATUS_FAILURE_INCOMPATIBLE:
-                    fail(j, "Android says this app does not fit this phone");
+                    fail(j, "Android says this app does not work on this phone.");
                     break;
                 case PackageInstaller.STATUS_FAILURE_CONFLICT:
-                    fail(j, "Another copy from a different place is on the phone. Remove that one first");
+                    fail(j, "Your phone has a copy of this app from another source. Remove that copy first, then install this one.");
                     break;
                 case PackageInstaller.STATUS_FAILURE_BLOCKED:
-                    fail(j, "This phone does not allow installing this app");
+                    fail(j, "This phone does not allow this app to be installed.");
                     break;
                 default:
-                    fail(j, more.contains("UPDATE_INCOMPATIBLE") ? "Another copy from a different place is on the phone. Remove that one first" : "Android could not install it");
+                    fail(j, more.contains("UPDATE_INCOMPATIBLE") ? "Your phone has a copy of this app from another source. Remove that copy first, then install this one." : "Android could not install the app.");
             }
             changed();
             DownloadService.update(c);
@@ -308,7 +308,7 @@ final class Installer {
         try {
             c.startActivity(q.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
         } catch (RuntimeException e) {
-            fail(j, "This phone does not allow installing apps from here");
+            fail(j, "This phone does not allow apps to be installed from here.");
         }
     }
 }

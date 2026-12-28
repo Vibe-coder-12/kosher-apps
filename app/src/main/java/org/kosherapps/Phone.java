@@ -129,9 +129,9 @@ final class Phone {
 
     /** Why the app can't be installed on this phone, or null if it fits. */
     static String problem(Context c, App a) {
-        if (a.play) return store(c) == null && info(c, a.pkg) == null ? "Only from Google Play, which is not on this phone" : null;
-        if (a.min > Build.VERSION.SDK_INT) return "Needs Android " + android(a.min) + " or newer. This phone has Android " + Build.VERSION.RELEASE;
-        if (!a.fits()) return "Not made for this phone's kind of processor (" + Build.SUPPORTED_ABIS[0] + ")";
+        if (a.play) return store(c) == null && info(c, a.pkg) == null ? "It is only in Google Play, which this phone does not have." : null;
+        if (a.min > Build.VERSION.SDK_INT) return "Needs Android " + android(a.min) + " or newer. This phone has Android " + Build.VERSION.RELEASE + ".";
+        if (!a.fits()) return "It was not made for the type of processor in this phone (" + Build.SUPPORTED_ABIS[0] + ").";
         return null;
     }
 
@@ -139,8 +139,8 @@ final class Phone {
     static List<String> warnings(Context c, App a) {
         List<String> all = new ArrayList<>();
         PackageManager m = c.getPackageManager();
-        if (!m.hasSystemFeature(PackageManager.FEATURE_TOUCHSCREEN) && !a.keypad && !a.play) all.add("Not known to work without a touch screen");
-        for (String f : a.features) if (!m.hasSystemFeature(f)) all.add("Uses a " + f.substring(f.lastIndexOf('.') + 1) + ", which this phone doesn't have");
+        if (!m.hasSystemFeature(PackageManager.FEATURE_TOUCHSCREEN) && !a.keypad && !a.play) all.add("It may need a touch screen, which this phone does not have.");
+        for (String f : a.features) if (!m.hasSystemFeature(f)) all.add("Part of it uses " + part(f) + ", which this phone does not have.");
         return all;
     }
 
@@ -176,5 +176,14 @@ final class Phone {
     static Intent permissionPage(Context c) {
         if (Build.VERSION.SDK_INT < 26) return new Intent(Settings.ACTION_SECURITY_SETTINGS);
         return new Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, Uri.parse("package:" + c.getPackageName()));
+    }
+
+    private static String part(String feature) {
+        switch (feature.substring(feature.lastIndexOf('.') + 1)) {
+            case "telephony": return "phone calls or a SIM card";
+            case "nfc": return "NFC";
+            case "bluetooth": return "Bluetooth";
+            default: return "a " + feature.substring(feature.lastIndexOf('.') + 1);
+        }
     }
 }

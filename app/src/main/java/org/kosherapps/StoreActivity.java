@@ -45,6 +45,7 @@ import android.widget.TextView;
 import java.io.IOException;
 import java.util.ArrayDeque;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.Collections;
 import java.util.Deque;
 import java.util.HashMap;
@@ -76,7 +77,7 @@ public class StoreActivity extends Activity {
             MAKER = 9, KIND = 10, FRESH = 11;
     private static final String[] TABS = {"Apps", "My apps", "Settings"};
     private static final int[] TAB_ICONS = {R.drawable.ic_apps, R.drawable.ic_mine, R.drawable.ic_options};
-    private static final String ALL = "All apps, A to Z", KEYPAD = "Good with a keypad", PLAY = "Only in Google Play",
+    private static final String ALL = "All apps, A to Z", KEYPAD = "Works with a keypad", PLAY = "Google Play only",
             MAKER_LIST = "Developers", NEW = "New";
     private static final long STALE = 6 * 3600_000L;
     private static final int MOST_NEW = 40;
@@ -100,7 +101,8 @@ public class StoreActivity extends Activity {
     private String waiting;
 
     private TextView title, state;
-    private View back, seek, refresh, pill;
+    private View back, refresh, pill;
+    private ImageView seek;
     private final LinearLayout[] tabs = new LinearLayout[TABS.length];
     /** The rows and tiles that can be chosen, in the order they are on the page. */
     private final List<View> spots = new ArrayList<>();
@@ -192,7 +194,7 @@ public class StoreActivity extends Activity {
     private void look() {
         if (looking || background.isShutdown()) return;
         looking = true;
-        news = "Looking for newer versions";
+        news = "Checking for updates\u2026";
         header();
         background.execute(() -> {
             boolean good;
@@ -206,7 +208,7 @@ public class StoreActivity extends Activity {
             final boolean ok = good;
             handler.post(() -> {
                 looking = false;
-                news = ok ? "" : "Could not get the newest list";
+                news = ok ? "" : "Could not update the list";
                 catalog = Catalog.get(this);
                 check();
                 draw(true);
@@ -236,17 +238,17 @@ public class StoreActivity extends Activity {
 
     private void install(App a) {
         if (!Phone.mayInstall(this)) {
-            new AlertDialog.Builder(this).setTitle("One thing first")
+            new AlertDialog.Builder(this).setTitle("Allow installing apps")
                     .setMessage(Build.VERSION.SDK_INT >= 26
-                            ? "Android asks you to allow Kosher Apps to install apps. On the next screen, switch on \u201cAllow from this source\u201d, then come back here."
-                            : "Android asks you to allow apps from outside Google Play. On the next screen, switch on \u201cUnknown sources\u201d, then come back here.")
+                            ? "Android needs your permission before Kosher Apps can install apps. On the next screen, switch on \u201cAllow from this source\u201d, then come back here."
+                            : "Android needs your permission to install apps from outside Google Play. On the next screen, switch on \u201cUnknown sources\u201d, then come back here.")
                     .setPositiveButton("Settings", (d, i) -> {
                         waiting = a.id;
                         try {
                             startActivity(Phone.permissionPage(this));
                         } catch (ActivityNotFoundException | SecurityException e) {
                             waiting = null;
-                            say("This phone has no such setting. Whoever set up the phone may have switched off installing apps.");
+                            say("This phone does not have that setting. Installing apps may have been blocked by whoever set up the phone.");
                         }
                     }).setNegativeButton("Cancel", null).show();
             return;
@@ -262,7 +264,7 @@ public class StoreActivity extends Activity {
         Intent i = getPackageManager().getLaunchIntentForPackage(a.pkg);
         try {
             if (i != null) startActivity(i);
-            else say("This app has nothing to open.");
+            else say("This app has no screen to open.");
         } catch (ActivityNotFoundException | SecurityException e) {
             say("This app could not be opened.");
         }
@@ -272,7 +274,7 @@ public class StoreActivity extends Activity {
         try {
             startActivity(new Intent(Intent.ACTION_DELETE, Uri.parse("package:" + a.pkg)));
         } catch (ActivityNotFoundException | SecurityException e) {
-            say("This phone does not allow removing apps.");
+            say("This phone does not allow apps to be removed.");
         }
     }
 
@@ -341,9 +343,12 @@ public class StoreActivity extends Activity {
         names.addView(title);
         names.addView(state);
         top.addView(names, new LinearLayout.LayoutParams(0, -2, 1));
-        seek = icon(R.drawable.ic_search, "Search", v -> search());
-        refresh = icon(R.drawable.ic_refresh, "Look for newer versions", v -> look());
-        top.addView(seek, new LinearLayout.LayoutParams(dp(44), dp(44)));
+        seek = (ImageView) icon(R.drawable.ic_search, "Search", v -> search());
+        refresh = icon(R.drawable.ic_refresh, "Check for updates", v -> look());
+        seek.setScaleType(ImageView.ScaleType.FIT_CENTER);
+        seek.setPadding(dp(10), dp(10), dp(10), dp(10));
+        seek.setBackground(round(0x33FFFFFF, 24));
+        top.addView(seek, new LinearLayout.LayoutParams(dp(48), dp(48)));
         top.addView(refresh, new LinearLayout.LayoutParams(dp(44), dp(44)));
         head.addView(top);
 
@@ -373,24 +378,24 @@ public class StoreActivity extends Activity {
         head.addView(bar, lp);
 
         LinearLayout find = row();      // on a large screen; on a small one the magnifier is enough
-        find.setBackground(round(WHITE, 24));
+        find.setBackground(round(WHITE, 28));
         find.setPadding(dp(14), 0, dp(14), 0);
         ImageView glass = new ImageView(this);
         glass.setImageResource(R.drawable.ic_search);
         glass.setImageTintList(ColorStateList.valueOf(0xFF5B6380));
-        find.addView(glass);
-        TextView hint = text("Search apps and developers", 15, 0xFF5B6380, false);
+        find.addView(glass, new LinearLayout.LayoutParams(dp(28), dp(28)));
+        TextView hint = text("Search for an app", 18, 0xFF5B6380, false);
         hint.setPadding(dp(10), 0, 0, 0);
         find.addView(hint);
         find.setOnClickListener(v -> search());
         find.setFocusable(false);
         pill = find;
-        lp = new LinearLayout.LayoutParams(-1, dp(46));
+        lp = new LinearLayout.LayoutParams(-1, dp(56));
         lp.topMargin = dp(10);
         head.addView(find, lp);
 
         box = new EditText(this);
-        box.setHint("Name, developer or subject");
+        box.setHint("App, developer or subject");
         box.setSingleLine(true);
         box.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
         box.setImeOptions(EditorInfo.IME_ACTION_SEARCH | EditorInfo.IME_FLAG_NO_EXTRACT_UI);
@@ -569,7 +574,7 @@ public class StoreActivity extends Activity {
         title.setText(page == SECTION || page == MAKER || page == KIND ? section : one ? a.name : page == ABOUT ? "About" : page == SEARCH ? "Search"
                 : page == MAKERS ? MAKER_LIST : page == APPS ? "Kosher Apps" : page == FRESH ? "New in the store" : TABS[page]);
         String s = one ? "by " + a.maker : page == SECTION ? count(inSection(section).size()) : page == MAKER ? count(by(section).size())
-                : page == KIND ? count(kind(section).size()) : page == FRESH ? (fresh().isEmpty() ? "None yet" : count(fresh().size()) + ", the newest first") : page == MAKERS ? makers().size() + " developers, by name" : shown().size() + " apps, list of " + date(catalog.made);
+                : page == KIND ? count(kind(section).size()) : page == FRESH ? (fresh().isEmpty() ? "None yet" : count(fresh().size()) + ", newest first") : page == MAKERS ? makers().size() + " developers, A to Z" : shown().size() + " apps, updated " + date(catalog.made);
         state.setText(news.isEmpty() || one ? s : news);
     }
 
@@ -649,7 +654,7 @@ public class StoreActivity extends Activity {
             if (!a.added.equals(now)) heading("Added " + date(now = a.added));
             app(a);
         }
-        if (now.isEmpty()) note("Nothing yet. Apps that are added to the store from now on show here.");
+        if (now.isEmpty()) note("There are no new apps yet. When an app is added to the store, it will appear here.");
     }
 
     private List<App> updates() {
@@ -665,8 +670,8 @@ public class StoreActivity extends Activity {
             if (own == null || Phone.code(own) != a.code) continue;
             LinearLayout c = card();
             c.setTag("harmful:" + a.pkg);
-            c.addView(text("Better to remove " + a.name, 15, WARM, true));
-            c.addView(text("The safety scan found something harmful in version " + a.version + ", which is on your phone. It was taken out of the store.", 13, TEXT, false));
+            c.addView(text("Please remove " + a.name, 15, WARM, true));
+            c.addView(text("The safety scan found something harmful in version " + a.version + ", which is on your phone. We have taken it out of the store.", 13, TEXT, false));
             c.addView(text("Remove", 14, LIGHT, true));
             c.setBackground(selectable(14));
             c.setOnClickListener(v -> remove(a));
@@ -684,7 +689,7 @@ public class StoreActivity extends Activity {
             c.setBackground(selectable(14, BANNER));
             c.setPadding(dp(14), dp(roomy() ? 12 : 8), dp(14), dp(roomy() ? 14 : 10));
             c.setTag("updates");
-            c.addView(text(n == 1 ? "1 update is ready" : n + " updates are ready", 15, WHITE, true), new LinearLayout.LayoutParams(0, -2, 1));
+            c.addView(text(n == 1 ? "1 update available" : n + " updates available", 15, WHITE, true), new LinearLayout.LayoutParams(0, -2, 1));
             c.addView(text("Show", 14, WHITE, true));
             c.setOnClickListener(v -> tab(MINE));
             add(c);
@@ -827,8 +832,8 @@ public class StoreActivity extends Activity {
             drawApps(inSection(section), "");
             return;
         }
-        note(Phone.store(this) == null ? "The developers of these give them only through Google Play, which is not on this phone, so they can't be installed from here."
-                : "The developers of these give them only through Google Play. Choosing one opens it there.");
+        note(Phone.store(this) == null ? "These apps are only available from Google Play. This phone does not have Google Play, so they cannot be installed on it."
+                : "These apps are only available from Google Play. Choose one to open it there.");
         String now = "";
         for (String s : catalog.sections) {
             for (App a : apart()) {
@@ -851,7 +856,7 @@ public class StoreActivity extends Activity {
                 n++;
             }
         }
-        if (!unfit.isEmpty()) heading("Not for this phone");
+        if (!unfit.isEmpty()) heading("Do not work on this phone");
         for (App a : unfit) app(a);
         if (!play.isEmpty()) heading(PLAY);
         for (App a : play) app(a);
@@ -876,10 +881,10 @@ public class StoreActivity extends Activity {
         if (j != null && j.step != Installer.DONE) {
             under = line(j.text(), 12, j.step == Installer.FAILED ? WARM : LIGHT);
             under.setTag("text:" + a.id);
-        } else if (a.play && s == Phone.NONE) under = line("Google Play", 12, DIM);
+        } else if (a.play && s == Phone.NONE) under = line("From Google Play", 12, DIM);
         else if (why != null) under = line(why, 12, DIM);
-        else if (s == Phone.OLD) under = line("Update ready", 12, WARM);
-        else if (s != Phone.NONE) under = line("On your phone", 12, GREEN);
+        else if (s == Phone.OLD) under = line("Update available", 12, WARM);
+        else if (s != Phone.NONE) under = line("Installed", 12, GREEN);
         else under = line(roomy() ? a.about : a.sizeText(), 12, DIM);
         t.addView(under);
         c.addView(t, new LinearLayout.LayoutParams(0, -2, 1));
@@ -955,15 +960,15 @@ public class StoreActivity extends Activity {
             }));
             for (App a : old) app(a);
         }
-        if (!rest.isEmpty()) heading(old.isEmpty() ? "On your phone, nothing to update" : "On your phone");
+        if (!rest.isEmpty()) heading(old.isEmpty() ? "Installed and up to date" : "Up to date");
         for (App a : rest) app(a);
-        if (old.isEmpty() && rest.isEmpty() && busy.isEmpty()) note("Apps from the list that are on your phone show here, with their updates.");
+        if (old.isEmpty() && rest.isEmpty() && busy.isEmpty()) note("None of the apps in this store are on your phone yet. When you install one, it will appear here, together with its updates.");
     }
 
     private void drawDetails() {
         App a = catalog.of(open);
         if (a == null) {
-            note("This app is no longer in the list.");
+            note("This app is no longer in the store.");
             return;
         }
         Installer.Job j = Installer.jobs.get(a.id);
@@ -1011,16 +1016,16 @@ public class StoreActivity extends Activity {
                 c.addView(b);
             }
             add(c);
-            if (j.step == Installer.ASKING) add(button("Answer Android's question", v -> Installer.ask(this, j)));
+            if (j.step == Installer.ASKING) add(button("Continue installing", v -> Installer.ask(this, j)));
             if (j.step <= Installer.DOWNLOADING) add(button("Stop", v -> Installer.stop(a)));
         }
         boolean free = j == null || !j.busy();
         if (a.play) {
             if (own != null) {
                 add(button("Open", v -> openApp(a)));
-                if (Phone.store(this) != null) add(button("See it in Google Play", v -> openPlay(a)));
+                if (Phone.store(this) != null) add(button("Open in Google Play", v -> openPlay(a)));
                 add(button("Remove", v -> remove(a)));
-            } else if (why == null) add(button("Get it in Google Play", v -> openPlay(a)));
+            } else if (why == null) add(button("Get it from Google Play", v -> openPlay(a)));
         } else if (free) {
             if (why == null && s == Phone.OLD) add(button("Update", v -> install(a)));
             if (why == null && s == Phone.NONE) add(button(j != null && j.step == Installer.FAILED ? "Try again" : "Install", v -> install(a)));
@@ -1036,30 +1041,21 @@ public class StoreActivity extends Activity {
         add(c);
 
         // Whether it fits
-        c = card();
-        c.setTag("fit");
-        c.addView(text(why != null ? "Not for this phone" : a.play ? "From Google Play" : "Fits this phone", 15, why == null ? GREEN : WARM, true));
-        StringBuilder b = new StringBuilder(why == null ? "" : why);
-        if (why == null && a.play) b.append("Google Play shows whether it fits this phone");
-        if (s == Phone.OTHER) line(b, "The one on your phone came from another place, such as Google Play, and has to be updated there");
-        for (String w : Phone.warnings(this, a)) line(b, w);
-        if (a.keypad && why == null) line(b, "Works with the keys of a keypad phone");
-        if (b.length() > 0) c.addView(text(b.toString(), 13, DIM, false));
-        add(c);
+        List<String> say = new ArrayList<>();
+        if (why != null) say.add(why);
+        else if (a.play) say.add("Google Play will tell you whether it works on this phone.");
+        if (s == Phone.OTHER) say.add("The copy on your phone came from another source, such as Google Play. Update it there.");
+        say.addAll(Phone.warnings(this, a));
+        if (a.keypad && why == null) say.add("It can be used with a keypad, without a touch screen.");
+        info("fit", why != null ? "Does not work on this phone" : a.play ? "Available from Google Play" : "Works on this phone", why == null ? GREEN : WARM, say);
 
-        if (!a.notes.isEmpty()) {
-            c = card();
-            c.setTag("notes");
-            c.addView(text("Good to know", 15, WARM, true));
-            for (String n : a.notes) c.addView(text(n, 13, DIM, false));
-            add(c);
-        }
+        if (!a.notes.isEmpty()) info("notes", "Before you install", WARM, a.notes);
 
         if (!a.play || !a.more.isEmpty()) {
             List<String> in = new ArrayList<>();
-            if (!a.more.isEmpty()) in.add("what it does");
-            if (!a.news.isEmpty()) in.add("what is new");
-            if (!a.play) in.add("where it comes from");
+            if (!a.more.isEmpty()) in.add("features");
+            if (!a.news.isEmpty()) in.add("what's new");
+            if (!a.play) in.add("where it is downloaded from");
             c = action("More details", sentence(in), v -> go(MORE, a.id));
             c.setTag("more");
             add(c);
@@ -1068,7 +1064,7 @@ public class StoreActivity extends Activity {
         String credit = a.credit == null ? "" : a.credit;
         if (others > 0) {
             c = action("Developer: " + a.maker, credit, v -> go(MAKER, a.maker));
-            c.addView(text(others == 1 ? "See their other app" : "See their " + others + " other apps", 13, LIGHT, false));
+            c.addView(text(others == 1 ? "See 1 more app by this developer" : "See " + others + " more apps by this developer", 13, LIGHT, false));
         } else if (!credit.isEmpty()) {
             c = card();
             c.addView(text("Developer: " + a.maker, 16, TEXT, true));
@@ -1085,36 +1081,28 @@ public class StoreActivity extends Activity {
         if (!a.play) {
             all.add(new String[]{"Version", a.version});
             all.add(new String[]{"Size", a.sizeText()});
-            all.add(new String[]{"Needs", "Android " + Phone.android(a.min) + " or newer"});
+            all.add(new String[]{"Works on", "Android " + Phone.android(a.min) + " or newer"});
         }
-        if (own != null) all.add(new String[]{"On your phone", own.versionName == null ? "Yes" : own.versionName});
+        if (own != null) all.add(new String[]{"Installed version", own.versionName == null ? "Not known" : own.versionName});
         if (!all.isEmpty()) facts(all);
 
-        c = card();
-        c.setTag("scan");
+        say = new ArrayList<>();
         boolean clean = !a.play && !a.scanned.isEmpty();
-        c.addView(text(clean ? "Safety scan: nothing harmful found" : a.play ? "Not scanned by this store" : "Not scanned yet", 15, clean ? GREEN : DIM, true));
-        b = new StringBuilder();
-        if (a.play) b.append("Google Play has scans of its own");
-        if (clean) {
-            b.append("Looked for viruses, spying apps and bad websites on ").append(date(a.scanned));
-            if (a.partly) line(b, "It is very large, so not every part was scanned");
-            if (!a.ads.isEmpty()) line(b, "Has code for adverts in it: " + TextUtils.join(", ", a.ads));
-            if (!a.counts.isEmpty()) line(b, "Can report how it is used, through " + TextUtils.join(", ", a.counts));
-            if (a.services.contains("accessibility")) line(b, "Can ask for accessibility: to see and press what is on the screen");
-            if (a.services.contains("notification-listener")) line(b, "Can ask to read your notifications");
-            if (a.services.contains("device-admin")) line(b, "Can ask to manage the phone, such as locking it");
-            line(b, "No scan finds everything");
+        if (a.play) say.add("This store only scans the apps that it installs itself. Google Play does its own checks.");
+        else if (!clean) say.add("This app is waiting for its scan.");
+        else {
+            say.add("Checked on " + date(a.scanned) + " for viruses, spyware, and links to indecent or gambling websites.");
+            if (a.partly) say.add("The app is very large, so some parts could not be checked.");
+            if (!a.ads.isEmpty()) say.add("It may show adverts (" + TextUtils.join(", ", a.ads) + ").");
+            if (!a.counts.isEmpty()) say.add("It may send information about how you use it to " + TextUtils.join(", ", a.counts) + ".");
+            say.add("No scan can find every problem.");
         }
-        if (b.length() > 0) c.addView(text(b.toString(), 13, DIM, false));
-        add(c);
+        info("scan", clean ? "Safety scan: nothing harmful found" : a.play ? "Safety scan: not checked by this store" : "Safety scan: not done yet", clean ? GREEN : DIM, say);
 
         if (!a.play) {
-            c = card();
-            c.setTag("may");
-            c.addView(text("It can ask to use", 12, DIM, false));
-            c.addView(text(permissions(a), 14, TEXT, false));
-            add(c);
+            say = permissions(a);
+            info("may", say.isEmpty() ? "Needs no special access" : "What this app can use", TEXT, say);
+            if (!say.isEmpty()) foot("Android will ask you before allowing some of these.");
         }
     }
 
@@ -1150,23 +1138,67 @@ public class StoreActivity extends Activity {
     private void drawMore() {
         App a = catalog.of(open);
         if (a == null) {
-            note("This app is no longer in the list.");
+            note("This app is no longer in the store.");
             return;
         }
-        lines("What it does", a.more);
-        lines("New in version " + a.version + ", in the developer's words", a.news);
-        heading("The app");
+        lines("Features", a.more);
+        lines("What's new in version " + a.version, a.news);
+        if (!a.news.isEmpty()) foot("Written by the developer.");
+        heading("App information");
         List<String[]> all = new ArrayList<>();
         if (!a.play) {
             all.add(new String[]{"Version", a.version});
-            if (!a.released.isEmpty()) all.add(new String[]{"Came out", date(a.released)});
+            if (!a.released.isEmpty()) all.add(new String[]{"Released", date(a.released)});
             all.add(new String[]{"Size", a.sizeText()});
-            all.add(new String[]{"Needs", "Android " + Phone.android(a.min) + " or newer"});
+            all.add(new String[]{"Works on", "Android " + Phone.android(a.min) + " or newer"});
         }
-        all.add(new String[]{"Without a touch screen", a.keypad ? "Works with keys" : "Not known"});
+        all.add(new String[]{"Keypad phones", a.keypad ? "Yes" : "Not known"});
         facts(all);
-        note("Developer: " + a.maker + (a.credit.isEmpty() ? "" : "\n" + a.credit) + "\nComes from " + (a.play ? "Google Play" : a.site.isEmpty() ? "the developer's page on GitHub: " + a.page() : "the developer's own website: " + a.site)
-                + "\nAndroid's name for it: " + a.pkg);
+        heading("Where it comes from");
+        LinearLayout c = card();
+        c.setTag("from");
+        named(c, "Developer", a.maker);
+        if (!a.credit.isEmpty()) named(c, "Credits", a.credit);
+        named(c, "Downloaded from", a.play ? "Google Play" : a.site.isEmpty() ? "The developer's page on GitHub: " + a.page() : "The developer's website: " + a.site);
+        named(c, "Package name (Android's name for the app)", a.pkg);
+        add(c);
+    }
+
+    /** A small name with what belongs to it under it. */
+    private void named(LinearLayout to, String name, String what) {
+        TextView t = text(name, 12, DIM, false);
+        t.setPadding(0, dp(3), 0, 0);
+        to.addView(t);
+        t = text(what, 14, TEXT, true);
+        t.setPadding(0, 0, 0, dp(3));
+        to.addView(t);
+    }
+
+    /** A card with a title and sentences under it; several get a dot each. */
+    private void info(String tag, String title, int color, List<String> say) {
+        LinearLayout c = card();
+        c.setTag(tag);
+        c.addView(text(title, roomy() ? 17 : 15, color, true));
+        points(c, say);
+        add(c);
+    }
+
+    private void points(LinearLayout c, List<String> say) {
+        for (String s : say) {
+            LinearLayout r = row();
+            r.setGravity(Gravity.TOP);
+            if (say.size() > 1) r.addView(text("\u2022", 14, LIGHT, true), new LinearLayout.LayoutParams(dp(13), -2));
+            r.addView(text(s, 14, TEXT, false), new LinearLayout.LayoutParams(0, -2, 1));
+            r.setPadding(0, dp(3), 0, dp(1));
+            c.addView(r);
+        }
+    }
+
+    /** A small line that belongs to the card above it; the keys pass it by. */
+    private void foot(String s) {
+        TextView t = text(s, 12, DIM, false);
+        t.setPadding(dp(12), 0, dp(12), dp(6));
+        list.addView(t);
     }
 
     private void lines(String name, List<String> all) {
@@ -1174,33 +1206,29 @@ public class StoreActivity extends Activity {
         heading(name);
         LinearLayout c = card();
         c.setTag("lines:" + name);
-        for (String s : all) {
-            TextView t = text("\u2022 " + s, 14, TEXT, false);
-            t.setPadding(0, dp(2), 0, dp(3));
-            c.addView(t);
-        }
+        points(c, all);
         add(c);
     }
 
-    private static void line(StringBuilder b, String s) {
-        b.append(b.length() > 0 ? "\n" : "").append(s);
-    }
-
     /** Only what a person would want to know. */
-    private static String permissions(App a) {
-        String[][] names = {{"INTERNET", "the internet"}, {"ACCESS_BACKGROUND_LOCATION", "your location, also when it is closed"},
-                {"ACCESS_FINE_LOCATION", "your location"}, {"ACCESS_COARSE_LOCATION", "your location"}, {"READ_CONTACTS", "your contacts"},
-                {"READ_CALENDAR", "your calendar"}, {"WRITE_CALENDAR", "your calendar"}, {"CAMERA", "the camera"}, {"RECORD_AUDIO", "the microphone"},
-                {"READ_EXTERNAL_STORAGE", "your files"}, {"WRITE_EXTERNAL_STORAGE", "your files"}, {"READ_SMS", "your messages"},
-                {"READ_CALL_LOG", "your calls"}, {"REQUEST_INSTALL_PACKAGES", "installing apps (such as its own updates)"},
-                {"SYSTEM_ALERT_WINDOW", "showing over other apps"}, {"POST_NOTIFICATIONS", "notifications"}};
+    private static List<String> permissions(App a) {
+        String always = "Your location, even when the app is closed", place = "Your location", texts = "Your text messages", calls = "Your call history",
+                files = "Your files", calendar = "Your calendar";
+        String[][] names = {{"INTERNET", "The internet"}, {"ACCESS_BACKGROUND_LOCATION", always}, {"ACCESS_FINE_LOCATION", place},
+                {"ACCESS_COARSE_LOCATION", place}, {"READ_CONTACTS", "Your contacts"}, {"READ_CALENDAR", calendar}, {"WRITE_CALENDAR", calendar},
+                {"CAMERA", "The camera"}, {"RECORD_AUDIO", "The microphone"}, {"READ_EXTERNAL_STORAGE", files}, {"WRITE_EXTERNAL_STORAGE", files},
+                {"MANAGE_EXTERNAL_STORAGE", files}, {"READ_SMS", texts}, {"RECEIVE_SMS", texts}, {"SEND_SMS", "Sending text messages"},
+                {"READ_CALL_LOG", calls}, {"CALL_PHONE", "Making phone calls"}, {"REQUEST_INSTALL_PACKAGES", "Installing apps, such as its own updates"},
+                {"SYSTEM_ALERT_WINDOW", "Showing on top of other apps"}, {"POST_NOTIFICATIONS", "Sending you notifications"}};
         List<String> all = new ArrayList<>();
         for (String[] n : names) {
-            if (!a.permissions.contains(n[0]) || all.contains(n[1])) continue;
-            if (n[1].equals("your location") && all.contains("your location, also when it is closed")) continue;
+            if (!a.permissions.contains(n[0]) || all.contains(n[1]) || n[1].equals(place) && all.contains(always)) continue;
             all.add(n[1]);
         }
-        return all.isEmpty() ? "Nothing" : sentence(all);
+        if (a.services.contains("accessibility")) all.add("Accessibility: seeing and pressing what is on the screen");
+        if (a.services.contains("notification-listener")) all.add("Reading your notifications");
+        if (a.services.contains("device-admin")) all.add("Controlling the phone, such as locking it");
+        return all;
     }
 
     private static String sentence(List<String> parts) {
@@ -1211,7 +1239,7 @@ public class StoreActivity extends Activity {
     private void drawSearch() {
         String typed = box.getText().toString().trim();
         if (typed.isEmpty()) {
-            note("Search in English or Hebrew.");
+            note("Type an app's name, a developer or a subject, in English or Hebrew.");
             return;
         }
         List<List<App>> found = new ArrayList<>();
@@ -1224,17 +1252,17 @@ public class StoreActivity extends Activity {
         }
         List<App> some = new ArrayList<>();
         for (List<App> f : found) some.addAll(f);
-        drawApps(some, "Nothing found");
+        drawApps(some, "No apps found. Try another word or spelling.");
     }
 
     private void drawSettings() {
-        String[] names = {"Off", "Tell me", Updates.canInstallAlone() ? "Install them" : "Tell me"};
-        String[] under = {"Only when you look in My apps", "A notification when there are updates",
-                "Updates by itself the apps that were installed from here, where Android allows it"};
+        String[] names = {"Off", "Notify me", "Install automatically"};
+        String[] under = {"Updates are only shown in My apps.", "You get a notification when an app has an update.",
+                "Apps that you installed from this store are updated without asking, where Android allows it."};
         int now = Updates.choice(this);
         if (!Updates.canInstallAlone()) now = Math.min(now, Updates.TELL);
         final int chosen = now;
-        LinearLayout c = action("Automatic updates: " + names[now], under[now] + (Updates.canInstallAlone() ? "" : ". On this phone Android asks before each update"), v -> {
+        LinearLayout c = choice("App updates", names[now], under[now] + (Updates.canInstallAlone() ? "" : " On this phone, Android asks you before each update."), v -> {
             Phone.prefs(this).edit().putInt("auto", (chosen + 1) % (Updates.canInstallAlone() ? 3 : 2)).apply();
             Updates.schedule(this, true);
             draw(true);
@@ -1242,7 +1270,7 @@ public class StoreActivity extends Activity {
         c.setTag("set:auto");
         add(c);
         boolean light = Phone.prefs(this).getBoolean("light", false);
-        c = action("Colours: " + (light ? "Light" : "Dark"), light ? "Dark writing on a light page" : "Light writing on a dark page", v -> {
+        c = choice("Colours", light ? "Light" : "Dark", light ? "Dark text on a light background." : "Light text on a dark background.", v -> {
             Phone.prefs(this).edit().putBoolean("light", !light).apply();
             build();
             draw(false);
@@ -1250,28 +1278,28 @@ public class StoreActivity extends Activity {
         });
         c.setTag("set:light");
         add(c);
-        setting("Look for updates", "wifi", true, "On Wi-Fi only", "On mobile data too", "Not on Shabbos or Yom Tov");
-        setting("Apps that don't fit this phone", "unfit", true, "Shown", "Hidden", "");
-        setting("Apps from Google Play", "play", Phone.store(this) != null, "With the others", "In a section of their own", Phone.store(this) != null ? "" : "This phone has no Google Play");
+        setting("Check for updates using", "wifi", true, "Wi-Fi only", "Wi-Fi or mobile data", "The store does not check by itself on Shabbos or Yom Tov.");
+        setting("Apps that do not work on this phone", "unfit", true, "Shown", "Hidden", "");
+        setting("Apps from Google Play", "play", Phone.store(this) != null, "Shown with the other apps", "In a separate list", Phone.store(this) != null ? "" : "This phone does not have Google Play, so these apps cannot be installed on it.");
         if (!Phone.mayInstall(this)) {
-            c = action("Allow installing apps", "Android has not allowed the store to install apps yet", v -> {
+            c = action("Allow installing apps", "Android has not given this store permission to install apps yet.", v -> {
                 try {
                     startActivity(Phone.permissionPage(this));
                 } catch (ActivityNotFoundException | SecurityException e) {
-                    say("This phone has no such setting. Whoever set up the phone may have switched off installing apps.");
+                    say("This phone does not have that setting. Installing apps may have been blocked by whoever set up the phone.");
                 }
             });
             c.setTag("set:allow");
             add(c);
         }
-        c = action("About", "", v -> go(ABOUT, null));
+        c = action("About Kosher Apps", "How the store works, safety and keypad shortcuts", v -> go(ABOUT, null));
         c.setTag("set:about");
         add(c);
     }
 
     private void setting(String name, String pref, boolean first, String yes, String no, String under) {
         boolean on = Phone.prefs(this).getBoolean(pref, first);
-        LinearLayout c = action(name + ": " + (on ? yes : no), under, v -> {
+        LinearLayout c = choice(name, on ? yes : no, under, v -> {
             Phone.prefs(this).edit().putBoolean(pref, !on).apply();
             if (pref.equals("wifi")) Updates.schedule(this, true);
             draw(true);
@@ -1282,10 +1310,50 @@ public class StoreActivity extends Activity {
 
     private void drawAbout() {
         PackageInfo own = Phone.info(this, getPackageName());
-        note("Kosher Apps " + (own == null ? "" : own.versionName) + "\nA store of heimish apps, and apps made to suit a frum home. No adverts, no links and no browser.");
-        note("Where the apps come from: the store downloads each app straight from the page where its developer publishes it, and installs it only if it is signed by that developer. Apps that only Google Play has are opened there.");
-        note("The apps belong to their developers, whose names are on each one, and who have not approved this store. Being in the list is not a hechsher: nobody has checked every zman, halacha or text in them. For halacha, ask your Rav.");
-        note("Keys: 2 and 8 move, 4 and 6 move sideways and change tab (on an app's page 4 goes back), 5 or OK opens, 1 and 3 jump, 0 looks for newer versions, # searches, Menu opens the settings.");
+        LinearLayout top = row();
+        top.setTag("about:top");
+        top.setBackground(shaded(fade(new int[]{0xFF2F6FDB, 0xFF2A4BB0}, 18)));
+        top.setPadding(dp(14), dp(roomy() ? 16 : 10), dp(14), dp(roomy() ? 19 : 13));
+        ImageView v = new ImageView(this);
+        v.setImageResource(R.drawable.ic_bag);
+        int size = dp(roomy() ? 52 : 38);
+        top.addView(v, new LinearLayout.LayoutParams(size, size));
+        LinearLayout t = column();
+        t.setPadding(dp(12), 0, 0, 0);
+        t.addView(text("Kosher Apps", roomy() ? 24 : 20, WHITE, true));
+        t.addView(text("Version " + (own == null ? "" : own.versionName), 14, WHITE, false));
+        top.addView(t, new LinearLayout.LayoutParams(0, -2, 1));
+        add(top);
+
+        info("about:what", "What is this store?", LIGHT, Arrays.asList("An app store for the frum community, with apps made by heimish developers and apps adapted for a frum home.",
+                "The store itself has no adverts, no links and no browser."));
+        info("about:from", "Where do the apps come from?", LIGHT, Arrays.asList("Each app is downloaded directly from the page where its developer publishes it.",
+                "Before installing, the store checks that the file really is from that developer.", "Apps that are only in Google Play open there."));
+        info("about:safe", "Are the apps checked?", LIGHT, Arrays.asList("Every app that this store installs is scanned for viruses, spyware and links to bad websites, before it is added and again every week.",
+                "No scan can find every problem. Each app's page shows its result and what the app can use."));
+        info("about:halacha", "Is this a hechsher?", WARM, Arrays.asList("No. Being in this store is not a hechsher on an app.",
+                "Nobody has checked every zman, halacha or text in the apps. For halacha, ask your Rav."));
+        info("about:owners", "Who owns the apps?", LIGHT, Arrays.asList("Each app belongs to its developer, whose name is on the app's page. The developers have not approved or sponsored this store."));
+
+        LinearLayout c = card();
+        c.setTag("about:keys");
+        c.addView(text("Keypad shortcuts", roomy() ? 17 : 15, LIGHT, true));
+        String[][] keys = {{"2  8", "Up and down"}, {"4  6", "Left and right, or change tab"}, {"4", "Go back, on an app's page"}, {"5  OK", "Open or choose"},
+                {"1  3", "Jump up or down 5 rows"}, {"0", "Check for updates"}, {"#", "Search"}, {"Menu", "Settings"}};
+        for (String[] k : keys) {
+            LinearLayout r = row();
+            r.setPadding(0, dp(3), 0, dp(3));
+            TextView key = text(k[0], 14, TEXT, true);
+            key.setGravity(Gravity.CENTER);
+            key.setPadding(dp(4), dp(3), dp(4), dp(3));
+            key.setBackground(round(QUIET, 8));
+            r.addView(key, new LinearLayout.LayoutParams(dp(58), -2));
+            TextView does = text(k[1], 14, TEXT, false);
+            does.setPadding(dp(10), 0, 0, 0);
+            r.addView(does, new LinearLayout.LayoutParams(0, -2, 1));
+            c.addView(r);
+        }
+        add(c);
     }
 
     // --- pieces
@@ -1365,6 +1433,14 @@ public class StoreActivity extends Activity {
             c.addView(r);
         }
         add(c);
+    }
+
+    /** A setting: its name, what is chosen, and what that means. */
+    private LinearLayout choice(String name, String chosen, String under, View.OnClickListener click) {
+        LinearLayout c = action(name, "", click);
+        c.addView(text(chosen, 15, LIGHT, true));
+        if (!under.isEmpty()) c.addView(text(under, 13, DIM, false));
+        return c;
     }
 
     private LinearLayout action(String name, String under, View.OnClickListener click) {
