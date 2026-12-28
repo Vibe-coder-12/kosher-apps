@@ -16,6 +16,7 @@ import android.graphics.Typeface;
 import android.graphics.drawable.ColorDrawable;
 import android.graphics.drawable.Drawable;
 import android.graphics.drawable.GradientDrawable;
+import android.graphics.drawable.LayerDrawable;
 import android.graphics.drawable.StateListDrawable;
 import android.net.Uri;
 import android.os.Build;
@@ -55,7 +56,7 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
 /**
- * The one screen: three tabs (Apps, My apps, Settings) and the pages that open from them. No adverts, no
+ * The one screen: four tabs (Apps, New, My apps, Settings) and the pages that open from them. No adverts, no
  * links and no web pages; an app that only Google Play has is opened in Google Play.
  *
  * Keys: 2/8 or up/down move, 4/6 or left/right move sideways, and at the side change tab, OK/5 chooses, 1/3 jump five rows, 0 looks for
@@ -63,16 +64,22 @@ import java.util.concurrent.Executors;
  */
 public class StoreActivity extends Activity {
     private static final int WHITE = Color.WHITE;      // on blue, and on the coloured pictures
-    private static final int BLUE = Color.rgb(0x2A, 0x64, 0xC4);
-    /** The colours, dark or light: LIGHT is for small headings, CHOSEN and QUIET lie under the open tab and "Open". */
-    private int BG, CARD, ACCENT, LIGHT, TEXT, DIM, WARM, GREEN, CHOSEN, QUIET, BANNER;
+    /** From one colour to the other: the top of the page, what can be pressed, and the news of updates. */
+    private static final int[] TOP = {0xFF2C4BCB, 0xFF7A3FD0}, PRESS = {0xFF2F62E0, 0xFF6A45DB}, BANNER = {0xFFB4470F, 0xFFC02F62};
+    private static final int PALE = 0xFFDDE3FF;      // small writing on those
+    /** The colours, dark or light: LIGHT is for small headings, QUIET lies under "Open", SHADE is a card's shadow. */
+    private int BG, CARD, ACCENT, LIGHT, TEXT, DIM, WARM, GREEN, QUIET, SHADE;
+    /** Rubik, which has Hebrew letters too. */
+    private static Typeface plain, strong;
 
-    static final int APPS = 0, MINE = 1, SETTINGS = 2, SECTION = 3, DETAILS = 4, SEARCH = 5, ABOUT = 6, MORE = 7, MAKERS = 8, MAKER = 9;
-    private static final String[] TABS = {"Apps", "My apps", "Settings"};
-    private static final int[] TAB_ICONS = {R.drawable.ic_apps, R.drawable.ic_mine, R.drawable.ic_options};
+    static final int APPS = 0, FRESH = 1, MINE = 2, SETTINGS = 3, SECTION = 4, DETAILS = 5, SEARCH = 6, ABOUT = 7, MORE = 8, MAKERS = 9,
+            MAKER = 10, KIND = 11;
+    private static final String[] TABS = {"Apps", "New", "My apps", "Settings"};
+    private static final int[] TAB_ICONS = {R.drawable.ic_apps, R.drawable.ic_new, R.drawable.ic_mine, R.drawable.ic_options};
     private static final String ALL = "All apps, A to Z", KEYPAD = "Good with a keypad", PLAY = "Only in Google Play",
             MAKER_LIST = "Developers";
     private static final long STALE = 6 * 3600_000L;
+    private static final int MOST_NEW = 40;
 
     /** A page that was left to open another one, to come back to the same place. */
     private static final class Place {
@@ -286,23 +293,24 @@ public class StoreActivity extends Activity {
 
     private void colors(boolean light) {
         setTheme(light ? android.R.style.Theme_Material_Light_NoActionBar : android.R.style.Theme_Material_NoActionBar);
-        BG = light ? 0xFFEFF3F9 : 0xFF0E141F;
-        CARD = light ? 0xFFFFFFFF : 0xFF1B2536;
-        ACCENT = light ? 0xFF2F7BEF : 0xFF3D8BFD;
-        LIGHT = light ? 0xFF1D5FC2 : 0xFF7FB5FF;
-        TEXT = light ? 0xFF16202E : WHITE;
-        DIM = light ? 0xFF566273 : 0xFFA8B4C4;
+        BG = light ? 0xFFF1F3FB : 0xFF10131F;
+        CARD = light ? 0xFFFFFFFF : 0xFF1E2437;
+        ACCENT = light ? 0xFF4A5CF0 : 0xFF8AA0FF;
+        LIGHT = light ? 0xFF3F4FD6 : 0xFF9DB2FF;
+        TEXT = light ? 0xFF1A1F36 : WHITE;
+        DIM = light ? 0xFF5B6380 : 0xFFABB4CF;
         WARM = light ? 0xFF955400 : 0xFFFFC83D;
         GREEN = light ? 0xFF17773F : 0xFF6FD68F;
-        CHOSEN = light ? 0xFFD6E4FB : 0xFF2B3E5C;
-        QUIET = light ? 0xFFE3EBF7 : 0xFF2B3A52;
-        BANNER = light ? 0xFFD6E4FB : 0xFF1E437E;
-        // Dark signs in Android's own bars; an older Android has only white ones, which need a dark bar
-        getWindow().setStatusBarColor(light && Build.VERSION.SDK_INT < 23 ? 0xFF34455F : BG);
-        getWindow().setNavigationBarColor(light && Build.VERSION.SDK_INT < 26 ? 0xFF34455F : BG);
+        QUIET = light ? 0xFFE6E9FC : 0xFF333C5C;
+        SHADE = light ? 0x1F29347A : 0x66000000;
+        getWindow().setStatusBarColor(TOP[0]);
+        getWindow().setNavigationBarColor(light && Build.VERSION.SDK_INT < 26 ? 0xFF34455F : BG);       // an older Android has only white signs
         getWindow().setBackgroundDrawable(new ColorDrawable(BG));
-        int signs = (Build.VERSION.SDK_INT >= 23 ? View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR : 0) | (Build.VERSION.SDK_INT >= 26 ? View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR : 0);
-        getWindow().getDecorView().setSystemUiVisibility(light ? signs : 0);
+        getWindow().getDecorView().setSystemUiVisibility(light && Build.VERSION.SDK_INT >= 26 ? View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR : 0);
+        if (plain == null) {
+            plain = Typeface.createFromAsset(getAssets(), "fonts/regular.ttf");
+            strong = Typeface.createFromAsset(getAssets(), "fonts/bold.ttf");
+        }
     }
 
     private void build() {
@@ -312,7 +320,15 @@ public class StoreActivity extends Activity {
         LinearLayout root = column();
         root.setBackgroundColor(BG);
         LinearLayout page = column();
-        page.setPadding(dp(roomy() ? 12 : 6), dp(roomy() ? 8 : 4), dp(roomy() ? 12 : 6), 0);
+        int side = dp(roomy() ? 12 : 6);
+        page.setPadding(side, 0, side, 0);
+        LinearLayout head = column();
+        head.setPadding(side, dp(roomy() ? 8 : 2), side, dp(roomy() ? 12 : 6));
+        GradientDrawable sky = fade(TOP, 0);
+        float bow = dp(roomy() ? 24 : 16);
+        sky.setCornerRadii(new float[]{0, 0, 0, 0, bow, bow, bow, bow});
+        head.setBackground(sky);
+        root.addView(head);
         root.addView(page, new LinearLayout.LayoutParams(-1, 0, 1));
 
         LinearLayout top = row();
@@ -320,8 +336,8 @@ public class StoreActivity extends Activity {
         top.addView(back, new LinearLayout.LayoutParams(dp(wide < 300 ? 32 : 40), dp(44)));
         LinearLayout names = column();
         names.setPadding(dp(6), dp(2), dp(4), dp(2));
-        title = line("", roomy() ? 22 : wide < 300 ? 16 : 18, TEXT, true);
-        state = line("", 12, DIM);
+        title = line("", roomy() ? 23 : wide < 300 ? 16 : 18, WHITE, true);
+        state = line("", 12, PALE);
         names.addView(title);
         names.addView(state);
         top.addView(names, new LinearLayout.LayoutParams(0, -2, 1));
@@ -329,10 +345,10 @@ public class StoreActivity extends Activity {
         refresh = icon(R.drawable.ic_refresh, "Look for newer versions", v -> look());
         top.addView(seek, new LinearLayout.LayoutParams(dp(44), dp(44)));
         top.addView(refresh, new LinearLayout.LayoutParams(dp(44), dp(44)));
-        page.addView(top);
+        head.addView(top);
 
         LinearLayout bar = row();
-        bar.setBackground(round(CARD, 20));
+        bar.setBackground(round(0x33FFFFFF, 20));
         bar.setPadding(dp(3), dp(3), dp(3), dp(3));
         for (int i = 0; i < TABS.length; i++) {
             final int t = i;
@@ -340,39 +356,38 @@ public class StoreActivity extends Activity {
             b.setGravity(Gravity.CENTER);
             ImageView v = new ImageView(this);
             v.setImageResource(TAB_ICONS[i]);
-            int size = dp(roomy() ? 20 : 16);
+            int size = dp(roomy() ? 18 : 14);
             b.addView(v, new LinearLayout.LayoutParams(size, size));
-            TextView name = line(TABS[i], roomy() ? 14 : wide < 300 ? 12 : 13, DIM);
-            name.setPadding(dp(roomy() ? 7 : wide < 300 ? 3 : 5), 0, 0, 0);
+            if (wide < 300) v.setVisibility(View.GONE);      // no room for both
+            TextView name = line(TABS[i], roomy() && wide >= 380 ? 14 : 12, PALE);
+            name.setPadding(dp(wide < 300 ? 0 : roomy() ? 5 : 4), 0, 0, 0);
             b.addView(name, new LinearLayout.LayoutParams(-2, -2));
             b.setFocusable(false);      // the keys 4/6 and left/right change tab
             b.setOnClickListener(x -> tab(t));
             tabs[i] = b;
-            bar.addView(b, new LinearLayout.LayoutParams(0, dp(roomy() ? 38 : 30), i == MINE ? 1.3f : 1));
+            bar.addView(b, new LinearLayout.LayoutParams(-2, dp(roomy() ? 38 : 28), 1));       // the room left over is shared out
         }
         tabBar = bar;
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-1, -2);
         lp.topMargin = dp(roomy() ? 4 : 2);
-        lp.bottomMargin = dp(roomy() ? 4 : 2);
-        page.addView(bar, lp);
+        head.addView(bar, lp);
 
         LinearLayout find = row();      // on a large screen; on a small one the magnifier is enough
-        find.setBackground(round(CARD, 24));
+        find.setBackground(round(WHITE, 24));
         find.setPadding(dp(14), 0, dp(14), 0);
         ImageView glass = new ImageView(this);
         glass.setImageResource(R.drawable.ic_search);
-        glass.setImageTintList(ColorStateList.valueOf(DIM));
+        glass.setImageTintList(ColorStateList.valueOf(0xFF5B6380));
         find.addView(glass);
-        TextView hint = text("Search apps and developers", 15, DIM, false);
+        TextView hint = text("Search apps and developers", 15, 0xFF5B6380, false);
         hint.setPadding(dp(10), 0, 0, 0);
         find.addView(hint);
         find.setOnClickListener(v -> search());
         find.setFocusable(false);
         pill = find;
         lp = new LinearLayout.LayoutParams(-1, dp(46));
-        lp.topMargin = dp(6);
-        lp.bottomMargin = dp(4);
-        page.addView(find, lp);
+        lp.topMargin = dp(10);
+        head.addView(find, lp);
 
         box = new EditText(this);
         box.setHint("Name, developer or subject");
@@ -383,7 +398,8 @@ public class StoreActivity extends Activity {
         box.setTextColor(TEXT);
         box.setHintTextColor(DIM);
         box.setPadding(dp(12), dp(8), dp(12), dp(8));
-        box.setBackground(selectable(8));
+        box.setTypeface(plain);
+        box.setBackground(selectable(12));
         box.setOnEditorActionListener((v, action, ev) -> {
             hideKeyboard();
             select(firstRow());
@@ -398,13 +414,13 @@ public class StoreActivity extends Activity {
             }
         });
         lp = new LinearLayout.LayoutParams(-1, -2);
-        lp.topMargin = dp(3);
+        lp.topMargin = dp(6);
         page.addView(box, lp);
 
         scroll = new ScrollView(this);
         scroll.setFocusable(false);
         list = column();
-        list.setPadding(0, dp(4), 0, dp(8));
+        list.setPadding(0, dp(6), 0, dp(8));
         scroll.addView(list);
         page.addView(scroll, new LinearLayout.LayoutParams(-1, 0, 1));
 
@@ -435,7 +451,7 @@ public class StoreActivity extends Activity {
         p.y = scroll.getScrollY();
         path.push(p);
         page = to;
-        if (to == SECTION || to == MAKER) section = what;
+        if (to == SECTION || to == MAKER || to == KIND) section = what;
         if (to == DETAILS || to == MORE) open = what;
         hideKeyboard();
         draw(false);
@@ -487,16 +503,16 @@ public class StoreActivity extends Activity {
         back.setVisibility(home ? View.GONE : View.VISIBLE);
         seek.setVisibility(page == SEARCH || page == APPS && roomy() ? View.GONE : View.VISIBLE);
         refresh.setVisibility(home ? View.VISIBLE : View.GONE);
-        tabBar.setVisibility(home || page == SECTION || page == MAKERS || page == MAKER ? View.VISIBLE : View.GONE);
+        tabBar.setVisibility(home || page == SECTION || page == MAKERS || page == MAKER || page == KIND ? View.VISIBLE : View.GONE);
         int under = home ? page : path.isEmpty() ? APPS : path.peekLast().page, updates = updates().size();
         for (int i = 0; i < tabs.length; i++) {
             boolean on = i == under;
-            ((ImageView) tabs[i].getChildAt(0)).setImageTintList(ColorStateList.valueOf(on ? LIGHT : DIM));
+            ((ImageView) tabs[i].getChildAt(0)).setImageTintList(ColorStateList.valueOf(on ? 0xFF3F4FD6 : PALE));
             TextView name = (TextView) tabs[i].getChildAt(1);
             name.setText(i == MINE && updates > 0 ? TABS[i] + " (" + updates + ")" : TABS[i]);
-            name.setTextColor(on ? TEXT : i == MINE && updates > 0 ? WARM : DIM);
-            name.setTypeface(Typeface.DEFAULT, on ? Typeface.BOLD : Typeface.NORMAL);
-            tabs[i].setBackground(on ? round(CHOSEN, 17) : new ColorDrawable(Color.TRANSPARENT));
+            name.setTextColor(on ? 0xFF1F2A6B : i == MINE && updates > 0 ? 0xFFFFDC73 : PALE);
+            name.setTypeface(on ? strong : plain);
+            tabs[i].setBackground(on ? round(WHITE, 17) : new ColorDrawable(Color.TRANSPARENT));
         }
         header();
         // Without this the search box would take the selection while the rows are changed
@@ -506,10 +522,12 @@ public class StoreActivity extends Activity {
         spots.clear();
         switch (page) {
             case APPS: drawSections(); break;
+            case FRESH: drawFresh(); break;
             case MINE: drawMine(); break;
             case SETTINGS: drawSettings(); break;
             case SECTION: drawSection(); break;
             case MAKER: drawApps(by(section), "Nothing"); break;
+            case KIND: drawApps(kind(section), ""); break;
             case MAKERS: drawMakers(); break;
             case MORE: drawMore(); break;
             case SEARCH: drawSearch(); break;
@@ -540,10 +558,10 @@ public class StoreActivity extends Activity {
     private void header() {
         App a = catalog.of(open);
         boolean one = (page == DETAILS || page == MORE) && a != null;
-        title.setText(page == SECTION || page == MAKER ? section : one ? a.name : page == ABOUT ? "About" : page == SEARCH ? "Search"
-                : page == MAKERS ? MAKER_LIST : page == APPS ? "Kosher Apps" : TABS[page]);
+        title.setText(page == SECTION || page == MAKER || page == KIND ? section : one ? a.name : page == ABOUT ? "About" : page == SEARCH ? "Search"
+                : page == MAKERS ? MAKER_LIST : page == APPS ? "Kosher Apps" : page == FRESH ? "New in the store" : TABS[page]);
         String s = one ? "by " + a.maker : page == SECTION ? count(inSection(section).size()) : page == MAKER ? count(by(section).size())
-                : page == MAKERS ? makers().size() + " developers, by name" : shown().size() + " apps, list of " + date(catalog.made);
+                : page == KIND ? count(kind(section).size()) : page == FRESH ? count(fresh().size()) + ", the newest first" : page == MAKERS ? makers().size() + " developers, by name" : shown().size() + " apps, list of " + date(catalog.made);
         state.setText(news.isEmpty() || one ? s : news);
     }
 
@@ -598,6 +616,34 @@ public class StoreActivity extends Activity {
         return byName(some);
     }
 
+    /** All of one kind, such as siddurim; the kinds are finer than the sections. */
+    private List<App> kind(String name) {
+        List<App> some = new ArrayList<>();
+        for (App a : catalog.apps) if (kinds(a).contains(name)) some.add(a);
+        return byName(some);
+    }
+
+    private static List<String> kinds(App a) {
+        return a.kinds.isEmpty() ? Collections.singletonList(a.section) : a.kinds;
+    }
+
+    /** Those that came into the store lately, the newest first. */
+    private List<App> fresh() {
+        List<App> some = new ArrayList<>();
+        for (App a : byName(shown())) if (!a.added.isEmpty()) some.add(a);
+        Collections.sort(some, (a, b) -> b.added.compareTo(a.added));       // those of one day stay by name
+        return some.size() > MOST_NEW ? some.subList(0, MOST_NEW) : some;
+    }
+
+    private void drawFresh() {
+        String now = "";
+        for (App a : fresh()) {
+            if (!a.added.equals(now)) heading("Added " + date(now = a.added));
+            app(a);
+        }
+        if (now.isEmpty()) note("Apps that are added to the store show here.");
+    }
+
     private List<App> updates() {
         List<App> some = new ArrayList<>();
         for (App a : catalog.apps) if (!a.play && stateOf(a) == Phone.OLD && Phone.problem(this, a) == null) some.add(a);
@@ -611,9 +657,10 @@ public class StoreActivity extends Activity {
             c.setOrientation(LinearLayout.HORIZONTAL);
             c.setGravity(Gravity.CENTER_VERTICAL);
             c.setBackground(selectable(14, BANNER));
+            c.setPadding(dp(14), dp(roomy() ? 12 : 8), dp(14), dp(roomy() ? 14 : 10));
             c.setTag("updates");
-            c.addView(text(n == 1 ? "1 update is ready" : n + " updates are ready", 15, TEXT, true), new LinearLayout.LayoutParams(0, -2, 1));
-            c.addView(text("Show", 14, LIGHT, true));
+            c.addView(text(n == 1 ? "1 update is ready" : n + " updates are ready", 15, WHITE, true), new LinearLayout.LayoutParams(0, -2, 1));
+            c.addView(text("Show", 14, WHITE, true));
             c.setOnClickListener(v -> tab(MINE));
             add(c);
             if (roomy()) ((LinearLayout.LayoutParams) c.getLayoutParams()).bottomMargin = dp(8);
@@ -634,23 +681,23 @@ public class StoreActivity extends Activity {
         if (n > 0) to.add(tile(name, count(n), v -> go(SECTION, name)));
     }
 
-    /** The picture and the colour of a category; one that is new in the list gets the plain ones. */
+    /** The picture and the two colours of a category (a fourth number: only the picture is coloured); one that is new in the list gets the plain ones. */
     private static int[] look(String name) {
         switch (name) {
-            case "Siddur and Tehillim": return new int[]{R.drawable.cat_siddur, 0xFF3D7DE0};
-            case "Zmanim and Luach": return new int[]{R.drawable.cat_zmanim, 0xFFC98A1B};
-            case "Torah and Shiurim": return new int[]{R.drawable.cat_torah, 0xFF8559C9};
-            case "Kashrus": return new int[]{R.drawable.cat_kashrus, 0xFF2F9A5F};
-            case "News and Radio": return new int[]{R.drawable.cat_news, 0xFFC4504F};
-            case "Music": return new int[]{R.drawable.cat_music, 0xFFC04B8C};
-            case "Phone and Keyboard": return new int[]{R.drawable.cat_phone, 0xFF1F93A3};
-            case "Maps and Travel": return new int[]{R.drawable.cat_maps, 0xFFCF6A2C};
-            case "Tools": return new int[]{R.drawable.cat_tools, 0xFF64748B};
-            case KEYPAD: return new int[]{R.drawable.cat_keypad, 0xFF34455F};
-            case ALL: return new int[]{R.drawable.cat_all, 0xFF34455F};
-            case MAKER_LIST: return new int[]{R.drawable.cat_makers, 0xFF34455F};
-            case PLAY: return new int[]{R.drawable.cat_play, 0xFF34455F};
-            default: return new int[]{R.drawable.cat_other, 0xFF64748B};
+            case "Siddur and Tehillim": return new int[]{R.drawable.cat_siddur, 0xFF2F6FDB, 0xFF2A4BB0};
+            case "Zmanim and Luach": return new int[]{R.drawable.cat_zmanim, 0xFFB26A08, 0xFF94470F};
+            case "Torah and Shiurim": return new int[]{R.drawable.cat_torah, 0xFF8350D0, 0xFF5B35A5};
+            case "Kashrus": return new int[]{R.drawable.cat_kashrus, 0xFF1F8450, 0xFF12633F};
+            case "News and Radio": return new int[]{R.drawable.cat_news, 0xFFCB4545, 0xFF9C2B47};
+            case "Music": return new int[]{R.drawable.cat_music, 0xFFC23F88, 0xFF8E2F87};
+            case "Phone and Keyboard": return new int[]{R.drawable.cat_phone, 0xFF10808F, 0xFF0E5C78};
+            case "Maps and Travel": return new int[]{R.drawable.cat_maps, 0xFFC05518, 0xFF9B3420};
+            case "Tools": return new int[]{R.drawable.cat_tools, 0xFF5D6B85, 0xFF414C68};
+            case KEYPAD: return new int[]{R.drawable.cat_keypad, 0xFF10808F, 0xFF0E5C78, 0};
+            case ALL: return new int[]{R.drawable.cat_all, 0xFF2F6FDB, 0xFF2A4BB0, 0};
+            case MAKER_LIST: return new int[]{R.drawable.cat_makers, 0xFF8350D0, 0xFF5B35A5, 0};
+            case PLAY: return new int[]{R.drawable.cat_play, 0xFF1F8450, 0xFF12633F, 0};
+            default: return new int[]{R.drawable.cat_other, 0xFF5D6B85, 0xFF414C68};
         }
     }
 
@@ -660,23 +707,24 @@ public class StoreActivity extends Activity {
         LinearLayout c = card();
         c.setOrientation(LinearLayout.HORIZONTAL);
         c.setGravity(Gravity.CENTER_VERTICAL);
-        c.setBackground(selectable(14));
-        c.setPadding(dp(roomy() ? 10 : 7), dp(roomy() ? 12 : 5), dp(6), dp(roomy() ? 12 : 5));
+        int[] look = look(name), colors = {look[1], look[2]};
+        boolean full = look.length == 3;
+        c.setBackground(full ? selectable(16, colors) : selectable(16));
+        c.setPadding(dp(roomy() ? 10 : 7), dp(roomy() ? 12 : 5), dp(6), dp(roomy() ? 15 : 8));
         c.setMinimumHeight(dp(roomy() ? 74 : columns() == 1 ? 42 : 54));
         c.setTag("row:" + name);
         ImageView v = new ImageView(this);
-        int[] look = look(name);
         v.setImageResource(look[0]);
         v.setPadding(dp(size / 5), dp(size / 5), dp(size / 5), dp(size / 5));
-        v.setBackground(round(look[1], size / 3));
+        v.setBackground(full ? round(0x33FFFFFF, size / 3) : fade(colors, size / 3));
         c.addView(v, new LinearLayout.LayoutParams(dp(size), dp(size)));
         LinearLayout t = column();
         t.setPadding(dp(roomy() ? 10 : 8), 0, 0, 0);
-        TextView n = text(name, roomy() || columns() == 1 ? 15 : 13, TEXT, true);
+        TextView n = text(name, roomy() || columns() == 1 ? 15 : 13, full ? WHITE : TEXT, true);
         n.setMaxLines(2);
         n.setEllipsize(TextUtils.TruncateAt.END);
         t.addView(n);
-        t.addView(line(under, roomy() ? 12 : 11, DIM));
+        t.addView(line(under, roomy() ? 12 : 11, full ? 0xFFF0F2FF : DIM));
         c.addView(t, new LinearLayout.LayoutParams(0, -2, 1));
         c.setOnClickListener(click);
         return c;
@@ -820,7 +868,7 @@ public class StoreActivity extends Activity {
         if (name == null) return;
         TextView b = text(name, 13, name.equals("Open") ? LIGHT : WHITE, true);
         b.setPadding(dp(14), dp(8), dp(14), dp(8));
-        b.setBackground(round(name.equals("Open") ? QUIET : BLUE, 16));
+        b.setBackground(name.equals("Open") ? round(QUIET, 16) : fade(PRESS, 16));
         b.setTag("quick:" + a.id);
         b.setFocusable(false);
         b.setOnClickListener(v -> {
@@ -895,21 +943,29 @@ public class StoreActivity extends Activity {
         int s = stateOf(a);
         PackageInfo own = Phone.info(this, a.pkg);
 
+        int[] look = look(a.section);
         LinearLayout top = row();
-        top.setPadding(dp(8), dp(6), dp(8), dp(8));
-        top.addView(picture(a, roomy() ? 76 : 56));
+        top.setBackground(shaded(fade(new int[]{look[1], look[2]}, 18)));
+        top.setPadding(dp(roomy() ? 14 : 10), dp(roomy() ? 14 : 8), dp(10), dp(roomy() ? 17 : 11));
+        LinearLayout plate = row();      // under the icon: many are dark, or have clear corners
+        plate.setPadding(dp(5), dp(5), dp(5), dp(5));
+        plate.setBackground(round(0x40FFFFFF, roomy() ? 18 : 14));
+        plate.addView(picture(a, roomy() ? 70 : 50));
+        top.addView(plate);
         LinearLayout t = column();
         t.setPadding(dp(12), 0, 0, 0);
-        t.addView(text(a.name, roomy() ? 21 : 18, TEXT, true));
+        t.addView(text(a.name, roomy() ? 21 : 18, WHITE, true));
         if (a.other != null && !a.other.isEmpty()) {
-            TextView o = text(a.other, 14, LIGHT, false);
+            TextView o = text(a.other, 14, WHITE, false);
             o.setTextDirection(View.TEXT_DIRECTION_LTR);        // beside the icon, not at the far side
             t.addView(o, new LinearLayout.LayoutParams(-2, -2));
         }
-        t.addView(text("Developer: " + a.maker, 14, LIGHT, true));
-        t.addView(text(a.section, 12, DIM, false));
+        t.addView(text("Developer: " + a.maker, 14, WHITE, true));
+        t.addView(text(a.section, 12, 0xFFF0F2FF, false));
         top.addView(t, new LinearLayout.LayoutParams(0, -2, 1));
-        list.addView(top);
+        LinearLayout.LayoutParams under = new LinearLayout.LayoutParams(-1, -2);
+        under.bottomMargin = dp(6);
+        list.addView(top, under);
 
         // What can be done
         if (j != null && j.step != Installer.DONE) {
@@ -995,6 +1051,8 @@ public class StoreActivity extends Activity {
             add(c);
         }
 
+        similar(a);
+
         List<String[]> all = new ArrayList<>();
         if (!a.play) {
             all.add(new String[]{"Version", a.version});
@@ -1009,6 +1067,34 @@ public class StoreActivity extends Activity {
             c.setTag("may");
             c.addView(text("It can ask to use", 12, DIM, false));
             c.addView(text(permissions(a), 14, TEXT, false));
+            add(c);
+        }
+    }
+
+    /** The way to the others of the same kind, with the icons of a few. */
+    private void similar(App a) {
+        boolean first = true;
+        for (String k : kinds(a)) {
+            List<App> others = kind(k);
+            others.remove(a);
+            if (others.isEmpty()) continue;
+            if (first) heading("Similar apps");
+            first = false;
+            LinearLayout c = action(k, others.size() == 1 ? "1 other" : others.size() + " others", v -> go(KIND, k));
+            c.setTag("kind:" + k);
+            LinearLayout icons = row();
+            icons.setPadding(0, dp(5), 0, dp(2));
+            int size = roomy() ? 36 : 26, room = (wide - (roomy() ? 60 : 44)) / (size + 8), n = 0;
+            for (int with = 1; with >= 0; with--) {        // those with an icon of their own first
+                for (App o : others) {
+                    if (n >= room || (o.icon == null || o.icon.isEmpty() ? 0 : 1) != with) continue;
+                    View p = picture(o, size);
+                    ((LinearLayout.LayoutParams) p.getLayoutParams()).rightMargin = dp(8);
+                    icons.addView(p);
+                    n++;
+                }
+            }
+            c.addView(icons);
             add(c);
         }
     }
@@ -1177,13 +1263,13 @@ public class StoreActivity extends Activity {
         TextView t = text(name, 16, TEXT, true);
         t.setTextColor(new ColorStateList(new int[][]{{android.R.attr.state_focused}, {android.R.attr.state_pressed}, {}}, new int[]{WHITE, WHITE, quiet ? TEXT : WHITE}));
         t.setGravity(Gravity.CENTER);
-        t.setPadding(dp(12), dp(9), dp(12), dp(9));
+        t.setPadding(dp(12), dp(9), dp(12), dp(12));
         StateListDrawable s = new StateListDrawable();
-        GradientDrawable on = (GradientDrawable) round(ACCENT, 12);
-        on.setStroke(dp(2), TEXT);
-        s.addState(new int[]{android.R.attr.state_focused}, on);
-        s.addState(new int[]{android.R.attr.state_pressed}, on);
-        s.addState(new int[]{}, round(quiet ? CARD : BLUE, 12));
+        GradientDrawable on = fade(PRESS, 14);
+        on.setStroke(dp(3), TEXT);
+        s.addState(new int[]{android.R.attr.state_focused}, shaded(on));
+        s.addState(new int[]{android.R.attr.state_pressed}, shaded(on));
+        s.addState(new int[]{}, shaded(quiet ? round(CARD, 14) : fade(PRESS, 14)));
         t.setBackground(s);
         t.setTag("button:" + name);
         t.setOnClickListener(click);
@@ -1193,7 +1279,7 @@ public class StoreActivity extends Activity {
     private View icon(int drawable, String name, View.OnClickListener click) {
         ImageView v = new ImageView(this);
         v.setImageResource(drawable);
-        v.setImageTintList(ColorStateList.valueOf(DIM));
+        v.setImageTintList(ColorStateList.valueOf(WHITE));
         v.setScaleType(ImageView.ScaleType.CENTER);
         v.setContentDescription(name);
         v.setOnClickListener(click);
@@ -1210,14 +1296,14 @@ public class StoreActivity extends Activity {
     private void note(String s) {
         TextView t = text(s, 13, DIM, false);
         t.setPadding(dp(10), dp(8), dp(10), dp(8));
-        t.setBackground(selectable(10, BG));
+        t.setBackground(selectable(10, null));
         add(t);
     }
 
     /** Names and values, two in a line. */
     private void facts(List<String[]> all) {
         LinearLayout c = card();
-        c.setPadding(dp(10), dp(4), dp(10), dp(4));
+        c.setPadding(dp(10), dp(4), dp(10), dp(7));
         for (int i = 0; i < all.size(); i += 2) {
             LinearLayout r = row();
             for (int j = i; j < i + 2; j++) {
@@ -1236,7 +1322,7 @@ public class StoreActivity extends Activity {
 
     private LinearLayout action(String name, String under, View.OnClickListener click) {
         LinearLayout c = card();
-        c.setPadding(dp(12), dp(6), dp(12), dp(6));
+        c.setPadding(dp(12), dp(6), dp(12), dp(9));
         c.addView(text(name, 16, TEXT, true));
         if (!under.isEmpty()) c.addView(text(under, 12, DIM, false));
         c.setOnClickListener(click);
@@ -1245,8 +1331,8 @@ public class StoreActivity extends Activity {
 
     private LinearLayout card() {
         LinearLayout c = column();
-        c.setBackground(selectable(10));
-        c.setPadding(dp(10), dp(8), dp(10), dp(8));
+        c.setBackground(selectable(14));
+        c.setPadding(dp(10), dp(8), dp(10), dp(11));
         return c;
     }
 
@@ -1268,7 +1354,7 @@ public class StoreActivity extends Activity {
         t.setText(s);
         t.setTextSize(TypedValue.COMPLEX_UNIT_SP, size);
         t.setTextColor(color);
-        if (bold) t.setTypeface(Typeface.DEFAULT, Typeface.BOLD);
+        t.setTypeface(bold ? strong : plain);
         return t;
     }
 
@@ -1283,25 +1369,46 @@ public class StoreActivity extends Activity {
         return t;
     }
 
-    private Drawable round(int color, int radius) {
+    private GradientDrawable round(int color, int radius) {
         GradientDrawable d = new GradientDrawable();
         d.setColor(color);
         d.setCornerRadius(dp(radius));
         return d;
     }
 
-    private Drawable selectable(int radius) {
-        return selectable(radius, CARD);
+    /** From one colour to another, from the left top to the right bottom. */
+    private GradientDrawable fade(int[] colors, int radius) {
+        GradientDrawable d = new GradientDrawable(GradientDrawable.Orientation.TL_BR, colors);
+        d.setCornerRadius(dp(radius));
+        return d;
     }
 
-    /** A card with a blue outline when the keys have selected it. */
-    private Drawable selectable(int radius, int color) {
+    /** With a soft shadow under it, drawn here so that it is the same on every Android; it takes 3 dp at the bottom. */
+    private Drawable shaded(GradientDrawable front) {
+        GradientDrawable far = round(SHADE & 0xFFFFFF | (SHADE >>> 25) << 24, 0), near = round(SHADE, 0);
+        float radius = Build.VERSION.SDK_INT >= 24 ? front.getCornerRadius() : dp(14);
+        far.setCornerRadius(radius);
+        near.setCornerRadius(radius);
+        LayerDrawable d = new LayerDrawable(new Drawable[]{far, near, front});
+        d.setLayerInset(0, 0, dp(3), 0, 0);
+        d.setLayerInset(1, dp(1), dp(2), dp(1), dp(1));
+        d.setLayerInset(2, 0, 0, 0, dp(3));
+        return d;
+    }
+
+    private Drawable selectable(int radius) {
+        return selectable(radius, new int[]{CARD, CARD});
+    }
+
+    /** A card with an outline when the keys have selected it. Without colours: nothing to see until then. */
+    private Drawable selectable(int radius, int[] colors) {
         StateListDrawable s = new StateListDrawable();
-        GradientDrawable on = (GradientDrawable) round(CARD, radius);
-        on.setStroke(dp(2), ACCENT);
-        s.addState(new int[]{android.R.attr.state_focused}, on);
-        s.addState(new int[]{android.R.attr.state_pressed}, on);
-        s.addState(new int[]{}, round(color, radius));
+        boolean own = colors != null && colors[0] != CARD;
+        GradientDrawable on = own ? fade(colors, radius) : round(CARD, radius);
+        on.setStroke(dp(own ? 3 : 2), own ? TEXT : ACCENT);
+        s.addState(new int[]{android.R.attr.state_focused}, shaded(on));
+        s.addState(new int[]{android.R.attr.state_pressed}, shaded(on));
+        s.addState(new int[]{}, colors == null ? new ColorDrawable(Color.TRANSPARENT) : shaded(fade(colors, radius)));
         return s;
     }
 

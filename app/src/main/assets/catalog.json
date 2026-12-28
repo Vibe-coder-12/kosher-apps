@@ -67,6 +67,9 @@
     "In Sefard, the Shabbat Kaddish has the right words. Three at Musaf and one on Friday night left out \"min kol birchasa veshirasa\", and others showed the words for the Ten Days...",
     "In Ashkenaz, Baruch She'amar on Shabbat was missing \"venamlichecha\", and the Shabbat Mourner's Kaddish had the words for the Ten Days out of order.",
     "In Sefard, the English of Nishmat and of several Shabbat songs was next to the wrong lines."
+   ],
+   "kinds": [
+    "Siddurim"
    ]
   },
   {
@@ -97,7 +100,10 @@
    "icon": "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",
    "cert": "787fb8e6f6b2dabb3f252156f9b4f7c1bce7157548b73f70e2f444649761cabd",
    "other": "סידור תפילה לימות החול",
-   "released": "2026-12-13"
+   "released": "2026-12-13",
+   "kinds": [
+    "Siddurim"
+   ]
   },
   {
    "id": "mag-tehillim",
@@ -128,7 +134,10 @@
    "icon": "UklGRrwFAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSDECAAABF6SgbRvpkr0cjj/X0yGIiDz8ieCxeelA0527pKwSS7ZYQFQFgKYIQUJR20aMbk/+jHuvAxDR/wlgIZh5UWZG9NOqIpEbIGnbdmy5s23btu32WlvwrB004q9s169X3//dP0cR4cBtJEVKdrtnlpnuXlCLJCmKNYXeQM0k6qZkYTgoVLViKUlZstbFfEGQBAtqgy3bS5quYdZU88pylAPAq5+SfhE+HXdeCdMOqqVI78suyElH6P16eXraew82SUa7QhEGi2pho98Oh3GStn9LWSXsdnXAyrFUWVsB+80bXW8w6xjI6QVJoDCpOEdbFusV2aAxu9lktt6kNBCZnmnA0z+o/LvQUvoFMj/qdAyBzlXV5Q3wDtTw0TQNpVUgtBeq4hgltQtQFIpBabsiZ1ZyUlUg58EUTlInxexFDkgthWQuK0WQUhYrmVKbQkuOdKUuS2YlpURMmaA1X6x4wa0X9IZBjuSVqDCINyya+DdE/utGbBPCoh7rhzC4cMQ8IWCEfyyNAiHhM6EwmFTME+KB54ofXr7FQdy0/Dulb+CfrLzK1+1nVj7lMR9ZeZBHfmHlFpL7v5z8nih+k3Fx4oLCUyZMV6aDBvNVmawl/FljHGq7+OiGhvpSNsrr9Nsxm4v0akDfpFC1ZYYnItEZnQkzzr5pbjdnMPWa5AL4egNzHa67Etu5dzlhxZ/d7aoGW7nw7PzAsrmLxQX5GXb8L+L58eb4NYS/mdXkhZgXxy1iMwEAVlA4IGQDAACQFACdASpgAGAAPlEgjUQjoiEhM5LoAHAKCUEOAZADLGFU9kyAePP3r1W+WL0LvMB5zvo+3mn0AP2A63mszfTNY4Fz+/zn23ez76F9gj9Quq76AH6gAzqvdBN/LJm1DbpBjg/N5HGxxknv467krzcONVeSG/R+BjuLE/gpW1s4hv4KTCo2cgoENbuaIncvreDthTfAixZmVQiPB1NrfjDWPWCW5L/+lvIqkjItgAD+/tdmS4tygHA0ZMT7ALiNKXZFWtMDg4B7s1fpG1eeqOog62D9KP4XawDsa2f0cj4SMqy3lQKfWziLll5Syak9a7T6gyTOqm/QTnOLMUw6Uoj8pOjq6Yq5OunZzsibJzebx5Ttp4kh/5G5x/gvUBUDNhilFjkPpUvqA+xZJvfpumJZc0U9w2lyEatywZurpFALQHMxqqbFh0GDCjzp1m8cow0p9+t7ZK35XW82/wjIIc3HHxpsIl9xj+ZjnT0o9bPbWbXS2PA4aEW/NSV7q6MPCWfrE21pfTZqlzqJCl4yLsdDNGCrMX2ihE3kkcyY1cGRC/kt8Gfy+5YK1LKjHrvHrNtU2c42ilu8HYE3BDF7bL63afSic1kQ/mdSWG6hNnLhHbFUDpqxZ3kVyvzg0PnZQA79XHGm03//FfKnmmaXllvMdc37wbX6m5dAPthdvO9Uk2zKUJzwZ/WpUAN1LpbUX42biJMejSgikqi//11Zf+7B/HqAt7C5/yAsQl4RMvj+jPHi0H7nAV+z9V4qGltme5AFV01PWi35wXGk3SleJeTxh6/26kyxmwZ4GpEbF7Xwei5pIP2dz802pDEWhH3y0utLfgxkNkEMT0YJOvr6cslPSupKALgAKlzjG3ve5J5bATFJG/HsvLdLjXPMeLAdng0/Et0p+61df3yP4jhSMDGVnFfLSuIH9NkcEk5d7ZDaqEvc2G+Ee6mQaoWbF/xzxA9RLvrc0bGfTHdCXueIsF9TeC3es/4Q734ZhDUU9QEBBaIUPyYtfxumIWrw8VcT/rNuDVBn8Q6zrDFn4P6QPp7XeBFcBsdLUiXry+lUyhXeIgrdvftCqLLKenFq6zTzOeiuiTIxv4fuVSZPBwy21Wf2XAeiGPh7/X/jhOTCHzv9L4sr8QfoFsSDQQhMq8o3j6i6NeAA",
    "cert": "a2f0310d567350dc83bcdecdf85c541da60aa5b55d54ad2419ed87b94059b74a",
    "other": "תהילים",
-   "released": "2026-12-06"
+   "released": "2026-12-06",
+   "kinds": [
+    "Tehillim"
+   ]
   },
   {
    "id": "mag-chainlearn",
@@ -156,7 +165,11 @@
    "icon": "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",
    "cert": "22a93bfc771153615a5e0978b587c919ee98c2279069937600a364f110c8c2e5",
    "other": "שרשרת תהילים ולימוד",
-   "released": "2026-11-22"
+   "released": "2026-11-22",
+   "kinds": [
+    "Tehillim",
+    "Keeping track of learning"
+   ]
   },
   {
    "id": "mag-brachot",
@@ -184,7 +197,10 @@
    "icon": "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",
    "cert": "313c9a19c166cb5be53334e80af5216cd04b3b46ed9a9a9b7d0e18e4b0be6643",
    "other": "איזו ברכה",
-   "released": "2026-12-13"
+   "released": "2026-12-13",
+   "kinds": [
+    "Brochos and the Omer"
+   ]
   },
   {
    "id": "mag-omer",
@@ -215,7 +231,10 @@
    "icon": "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",
    "cert": "53c7176185e8493304d74d0dfb8ad6bcc4e6907064d735d6dec8ace6596c4358",
    "other": "ספירת העומר",
-   "released": "2026-12-13"
+   "released": "2026-12-13",
+   "kinds": [
+    "Brochos and the Omer"
+   ]
   },
   {
    "id": "shulert",
@@ -224,7 +243,11 @@
    "section": "Siddur and Tehillim",
    "about": "A siddur in several nusachos, a minyan finder for shuls worldwide, zmanim and a compass towards Yerushalayim.",
    "play": true,
-   "package": "com.shulert"
+   "package": "com.shulert",
+   "kinds": [
+    "Siddurim",
+    "Minyanim and shuls"
+   ]
   },
   {
    "id": "smart-siddur",
@@ -233,7 +256,10 @@
    "section": "Siddur and Tehillim",
    "about": "A siddur that shows the tefillah for the day.",
    "play": true,
-   "package": "com.karriapps.smartsiddurlite"
+   "package": "com.karriapps.smartsiddurlite",
+   "kinds": [
+    "Siddurim"
+   ]
   },
   {
    "id": "godaven",
@@ -242,7 +268,10 @@
    "section": "Siddur and Tehillim",
    "about": "Finds minyanim near you.",
    "play": true,
-   "package": "com.godaven.app"
+   "package": "com.godaven.app",
+   "kinds": [
+    "Minyanim and shuls"
+   ]
   },
   {
    "id": "nexgen-siddur",
@@ -269,7 +298,10 @@
    ],
    "features": [],
    "icon": "UklGRpgFAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSBoBAAABgGRt2/HmGf1YR1jbbhfmjmxvwcYezDXEdvLGfIZFREwASlQn5s+/3TGp0aj763xuXEUFuw69QtBz0FmujgeheddWDn09IUTjq1pJ1jch+2IuodsmdJ0DRfX6hbC/pwiLQyjbTQW0ZyH9pudbF9oredoTvBKtOfdC/BpAhzBPtQEH1GQXqoebS5kQ8iOz7KbP2Z18sftwsrNH2UXk3/8/P0bZRZzsbJ/s3k/ZHU2zmxxjN6S6uTkV7HPbAdqppVoB3DC7AICmOK94Sw5WeC0gr/bI6kXPB5Odk82Awt1+Rv4uFNtl4+PsQ/GmZzaPBpSqLceZxBc1lLHlKsUiddGEMrftuhg4d1pRQWV46vjdEa2VqOPtaGpIQYlWUDggWAQAAPAZAJ0BKmAAYAA+USSORSOooSetUzgBEAoJZQC/MBcKJe5tz+eY9G28h7zJWkJ7LgPbAJIb/Tf9NOM/Kd+Q/5P/seq71dyV6L/3WtyPTk2M4Z7gCmd9Y3FPvxpn/sAZR04ECLFfKD8JkzGJvCEoL973YaP4IwubTvvzvYKS3f9N8fjFUE6EWUBOz5zceztZms49WzP3WO+cAvvUqoVuZnCavn1aKbJ+1Ur9FQNS1NSgEvTOH5aWJlv92nD/QeffH0Fo0UbJ0zAeknkjW2InNSWR0MrPUMZ5QAD++L8mH46n73j7Wz5pF7j/uvq9owCcOqUOFVS8D0bhStz6wHQEAKY9FdnnqYcg8vdX5ClX86PbnlBETtt1qOGGtB3g+e4s39VJbdjJnZA48+rNpJqext9yumB949E6m1I9oGO5KYITUn18mosfNU6hrQabu2ODpShS6XbZsepfaADmjnFxMUCm5ggg8J7SxW6hycyzFj6XN1lLS0fCAMhx3Fp3jyC1Z8qtJYwaQshkHg6BWs9RghhWmvAK3d6JINmNBJz6GzzdnO3fAfn1msa/KTPJ9km2IXenSR6RbaGXJePWkN1F7vAp01XUlVK8fyqGdj/PsZXwZFRWAEm23+Do/6vxSoAgu7dMadTM+UyLbJG/29V4NKoU3jPFAilDZfEaQS4XD81zYKqK5OeTDZdGL/eA3RaBjVl963TX0n++MpzyupqL/4i3PGY7KK/Ax7V80Zp1PjluP09OVR8Ds3m9SF5XQ2Vo7tSos7s3cm44ZXg3rz3Ib+xfvJTcdwtlfvvadZjBSFw2dZcQJAjVgZptg1En/ca/9hVrNpgVqUNQ3GwptqoZ82O7A33Z7PDWwkDeFj/nOVWcZbS89Ft4r3noGjo0cKpWcuClsdqAx+mRh56GF6q1NVMXrVIbpc/GIoMGOrrY0CmSdLy6NuLEvArmtNp7Gn+LOKkv+21MX/6rzmRcfUkEK7wpHV7o8533r5Do3mcKFmGU2JqQQJYM97bVttZURszzcI/xLEjv/2vCKrkS4fZWzBwzlZsPfriemcas3K41Fm5CNfOM447zhOy9B4DbXLtXlVolw5NAWOx9w1YRM0Kkzq8ZznsP/3DWlVbFb+b4ZwRA+EzV74fMLR0//wniZ7Gd8906MuVVacdv/jFzlpgJvEXrp43LUsLS6UKi69IpZvRYKv/e6A//B8wPPPXNM45nn58fp5DEeL6BCs9bPPQuOhUJv/8GcvZHrkAoh4C7UmvqwNQq2kZM1xD3v++QV3SducPc2F6Ngg+KyFjS5Ct0wto9YX+syQxyPTPdgrCOfROdJ7J6SbJFjoiGIOdut8pTKY/ds0UrmBYRZQlvsNPWKbsXBg+jJ+9WYh5LJbZ8uUX6ZfaVELx9E6EsUMleHDBnheNZ8Ge+aEiMFvsSvlB0mqJQYo6ZMpW52bRkYYjeqZxeyHOCsNoJADeKfRCHjF/mX+T11qJVTAAA",
-   "cert": "899be45d9cb796e825ec8520880f8ebdcdf8bfe25af904f8d878ba6d23db94de"
+   "cert": "899be45d9cb796e825ec8520880f8ebdcdf8bfe25af904f8d878ba6d23db94de",
+   "kinds": [
+    "Siddurim"
+   ]
   },
   {
    "id": "usher-siddur",
@@ -308,7 +340,47 @@
     "Rows that open a submenu now have an arrow, the Theme setting shows its colors, and popup headings have a thin line under them.",
     "Scrolling lists and popups show an arrow when there's more, and it never covers the text.",
     "The \"Continue where you left off\" popup is redesigned. It shows where you stopped and has just Continue and From the start."
+   ],
+   "kinds": [
+    "Siddurim"
    ]
+  },
+  {
+   "id": "shomer-siddur",
+   "name": "Shomer Siddur",
+   "other": "סידור",
+   "maker": "Shomer-TCL",
+   "section": "Siddur and Tehillim",
+   "kinds": [
+    "Siddurim",
+    "Tehillim"
+   ],
+   "about": "A siddur made for keypad flip phones such as the TCL Flip 2, in four nusachos. Opens at the tefillah for the time of day. No adverts and no internet.",
+   "more": [
+    "Nusach Ashkenaz, Sefard, Edot HaMizrach and Ari",
+    "Shacharis, Mincha, Maariv, Birkas Hamazon, brachos, Tehillim and Shema before sleep",
+    "Folds up what is not said today, and lists what is added",
+    "Zmanim for the town you choose, without the internet",
+    "Bookmarks, ten colour themes and three sizes of writing"
+   ],
+   "credit": "Built on PureFlip Siddur by UsherK62",
+   "keypad": true,
+   "url": "https://github.com/Shomer-TCL/Siddur-For-TCL/releases/download/v0.1.0/shomer-siddur-0.1.0.apk",
+   "package": "com.shomer.siddur",
+   "code": 1,
+   "version": "0.1.0",
+   "min": 30,
+   "target": 30,
+   "abis": [],
+   "size": 1537192,
+   "sha256": "55d879ffe16c12b2501072502ec029e5002bddf38321abd467a6960873cdf855",
+   "permissions": [
+    "ACCESS_COARSE_LOCATION"
+   ],
+   "features": [],
+   "icon": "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",
+   "cert": "10e9ff9c5eab7e2a12b56eb0a92a012848c3e1953c7ae1a9941cdde2809e3eda",
+   "added": "2026-12-28"
   },
   {
    "id": "hegyon-libi",
@@ -355,6 +427,9 @@
     "ההגדרות, \"התפילות שלי\" ושמות החולים לא עוברים לבד. צריך להעתיק אותם ביד.",
     "אחרי שהכול הועתק אפשר להסיר את \"אמרי פי\". לא כדאי להסיר לפני כן, כי ההסרה מוחקת את מה שנכתב בה.",
     "גם את הווידג'טים והתזכורות מגדירים מחדש, ומכבים את התזכורות ב\"אמרי פי\" כדי שלא יגיעו פעמיים."
+   ],
+   "kinds": [
+    "Siddurim"
    ]
   },
   {
@@ -395,7 +470,10 @@
     "Zmanim with alerts"
    ],
    "keypad": true,
-   "released": "2026-12-28"
+   "released": "2026-12-28",
+   "kinds": [
+    "Minyanim and shuls"
+   ]
   },
   {
    "id": "imrei-pi",
@@ -445,6 +523,9 @@
     "פרשת המן, שנים מקרא ואחד תרגום (שמות טז, ד–לו). תפילת השל\"ה לערב ראש חודש סיון. נשמת כל חי, בנוסח אשכנז ובנוסח עדות המזרח. פרק שירה, עם הבקשה שאחריו. שיר השירים, עם טעמי המקרא....",
     "שורה במסך הראשי, לפי התפילה של השעה הנוכחית. היא מציינת יעלה ויבוא, על הניסים, הלל שלם או חצי הלל, אין תחנון, עננו, המלך הקדוש ועד מתי אפשר לקדש לבנה. \"משיב הרוח\" ו\"ותן טל...",
     "פרשת המן: ביום ג' בשבוע פרשת בשלח. תפילת השל\"ה: בערב ראש חודש סיון. כשכ\"ט אייר חל בשבת, התזכורת מגיעה ביום חמישי שלפניו. קידוש לבנה: בשני הלילות האחרונים לפני סוף הזמן. מוצאי..."
+   ],
+   "kinds": [
+    "Siddurim"
    ]
   },
   {
@@ -485,6 +566,9 @@
    "released": "2026-12-28",
    "news": [
     "הזמנים מנדרים פלוס, וכדאי לוודא מול בית הכנסת."
+   ],
+   "kinds": [
+    "Minyanim and shuls"
    ]
   },
   {
@@ -497,7 +581,10 @@
     "Has adverts"
    ],
    "play": true,
-   "package": "com.mattaniahbeezy.icecreamsiddur"
+   "package": "com.mattaniahbeezy.icecreamsiddur",
+   "kinds": [
+    "Siddurim"
+   ]
   },
   {
    "id": "tfilon",
@@ -507,7 +594,10 @@
    "section": "Siddur and Tehillim",
    "about": "A siddur that shows the tefillos for the Hebrew date. Works offline.",
    "play": true,
-   "package": "tfilon.tfilon"
+   "package": "tfilon.tfilon",
+   "kinds": [
+    "Siddurim"
+   ]
   },
   {
    "id": "brochos",
@@ -516,7 +606,10 @@
    "section": "Siddur and Tehillim",
    "about": "Looks up brochos on food and other things.",
    "play": true,
-   "package": "com.brochos.app"
+   "package": "com.brochos.app",
+   "kinds": [
+    "Brochos and the Omer"
+   ]
   },
   {
    "id": "ozer-luach",
@@ -563,6 +656,10 @@
     "זמני היום: לחיצה על זמן מפעילה טיימר של הזמן שנשאר עד אליו. לפני ההפעלה מוצגת שאלה עם השעה וכמה נשאר.",
     "הטיימר פועל באפליקציית \"שעון\" של עוזר אישי. אם היא לא מותקנת, נפתח השעון של המכשיר, אם יש בו טיימר.",
     "במקשים: הזמן הקרוב מסומן בכניסה, והחצים עוברים בין הזמנים."
+   ],
+   "kinds": [
+    "Zmanim",
+    "Hebrew calendars"
    ]
   },
   {
@@ -605,6 +702,9 @@
     "Dark mode: switching the phone between light and dark no longer closes an open form.",
     "סמלים: חזרו לגודל שלהם בגרסה 1.0.0, והכפתורים נראים קלים יותר.",
     "מצב כהה: החלפה בין בהיר לכהה בטלפון כבר לא סוגרת טופס פתוח."
+   ],
+   "kinds": [
+    "Hebrew calendars"
    ]
   },
   {
@@ -651,7 +751,11 @@
     "Can also show the events of the phone's own calendar",
     "Year, month, week and day pages"
    ],
-   "released": "2026-12-27"
+   "released": "2026-12-27",
+   "kinds": [
+    "Zmanim",
+    "Hebrew calendars"
+   ]
   },
   {
    "id": "kiddush-levana",
@@ -705,7 +809,11 @@
     "The molad, and the first and last times",
     "Shows how each number was worked out"
    ],
-   "released": "2026-12-17"
+   "released": "2026-12-17",
+   "kinds": [
+    "Zmanim",
+    "Hebrew calendars"
+   ]
   },
   {
    "id": "shul-widget",
@@ -748,7 +856,11 @@
     "The week's times for Shacharis, Mincha and Maariv",
     "20 zmanim to choose from"
    ],
-   "released": "2026-06-11"
+   "released": "2026-06-11",
+   "kinds": [
+    "Minyanim and shuls",
+    "Zmanim"
+   ]
   },
   {
    "id": "mag-luach",
@@ -779,7 +891,11 @@
    "icon": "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",
    "cert": "23a905c05fbfa3f89165e3856dfa3b46014b069b33b8eb27df1f53a331243ccb",
    "other": "לוח שנה עברי",
-   "released": "2026-10-24"
+   "released": "2026-10-24",
+   "kinds": [
+    "Zmanim",
+    "Hebrew calendars"
+   ]
   },
   {
    "id": "mag-hebrewdates",
@@ -810,7 +926,10 @@
    "icon": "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",
    "cert": "759d98c82817d7db62b100d44be4634086b8b67c3aefd198da44fdc82f6a460d",
    "other": "תאריכים עבריים",
-   "released": "2026-11-05"
+   "released": "2026-11-05",
+   "kinds": [
+    "Yahrzeits and birthdays"
+   ]
   },
   {
    "id": "mag-yahrzeit",
@@ -841,7 +960,10 @@
    "icon": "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",
    "cert": "d1f1854391063f5eb1dc88b1895cd327ced0027ecd358ce339fedeea43edab4f",
    "other": "יארצייט",
-   "released": "2026-12-06"
+   "released": "2026-12-06",
+   "kinds": [
+    "Yahrzeits and birthdays"
+   ]
   },
   {
    "id": "myzmanim",
@@ -850,7 +972,10 @@
    "section": "Zmanim and Luach",
    "about": "Zmanim for where you are, from MyZmanim.com.",
    "play": true,
-   "package": "com.myzmanim.hybrid"
+   "package": "com.myzmanim.hybrid",
+   "kinds": [
+    "Zmanim"
+   ]
   },
   {
    "id": "zmanim-gindin",
@@ -859,7 +984,10 @@
    "section": "Zmanim and Luach",
    "about": "Zmanim and Yom Tov times for where you are, with alerts before a zman.",
    "play": true,
-   "package": "com.gindin.zmanim.android"
+   "package": "com.gindin.zmanim.android",
+   "kinds": [
+    "Zmanim"
+   ]
   },
   {
    "id": "simple-luach",
@@ -868,7 +996,10 @@
    "section": "Zmanim and Luach",
    "about": "A Jewish calendar.",
    "play": true,
-   "package": "com.kosherdev.simpleluach"
+   "package": "com.kosherdev.simpleluach",
+   "kinds": [
+    "Hebrew calendars"
+   ]
   },
   {
    "id": "ovadiah-yosef",
@@ -915,7 +1046,10 @@
     "An explanation of each zman inside the app",
     "Widgets and alerts"
    ],
-   "released": "2023-07-12"
+   "released": "2023-07-12",
+   "kinds": [
+    "Zmanim"
+   ]
   },
   {
    "id": "focused",
@@ -924,7 +1058,11 @@
    "section": "Zmanim and Luach",
    "about": "Puts the phone on vibrate when you come into shul, and turns the ringer back on when you leave.",
    "play": true,
-   "package": "com.joshgrosinger.focused"
+   "package": "com.joshgrosinger.focused",
+   "kinds": [
+    "Minyanim and shuls",
+    "Alarm clocks"
+   ]
   },
   {
    "id": "visible-zmanim",
@@ -965,6 +1103,9 @@
     "Height buttons are now 0, standing and one floor (3 m or 10 ft) up or down.",
     "Small screens narrower than 360 dp get the whole app scaled down to fit.",
     "Button rows no longer get cut off."
+   ],
+   "kinds": [
+    "Zmanim"
    ]
   },
   {
@@ -1018,6 +1159,11 @@
     "Fast start and end times on the fast's card",
     "Reminders on time, and none on Shabbat or Yom Tov",
     "Fixes for places below sea level and holiday colours in Israel"
+   ],
+   "kinds": [
+    "Zmanim",
+    "Hebrew calendars",
+    "Yahrzeits and birthdays"
    ]
   },
   {
@@ -1061,7 +1207,10 @@
     "Gets louder slowly; can also vibrate",
     "Zmanim for 8 towns in Eretz Yisroel, with a reminder before candle lighting"
    ],
-   "released": "2026-04-30"
+   "released": "2026-04-30",
+   "kinds": [
+    "Alarm clocks"
+   ]
   },
   {
    "id": "yiddish-calendar",
@@ -1099,6 +1248,9 @@
     "Holding left or right on the D-pad now scrolls smoothly, with no jumping.",
     "Holiday names no longer run into the date. Long names get smaller or shortened to fit.",
     "Removed the extra lines that explained what keys do."
+   ],
+   "kinds": [
+    "Hebrew calendars"
    ]
   },
   {
@@ -1140,6 +1292,9 @@
     "Vendredi: jusqu'à quand les melakhot sont permises, d'après chaque posek.",
     "Les poskim de l'app: pour chacun, ses livres et toutes ses réponses.",
     "Prières et Tikoun ḥatsot: seul le mot qui se lit est écrit."
+   ],
+   "kinds": [
+    "Zmanim"
    ]
   },
   {
@@ -1175,7 +1330,10 @@
    "cert": "c55252eaf4008f77dea4256d98283c8312e10fb90a6c344e6240c879951ad68e",
    "icon": "UklGRu4IAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSJIBAAABkKNtkyI3f3WtLiAz2zHDHUShmelEuoGZmWJBZGamWDxyPFX1i7FCQ0RMAKZXACtOnOv6VHERV5+6zh5fDkAxaxFgz80Bpth/fQ8gMgsFWrtJhnksrnALkl2tgM6ogU0PSLdgimFO3l8HnYFi9y+6MVFzftsNnUbRUbFmsjWrDugUBVt+05iucXQzCgCRZZ9pTNj4cZkIUHCPNVOueQ8FinYakza2Q6XpGT0r51MVHKEzbecB4EFYXhYPsHKYkVdwaOUZOhN3nrlCy8x4oZeembP3CyOz4JeKyVeRXfC///98XWVXfWZkFvzcS8/M2XWOlpnx3ClGZsFTq4YYeQWHV+FxWF4WD4Fj9LychyDlKT0rj6cqinZaUmFsh6LgHuucjHdQAJFlH2kZGT80iwAo2FzR8jGObkbBZEXLEC0b43ALFFMrtr2neSZufLcdiukVy+6TbpFDmJP3l0ExUwUOPyFJM4/FFG5Gkk8PAoqZC1D2X+tjin3X9hdAMOsGgKWHOu++HFpMgy/udB5aCqCB6QFWUDggNgcAALAhAJ0BKmAAYAA+USSORiOhoSElcrrwcAoJYwC2/D5TYS2+Pfr9GG3M8wHmq86B1rG83eTlo5Mq1tx4resuIfKAZdR4gEdVyIMffoPf7f+M9Fv0z/3fcR/WTrW+iiF69+Sp24/cIENglzd5/R3etm+zDqcufIvNUm7DrNcDTN6Ns/6W8GiYEOxx75z6732HfOVtUKzMsHX+5aVQZzB4HOQV974mOemqXW9fbun8sKs0qUbuFZIh3tL0C7u7iF7zENKCl/BfgCf3qtpK2eGiYzxminW2NYTqmyYNrjqwHIwFOsQjvxrpgOvcidCAc8sZx5HcjGz0M24nI4fQP1XoCA55aMUd3WOxs4riQIgNWkeOT/9+XWAAAP69Mp8FmMmnuqEjhxa9jUPDg9L5ZH//PNVXTnhhT6UauAzZmexzVvx9edhPrYFWFbEu6HzYl/DzBB8U5K8Dvd3gW8wH/+GrHj/JcVEax/rcSEP8on1p5ouRC69Lh0feb8yr/+8DpokM7KoZXnnffR1UTIfgx4Pjt7+NGCxdXG2PSWqJ26VxOMKd+qaA88Nf733oA5N6aTbXPdvQYvuYcMj9By/pbf3X5YahOxBrOBjdkWI73czRyV+Pohc0b34zBlP0zwaooXZx9aZgQJs/exVSmdexZIu5NG+o2fMew9wHZvEt8RZNb9XfVILNEXe4yueZvuO7WI/nMZ1bUVIJSK3E//hc4ZaFn40ax/8Os/ZTZ6ZmqkIt7HJNzf8GfSGaBP16XJnx/F7t9TlPWXpgpTMTyfFcKAYRP6/js0mVL8f/0YPW+nVoXbULkgeCum/uWTvmJLAe8/APPzBEZVW6e540NtJkwNcyh/MgwL73BnGZiFJLVjMFV5X4kvHYvCd0kiDAU0rV1K3NAAe5/5fD2Hmdca0/l4P+gjSUqX/yr//fLJ6NQhwbnYIaT2NAlRhhT3jIXz4ztTSjg+EzFB8qrK53d76RwexLgXqkF3QeaKhmMOHUN9jIQIJqwXkIh5xJh/p77hm1jnOKEnAlxmOALIKNQpZOikCHJ1ouwc0EX2p0A92fL39PU9B5+1cjwctALF7hHC2sU5lPzyF4Z9Gl8/eNsXLJqkB3ctUsk9pSbP7M//jAekrWoMkpJEtS8Na+S1ELu2htGoCwvGPf9GgYUVC+/32eerFja7KTqRryGJPe9LvAZDGTICMWhWtEkRBrkLj41SFekOxSDnvVtn8vO/gyjd2lLFa8VQWkG1Fbt72zS3Rdilxrhfl8q1243H+qHaO4eY7Er68IOrlcbujnjOrRoaWf6ztUd5vuUu8BueEx5s57IL63xXOAkQOvS/evophfUrv+7smTrftc//4eYHUcVMWxsaROny+UEnZqgDGOBlWEUUtDe6MiFnNBsi24Bv5SpkMPq5YU1NNV7C+aPERgXI2b+68jmN4bSlTeQBZ2bcicEC468cb7ju7YwFh+lAquL+sCV4hmwxOcMnCgf5gticmqXGjXLzKzkBMJwHs55T2tVLUQY/NdHOcPoqBVC59I9XJxWJvIt3yDlQjrUtGNTL5+kbdNF7tPcycKKeOlULfU0+sBvd+NTwsRs8Htzd/RkuZfeYx6qRqwnNwgCqg6Zf+55rBx6iUrA+VNyDvwIMnRdOcG45ISxO04AYujnFih51QFIWqJii2iyyc/tO79poFovU/suA2cEJpPbVw2D1KbHcAeLkwLTW34tt9wtwPLgG+02PFNacr9++ld8WD6q3F0aVZicR+mFUz4WQ5PiDIP4SL2rP66fI0/JBTuBF7oi9P+L1skG2AjoWDa0KoLS6g2JDdq1ToWrF+bIPFxveIPpcjnMlcKP+GNiLylbTo3vq1vft/5QMpozRtU8wWa5EwXKa38qn7uPqd6VnTuSQuy8WLcpZcXn0MWW1KEbRFLDltBYfLzbtg6t3gO70isppktvgUgH4eiY6nngctHp/uEK1DFNsLn9a11HC5KQ+fAaIFc+AxJx85zK3FW4tEY2bG4aH/vbCi5/90sd3hw+yOU0+PEevHcj6qQsbsl/tyrz+zDZV/OcoXEO5IFZ/D56PNsyMUsTx68+rOTYxPtxz1J99ck+qLGm4VewfXAH/6/2vNxci2/59BFIH+5v+73n4+08HuGwQug7PyX7gBO4Dl/uADkUSvSr9S4gu+Pumyoxe35iR3PDh3c1CNiMXvpFATuCkG30YcV6naQZ/gF2lb2wRON0CEST7Ux04v+Q/jB2c0Hj//mSON3eCRT55SA2mqPx8aghDDVgva/5g7tOgZigoLcZEGTjhEQ/U+3b39gQ+nSIUwFAZP6d55leEx7KEGbQpmUznUNluvdfuE9Faj8Mj974DNmizqU32HHCQYBRIDt1ClAXe9lel2iFpPN5kFhkyV7VkIKLH+OLWUOfx+VOtcifsM8BvzKsJMgdZl4TdGu7sYAnQl6TFFjbXsemCu2RYexcsovtcqcAAA=",
    "other": "לוח עברי",
-   "released": "2026-11-10"
+   "released": "2026-11-10",
+   "kinds": [
+    "Hebrew calendars"
+   ]
   },
   {
    "id": "calj",
@@ -1184,7 +1342,12 @@
    "section": "Zmanim and Luach",
    "about": "Shabbos and Yom Tov times, zmanim, and yahrzeit reminders.",
    "play": true,
-   "package": "net.calj.android"
+   "package": "net.calj.android",
+   "kinds": [
+    "Zmanim",
+    "Hebrew calendars",
+    "Yahrzeits and birthdays"
+   ]
   },
   {
    "id": "halachic-times",
@@ -1228,7 +1391,10 @@
     "Reminders before a zman",
     "For Eretz Yisroel or outside"
    ],
-   "released": "2026-12-28"
+   "released": "2026-12-28",
+   "kinds": [
+    "Zmanim"
+   ]
   },
   {
    "id": "ozer-clock",
@@ -1277,6 +1443,10 @@
    "released": "2026-12-27",
    "news": [
     "שעונים שפוספסו: לחיצה על ההתראה פותחת רשימה של כל שעון שפוספס, עם השעה, השם, היום והסיבה. הרשימה נמצאת גם בתפריט."
+   ],
+   "kinds": [
+    "Zmanim",
+    "Alarm clocks"
    ]
   },
   {
@@ -1311,7 +1481,10 @@
    "icon": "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",
    "cert": "68c6568c480f229ae38965078100def621c8d6db7d9b457bb3032864ccc7c716",
    "other": "זמני היום",
-   "released": "2026-12-06"
+   "released": "2026-12-06",
+   "kinds": [
+    "Zmanim"
+   ]
   },
   {
    "id": "licht",
@@ -1345,6 +1518,9 @@
    "released": "2026-12-13",
    "news": [
     "Fixed: the tile could go stale. Licht now refreshes your location and the tiles every Friday at 12:01 am, so the times are current for the new week."
+   ],
+   "kinds": [
+    "Zmanim"
    ]
   },
   {
@@ -1389,6 +1565,9 @@
    "released": "2026-11-29",
    "news": [
     "A settings file shared from WhatsApp or another chat app now lists Hebrew Calendar among the apps, opening the import preview. A file that is not settings is told so."
+   ],
+   "kinds": [
+    "Hebrew calendars"
    ]
   },
   {
@@ -1399,7 +1578,11 @@
    "section": "Zmanim and Luach",
    "about": "An alarm clock that goes by the zmanim, with a Hebrew calendar. In Hebrew.",
    "play": true,
-   "package": "com.motiml77.halachaclock"
+   "package": "com.motiml77.halachaclock",
+   "kinds": [
+    "Zmanim",
+    "Alarm clocks"
+   ]
   },
   {
    "id": "chabad-shabbos",
@@ -1408,7 +1591,10 @@
    "section": "Zmanim and Luach",
    "about": "Candle lighting times for Shabbos and Yom Tov.",
    "play": true,
-   "package": "org.chabad.shabbattimes"
+   "package": "org.chabad.shabbattimes",
+   "kinds": [
+    "Zmanim"
+   ]
   },
   {
    "id": "kosher-audio",
@@ -1443,7 +1629,10 @@
     "Save recordings to hear without the internet"
    ],
    "keypad": true,
-   "released": "2026-12-27"
+   "released": "2026-12-27",
+   "kinds": [
+    "Shiurim"
+   ]
   },
   {
    "id": "siyum",
@@ -1492,7 +1681,10 @@
     "Set a date to finish by, and see how much a day it needs",
     "Chazaros are counted as well"
    ],
-   "released": "2026-12-23"
+   "released": "2026-12-23",
+   "kinds": [
+    "Keeping track of learning"
+   ]
   },
   {
    "id": "mag-dafyomi",
@@ -1523,7 +1715,10 @@
    "icon": "UklGRqYGAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSDECAAABF6SgbRvpkr0cjj/X0yGIiDz8ieCxeelA0527pKwSS7ZYQFQFgKYIQUJR20aMbk/+jHuvAxDR/wlgIZh5UWZG9NOqIpEbIGnbdmy5s23btu32WlvwrB004q9s169X3//dP0cR4cBtJEVKdrtnlpnuXlCLJCmKNYXeQM0k6qZkYTgoVLViKUlZstbFfEGQBAtqgy3bS5quYdZU88pylAPAq5+SfhE+HXdeCdMOqqVI78suyElH6P16eXraew82SUa7QhEGi2pho98Oh3GStn9LWSXsdnXAyrFUWVsB+80bXW8w6xjI6QVJoDCpOEdbFusV2aAxu9lktt6kNBCZnmnA0z+o/LvQUvoFMj/qdAyBzlXV5Q3wDtTw0TQNpVUgtBeq4hgltQtQFIpBabsiZ1ZyUlUg58EUTlInxexFDkgthWQuK0WQUhYrmVKbQkuOdKUuS2YlpURMmaA1X6x4wa0X9IZBjuSVqDCINyya+DdE/utGbBPCoh7rhzC4cMQ8IWCEfyyNAiHhM6EwmFTME+KB54ofXr7FQdy0/Dulb+CfrLzK1+1nVj7lMR9ZeZBHfmHlFpL7v5z8nih+k3Fx4oLCUyZMV6aDBvNVmawl/FljHGq7+OiGhvpSNsrr9Nsxm4v0akDfpFC1ZYYnItEZnQkzzr5pbjdnMPWa5AL4egNzHa67Etu5dzlhxZ/d7aoGW7nw7PzAsrmLxQX5GXb8L+L58eb4NYS/mdXkhZgXxy1iMwEAVlA4IE4EAADwGACdASpgAGAAPlEgj0QjoiGVWq4AOAUEsYBbQhD2qCHO0+h3bLeYDzffSzvJPoAfrN1x1ac7g38jk5jjMaFxAaSaZ3/xfKn8/+wV/KP65/yOur+1XsV/rMDTqyYBjbbfwQm/FhuKd5jlFwR8hENOJCLJq5OMsDHcD0MH8RDJlDqsytvUKwy0pu6Ed7GYHu+hCL2y97vtrgKjtJruTDuJGbV3rtAmnBOJb+BSoNXMJYb5m/6Yr0FPkktOsbG7MBxNQQBWzd+T+SzvoZru4awAAP7+12a8/w5H1SCfg1vuH0G6oJb136Q4SKWU9rJ/HyqH5ElwYrO77fOuU1BuuXXLappylavjzOCUr61YdyU8J5WMdP38RnRWGxrKK0wiK1EYsxr07KpoGZb40ZmpZ816RHvmQm4gM9g6M/o6ny3dEim8BO8nZSH3G8k/2Tw/RgRsezdsNDzgj3LvzTtmYCDM3R1jPwggFDndoZkpR18HB5Xn/Zn6Nbq9Uu/CpofoC/+0Hk2TtcehezilyHB7dK/86TcNKS4rHQbPUHEnnZsXG1h0h7Nd1KURBgnN+JJBue/KtoFXD1wv/qWd13L2iKobIGN8v4hxzxyHOiwl56lFc29vnte5suCRPR1t7fyJEle+7i9HxzzryngqDNEpPvfyLlPPSCfBa/e/qKH3b8CQX3j74WPvyRjrgUKm2uskew7zV7Vg9l98HZ2hbDX4vdOqVTxar10m5Ki/MaOPt5+eJsiFTE32+6PH5r77W/2mhLj2yl+58oB1+HLgSwqp2tduXlOgx7sfNHqVkhTbCoddQfF/13zMKv/f/fLhffW0p5eDqa0Chh9U/LptzfSL/T2w9ELuMd1mPyVntJMqRXger/5ymP8+p1zJ1wuWo3/n/URz9prMRPyw4BrpErbDwHbaZ0jSa/b0vF41ILNbvyfm9EFkZi4mXuVaww4gLW13/5zEePm0H/aiLTDhIRUvf1+YorJMIOw8okmmCYGoMmFheK3H+G6vDOEgNPf/MC3F0fFG5+mdKuVjKq8WxP4e8r04vlO/W2zDsAKaBpegjNqWuiMuYHEUg1hy9Hsei3I0KadRv9CbPdhwd8kuipGSem3RGauOeysKVbM7ev9U1Hn/tG8Pll8qiKG5+FX0+tbVSWAk8qczihpuwrGkzs2DD2gP+jslHFunulb5NTLwoyXRtlkRZOcNo/5A9zGULCizG1sJ0T2TBFjCWJiEdH38JjjIROsL3Sv4K/XkOxYWlxSdTtP9n/rwQ7I2ACv4ZGedKkDrMSMcYHWz48UzW/qYnYqOR9sffzrImvnD4ywcUOtXM9h+5tRcnstid9OBav/quXbnSyhccq342gEM7kW5rfh7FsxtjIZAih5EJZvqvG8//CBLJTnxe7sIuPhmxysTQt9ujX8RgY9RJzISgAHPspVcPKs3dPbIPVPbI/T1qhbQjwwEEtj+T2tulOwTb/AA",
    "cert": "86be9cf970236b11306b18f4e1edb1e6cf0b31f6c356388697c07ab227e4bcb0",
    "other": "דף יומי",
-   "released": "2026-11-14"
+   "released": "2026-11-14",
+   "kinds": [
+    "Daf Yomi"
+   ]
   },
   {
    "id": "mag-mishnayomit",
@@ -1554,7 +1749,10 @@
    "icon": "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",
    "cert": "293ba1006c697206a203c3eaef763baa44f6aa53fbd127d97bd7a69a470a3b85",
    "other": "משנה יומית",
-   "released": "2026-12-06"
+   "released": "2026-12-06",
+   "kinds": [
+    "Mishnayos"
+   ]
   },
   {
    "id": "mag-parasha",
@@ -1585,7 +1783,10 @@
    "icon": "UklGRrwFAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSDECAAABF6SgbRvpkr0cjj/X0yGIiDz8ieCxeelA0527pKwSS7ZYQFQFgKYIQUJR20aMbk/+jHuvAxDR/wlgIZh5UWZG9NOqIpEbIGnbdmy5s23btu32WlvwrB004q9s169X3//dP0cR4cBtJEVKdrtnlpnuXlCLJCmKNYXeQM0k6qZkYTgoVLViKUlZstbFfEGQBAtqgy3bS5quYdZU88pylAPAq5+SfhE+HXdeCdMOqqVI78suyElH6P16eXraew82SUa7QhEGi2pho98Oh3GStn9LWSXsdnXAyrFUWVsB+80bXW8w6xjI6QVJoDCpOEdbFusV2aAxu9lktt6kNBCZnmnA0z+o/LvQUvoFMj/qdAyBzlXV5Q3wDtTw0TQNpVUgtBeq4hgltQtQFIpBabsiZ1ZyUlUg58EUTlInxexFDkgthWQuK0WQUhYrmVKbQkuOdKUuS2YlpURMmaA1X6x4wa0X9IZBjuSVqDCINyya+DdE/utGbBPCoh7rhzC4cMQ8IWCEfyyNAiHhM6EwmFTME+KB54ofXr7FQdy0/Dulb+CfrLzK1+1nVj7lMR9ZeZBHfmHlFpL7v5z8nih+k3Fx4oLCUyZMV6aDBvNVmawl/FljHGq7+OiGhvpSNsrr9Nsxm4v0akDfpFC1ZYYnItEZnQkzzr5pbjdnMPWa5AL4egNzHa67Etu5dzlhxZ/d7aoGW7nw7PzAsrmLxQX5GXb8L+L58eb4NYS/mdXkhZgXxy1iMwEAVlA4IGQDAACQFACdASpgAGAAPlEgjUQjoiEhM5LoAHAKCUEOAZADLGFU9kyAePP3r1W+WL0LvMB5zvo+3mn0AP2A63mszfTNY4Fz+/zn23ez76F9gj9Quq76AH6gAzqvdBN/LJm1DbpBjg/N5HGxxknv467krzcONVeSG/R+BjuLE/gpW1s4hv4KTCo2cgoENbuaIncvreDthTfAixZmVQiPB1NrfjDWPWCW5L/+lvIqkjItgAD+/tdmS4tygHA0ZMT7ALiNKXZFWtMDg4B7s1fpG1eeqOog62D9KP4XawDsa2f0cj4SMqy3lQKfWziLll5Syak9a7T6gyTOqm/QTnOLMUw6Uoj8pOjq6Yq5OunZzsibJzebx5Ttp4kh/5G5x/gvUBUDNhilFjkPpUvqA+xZJvfpumJZc0U9w2lyEatywZurpFALQHMxqqbFh0GDCjzp1m8cow0p9+t7ZK35XW82/wjIIc3HHxpsIl9xj+ZjnT0o9bPbWbXS2PA4aEW/NSV7q6MPCWfrE21pfTZqlzqJCl4yLsdDNGCrMX2ihE3kkcyY1cGRC/kt8Gfy+5YK1LKjHrvHrNtU2c42ilu8HYE3BDF7bL63afSic1kQ/mdSWG6hNnLhHbFUDpqxZ3kVyvzg0PnZQA79XHGm03//FfKnmmaXllvMdc37wbX6m5dAPthdvO9Uk2zKUJzwZ/WpUAN1LpbUX42biJMejSgikqi//11Zf+7B/HqAt7C5/yAsQl4RMvj+jPHi0H7nAV+z9V4qGltme5AFV01PWi35wXGk3SleJeTxh6/26kyxmwZ4GpEbF7Xwei5pIP2dz802pDEWhH3y0utLfgxkNkEMT0YJOvr6cslPSupKALgAKlzjG3ve5J5bATFJG/HsvLdLjXPMeLAdng0/Et0p+61df3yP4jhSMDGVnFfLSuIH9NkcEk5d7ZDaqEvc2G+Ee6mQaoWbF/xzxA9RLvrc0bGfTHdCXueIsF9TeC3es/4Q734ZhDUU9QEBBaIUPyYtfxumIWrw8VcT/rNuDVBn8Q6zrDFn4P6QPp7XeBFcBsdLUiXry+lUyhXeIgrdvftCqLLKenFq6zTzOeiuiTIxv4fuVSZPBwy21Wf2XAeiGPh7/X/jhOTCHzv9L4sr8QfoFsSDQQhMq8o3j6i6NeAA",
    "cert": "e4d31f89984a26eb3aafdfee657f7a94059021a0b1b5926923f82b61bd2dbc65",
    "other": "פרשת השבוע",
-   "released": "2026-12-13"
+   "released": "2026-12-13",
+   "kinds": [
+    "Parsha and leining"
+   ]
   },
   {
    "id": "mag-torahreading",
@@ -1619,7 +1820,10 @@
    "icon": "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",
    "cert": "4f331ca27d8307d3d81f57abc1fd24e067c526353739cce50ff570a24aa517c8",
    "other": "קוראים בתורה",
-   "released": "2026-12-13"
+   "released": "2026-12-13",
+   "kinds": [
+    "Parsha and leining"
+   ]
   },
   {
    "id": "kol-halashon",
@@ -1629,7 +1833,10 @@
    "section": "Torah and Shiurim",
    "about": "The Kol Halashon library of shiurim.",
    "play": true,
-   "package": "com.khl.www2"
+   "package": "com.khl.www2",
+   "kinds": [
+    "Shiurim"
+   ]
   },
   {
    "id": "all-daf",
@@ -1641,7 +1848,10 @@
     "Has video"
    ],
    "play": true,
-   "package": "org.ou.all.daf"
+   "package": "org.ou.all.daf",
+   "kinds": [
+    "Daf Yomi"
+   ]
   },
   {
    "id": "torahanytime",
@@ -1653,7 +1863,10 @@
     "Has video"
    ],
    "play": true,
-   "package": "com.torahanytime.betaapp"
+   "package": "com.torahanytime.betaapp",
+   "kinds": [
+    "Shiurim"
+   ]
   },
   {
    "id": "artscroll",
@@ -1665,7 +1878,10 @@
     "The seforim cost money"
    ],
    "play": true,
-   "package": "com.artscroll.digitallibrary"
+   "package": "com.artscroll.digitallibrary",
+   "kinds": [
+    "Seforim"
+   ]
   },
   {
    "id": "ou-torah",
@@ -1674,7 +1890,10 @@
    "section": "Torah and Shiurim",
    "about": "Shiurim from the OU.",
    "play": true,
-   "package": "org.ou.torah"
+   "package": "org.ou.torah",
+   "kinds": [
+    "Shiurim"
+   ]
   },
   {
    "id": "chovos-hayom",
@@ -1706,7 +1925,10 @@
     "Daily learning cycles"
    ],
    "keypad": true,
-   "released": "2026-11-27"
+   "released": "2026-11-27",
+   "kinds": [
+    "Keeping track of learning"
+   ]
   },
   {
    "id": "torah-reader",
@@ -1750,6 +1972,9 @@
     "פחות תיקונים סתם: אף אחת מהקריאות הנכונות שלך לא תוקנה (היה 1 מ־5), ומחצית מהתיקונים המיותרים ליד טעות נעלמו",
     "כשהמודל שומע מילה ברור, היא כבר לא מסומנת \"חסרה\"",
     "\"איך קראת\" מנגן בדיוק את המילה שאמרת"
+   ],
+   "kinds": [
+    "Parsha and leining"
    ]
   },
   {
@@ -1793,6 +2018,9 @@
     "סקריפט הרכבה - assemble split asset.ps1",
     "סקריפט הרכבה - assemble split asset.sh",
     "חילוץ: tar --zstd -xf ואז./run-otzaria.sh."
+   ],
+   "kinds": [
+    "Seforim"
    ]
   },
   {
@@ -1840,6 +2068,9 @@
     "פירושים ליד הקטע: המקש 3, או נגיעה בקטע, פותחים את הפירושים שיש בטלפון על אותו מקום.",
     "סימניות, וגלילה לבד במהירות שבוחרים.",
     "מראה: גופן, גודל, ניקוד וטעמים, יום ולילה, וצבעים."
+   ],
+   "kinds": [
+    "Seforim"
    ]
   },
   {
@@ -1880,6 +2111,9 @@
     "נוספו 3,355 שאלות: סוף הלכות שבת (עירובין ותחומין), ראש חודש, פסח, יום טוב, חול המועד, תשעה באב ושאר תעניות, ראש השנה, יום הכיפורים, סוכה, לולב, והלכות מגילה ופורים.",
     "סדר הרשימה הוא סדר השולחן ערוך: הסימנים שעל הסדר עד תרס״ט, אחריהם הלכות חנוכה (תר״ע–תרפ״ד) ואחריהן הלכות מגילה ופורים (תרפ״ה–תרצ״ז).",
     "אין שינוי בתכונות האפליקציה; זו גרסת תוכן."
+   ],
+   "kinds": [
+    "Halacha"
    ]
   },
   {
@@ -1916,6 +2150,9 @@
    "news": [
     "אייקון עבור ספרים בתהליך בכרטיסית \"ספרים\"",
     "שיפור הצגת קבוצות תוכן בכרטיסית \"מעקב\""
+   ],
+   "kinds": [
+    "Keeping track of learning"
    ]
   },
   {
@@ -1955,7 +2192,10 @@
     "Works out what the kollel should pay"
    ],
    "keypad": true,
-   "released": "2026-12-28"
+   "released": "2026-12-28",
+   "kinds": [
+    "Keeping track of learning"
+   ]
   },
   {
    "id": "rav-tzadok",
@@ -1984,7 +2224,10 @@
     "Searches in all the seforim",
     "Some with English between the lines"
    ],
-   "released": "2026-10-12"
+   "released": "2026-10-12",
+   "kinds": [
+    "Seforim"
+   ]
   },
   {
    "id": "my-mishna",
@@ -2014,7 +2257,10 @@
    "more": [
     "By the maker of QinPad"
    ],
-   "released": "2026-06-19"
+   "released": "2026-06-19",
+   "kinds": [
+    "Mishnayos"
+   ]
   },
   {
    "id": "all-mishnah",
@@ -2023,7 +2269,11 @@
    "section": "Torah and Shiurim",
    "about": "Shiurim on Mishnayos.",
    "play": true,
-   "package": "org.ou.allmishna"
+   "package": "org.ou.allmishna",
+   "kinds": [
+    "Mishnayos",
+    "Shiurim"
+   ]
   },
   {
    "id": "all-parsha",
@@ -2032,7 +2282,11 @@
    "section": "Torah and Shiurim",
    "about": "Shiurim on the parsha.",
    "play": true,
-   "package": "org.ou.allparsha"
+   "package": "org.ou.allparsha",
+   "kinds": [
+    "Parsha and leining",
+    "Shiurim"
+   ]
   },
   {
    "id": "portal-daf",
@@ -2042,7 +2296,10 @@
    "section": "Torah and Shiurim",
    "about": "Daf Yomi: the text of the daf and shiurim to listen to.",
    "play": true,
-   "package": "com.mogy.dafyomi"
+   "package": "com.mogy.dafyomi",
+   "kinds": [
+    "Daf Yomi"
+   ]
   },
   {
    "id": "real-clear-daf",
@@ -2051,7 +2308,10 @@
    "section": "Torah and Shiurim",
    "about": "Daf Yomi shiurim.",
    "play": true,
-   "package": "com.realcleardaf.mobile"
+   "package": "com.realcleardaf.mobile",
+   "kinds": [
+    "Daf Yomi"
+   ]
   },
   {
    "id": "crc",
@@ -2060,7 +2320,10 @@
    "section": "Kashrus",
    "about": "The hechsherim the cRc recommends, food and drink lists, and kashrus alerts.",
    "play": true,
-   "package": "com.rocketouch.CRCKosher2013"
+   "package": "com.rocketouch.CRCKosher2013",
+   "kinds": [
+    "Kosher products"
+   ]
   },
   {
    "id": "ou-kosher",
@@ -2069,7 +2332,10 @@
    "section": "Kashrus",
    "about": "Looks up products with an OU hechsher.",
    "play": true,
-   "package": "org.ou.kosherproducts"
+   "package": "org.ou.kosherproducts",
+   "kinds": [
+    "Kosher products"
+   ]
   },
   {
    "id": "klbd",
@@ -2078,7 +2344,10 @@
    "section": "Kashrus",
    "about": "Searches the London Beth Din (KLBD) list of kosher products. Works offline on most phones.",
    "play": true,
-   "package": "uk.isitkosher.isitkosheruk"
+   "package": "uk.isitkosher.isitkosheruk",
+   "kinds": [
+    "Kosher products"
+   ]
   },
   {
    "id": "koshergator",
@@ -2090,7 +2359,10 @@
     "Has adverts"
    ],
    "play": true,
-   "package": "com.kosherdev.koshergator"
+   "package": "com.kosherdev.koshergator",
+   "kinds": [
+    "Kosher products"
+   ]
   },
   {
    "id": "star-k",
@@ -2099,7 +2371,10 @@
    "section": "Kashrus",
    "about": "Kashrus information from the STAR-K.",
    "play": true,
-   "package": "com.star_k"
+   "package": "com.star_k",
+   "kinds": [
+    "Kosher products"
+   ]
   },
   {
    "id": "kosher-news",
@@ -2133,7 +2408,10 @@
     "New headlines every 15 minutes while it is open"
    ],
    "keypad": true,
-   "released": "2026-12-25"
+   "released": "2026-12-25",
+   "kinds": [
+    "News"
+   ]
   },
   {
    "id": "kosher-world-news",
@@ -2166,7 +2444,10 @@
     "Keeps the latest news, to read without the internet"
    ],
    "keypad": true,
-   "released": "2026-12-25"
+   "released": "2026-12-25",
+   "kinds": [
+    "News"
+   ]
   },
   {
    "id": "kosher-radio",
@@ -2201,7 +2482,10 @@
     "Plays with the screen off"
    ],
    "keypad": true,
-   "released": "2026-12-24"
+   "released": "2026-12-24",
+   "kinds": [
+    "Radio"
+   ]
   },
   {
    "id": "kosher-music",
@@ -2235,7 +2519,11 @@
     "Plays with the screen off"
    ],
    "keypad": true,
-   "released": "2026-12-23"
+   "released": "2026-12-23",
+   "kinds": [
+    "Radio",
+    "Music to stream"
+   ]
   },
   {
    "id": "frum-radio",
@@ -2270,7 +2558,12 @@
    "released": "2026-12-27",
    "news": [
     "App that streams some kosher radio sites. no images. just frum kosher radio."
-   ]
+   ],
+   "kinds": [
+    "Radio",
+    "Music to stream"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "niggun",
@@ -2315,6 +2608,9 @@
    "released": "2026-12-28",
    "news": [
     "Release 2026.12.28.3: For you, Simcha sets, Family playlists, Smooth transitions, Your year in Niggun, Parsha and Yom Tov shelf, new release alerts, podcast Mark as played,..."
+   ],
+   "kinds": [
+    "Music to stream"
    ]
   },
   {
@@ -2324,7 +2620,11 @@
    "section": "News and Radio",
    "about": "News and podcasts in Yiddish.",
    "play": true,
-   "package": "com.yiddish24"
+   "package": "com.yiddish24",
+   "kinds": [
+    "News",
+    "Radio"
+   ]
   },
   {
    "id": "naki",
@@ -2333,7 +2633,10 @@
    "section": "News and Radio",
    "about": "Jewish audio programmes.",
    "play": true,
-   "package": "com.nakiradio.mobile"
+   "package": "com.nakiradio.mobile",
+   "kinds": [
+    "Radio"
+   ]
   },
   {
    "id": "24six",
@@ -2342,7 +2645,10 @@
    "section": "Music",
    "about": "Jewish music.",
    "play": true,
-   "package": "app.tfs.prod"
+   "package": "app.tfs.prod",
+   "kinds": [
+    "Music to stream"
+   ]
   },
   {
    "id": "kosher-weather",
@@ -2377,7 +2683,10 @@
    ],
    "credit": "Forecasts from the services it names, mostly through Open-Meteo",
    "keypad": true,
-   "released": "2026-12-27"
+   "released": "2026-12-27",
+   "kinds": [
+    "Weather"
+   ]
   },
   {
    "id": "halachic-converter",
@@ -2457,6 +2766,9 @@
     "New option to hide the bar when you're not typing and show an icon in the status bar instead",
     "New option to close symbols and emoji after picking one",
     "In 123, hold your Menu or Next typing mode key to use it"
+   ],
+   "kinds": [
+    "Keyboards"
    ]
   },
   {
@@ -2478,7 +2790,10 @@
    "permissions": [],
    "features": [],
    "icon": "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",
-   "cert": "063525d936f3b593d491494a9508e147df778ac4483bc84eb4715aa4c2fdbffc"
+   "cert": "063525d936f3b593d491494a9508e147df778ac4483bc84eb4715aa4c2fdbffc",
+   "kinds": [
+    "Keyboards"
+   ]
   },
   {
    "id": "kosher-apps",
@@ -2548,7 +2863,10 @@
     "Months by the Hebrew or English calendar",
     "Standing payments every month"
    ],
-   "released": "2026-12-25"
+   "released": "2026-12-25",
+   "kinds": [
+    "Money and maaser"
+   ]
   },
   {
    "id": "ozer-ishi",
@@ -2625,6 +2943,9 @@
     "הטיות וניסוחים: העוזר מזהה בנפרד מה לעשות ועל מה, בכל סדר מילים. למשל \"תעשה לי צלצול ליוסי\" ו\"תשמיע לי משהו של\" ואז שם הזמר.",
     "שמות שנשמעו לא מדויק: זמרים, שירים, אנשי קשר ואפליקציות מושווים למה שבאמת יש בטלפון.",
     "שגיאות הקלדה מתוקנות לבד."
+   ],
+   "kinds": [
+    "Voice helpers"
    ]
   },
   {
@@ -2667,6 +2988,9 @@
    "released": "2026-12-25",
    "news": [
     "הפתקים, התזכורות וההגדרות נשמרים."
+   ],
+   "kinds": [
+    "Notes and documents"
    ]
   },
   {
@@ -2714,6 +3038,9 @@
    "released": "2026-12-25",
    "news": [
     "ההקלטות, הסימניות וההגדרות נשמרים."
+   ],
+   "kinds": [
+    "Voice recorders"
    ]
   },
   {
@@ -2744,7 +3071,10 @@
     "No internet at all"
    ],
    "keypad": true,
-   "released": "2026-09-01"
+   "released": "2026-09-01",
+   "kinds": [
+    "Tefillin"
+   ]
   },
   {
    "id": "moovidos",
@@ -2804,6 +3134,9 @@
     "גרסה מלאה: האפליקציה כולל כל הנתונים בפנים.",
     "נתונים בלבד (moovidos pack3): קובץ ZIP עם כל קבצי הנתונים ליבוא ידני — לגרסה 2.0.232 ומעלה.",
     "נתונים לגרסאות ישנות (moovidos data): אותם נתונים בפורמט הישן, לגרסאות שלפני 1.0.192. בגרסה 1.0.192 ובגרסאות שבין 2.0.213 ל-2.0.232 יש לעדכן את האפליקציה."
+   ],
+   "kinds": [
+    "Maps and journeys"
    ]
   },
   {
@@ -2836,7 +3169,10 @@
    "permissions": [],
    "features": [],
    "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAC2klEQVR4nO2dPY7qMBSFr51kBTQkWQMrQDRI9KyBMsvIbpAQoqShYgkIGhZAwxKAvGLE07yZ/NjGfoeg80lISElurPPFceAiocSRqqoq12M/EaWUcjrOZmeGboaNDKMdGbwbJiJ01w4M3x2T7FoFMPzX6cqwUQDD90dblrUCGL5/mjL9JYDhh6MuW921A/HLz4x10wYSju9Zdz6GkrBoEV79CJ6ZB5kBRVFIkiSitTZ6ZVkmh8Ohsd71epXRaCRRFBnVi6JIZrOZ3G632nqHw0GyLDMeX5IkUhRFiKi+qDwTRVGllLJ6lWXZWG+9XlvXU0pVp9Optl5Zlta14jj2HdPXDHi+8cnj8fB6jEu9tuNc6t3vd6cxtFFVVcVFGAwFgKEAMBQAhgLAUAAYCgBDAWAoAEwQAWmaej1mOByK7c9ukiSRwWBgfa62MYQgDlF0u93KZrMx/sifpqksFovG7ePxWJbLpRyPR+MxTCaTxtCe57pcLka1tNYyn8+Nz22DCvFdEDGHawAYCgBDAWCCdcTiODbuOOV5btQRM62nte7siOV5blwrjuNwHTHvbZ6KHTEbgswAdsTM4RoAhgLAUAAYCgBDAWAoAAwFgKEAMBQAhh0xQ9gRY0eMhIBrABgKAEMBYNgRY0eMHTHvsCNmDtcAMBQAhgLAUAAYCgBDAWAoAAwFgKEAMOyIGcKOGDtiJARcA8BQABgKANMLAb47Yu9ELwTs93urJyARkd1uJ+fzOdCI/NELAb47Yu9ELwR8MhQAhgLAUAAYCgBDAWAoAAwFgKEAML0Q4Lsj9k70piGzWq2sO2LT6TTgiPzQGwGfSi9uQZ+Mdv0naPI6SinFGQCGAsBoEfc/pCfuPDPnDADzVwBnwf/je9a6aQMJw8+Mf92CKCEcddnWrgGU4J+mTBsXYUrwR1uWrU9BlPA6XRl2PoZSgjsm2VmFy29OzbC5aJ2vbsr4F9c7xR8o6z4UxnviEgAAAABJRU5ErkJggg==",
-   "cert": "ef651a86f82ef026acfb08d012d93a607d6894b9855db84328b16cee2868e773"
+   "cert": "ef651a86f82ef026acfb08d012d93a607d6894b9855db84328b16cee2868e773",
+   "kinds": [
+    "Keyboards"
+   ]
   },
   {
    "id": "chinook",
@@ -2874,6 +3210,9 @@
    "released": "2026-12-24",
    "news": [
     "Secure connections on Android 6.0 and 7.0: Added support for the HTTPS root certificates ISRG Root X1 and HARICA RootCA 2015, plus HTTPS redirect handling, on Android 6.0 and..."
+   ],
+   "kinds": [
+    "Weather"
    ]
   },
   {
@@ -2906,6 +3245,9 @@
     "שם קובץ אוטומטי. השם המוצע לקובץ נלקח מתחילת המסמך.",
     "שמירה חוזרת לאותו קובץ. אחרי שבחרתם מקום, כל לחיצה על \"שמור\" מעדכנת את אותו קובץ.",
     "פתח באמצעות. אפשר לפתוח קבצי docx, טקסט ו-HTML ממנהל הקבצים, מהוואטסאפ או מהמייל, דרך \"פתח באמצעות\" או \"שתף\"."
+   ],
+   "kinds": [
+    "Notes and documents"
    ]
   },
   {
@@ -2944,7 +3286,11 @@
     "Turn, delete, reorder and join pages",
     "Reads aloud; light, dark and sepia"
    ],
-   "released": "2026-12-24"
+   "released": "2026-12-24",
+   "kinds": [
+    "Seforim",
+    "Notes and documents"
+   ]
   },
   {
    "id": "totp",
@@ -3043,6 +3389,9 @@
     "The Hebrew translation has been completed and corrected.",
     "Holiday and Shabbos playlists: Chanukah, Purim, Pesach, Lag B'omer, Shavuos, Yamim Noraim and Succos playlists appear around each holiday, and a Shabbos playlist appears every...",
     "Acapella for Sefira: the acapella playlists now also appear during Sefira, not only the Three Weeks."
+   ],
+   "kinds": [
+    "Music to stream"
    ]
   },
   {
@@ -3084,7 +3433,11 @@
     "Keeps playing with the screen off"
    ],
    "credit": "A new version of KdroidRadio by kdroidFilter",
-   "released": "2026-10-18"
+   "released": "2026-10-18",
+   "kinds": [
+    "Radio",
+    "Music to stream"
+   ]
   },
   {
    "id": "shir-player",
@@ -3136,6 +3489,9 @@
     "The A to Z scroll bar is now on the right edge in Songs, Albums, Artists and the other lists.",
     "Hold any tab at the top of Library for a pop-up: switch tabs off, hold the grip to move them, or show the tabs as text instead of icons.",
     "Song menus (three dots): swiping up quickly right after opening one no longer makes it jump up and down. It now opens straight to full height."
+   ],
+   "kinds": [
+    "Players for your own music"
    ]
   },
   {
@@ -3184,6 +3540,9 @@
     "עצירה בטוחה באמצע סידור, שירות רקע לסריקות ארוכות ומטמון אקוסטי.",
     "בדיקת מדגם לקבוצות \"לבדיקה\", סימון \"אינם כפולים\" שנשמר בין סריקות, ואיחוד תיקיות זמר שמופיעות בכמה כתיבים.",
     "סף ודאות (\"מאומת\") ניתן לקביעה בהגדרות."
+   ],
+   "kinds": [
+    "Players for your own music"
    ]
   },
   {
@@ -3230,7 +3589,10 @@
    "notes": [
     "The sites' news is shown as it is, with their pictures, not filtered"
    ],
-   "released": "2026-09-29"
+   "released": "2026-09-29",
+   "kinds": [
+    "News"
+   ]
   },
   {
    "id": "baksimha-siddur",
@@ -3267,7 +3629,10 @@
     "Zmanim for your place",
     "Can put the phone on silent for davening"
    ],
-   "released": "2026-12-27"
+   "released": "2026-12-27",
+   "kinds": [
+    "Siddurim"
+   ]
   },
   {
    "id": "torah-daily",
@@ -3301,7 +3666,11 @@
     "Ashkenaz to begin with; other nusachim can be chosen",
     "Times from Hebcal, texts from Sefaria"
    ],
-   "released": "2026-12-07"
+   "released": "2026-12-07",
+   "kinds": [
+    "Siddurim",
+    "Tehillim"
+   ]
   },
   {
    "id": "tehilim-daily",
@@ -3345,7 +3714,10 @@
     "Bookmarks, and a record of what was said",
     "Widgets for the home screen"
    ],
-   "released": "2026-12-09"
+   "released": "2026-12-09",
+   "kinds": [
+    "Tehillim"
+   ]
   },
   {
    "id": "tehillim-baderech",
@@ -3381,7 +3753,10 @@
    "notes": [
     "One of its two recorded voices is a woman's"
    ],
-   "released": "2026-10-01"
+   "released": "2026-10-01",
+   "kinds": [
+    "Tehillim"
+   ]
   },
   {
    "id": "tfilati",
@@ -3419,6 +3794,9 @@
    "released": "2026-10-27",
    "news": [
     "חדש: שיתוף האפליקציה עם חברים (הגדרות < שיתוף האפליקציה): הודעה קצרה עם קישור לאתר, או האפליקציה עצמה כקובץ בבלוטות', בוואטסאפ או במנהל הקבצים, גם בלי אינטרנט"
+   ],
+   "kinds": [
+    "Minyanim and shuls"
    ]
   },
   {
@@ -3458,6 +3836,9 @@
    "released": "2026-07-22",
    "news": [
     "אייקון: הוקטן כדי שלא ייחתך ב-Adaptive Icon"
+   ],
+   "kinds": [
+    "Minyanim and shuls"
    ]
   },
   {
@@ -3486,7 +3867,10 @@
     "Tap it for all of the day's minyanim and their rooms",
     "The times come from the beis medrash's own page"
    ],
-   "released": "2026-11-17"
+   "released": "2026-11-17",
+   "kinds": [
+    "Minyanim and shuls"
+   ]
   },
   {
    "id": "ukshartem",
@@ -3535,7 +3919,10 @@
     "It uses the camera to see that the tefillin were put on; its maker says nothing leaves the phone",
     "It covers other apps, so try it out on a quiet day first"
    ],
-   "released": "2026-11-15"
+   "released": "2026-11-15",
+   "kinds": [
+    "Tefillin"
+   ]
   },
   {
    "id": "bein-einecha",
@@ -3564,7 +3951,10 @@
     "Works without the internet, and sends no pictures anywhere",
     "A fixed line on weaker phones"
    ],
-   "released": "2026-12-14"
+   "released": "2026-12-14",
+   "kinds": [
+    "Tefillin"
+   ]
   },
   {
    "id": "bachur-calendar",
@@ -3597,7 +3987,10 @@
     "Also works by touch"
    ],
    "keypad": true,
-   "released": "2026-12-16"
+   "released": "2026-12-16",
+   "kinds": [
+    "Hebrew calendars"
+   ]
   },
   {
    "id": "zmanimgo",
@@ -3637,6 +4030,9 @@
    "released": "2026-12-27",
    "news": [
     "New: resizable Next Zman home screen widget showing the zman, time and location. Candle lighting now appears only on Friday and Erev Yom Tov."
+   ],
+   "kinds": [
+    "Zmanim"
    ]
   },
   {
@@ -3685,6 +4081,9 @@
     "Add custom tab ordering and GPS management features",
     "Add responsive sizing to compact widget and update UI",
     "Initialize Chabad Zmanim Android application structure"
+   ],
+   "kinds": [
+    "Zmanim"
    ]
   },
   {
@@ -3739,6 +4138,10 @@
     "Tzurat hadaf: see the Daf Yomi as in a real Gemara, or open it on Portal HaDaf HaYomi",
     "Select and copy the learning texts, the commentaries and the text of the daf",
     "The Chanukah row is gone, since the date already says which day it is"
+   ],
+   "kinds": [
+    "Zmanim",
+    "Hebrew calendars"
    ]
   },
   {
@@ -3774,7 +4177,10 @@
     "Candle lighting, fasts and the chametz times on their days",
     "Turns pages instead of scrolling"
    ],
-   "released": "2026-10-08"
+   "released": "2026-10-08",
+   "kinds": [
+    "Hebrew calendars"
+   ]
   },
   {
    "id": "ohav-calendar",
@@ -3830,7 +4236,10 @@
     "Search, also without exact spelling",
     "Dark at night"
    ],
-   "released": "2026-09-14"
+   "released": "2026-09-14",
+   "kinds": [
+    "Hebrew calendars"
+   ]
   },
   {
    "id": "rabbeinu-tam",
@@ -3864,7 +4273,10 @@
    ],
    "features": [],
    "icon": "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",
-   "cert": "f46710b75cd07c92c25da69f104477f6f7dc7c7c29fa02ab9a6908cfa01dff4c"
+   "cert": "f46710b75cd07c92c25da69f104477f6f7dc7c7c29fa02ab9a6908cfa01dff4c",
+   "kinds": [
+    "Zmanim"
+   ]
   },
   {
    "id": "shabbos-ends",
@@ -3904,7 +4316,10 @@
    "notes": [
     "Made and tested on a Samsung Galaxy"
    ],
-   "released": "2026-11-22"
+   "released": "2026-11-22",
+   "kinds": [
+    "Zmanim"
+   ]
   },
   {
    "id": "nevo-shabbat-alarm",
@@ -3944,6 +4359,9 @@
    "released": "2026-11-15",
    "news": [
     "עיצוב חדש ועדכונים מתוך האפליקציה"
+   ],
+   "kinds": [
+    "Alarm clocks"
    ]
   },
   {
@@ -3993,6 +4411,9 @@
    "news": [
     "הקלטה קולית: אפשר להקליט את הקול שלך מתוך האפליקציה ולהשתמש בו כצלצול",
     "כיבוי בפתרון תרגיל: אפשרות שהצלצול ייכבה רק אחרי פתרון תרגיל חיבור/חיסור עד 30"
+   ],
+   "kinds": [
+    "Alarm clocks"
    ]
   },
   {
@@ -4029,6 +4450,10 @@
    "news": [
     "School alerts can show an emoji on the reminder bar in the morning or afternoon.",
     "Each school alert can be turned on or off without deleting it. Disabled alerts are grayed out."
+   ],
+   "kinds": [
+    "Zmanim",
+    "Hebrew calendars"
    ]
   },
   {
@@ -4076,7 +4501,10 @@
     "Groups such as family, friends and work",
     "Ready greetings to send"
    ],
-   "released": "2026-12-13"
+   "released": "2026-12-13",
+   "kinds": [
+    "Yahrzeits and birthdays"
+   ]
   },
   {
    "id": "tefilas-haderech-car",
@@ -4123,7 +4551,11 @@
    "notes": [
     "Follows your location while you drive, and shows over other apps"
    ],
-   "released": "2026-12-18"
+   "released": "2026-12-18",
+   "kinds": [
+    "Brochos and the Omer",
+    "Maps and journeys"
+   ]
   },
   {
    "id": "soferbooks",
@@ -4181,6 +4613,9 @@
     "Shiurim: area (beis se'ah, beis kor...), about 40 more Torah measures and every modern unit both ways, a note with sources on each measure, and saved and recent conversions.",
     "The words a commentary quotes from the text in bold, as on the website.",
     "Today's fonts: Vilna Sofer's dagesh, spacing and letter tops; vowels under ר / ד / ו clear of ק."
+   ],
+   "kinds": [
+    "Seforim"
    ]
   },
   {
@@ -4224,6 +4659,9 @@
     "פירוש בתוך הפסוק: מסך לימוד שמציג את פסוקי התורה והפירוש הנבחר ברצף.",
     "שניים מקרא ואחד תרגום: מעקב לפי עליות בפרשת השבוע, עם שתי קריאות מקרא ואונקלוס לכל פסוק ואפשרות להוסיף רש״י.",
     "סרטון ההיכרות בעברית (1:12)"
+   ],
+   "kinds": [
+    "Seforim"
    ]
   },
   {
@@ -4264,7 +4702,10 @@
    ],
    "features": [],
    "icon": "iVBORw0KGgoAAAANSUhEUgAAAGwAAABsCAMAAAC4uKf/AAABTVBMVEX5+vv+/v6Pe2yAaFfj393y8vI/PIWioaumdjw/PIh8epnv7u5rVG6MZ0xdS3pCPJSTa0bp6OfqoA2vrbSgc0JBO5ZHP5NmUXNcS3zr6eg7OaGeckC4gS/tog2MaFWTbE19fapNQonong5URoNjT3E8OaJOQ4lyWGfYlRjIix/poA49PJKxscBjT3Q7OaK7giamp7aXbkj3+PjQ0dNUR4RBP3xBPnqabz2fc0KwsMJQRIjGiSCsezbimw7XkxFAPnqacENpU3BKQIg7OaWKZlQ7OqI+PJLUkhR6XF07OJo7OaNNKxLVkhc+PZTsoQ3imw/GiRrx8vN2WmbEiSPd3uA7OaaTk59fTXm0tL47OaT4+fr8/f2wsb9oUnCuoJbIydE6OKH8/PyPjpU7OJ319vc8OZ/Y2dxQRIb8/P3////FiSOldj3blhOgc0FWR4FSTCcnAAAAAXRSTlP+GuMHfQAAATRJREFUaN7t2TdTw0AUhVGZbEQ00cAl55zBZDA5J5FsMDbRyPD/S4TY0aig0ZrVDMP9mve6U+zOFpKW9jGNGDFixIgRI0aMGDFpLKbJFvOOvd7IliRGTC2WiFgNPkfcTTjbedwe8cffwVoNq4NRw9XGhbNebdpj4IQYMWLEiBH7I9jDzr2DrUUVYwtYXLkW2NL8+lxUJTazBdwK7Bg4PJtUemZjMAU2fDkCrCrFPrC/Ky7IUH9vT7dKrKuzHW0Cq0aL0gtS+wbgVGBFaFaKvaOpEbP+YA0Z1Nehzx+sA0dPNaFQuS9YmVlqGBXmyze2bZbwISZGjBgxYpLYuP5VcdBqqjDoqiDlrFXT9liu1PX8rLC8PU/lEvsRC+d46o4fN/8Hlg7Ixh8/xIgRI0aMGDFixLLuEy7rTM90R0+SAAAAAElFTkSuQmCC",
-   "cert": "fac61745dc0903786fb9ede62a962b399f7348f0bb6f899b8332667591033b9c"
+   "cert": "fac61745dc0903786fb9ede62a962b399f7348f0bb6f899b8332667591033b9c",
+   "kinds": [
+    "Seforim"
+   ]
   },
   {
    "id": "pardes",
@@ -4315,6 +4756,9 @@
     "נבדקה באמולטור של אנדרואיד 13, בטלפון, עם ספרייה קטנה: 15 מקורות שנשלחו במילים נפתחו במקום שלהם, גם כשפרדס היה סגור (\"רמב״ם הלכות שבת פרק שני הלכה ג\", \"שולחן ערוך אורח חיים...",
     "פתיחת מקור מאפליקציה אחרת: אפליקציה אחרת, כמו העוזר עוזר שלי, יכולה לפתוח בפרדס כל ספר שבספרייה לפי השם שלו, במקום שאומרים, בלשונית חדשה: \"בראשית כג\", \"שבת לא עמוד ב\", \"רמב״ם...",
     "השם לא חייב להיות כמו בספרייה: גם \"שו״ע\", \"פרקי אבות\", \"השל״ה\", \"הזוהר הקדוש\" ו\"חומש שמות\" נפתחים, בכל כתיב, ומספר אפשר לומר גם במילים (\"סימן שלוש מאות עשרים ושמונה\"). מקום..."
+   ],
+   "kinds": [
+    "Seforim"
    ]
   },
   {
@@ -4353,7 +4797,10 @@
     "Nekudos and trop in a clear letter; light, sepia and dark"
    ],
    "credit": "Books from Otzaria",
-   "released": "2026-11-25"
+   "released": "2026-11-25",
+   "kinds": [
+    "Seforim"
+   ]
   },
   {
    "id": "chassidushub",
@@ -4401,6 +4848,9 @@
     "שיחות קודש היא עכשיו ChassidusHub: שם, סמל וצבע חדשים, ואותן התוועדויות, ספרים והקלטות. היא מותקנת כאפליקציה חדשה; אחרי שהיא מוכנה אפשר להסיר את אפליקציית שיחות קודש הישנה",
     "הקטלוג, הטקסטים והעדכונים מגיעים מ-ChassidusHub",
     "לכל התוועדות, ספר ודף יש \"הצעת תיקון\" ו\"דיווח על בעיה\", שנפתחים באתר ChassidusHub"
+   ],
+   "kinds": [
+    "Seforim"
    ]
   },
   {
@@ -4430,7 +4880,10 @@
     "Keys: arrows, search on the left soft key, menu on the right"
    ],
    "keypad": true,
-   "released": "2026-12-24"
+   "released": "2026-12-24",
+   "kinds": [
+    "Seforim"
+   ]
   },
   {
    "id": "mishna-yomit",
@@ -4474,7 +4927,10 @@
     "Works without the internet"
    ],
    "credit": "Text from Toras Emes, through Sefaria",
-   "released": "2026-10-01"
+   "released": "2026-10-01",
+   "kinds": [
+    "Mishnayos"
+   ]
   },
   {
    "id": "limud-yomi",
@@ -4506,7 +4962,11 @@
     "A reminder at the time you choose"
    ],
    "credit": "Peninei Halacha by Rabbi Eliezer Melamed",
-   "released": "2026-11-11"
+   "released": "2026-11-11",
+   "kinds": [
+    "Parsha and leining",
+    "Keeping track of learning"
+   ]
   },
   {
    "id": "fetzel-shnayim-mikra",
@@ -4534,7 +4994,10 @@
     "The Torah text also in the letters of a sefer Torah",
     "Divided by aliyos"
    ],
-   "released": "2026-11-11"
+   "released": "2026-11-11",
+   "kinds": [
+    "Parsha and leining"
+   ]
   },
   {
    "id": "masa-daf",
@@ -4590,6 +5053,10 @@
     "תמיכה במחזורי דף היומי מרובים, ספירת דפים ייחודית בש״ס וחגיגת סיום הש״ס",
     "המשך קריאה אוטומטי מעמוד ב׳ כשיש התקדמות חלקית בדף",
     "שיפורי ביצועים בלוח השנה, בכרטיסי ש״ס ובמטמון ההתקדמות"
+   ],
+   "kinds": [
+    "Daf Yomi",
+    "Keeping track of learning"
    ]
   },
   {
@@ -4635,6 +5102,9 @@
    "released": "2026-12-24",
    "news": [
     "Enter any positive number of days in Printable schedule or use a preset. Compact PDF rows and smaller margins fit more learning and chazarah tasks on each page. Long references..."
+   ],
+   "kinds": [
+    "Keeping track of learning"
    ]
   },
   {
@@ -4673,6 +5143,9 @@
    "released": "2026-10-27",
    "news": [
     "חדש: שיתוף האפליקציה עם חברים (הגדרות < שיתוף האפליקציה): הודעה קצרה עם קישור לאתר, או האפליקציה עצמה כקובץ בבלוטות', בוואטסאפ או במנהל הקבצים, גם בלי אינטרנט"
+   ],
+   "kinds": [
+    "Keeping track of learning"
    ]
   },
   {
@@ -4709,7 +5182,10 @@
     "So many pages a day of any sefer, or a list of your own",
     "Made for e-ink readers such as the BOOX, and for phones"
    ],
-   "released": "2026-11-15"
+   "released": "2026-11-15",
+   "kinds": [
+    "Keeping track of learning"
+   ]
   },
   {
    "id": "spekim",
@@ -4744,7 +5220,10 @@
    ],
    "credit": "From the HaSpekim add-on for Otzaria",
    "keypad": true,
-   "released": "2026-12-04"
+   "released": "2026-12-04",
+   "kinds": [
+    "Keeping track of learning"
+   ]
   },
   {
    "id": "parsha-recorder",
@@ -4786,6 +5265,9 @@
     "Open Recordings in any folder and tap the red + next to a recording.",
     "Record more, tap Finish, then \"Add to recording\". It is joined onto the end of that recording.",
     "You can add as many times as you like. Discard leaves the original untouched."
+   ],
+   "kinds": [
+    "Voice recorders"
    ]
   },
   {
@@ -4813,7 +5295,10 @@
     "Works without the internet",
     "Tiny: about 150 KB"
    ],
-   "released": "2026-12-08"
+   "released": "2026-12-08",
+   "kinds": [
+    "Mishnayos"
+   ]
   },
   {
    "id": "masechta-megillah",
@@ -4840,7 +5325,10 @@
     "Works without the internet",
     "Tiny: about 150 KB"
    ],
-   "released": "2026-12-12"
+   "released": "2026-12-12",
+   "kinds": [
+    "Mishnayos"
+   ]
   },
   {
    "id": "milon",
@@ -4881,6 +5369,9 @@
    "released": "2026-11-24",
    "news": [
     "Les utilisateurs déjà équipés reçoivent ces données automatiquement depuis l'application."
+   ],
+   "kinds": [
+    "Words and gematria"
    ]
   },
   {
@@ -4913,7 +5404,10 @@
     "All 23,204 pesukim are inside the app",
     "Works without the internet"
    ],
-   "released": "2026-07-10"
+   "released": "2026-07-10",
+   "kinds": [
+    "Words and gematria"
+   ]
   },
   {
    "id": "search-plus",
@@ -4966,6 +5460,9 @@
     "Google Drive – הספרים נשארים בענן",
     "מתחברים לחשבון, בוחרים תיקיות (גם תיקיות ששיתפו איתך) – והן נסרקות מהענן: כל ספר יורד לרגע, הטקסט נשמר, והקובץ נמחק.",
     "מחפשים בהם כמו בכל ספר. ספר שנפתח יורד לקריאה; האחרונים נשמרים זמנית (עד 300MB) ונמחקים לבד."
+   ],
+   "kinds": [
+    "Seforim"
    ]
   },
   {
@@ -5030,6 +5527,9 @@
    "released": "2026-10-23",
    "news": [
     "Tap-to-jump on the pinned bar (and the same jump from reply quotes, search hits, starred messages and reminders) could leave a message near the top of a short conversation..."
+   ],
+   "kinds": [
+    "Messages and mail"
    ]
   },
   {
@@ -5082,7 +5582,10 @@
     "Uses the soft keys of the phone"
    ],
    "keypad": true,
-   "released": "2026-08-10"
+   "released": "2026-08-10",
+   "kinds": [
+    "Messages and mail"
+   ]
   },
   {
    "id": "d-mail-kosher",
@@ -5118,7 +5621,10 @@
     "Works fully with the arrows and soft keys"
    ],
    "keypad": true,
-   "released": "2026-07-19"
+   "released": "2026-07-19",
+   "kinds": [
+    "Messages and mail"
+   ]
   },
   {
    "id": "mailtice",
@@ -5157,7 +5663,10 @@
     "Folders and labels",
     "Can translate a letter written in another language"
    ],
-   "released": "2026-12-01"
+   "released": "2026-12-01",
+   "kinds": [
+    "Messages and mail"
+   ]
   },
   {
    "id": "feather-launcher",
@@ -5216,6 +5725,9 @@
     "Keyboard suggests contacts\\' last names, app names and email addresses",
     "New Appearance page in Settings: background/accent color, match to wallpaper, transparency",
     "Dock background on/off (Settings > Home screen)"
+   ],
+   "kinds": [
+    "Home screens"
    ]
   },
   {
@@ -5263,6 +5775,9 @@
     "Swiping between pages follows your finger and the new page keeps sliding in from where you lifted it.",
     "Faster page switches: the home screen no longer reads and re-parses every setting for every icon on each switch, and switching pages no longer resets window flags.",
     "Fresher look on Home: the page dots show the current page as a small pill, and icons use the Qin corner shape."
+   ],
+   "kinds": [
+    "Home screens"
    ]
   },
   {
@@ -5303,7 +5818,10 @@
    "features": [
     "android.hardware.telephony"
    ],
-   "cert": "37ed78a9402e4ad837418318b4b056ab13d53cb136c872bfea02238a3529cc5f"
+   "cert": "37ed78a9402e4ad837418318b4b056ab13d53cb136c872bfea02238a3529cc5f",
+   "kinds": [
+    "Home screens"
+   ]
   },
   {
    "id": "qinboard-t9",
@@ -5335,7 +5853,10 @@
    ],
    "features": [],
    "icon": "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",
-   "cert": "158b716ad69565a2c3008f59774c9bdfdd3b6c17dc246999a027420d1acadd98"
+   "cert": "158b716ad69565a2c3008f59774c9bdfdd3b6c17dc246999a027420d1acadd98",
+   "kinds": [
+    "Keyboards"
+   ]
   },
   {
    "id": "puretech-dialer",
@@ -5393,6 +5914,9 @@
    "released": "2026-09-22",
    "news": [
     "Bug fixes and improved stability."
+   ],
+   "kinds": [
+    "Phoning"
    ]
   },
   {
@@ -5431,7 +5955,10 @@
     "Call back with OK or the green key"
    ],
    "keypad": true,
-   "released": "2026-10-11"
+   "released": "2026-10-11",
+   "kinds": [
+    "Phoning"
+   ]
   },
   {
    "id": "q8-handsfree",
@@ -5480,7 +6007,10 @@
    "notes": [
     "Only useful with a second, kosher phone"
    ],
-   "released": "2026-12-02"
+   "released": "2026-12-02",
+   "kinds": [
+    "Phoning"
+   ]
   },
   {
    "id": "baby-sitter",
@@ -5525,7 +6055,10 @@
     "Can answer by itself, so you can listen in",
     "Works without the internet"
    ],
-   "released": "2026-10-06"
+   "released": "2026-10-06",
+   "kinds": [
+    "Phoning"
+   ]
   },
   {
    "id": "kulmus",
@@ -5572,6 +6105,10 @@
     "זיהוי דיבור בעברית לכל הטלפון, בלי רשת: המקלדת, החייגן, מפות, Translate, הנגן, וכל אפליקציה שמשתמשת בזיהוי הדיבור של אנדרואיד.",
     "הקרדיט ליאיר דניאל במסך המידע: נוסף הרעיון השלישי שבא ממנו, ההמתנה הארוכה באמצע מספר טלפון, ונוסף שהרעיונות כאן ברשותו, ובתנאי שאחרים לא ייקחו מהם דבר.",
     "המנוע: sherpa-onnx ‏(Apache 2.0) ו-ONNX Runtime ‏(MIT). גלאי הדיבור: Silero VAD ‏(MIT). השהיית המוזיקה, סינון הדיבור הרחוק וההמתנה הארוכה באמצע מספר טלפון נכתבו לפי רעיונות..."
+   ],
+   "kinds": [
+    "Keyboards",
+    "Voice helpers"
    ]
   },
   {
@@ -5620,7 +6157,10 @@
     "Counts down to candle lighting",
     "Listens only when you press, so it uses little battery"
    ],
-   "released": "2026-12-17"
+   "released": "2026-12-17",
+   "kinds": [
+    "Voice helpers"
+   ]
   },
   {
    "id": "haarnak",
@@ -5659,6 +6199,9 @@
     "חובות עם החזר חלקי ותאריך החזרה",
     "תזכורות, בלי התראות בשבת ובחג",
     "נעילה בקוד, גיבוי ושחזור"
+   ],
+   "kinds": [
+    "Money and maaser"
    ]
   },
   {
@@ -5746,7 +6289,10 @@
     "Brings words back at the right time",
     "Search and favourites"
    ],
-   "released": "2026-12-12"
+   "released": "2026-12-12",
+   "kinds": [
+    "Words and gematria"
+   ]
   },
   {
    "id": "linkit",
@@ -5775,7 +6321,11 @@
     "Also a small file manager",
     "Does not use the internet"
    ],
-   "released": "2026-11-21"
+   "released": "2026-11-21",
+   "kinds": [
+    "Home screens",
+    "Files"
+   ]
   },
   {
    "id": "kulmus-pdf",
@@ -5802,7 +6352,10 @@
    "more": [
     "No internet, no uploading of files and no payments"
    ],
-   "released": "2026-12-07"
+   "released": "2026-12-07",
+   "kinds": [
+    "Notes and documents"
+   ]
   },
   {
    "id": "admatai",
@@ -5838,6 +6391,9 @@
     "חישוב ימי עסקים לפי ימי השבוע, חגים וחריגים מותאמים.",
     "מעקב אחר מועדים, תזכורות מקומיות, חיפוש וגיבוי ושחזור.",
     "ממשק בעברית, מצב כהה, ללא אינטרנט, חשבון או פרסומות."
+   ],
+   "kinds": [
+    "Notes and documents"
    ]
   },
   {
@@ -5887,7 +6443,10 @@
    "notes": [
     "The maps are downloaded once after installing"
    ],
-   "released": "2026-12-08"
+   "released": "2026-12-08",
+   "kinds": [
+    "Maps and journeys"
+   ]
   },
   {
    "id": "mapsoffline",
@@ -5935,6 +6494,9 @@
     "סניפים דיגיטליים, שאין בהם קבלת קהל, כבר לא מופיעים במפה.",
     "התיקון ייכנס בעדכון הבא של נתוני החיפוש (כרטיסיית \"נתונים\").",
     "גם המפה מתעדכנת כך: בעדכון שבועי רגיל כ-32 מ\"ב במקום 188. אם עברו כמה שבועות מאז העדכון הקודם, ייתכן שהיא תרד במלואה."
+   ],
+   "kinds": [
+    "Maps and journeys"
    ]
   },
   {
@@ -5975,6 +6537,10 @@
     "הושלמו פרטים חסרים: 17 אתרים, 6 כתובות, 5 שעות פתיחה.",
     "מקורות: Overture Maps 2026-12-16.0 · עיריית תל אביב-יפו 2026-12-28 · data.gov.il 2026-12-28",
     "מידע על כשרות הוא חלקי. יש לבדוק את התעודה בסניף."
+   ],
+   "kinds": [
+    "Maps and journeys",
+    "Communities"
    ]
   },
   {
@@ -6028,6 +6594,9 @@
     "כרטיס הנחיה עליון קומפקטי: לחיצה פותחת את שלבי המסלול ואת ההתראות שעל המסלול, ולחיצה ארוכה משמיעה שוב את ההנחיה.",
     "פס תחתון בשורה אחת (שעת הגעה, זמן ומרחק), שנפתח למגירה עם הנחיות, קול, סימון בעיה וסיום.",
     "המהירות המותרת מופיעה בקטן על מד המהירות, ובגדול לכמה שניות כשהיא משתנה."
+   ],
+   "kinds": [
+    "Maps and journeys"
    ]
   },
   {
@@ -6088,6 +6657,9 @@
    "released": "2026-12-20",
    "news": [
     "Kosher ( app.vela.kosher): locked content policy and Yapchik hardware softkeys."
+   ],
+   "kinds": [
+    "Maps and journeys"
    ]
   },
   {
@@ -6160,6 +6732,9 @@
     "D-pad-only navigation. The keypad map layout is on from the first launch (2/4/6/8 pan, 1/3 zoom, 7/9 rotate, 5 selects). zooms out and zooms in. The left soft key opens search...",
     "Welcome and settings wording now describes only what this Nova build still offers (no reviews, photos, or in-app updates).",
     "Place details and search lists. The Resume card takes D-pad focus. Search result lists no longer show filter chips for coordinates, ZIP codes, towns and roads. \"Hours not..."
+   ],
+   "kinds": [
+    "Maps and journeys"
    ]
   },
   {
@@ -6200,7 +6775,10 @@
     "The list of cars is downloaded once after installing"
    ],
    "keypad": true,
-   "released": "2026-11-15"
+   "released": "2026-11-15",
+   "kinds": [
+    "Maps and journeys"
+   ]
   },
   {
    "id": "az-kavanu",
@@ -6243,7 +6821,10 @@
    "notes": [
     "Its learning links open in a browser, if the phone has one"
    ],
-   "released": "2026-12-27"
+   "released": "2026-12-27",
+   "kinds": [
+    "Keeping track of learning"
+   ]
   },
   {
    "id": "zing",
@@ -6260,7 +6841,10 @@
     "Some of it has to be paid for"
    ],
    "play": true,
-   "package": "fm.jewishmusic.application"
+   "package": "fm.jewishmusic.application",
+   "kinds": [
+    "Music to stream"
+   ]
   },
   {
    "id": "jstream",
@@ -6272,7 +6856,11 @@
     "Has adverts"
    ],
    "play": true,
-   "package": "com.brochos.jstream"
+   "package": "com.brochos.jstream",
+   "kinds": [
+    "Radio",
+    "Music to stream"
+   ]
   },
   {
    "id": "jewish-music-stream",
@@ -6287,7 +6875,11 @@
     "Has adverts"
    ],
    "play": true,
-   "package": "com.levtec.jewishmusicstream"
+   "package": "com.levtec.jewishmusicstream",
+   "kinds": [
+    "Radio",
+    "Music to stream"
+   ]
   },
   {
    "id": "ywn",
@@ -6299,7 +6891,10 @@
     "Has adverts"
    ],
    "play": true,
-   "package": "com.the.yeshiva.world.news"
+   "package": "com.the.yeshiva.world.news",
+   "kinds": [
+    "News"
+   ]
   },
   {
    "id": "sefaria",
@@ -6318,7 +6913,10 @@
     "Holds texts and translations of all kinds, not only heimish ones"
    ],
    "play": true,
-   "package": "org.sefaria.sefaria"
+   "package": "org.sefaria.sefaria",
+   "kinds": [
+    "Seforim"
+   ]
   },
   {
    "id": "yutorah",
@@ -6327,7 +6925,10 @@
    "section": "Torah and Shiurim",
    "about": "Over 450,000 shiurim to listen to, by speaker and subject.",
    "play": true,
-   "package": "org.yutorah.app"
+   "package": "org.yutorah.app",
+   "kinds": [
+    "Shiurim"
+   ]
   },
   {
    "id": "dirshu",
@@ -6337,7 +6938,11 @@
    "section": "Torah and Shiurim",
    "about": "Dirshu's daily Mishna Berura: the day's learning and shiurim.",
    "play": true,
-   "package": "com.dirshu"
+   "package": "com.dirshu",
+   "kinds": [
+    "Shiurim",
+    "Halacha"
+   ]
   },
   {
    "id": "lakewood-daf",
@@ -6346,7 +6951,10 @@
    "section": "Torah and Shiurim",
    "about": "The Lakewood Daf Yomi shiurim.",
    "play": true,
-   "package": "com.lakewooddafyomi.app"
+   "package": "com.lakewooddafyomi.app",
+   "kinds": [
+    "Daf Yomi"
+   ]
   },
   {
    "id": "shas-illuminated",
@@ -6355,7 +6963,10 @@
    "section": "Torah and Shiurim",
    "about": "Shiurim on all of Shas, to stream or to save for listening without the internet.",
    "play": true,
-   "package": "com.app.shasilluminated"
+   "package": "com.app.shasilluminated",
+   "kinds": [
+    "Daf Yomi"
+   ]
   },
   {
    "id": "daf-hachaim",
@@ -6367,7 +6978,10 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "org.dafhachaim"
+   "package": "org.dafhachaim",
+   "kinds": [
+    "Daf Yomi"
+   ]
   },
   {
    "id": "itorah",
@@ -6383,7 +6997,10 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "com.itorah.app"
+   "package": "com.itorah.app",
+   "kinds": [
+    "Shiurim"
+   ]
   },
   {
    "id": "all-halacha",
@@ -6398,7 +7015,11 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "org.ou.allhalacha"
+   "package": "org.ou.allhalacha",
+   "kinds": [
+    "Shiurim",
+    "Halacha"
+   ]
   },
   {
    "id": "tat-daily-dose",
@@ -6410,7 +7031,10 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "com.torahanytime.dailydose"
+   "package": "com.torahanytime.dailydose",
+   "kinds": [
+    "Shiurim"
+   ]
   },
   {
    "id": "meaningful-minute",
@@ -6422,7 +7046,10 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "co.appventure.meaningfulminute.dev"
+   "package": "co.appventure.meaningfulminute.dev",
+   "kinds": [
+    "Shiurim"
+   ]
   },
   {
    "id": "eight-min-daf",
@@ -6431,7 +7058,10 @@
    "section": "Torah and Shiurim",
    "about": "The daf in about eight minutes.",
    "play": true,
-   "package": "cloud.shiur.daf8min"
+   "package": "cloud.shiur.daf8min",
+   "kinds": [
+    "Daf Yomi"
+   ]
   },
   {
    "id": "mdy",
@@ -6443,7 +7073,10 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "mdy.shiurim.com"
+   "package": "mdy.shiurim.com",
+   "kinds": [
+    "Daf Yomi"
+   ]
   },
   {
    "id": "peninei-halacha",
@@ -6453,7 +7086,11 @@
    "section": "Torah and Shiurim",
    "about": "The seforim of Rabbi Eliezer Melamed. In Hebrew.",
    "play": true,
-   "package": "com.rafraph.pnineyHalachaHashalem"
+   "package": "com.rafraph.pnineyHalachaHashalem",
+   "kinds": [
+    "Halacha",
+    "Seforim"
+   ]
   },
   {
    "id": "shnaim-mikra-play",
@@ -6469,7 +7106,10 @@
     "Has adverts"
    ],
    "play": true,
-   "package": "heb.apps.shnaimmikra"
+   "package": "heb.apps.shnaimmikra",
+   "kinds": [
+    "Parsha and leining"
+   ]
   },
   {
    "id": "chabad-daily-study",
@@ -6481,7 +7121,10 @@
     "Some shiurim are videos"
    ],
    "play": true,
-   "package": "org.chabad.android.DailyStudy"
+   "package": "org.chabad.android.DailyStudy",
+   "kinds": [
+    "Keeping track of learning"
+   ]
   },
   {
    "id": "chabad-org",
@@ -6493,7 +7136,10 @@
     "Shows videos and pictures"
    ],
    "play": true,
-   "package": "org.chabad.mobile"
+   "package": "org.chabad.mobile",
+   "kinds": [
+    "Shiurim"
+   ]
   },
   {
    "id": "shazak-parsha",
@@ -6508,7 +7154,10 @@
     "Some of it has to be paid for"
    ],
    "play": true,
-   "package": "com.rustybrick.shazak"
+   "package": "com.rustybrick.shazak",
+   "kinds": [
+    "Parsha and leining"
+   ]
   },
   {
    "id": "siddur-chabad",
@@ -6523,7 +7172,10 @@
     "Costs $5.99"
    ],
    "play": true,
-   "package": "org.chabad.siddur.classic"
+   "package": "org.chabad.siddur.classic",
+   "kinds": [
+    "Siddurim"
+   ]
   },
   {
    "id": "artscroll-siddur",
@@ -6541,7 +7193,10 @@
     "Some of it has to be paid for"
    ],
    "play": true,
-   "package": "com.artscroll.SAEEI"
+   "package": "com.artscroll.SAEEI",
+   "kinds": [
+    "Siddurim"
+   ]
   },
   {
    "id": "rustybrick-siddur",
@@ -6557,7 +7212,10 @@
     "Some of it has to be paid for"
    ],
    "play": true,
-   "package": "com.rustybrick.siddur"
+   "package": "com.rustybrick.siddur",
+   "kinds": [
+    "Siddurim"
+   ]
   },
   {
    "id": "tfilafinder",
@@ -6566,7 +7224,10 @@
    "section": "Siddur and Tehillim",
    "about": "Finds minyanim and shuls near you.",
    "play": true,
-   "package": "com.dandodev.TfilaFinder"
+   "package": "com.dandodev.TfilaFinder",
+   "kinds": [
+    "Minyanim and shuls"
+   ]
   },
   {
    "id": "tefilor",
@@ -6575,7 +7236,10 @@
    "section": "Siddur and Tehillim",
    "about": "A siddur that shows what is said by the date, the time and the place, with zmanim, a luach and Tehillim.",
    "play": true,
-   "package": "com.siddurim.kavanathalev"
+   "package": "com.siddurim.kavanathalev",
+   "kinds": [
+    "Siddurim"
+   ]
   },
   {
    "id": "klilat-yofi",
@@ -6585,7 +7249,10 @@
    "section": "Siddur and Tehillim",
    "about": "Siddur, nusach Ashkenaz.",
    "play": true,
-   "package": "com.siddurim.klilat_yofi.ashkenaz"
+   "package": "com.siddurim.klilat_yofi.ashkenaz",
+   "kinds": [
+    "Siddurim"
+   ]
   },
   {
    "id": "toldot-siddur",
@@ -6598,7 +7265,10 @@
     "Krias Shema and bentching also in Russian letters"
    ],
    "play": true,
-   "package": "com.kosherdev.toldotsidur"
+   "package": "com.kosherdev.toldotsidur",
+   "kinds": [
+    "Siddurim"
+   ]
   },
   {
    "id": "qin-yid",
@@ -6607,7 +7277,10 @@
    "section": "Zmanim and Luach",
    "about": "Zmanim for where you are, plain and quick, for Qin phones.",
    "play": true,
-   "package": "com.kosherqinphone.zmanim"
+   "package": "com.kosherqinphone.zmanim",
+   "kinds": [
+    "Zmanim"
+   ]
   },
   {
    "id": "hebdate",
@@ -6624,7 +7297,11 @@
     "Some of it has to be paid for"
    ],
    "play": true,
-   "package": "com.lionscribe.hebdate"
+   "package": "com.lionscribe.hebdate",
+   "kinds": [
+    "Hebrew calendars",
+    "Yahrzeits and birthdays"
+   ]
   },
   {
    "id": "smartlist",
@@ -6639,7 +7316,11 @@
     "Has adverts"
    ],
    "play": true,
-   "package": "com.lionscribe.elist"
+   "package": "com.lionscribe.elist",
+   "kinds": [
+    "Phoning",
+    "Communities"
+   ]
   },
   {
    "id": "nedarim-plus",
@@ -6653,7 +7334,11 @@
     "Pages for gabbaim"
    ],
    "play": true,
-   "package": "com.nedarim.nedarimplus"
+   "package": "com.nedarim.nedarimplus",
+   "kinds": [
+    "Money and maaser",
+    "Communities"
+   ]
   },
   {
    "id": "ok-kosher",
@@ -6662,7 +7347,10 @@
    "section": "Kashrus",
    "about": "Search the products under the OK's hashgacha.",
    "play": true,
-   "package": "com.okkosher.foodguide"
+   "package": "com.okkosher.foodguide",
+   "kinds": [
+    "Kosher products"
+   ]
   },
   {
    "id": "cor-kosher",
@@ -6674,7 +7362,11 @@
     "Ask one of the COR's Rabbonim a question"
    ],
    "play": true,
-   "package": "ca.COR.app"
+   "package": "ca.COR.app",
+   "kinds": [
+    "Kosher products",
+    "Kosher places"
+   ]
   },
   {
    "id": "gokosher",
@@ -6690,7 +7382,10 @@
     "Check each hechsher yourself"
    ],
    "play": true,
-   "package": "com.gokosher.app"
+   "package": "com.gokosher.app",
+   "kinds": [
+    "Kosher places"
+   ]
   },
   {
    "id": "kehillafinder",
@@ -6702,7 +7397,11 @@
     "Check each hechsher yourself"
    ],
    "play": true,
-   "package": "com.kehillafinder.app"
+   "package": "com.kehillafinder.app",
+   "kinds": [
+    "Minyanim and shuls",
+    "Kosher places"
+   ]
   },
   {
    "id": "torahapp",
@@ -6719,7 +7418,11 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "org.thetorahapp.thetorahapp"
+   "package": "org.thetorahapp.thetorahapp",
+   "kinds": [
+    "Shiurim",
+    "Seforim"
+   ]
   },
   {
    "id": "daf-23",
@@ -6733,7 +7436,10 @@
     "Slower or faster, from half speed to double"
    ],
    "play": true,
-   "package": "com.dafyomi23.android.daf"
+   "package": "com.dafyomi23.android.daf",
+   "kinds": [
+    "Daf Yomi"
+   ]
   },
   {
    "id": "daf-mishnayos",
@@ -6747,7 +7453,10 @@
     "Tells of siyumim around the world"
    ],
    "play": true,
-   "package": "dafhayomi.mishnayos.ace"
+   "package": "dafhayomi.mishnayos.ace",
+   "kinds": [
+    "Mishnayos"
+   ]
   },
   {
    "id": "taiglich",
@@ -6760,7 +7469,10 @@
     "Put a simcha in your calendar"
    ],
    "play": true,
-   "package": "com.karmickdroid.app.taiglich"
+   "package": "com.karmickdroid.app.taiglich",
+   "kinds": [
+    "Communities"
+   ]
   },
   {
    "id": "lehallel",
@@ -6776,7 +7488,11 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "com.filteredtube.app"
+   "package": "com.filteredtube.app",
+   "kinds": [
+    "Tehillim",
+    "Music to stream"
+   ]
   },
   {
    "id": "playtime613",
@@ -6808,7 +7524,10 @@
     "Free, without adverts"
    ],
    "play": true,
-   "package": "com.siddurhayom.app"
+   "package": "com.siddurhayom.app",
+   "kinds": [
+    "Siddurim"
+   ]
   },
   {
    "id": "real-clear-mishnah",
@@ -6821,7 +7540,10 @@
     "Keeps count of what you have learned"
    ],
    "play": true,
-   "package": "com.realclearmishnah.mobile"
+   "package": "com.realclearmishnah.mobile",
+   "kinds": [
+    "Mishnayos"
+   ]
   },
   {
    "id": "jtech-forums",
@@ -6867,7 +7589,11 @@
    "released": "2026-12-07",
    "news": [
     "Let the forum's dictation use the microphone"
-   ]
+   ],
+   "kinds": [
+    "Forums"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "mitmachim-plus",
@@ -6922,7 +7648,11 @@
     "בחירה ב״אחר כך״ תאפשר תזכורת נוספת לאחר 24 שעות.",
     "אם הבדיקה נכשלת, תוצג הודעת שגיאה במקום הודעה שהאפליקציה מעודכנת.",
     "נוספו הסברים ברורים יותר לתקלות בחיבור דרך רשת מסוננת."
-   ]
+   ],
+   "kinds": [
+    "Forums"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "movitop",
@@ -6965,7 +7695,11 @@
     "Its maps and timetables are a separate file from the maker, put on the phone by hand"
    ],
    "keypad": true,
-   "released": "2026-09-29"
+   "released": "2026-09-29",
+   "kinds": [
+    "Maps and journeys"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "shomer-calendar",
@@ -7005,7 +7739,11 @@
     "The light look is now a light bluish white instead of gray and white.",
     "What you type in an event stays when the look changes.",
     "Not tried on a real phone yet."
-   ]
+   ],
+   "kinds": [
+    "Hebrew calendars"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "nagan",
@@ -7039,7 +7777,11 @@
    "released": "2026-12-11",
    "news": [
     "גרסה 2.10.3 – מטמון ספרייה בינארי בכתיבה זורמת לצמצום שימוש בזיכרון, הודעת סריקה רק כשיש שינויים, ותיקון חפיפה עם פס המערכת ב־Android 4.4."
-   ]
+   ],
+   "kinds": [
+    "Players for your own music"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "siddur-karlin",
@@ -7082,7 +7824,11 @@
    "released": "2026-12-06",
    "news": [
     "תיקון נוסח לפי הסידור הנדפס: \"לפרנסה טובה ולכלכלה\" גם בסדר סעודת ראש חודש."
-   ]
+   ],
+   "kinds": [
+    "Siddurim"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "file-manager-x",
@@ -7129,7 +7875,11 @@
     "מכשירים עם רוט: מתג חדש בהגדרות, לצפייה והעתקה גם מתיקיות חסומות",
     "תיקיות Android/data ו-Android/obb: כפתור \"מתן גישה\" באנדרואיד 11 ו-12, והסבר בגרסאות שבהן המערכת חוסמת",
     "לחיצה ארוכה על פריט שני מסמנת את כל מה שביניהם"
-   ]
+   ],
+   "kinds": [
+    "Files"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "file-manager-x-lite",
@@ -7175,7 +7925,73 @@
     "מכשירים עם רוט: מתג חדש בהגדרות, לצפייה והעתקה גם מתיקיות חסומות",
     "תיקיות Android/data ו-Android/obb: כפתור \"מתן גישה\" באנדרואיד 11 ו-12, והסבר בגרסאות שבהן המערכת חוסמת",
     "לחיצה ארוכה על פריט שני מסמנת את כל מה שביניהם"
-   ]
+   ],
+   "kinds": [
+    "Files"
+   ],
+   "added": "2026-12-28"
+  },
+  {
+   "id": "file-manager-pro-kosher",
+   "name": "File Manager Pro, kosher edition",
+   "other": "מנהל קבצים",
+   "maker": "ES2323ES",
+   "section": "Tools",
+   "kinds": [
+    "Files"
+   ],
+   "about": "Finds, sorts, copies and opens files, with an archive manager and a sound cutter. This edition has no internet, no video and no outside links. In Hebrew.",
+   "more": [
+    "Memory cards and USB sticks",
+    "A recycle bin, and a page that shows what fills the phone",
+    "Opens and makes archives",
+    "Plays sound files and cuts them"
+   ],
+   "notes": [
+    "Asks for access to all the files on the phone"
+   ],
+   "url": "https://github.com/ES2323ES/File-Manager-Pro/releases/download/V27/File-Manager-Pro-v0.4.0-kosher.apk",
+   "package": "com.aishhatorah.filemanagerpro.kosher",
+   "code": 47,
+   "version": "0.4.0",
+   "min": 26,
+   "target": 34,
+   "abis": [
+    "arm64-v8a"
+   ],
+   "size": 28871822,
+   "sha256": "a727a8d9eb3c4fd4bb82c7cb4008259276cf2c83d8f57d56f5a1ba41a6361cff",
+   "permissions": [
+    "FOREGROUND_SERVICE",
+    "FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+    "MANAGE_EXTERNAL_STORAGE",
+    "POST_NOTIFICATIONS",
+    "QUERY_ALL_PACKAGES",
+    "READ_CONTACTS",
+    "READ_EXTERNAL_STORAGE",
+    "READ_MEDIA_AUDIO",
+    "READ_MEDIA_IMAGES",
+    "READ_MEDIA_VIDEO",
+    "SET_WALLPAPER",
+    "WAKE_LOCK",
+    "WRITE_CONTACTS",
+    "WRITE_EXTERNAL_STORAGE"
+   ],
+   "features": [],
+   "cert": "099c06bb29bb259f4faf7294241c3fa50b3989b3ade6e54740ea7757372cfcdf",
+   "second": {
+    "code": 47,
+    "version": "0.4.0",
+    "min": 26,
+    "target": 34,
+    "abis": [
+     "armeabi-v7a"
+    ],
+    "size": 25511238,
+    "sha256": "ada3fdefa13e28b9bc981e6c38dd789c2462a74cb1456557e3337e05556e0fcd",
+    "url": "https://github.com/ES2323ES/File-Manager-Pro/releases/download/V27/File-Manager-Pro-v0.4.0-kosher-armeabi-v7a.apk"
+   },
+   "added": "2026-12-28"
   },
   {
    "id": "soundpulse",
@@ -7215,7 +8031,12 @@
     "Stops by itself after 15, 30 or 60 minutes",
     "Works without the internet"
    ],
-   "released": "2026-11-21"
+   "released": "2026-11-21",
+   "kinds": [
+    "Shiurim",
+    "Players for your own music"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "maasroti",
@@ -7261,7 +8082,11 @@
     "נתינה מראש נשמרת כזכות ומקוזזת מההכנסות הבאות",
     "לאן אני נותן: מקומות עם אחוזים והצעת חלוקה",
     "היסטוריה לפי חודשים עם תאריכים עבריים, ייצוא לאקסל ודוח לסעיף 46"
-   ]
+   ],
+   "kinds": [
+    "Money and maaser"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "music-volume",
@@ -7275,7 +8100,11 @@
     "Free"
    ],
    "play": true,
-   "package": "kcm.fm.volume"
+   "package": "kcm.fm.volume",
+   "kinds": [
+    "Music to stream"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "ams",
@@ -7289,7 +8118,11 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "com.kcm.fm"
+   "package": "com.kcm.fm",
+   "kinds": [
+    "Radio"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "kol-play",
@@ -7302,63 +8135,12 @@
     "Has adverts"
    ],
    "play": true,
-   "package": "com.kolplay.app"
-  },
-  {
-   "id": "jusic",
-   "name": "Jusic",
-   "maker": "Lomdaat",
-   "section": "Music",
-   "about": "Jewish music to stream, chosen by mood, style and singer, with shiurim. In Hebrew.",
-   "play": true,
-   "direct": true,
-   "site": "jusic.co",
-   "url": "https://drive.usercontent.google.com/download?id=1dZtDJZuMYXOPt8jaiM-xzg0Sf-7jsLi8&export=download&confirm=t",
-   "package": "com.lomdaat.apps.music",
-   "code": 149,
-   "version": "0.20.49",
-   "min": 26,
-   "target": 36,
-   "abis": [
-    "arm64-v8a",
-    "armeabi-v7a",
-    "x86",
-    "x86_64"
+   "package": "com.kolplay.app",
+   "kinds": [
+    "Radio",
+    "Music to stream"
    ],
-   "size": 22903206,
-   "sha256": "7537f27ebcda4e6ae31c3c658f7f59489ba658d097b45c316f58017871e3f41d",
-   "permissions": [
-    "ACCESS_ADSERVICES_AD_ID",
-    "ACCESS_ADSERVICES_ATTRIBUTION",
-    "ACCESS_NETWORK_STATE",
-    "ACCESS_WIFI_STATE",
-    "AD_SERVICES_CONFIG",
-    "FOREGROUND_SERVICE",
-    "FOREGROUND_SERVICE_DATA_SYNC",
-    "FOREGROUND_SERVICE_MEDIA_PLAYBACK",
-    "INTERNET",
-    "POST_NOTIFICATIONS",
-    "READ_EXTERNAL_STORAGE",
-    "RECEIVE_BOOT_COMPLETED",
-    "RECORD_AUDIO",
-    "USE_BIOMETRIC",
-    "USE_FINGERPRINT",
-    "WAKE_LOCK",
-    "WRITE_EXTERNAL_STORAGE"
-   ],
-   "features": [
-    "android.hardware.microphone"
-   ],
-   "icon": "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",
-   "cert": "75af3a820f0cdd66a1891b38d2d39af7ea71898c4d45520904579c5bcc3154fa",
-   "other": "ג'וזיק",
-   "notes": [
-    "Has adverts",
-    "Some of it has to be paid for",
-    "Shows music videos, and pictures and videos from the singers",
-    "Google Drive, where the file is, doesn't check files of this size for viruses"
-   ],
-   "released": "2026-12-20"
+   "added": "2026-12-28"
   },
   {
    "id": "kikar-hashabbat",
@@ -7375,7 +8157,11 @@
     "Shows videos and pictures"
    ],
    "play": true,
-   "package": "kikar.hashabat"
+   "package": "kikar.hashabat",
+   "kinds": [
+    "News"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "bechadrei",
@@ -7393,7 +8179,11 @@
     "Readers can write comments"
    ],
    "play": true,
-   "package": "co.bhol.app"
+   "package": "co.bhol.app",
+   "kinds": [
+    "News"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "jdn",
@@ -7410,7 +8200,11 @@
     "Shows videos and pictures"
    ],
    "play": true,
-   "package": "co.il.jdn.new_app"
+   "package": "co.il.jdn.new_app",
+   "kinds": [
+    "News"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "hamechadesh",
@@ -7427,7 +8221,11 @@
     "Shows videos and pictures"
    ],
    "play": true,
-   "package": "com.hm_news"
+   "package": "com.hm_news",
+   "kinds": [
+    "News"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "hidabroot",
@@ -7437,7 +8235,12 @@
    "section": "Siddur and Tehillim",
    "about": "A siddur, Tehillim, a daily halacha, questions and answers, and a podcast. In Hebrew.",
    "play": true,
-   "package": "com.hidabroot.hidabroot"
+   "package": "com.hidabroot.hidabroot",
+   "kinds": [
+    "Siddurim",
+    "Tehillim"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "siduron",
@@ -7456,7 +8259,11 @@
     "In summer 2026 some people wrote that parts did not always open"
    ],
    "play": true,
-   "package": "com.sidduron.siduronandroid"
+   "package": "com.sidduron.siduronandroid",
+   "kinds": [
+    "Siddurim"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "oz-vehadar-sefard",
@@ -7470,7 +8277,11 @@
     "Zmanim where you are"
    ],
    "play": true,
-   "package": "com.ozvehadar.sfard"
+   "package": "com.ozvehadar.sfard",
+   "kinds": [
+    "Siddurim"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "klilat-yofi-sefard",
@@ -7487,7 +8298,11 @@
     "Some of it has to be paid for"
    ],
    "play": true,
-   "package": "com.siddurim.klilat_yofi.sfard"
+   "package": "com.siddurim.klilat_yofi.sfard",
+   "kinds": [
+    "Siddurim"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "tehillat-hashem",
@@ -7500,7 +8315,11 @@
     "Zmanim, and which way to daven"
    ],
    "play": true,
-   "package": "il.avimak.TehillatHashem"
+   "package": "il.avimak.TehillatHashem",
+   "kinds": [
+    "Siddurim"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "chofetz-chaim",
@@ -7515,7 +8334,11 @@
     "Works without the internet"
    ],
    "play": true,
-   "package": "com.hafetzchaim.halachot"
+   "package": "com.hafetzchaim.halachot",
+   "kinds": [
+    "Halacha"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "mishna-berura",
@@ -7529,7 +8352,12 @@
     "Search inside a siman"
    ],
    "play": true,
-   "package": "il.yahadut.mishnaberura"
+   "package": "il.yahadut.mishnaberura",
+   "kinds": [
+    "Halacha",
+    "Seforim"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "beit-knesset",
@@ -7543,7 +8371,11 @@
     "People add and correct the shuls themselves"
    ],
    "play": true,
-   "package": "com.minyan"
+   "package": "com.minyan",
+   "kinds": [
+    "Minyanim and shuls"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "mdy-hebrew",
@@ -7561,7 +8393,11 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "mdy.shiurim.heb.com"
+   "package": "mdy.shiurim.heb.com",
+   "kinds": [
+    "Daf Yomi"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "kosher-gps",
@@ -7577,7 +8413,12 @@
     "Check each hechsher yourself"
    ],
    "play": true,
-   "package": "com.kosherapp.two"
+   "package": "com.kosherapp.two",
+   "kinds": [
+    "Minyanim and shuls",
+    "Kosher places"
+   ],
+   "added": "2026-12-28"
   },
   {
    "id": "kashrus-world",
@@ -7591,7 +8432,11 @@
     "Ask a Rav how far to rely on it"
    ],
    "play": true,
-   "package": "world.kusher.app"
+   "package": "world.kusher.app",
+   "kinds": [
+    "Kosher products"
+   ],
+   "added": "2026-12-28"
   }
  ],
  "made": "2026-12-28"

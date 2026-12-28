@@ -24,6 +24,8 @@ final class App {
     String credit;
     /** The day the newest version came out, such as 2026-12-28. */
     String released;
+    /** The day it came into the store; empty for those that were there from the beginning. */
+    String added;
     /** The maker's own website, if the file comes from there and not from GitHub. */
     String site;
     String url, version, sha256, cert, icon;
@@ -31,6 +33,8 @@ final class App {
     int min, target;
     final List<String> abis = new ArrayList<>(), permissions = new ArrayList<>(), features = new ArrayList<>(), notes = new ArrayList<>();
     /** What it does, line by line, and what its maker wrote about the newest version. */
+    /** What it is, finer than the section: "Siddurim", "Zmanim". For the similar apps. */
+    final List<String> kinds = new ArrayList<>();
     final List<String> more = new ArrayList<>(), news = new ArrayList<>();
 
     /** A bundle (XAPK, APKM, APKS or ZIP): the APK files in it; empty for an ordinary APK. */
@@ -62,6 +66,8 @@ final class App {
         a.keypad = o.optBoolean("keypad");
         a.credit = o.optString("credit");
         a.released = o.optString("released");
+        a.added = o.optString("added");
+        fill(a.kinds, o.optJSONArray("kinds"));
         fill(a.notes, o.optJSONArray("notes"));
         fill(a.more, o.optJSONArray("more"));
         fill(a.news, o.optJSONArray("news"));
@@ -143,7 +149,7 @@ final class App {
     int match(String typed) {
         String[] words = sound(typed).split(" ");
         if (sounds == null) {
-            sounds = new String[]{name + " " + other, maker, section + " " + about, credit + " " + TextUtils.join(" ", more)};
+            sounds = new String[]{name + " " + other, maker, section + " " + TextUtils.join(" ", kinds) + " " + about, credit + " " + TextUtils.join(" ", more)};
             for (int i = 0; i < sounds.length; i++) {
                 String s = sound(sounds[i]);
                 sounds[i] = (i == 0 ? "" : sounds[i - 1] + " ") + s + " " + thin(s);

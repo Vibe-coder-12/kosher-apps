@@ -14,8 +14,7 @@ import java.util.Set;
 /** Downloads the list and the apps' files, from these places and nowhere else, https only. */
 final class Net {
     private static final Set<String> HOSTS = new HashSet<>(Arrays.asList(
-            "raw.githubusercontent.com", "github.com", "release-assets.githubusercontent.com", "objects.githubusercontent.com",
-            "drive.usercontent.google.com"));      // files that makers give on their own website through Google Drive
+            "raw.githubusercontent.com", "github.com", "release-assets.githubusercontent.com", "objects.githubusercontent.com"));
     private static final int MOST = 4_000_000;
 
     static final class Refused extends IOException {

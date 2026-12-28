@@ -259,12 +259,12 @@ def look(tools, apk):
 
 
 def make(app, old, tools, ready):
-    base = {k: app[k] for k in ('id', 'name', 'other', 'maker', 'section', 'about', 'more', 'credit', 'notes', 'keypad') if k in app}
+    base = {k: app[k] for k in ('id', 'name', 'other', 'maker', 'section', 'kinds', 'about', 'more', 'credit', 'notes', 'keypad') if k in app}
     if app.get('play') and not app.get('direct'):
         return dict(base, play=True, package=app['package']), None
     before = old.get(app['id'])
     if before:      # what was found out about the file, without the words of apps.json, which may have been taken out
-        before = {k: v for k, v in before.items() if k not in ('other', 'more', 'credit', 'notes', 'keypad', 'released', 'news')}
+        before = {k: v for k, v in before.items() if k not in ('other', 'kinds', 'more', 'credit', 'notes', 'keypad', 'released', 'news')}
     kept = before and dict(base, **{k: v for k, v in before.items() if k not in base},
                            **{k: old[app['id']][k] for k in ('released', 'news') if k in old[app['id']]})
     try:
@@ -319,6 +319,11 @@ def main():
     for _, problem in made:
         if problem:
             print(problem)
+    for a, _ in made:       # the day it came into the store; those from the beginning have none
+        if a and a['id'] not in old:
+            a['added'] = datetime.date.today().isoformat()
+        elif a and 'added' in old[a['id']]:
+            a['added'] = old[a['id']]['added']
     new = {'format': 1, 'sections': apps['sections'], 'apps': [a for a, _ in made if a]}
     if {k: v for k, v in saved.items() if k != 'made'} == new:
         print('nothing new')

@@ -15,6 +15,8 @@ from the browser, and later to allow Kosher Apps to install apps.
 - **Sections and search**, in English and Hebrew, also with other spellings.
 - **Details of each app:** version, size, what it can ask to use, and whether it fits your phone. "More details"
   has what the app does, what is new in it and where it comes from.
+- **New:** a tab with the apps that came into the store lately.
+- **Similar apps:** a siddur's page leads to the other siddurim, a zmanim app's to the other zmanim apps, and so on.
 - **Who made it** is on every app, with whose work it is built on, and there is a list of all the developers.
 - **Install, open and remove.** The file comes straight from the page or website where the app's maker publishes it,
   or, for a few apps with a free licence, from the [free-apps](https://github.com/Vibe-coder-12/kosher-apps/releases/tag/free-apps)
