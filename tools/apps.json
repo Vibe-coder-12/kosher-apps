@@ -380,6 +380,10 @@
    "name": "Yoman Yehudi",
    "other": "יומן יהודי",
    "maker": "rimon5624",
+   "allow": [
+    "spar.casino.fr",
+    "vival.casino.fr"
+   ],
    "section": "Zmanim and Luach",
    "kinds": [
     "Zmanim",

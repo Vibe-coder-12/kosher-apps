@@ -22,7 +22,7 @@ COUNTS = {'Google Analytics': ('com.google.android.gms.measurement.AppMeasuremen
           'Mixpanel': ('com.mixpanel.',), 'Amplitude': ('com.amplitude.',), 'Sentry': ('io.sentry.',), 'PostHog': ('com.posthog.',)}
 
 HOST = re.compile(rb'https?://([a-zA-Z0-9.-]{4,100})')
-BAD_HOST = re.compile(r'porn|xxx|xvideo|xnxx|xhamster|sex(?!agesimal)|hentai|escort|onlyfans|redtube|brazzers|nudes?\b|casino|gambl|poker|slots\b|1xbet|bet365|betting', re.I)
+BAD_HOST = re.compile(r'porn|xxx|xvideo|xnxx|xhamster|(?<!es)(?<!us)(?<!dle)sex(?!agesimal)|hentai|escort|onlyfans|redtube|brazzers|nudes?\b|casino|gambl|poker|slots\b|1xbet|bet365|betting', re.I)
 
 # What a newer version may not begin to ask for without somebody having looked at it
 SERIOUS = {'SEND_SMS', 'READ_SMS', 'RECEIVE_SMS', 'READ_CALL_LOG', 'WRITE_CALL_LOG', 'PROCESS_OUTGOING_CALLS', 'WRITE_SECURE_SETTINGS',
