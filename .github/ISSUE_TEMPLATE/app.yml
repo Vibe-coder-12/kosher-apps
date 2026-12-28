@@ -1,0 +1,20 @@
+name: Suggest an app
+description: For the developer of a heimish app, or someone who knows of one
+title: "App: "
+body:
+  - type: input
+    id: page
+    attributes:
+      label: The app's page on GitHub
+      description: The page of the developer, with the APK under "Releases".
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: What it does
+  - type: textarea
+    id: know
+    attributes:
+      label: What to know before installing
+      description: Such as adverts, payment, pictures or video, or whether it works with keys.

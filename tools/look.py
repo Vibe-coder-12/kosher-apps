@@ -52,8 +52,10 @@ def free():
                   ' '.join(sorted({f.lower() for f in found})))
 
 
-def wide(repos):
-    """Only names the APK files in the newest releases of many repositories: nothing is downloaded."""
+def with_apk(repos):
+    """Names the APK files in the newest releases of many repositories (nothing is downloaded): a list of the
+    repository and the text about it, without those that have none."""
+    all = []
     ask = """%s: repository(owner: "%s", name: "%s") { nameWithOwner description stargazerCount licenseInfo { spdxId }
       about: object(expression: "HEAD:README.md") { ... on Blob { text } }
       releases(first: 4, orderBy: {field: CREATED_AT, direction: DESC}) { nodes { tagName isDraft isPrerelease publishedAt
@@ -72,18 +74,21 @@ def wide(repos):
             for rel in repo['releases']['nodes']:
                 files = [a for a in rel['releaseAssets']['nodes'] if a['name'].lower().endswith('.apk')]
                 if files and not rel['isDraft']:
-                    print('==', repo['nameWithOwner'], '|', repo['stargazerCount'], '|', (repo['licenseInfo'] or {}).get('spdxId'), '|',
-                          (repo['description'] or '').replace('\n', ' ')[:200], '|', rel['tagName'], (rel['publishedAt'] or '')[:10],
-                          'prerelease' if rel['isPrerelease'] else '')
-                    for a in files[:8]:
-                        print(a['downloadUrl'], a['size'], a['downloadCount'])
-                    print('  ', re.sub(r'<[^>]+>|https?://\S+|\s+', ' ', (repo['about'] or {}).get('text') or '')[:1500])
+                    lines = [' '.join(['==', repo['nameWithOwner'], '|', str(repo['stargazerCount']), '|', str((repo['licenseInfo'] or {}).get('spdxId')), '|',
+                                       (repo['description'] or '').replace('\n', ' ')[:200], '|', rel['tagName'], (rel['publishedAt'] or '')[:10],
+                                       'prerelease' if rel['isPrerelease'] else ''])]
+                    lines += [f"{a['downloadUrl']} {a['size']} {a['downloadCount']}" for a in files[:8]]
+                    lines.append('   ' + re.sub(r'<[^>]+>|https?://\S+|\s+', ' ', (repo['about'] or {}).get('text') or '')[:1500])
+                    all.append((repo['nameWithOwner'], '\n'.join(lines)))
                     break
+    return all
 
 
 def main():
     if os.environ.get('REPOS'):
-        return wide([r for r in os.environ['REPOS'].split() if r.count('/') == 1])
+        for _, text in with_apk([r for r in os.environ['REPOS'].split() if r.count('/') == 1]):
+            print(text)
+        return
     repos = []
     for name in (HERE / 'look.txt').read_text('utf-8').split():
         if '/' in name:

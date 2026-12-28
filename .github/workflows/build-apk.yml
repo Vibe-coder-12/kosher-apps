@@ -6,7 +6,7 @@ name: Build APK
 on:
   push:
     branches: ['**']
-    paths-ignore: ['**.md', 'LICENSE', 'tools/**', '.github/workflows/catalog.yml', '.github/workflows/look.yml']
+    paths-ignore: ['**.md', 'LICENSE', 'tools/**', '.github/workflows/catalog.yml', '.github/workflows/look.yml', '.github/workflows/find.yml', '.github/ISSUE_TEMPLATE/**']
   workflow_dispatch:
 
 permissions:
