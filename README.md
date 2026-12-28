@@ -21,6 +21,8 @@ from the browser, and later to allow Kosher Apps to install apps.
   release here. It is installed only if it has the signature written in the list.
 - **Updates:** one tap for all, a notification, or by itself on Android 12 and newer where Android allows
   it. Nothing is done by itself on Shabbos or Yom Tov.
+- **New apps** on GitHub are looked for every day, and added after somebody has looked at them. Developers: give your
+  repository the topic `kosher-apps`, or fill in the "Suggest an app" form under Issues.
 - **Google Play:** apps that only Google Play has are opened there. On a phone without Google Play they have a section of their own.
 - **Keypad phones:** 2/8 move, 4/6 change tab, OK or 5 opens, 1/3 jump, 0 looks for newer versions,
   # searches, Menu opens the settings.

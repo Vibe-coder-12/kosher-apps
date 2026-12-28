@@ -62,7 +62,7 @@ final class Phone {
         String key = "skip:" + a.pkg;
         if (a.sha256.equals(prefs(c).getString(key, ""))) return NEWEST;
         String own = hash(c, i);
-        return own == null || own.equals(a.sha256) ? NEWEST : OLD;
+        return own == null || own.equals(a.base) ? NEWEST : OLD;
     }
 
     /** The SHA-256 of an installed app's file. Kept, as it takes a moment. */

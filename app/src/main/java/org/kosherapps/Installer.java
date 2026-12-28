@@ -13,13 +13,17 @@ import android.os.Looper;
 
 import java.io.File;
 import java.io.FileInputStream;
+import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.OutputStream;
+import java.util.List;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
+import java.util.zip.ZipEntry;
+import java.util.zip.ZipFile;
 
 /** Downloads an app's file, checks that it is the right one, and hands it to Android to install. */
 final class Installer {
@@ -104,7 +108,7 @@ final class Installer {
     static void run(Context c, Job j) {
         if (j.stop) return;
         App a = j.app;
-        File dir = new File(c.getCacheDir(), "apk"), file = new File(dir, a.id + ".apk");
+        File dir = new File(c.getCacheDir(), "apk"), file = new File(dir, a.id + ".apk"), base = new File(dir, a.id + "-base.apk");
         dir.mkdirs();
         try {
             if (dir.getUsableSpace() < a.size * 5 / 2) throw new Problem("Not enough room on the phone: free about " + Math.max(1, (a.size * 5 / 2 - dir.getUsableSpace()) >> 20) + " MB first");
@@ -128,7 +132,8 @@ final class Installer {
             }
             j.step = CHECKING;
             changed();
-            check(c, a, file);
+            if (!a.parts.isEmpty()) base(a, file, base);
+            check(c, a, file, a.parts.isEmpty() ? file : base);
             j.step = INSTALLING;
             changed();
             hand(c, a, file);
@@ -143,6 +148,7 @@ final class Installer {
             fail(j, "This phone does not allow installing apps from here");
         } finally {
             file.delete();
+            base.delete();
             changed();
         }
     }
@@ -159,8 +165,32 @@ final class Installer {
         changed();
     }
 
+    /** Takes the base APK out of a bundle, to look at it. The list knows what is in this very file, not in another. */
+    private static void base(App a, File file, File to) throws Problem, IOException {
+        if (!Phone.hash(file).equals(a.sha256)) throw new Problem("The developer has just changed this file. Try again tomorrow");
+        try (ZipFile z = new ZipFile(file)) {
+            for (App.Part p : a.parts) {
+                if (!p.split.isEmpty()) continue;
+                try (InputStream in = z.getInputStream(entry(z, p)); OutputStream out = new FileOutputStream(to)) {
+                    copy(in, out);
+                }
+            }
+        }
+    }
+
+    private static ZipEntry entry(ZipFile z, App.Part p) throws IOException {
+        ZipEntry e = z.getEntry(p.file);
+        if (e == null) throw new IOException("not in the bundle: " + p.file);
+        return e;
+    }
+
+    private static void copy(InputStream in, OutputStream out) throws IOException {
+        byte[] b = new byte[1 << 16];
+        for (int n; (n = in.read(b)) > 0; ) out.write(b, 0, n);
+    }
+
     /** The right app, signed by the maker in the list, and not older than the one on the phone. */
-    private static void check(Context c, App a, File file) throws Problem, IOException {
+    private static void check(Context c, App a, File whole, File file) throws Problem, IOException {
         PackageInfo i = c.getPackageManager().getPackageArchiveInfo(file.getPath(), 0);
         if (i == null) throw new Problem("The file did not arrive properly. Try again");
         if (!a.pkg.equals(i.packageName)) throw new Problem("Not installed: the file is not the app it should be");
@@ -168,7 +198,7 @@ final class Installer {
         PackageInfo own = Phone.info(c, a.pkg);
         if (own != null && Phone.code(own) > Phone.code(i)) throw new Problem("The phone already has a newer one");
         // The maker's newest file may already be another than the one in the list: don't offer the listed one again
-        String h = Phone.hash(file);
+        String h = Phone.hash(whole);
         if (!h.equals(a.sha256)) Phone.prefs(c).edit().putString("skip:" + a.pkg, a.sha256).apply();
     }
 
@@ -176,17 +206,29 @@ final class Installer {
         PackageInstaller pi = c.getPackageManager().getPackageInstaller();
         PackageInstaller.SessionParams p = new PackageInstaller.SessionParams(PackageInstaller.SessionParams.MODE_FULL_INSTALL);
         p.setAppPackageName(a.pkg);
-        p.setSize(file.length());
+        List<App.Part> parts = a.parts(Build.SUPPORTED_ABIS, c.getResources().getDisplayMetrics().densityDpi);
+        long size = parts.isEmpty() ? file.length() : 0;
+        if (size == 0) try (ZipFile z = new ZipFile(file)) {
+            for (App.Part x : parts) size += entry(z, x).getSize();
+        }
+        p.setSize(size);
         if (Build.VERSION.SDK_INT >= 26) p.setInstallReason(PackageManager.INSTALL_REASON_USER);
         if (Build.VERSION.SDK_INT >= 31) p.setRequireUserAction(PackageInstaller.SessionParams.USER_ACTION_NOT_REQUIRED);
         if (Build.VERSION.SDK_INT >= 33) p.setPackageSource(PackageInstaller.PACKAGE_SOURCE_STORE);
         int id = pi.createSession(p);
         boolean sent = false;
         try (PackageInstaller.Session s = pi.openSession(id)) {
-            try (InputStream in = new FileInputStream(file); OutputStream out = s.openWrite("app", 0, file.length())) {
-                byte[] b = new byte[1 << 16];
-                for (int n; (n = in.read(b)) > 0; ) out.write(b, 0, n);
-                s.fsync(out);
+            if (parts.isEmpty()) {
+                try (InputStream in = new FileInputStream(file)) {
+                    write(s, "app", in, file.length());
+                }
+            } else try (ZipFile z = new ZipFile(file)) {        // Android checks that all of them belong together
+                for (int i = 0; i < parts.size(); i++) {
+                    ZipEntry e = entry(z, parts.get(i));
+                    try (InputStream in = z.getInputStream(e)) {
+                        write(s, "part" + i + ".apk", in, e.getSize());
+                    }
+                }
             }
             Intent answer = new Intent(c, Answer.class).putExtra("app", a.id);
             // Android writes its answer into the intent, so it has to be a mutable one
@@ -201,6 +243,13 @@ final class Installer {
                     // already gone
                 }
             }
+        }
+    }
+
+    private static void write(PackageInstaller.Session s, String name, InputStream in, long size) throws IOException {
+        try (OutputStream out = s.openWrite(name, 0, size)) {
+            copy(in, out);
+            s.fsync(out);
         }
     }
 

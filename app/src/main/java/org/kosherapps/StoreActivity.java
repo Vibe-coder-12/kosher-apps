@@ -55,29 +55,23 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
 /**
- * The one screen: three tabs at the bottom (Apps, My apps, Settings) and the pages that open from them. No adverts, no
+ * The one screen: three tabs (Apps, My apps, Settings) and the pages that open from them. No adverts, no
  * links and no web pages; an app that only Google Play has is opened in Google Play.
  *
  * Keys: 2/8 or up/down move, 4/6 or left/right move sideways, and at the side change tab, OK/5 chooses, 1/3 jump five rows, 0 looks for
  * newer versions, # searches, Menu opens the settings, Back goes back.
  */
 public class StoreActivity extends Activity {
-    private static final int BG = Color.rgb(0x0E, 0x14, 0x1F);
-    private static final int CARD = Color.rgb(0x1B, 0x25, 0x36);
-    private static final int ACCENT = Color.rgb(0x3D, 0x8B, 0xFD);
+    private static final int WHITE = Color.WHITE;      // on blue, and on the coloured pictures
     private static final int BLUE = Color.rgb(0x2A, 0x64, 0xC4);
-    private static final int LIGHT = Color.rgb(0x7F, 0xB5, 0xFF);
-    private static final int TEXT = Color.WHITE;
-    private static final int DIM = Color.rgb(0xA8, 0xB4, 0xC4);
-    private static final int WARM = Color.rgb(0xFF, 0xC8, 0x3D);
-    private static final int GREEN = Color.rgb(0x6F, 0xD6, 0x8F);
+    /** The colours, dark or light: LIGHT is for small headings, CHOSEN and QUIET lie under the open tab and "Open". */
+    private int BG, CARD, ACCENT, LIGHT, TEXT, DIM, WARM, GREEN, CHOSEN, QUIET, BANNER;
 
     static final int APPS = 0, MINE = 1, SETTINGS = 2, SECTION = 3, DETAILS = 4, SEARCH = 5, ABOUT = 6, MORE = 7, MAKERS = 8, MAKER = 9;
     private static final String[] TABS = {"Apps", "My apps", "Settings"};
     private static final int[] TAB_ICONS = {R.drawable.ic_apps, R.drawable.ic_mine, R.drawable.ic_options};
     private static final String ALL = "All apps, A to Z", KEYPAD = "Good with a keypad", PLAY = "Only in Google Play",
-            NEW = "Newest versions", MAKER_LIST = "Developers";
-    private static final int NEWEST = 40;        // how many apps "Newest versions" shows
+            MAKER_LIST = "Developers";
     private static final long STALE = 6 * 3600_000L;
 
     /** A page that was left to open another one, to come back to the same place. */
@@ -122,8 +116,6 @@ public class StoreActivity extends Activity {
     protected void onCreate(Bundle saved) {
         super.onCreate(saved);
         catalog = Catalog.get(this);
-        getWindow().setStatusBarColor(BG);
-        getWindow().setNavigationBarColor(CARD);
         build();
         Updates.schedule(this, false);
         PackageInfo own = Phone.info(this, getPackageName());
@@ -292,7 +284,29 @@ public class StoreActivity extends Activity {
 
     // --- the parts that stay
 
+    private void colors(boolean light) {
+        setTheme(light ? android.R.style.Theme_Material_Light_NoActionBar : android.R.style.Theme_Material_NoActionBar);
+        BG = light ? 0xFFEFF3F9 : 0xFF0E141F;
+        CARD = light ? 0xFFFFFFFF : 0xFF1B2536;
+        ACCENT = light ? 0xFF2F7BEF : 0xFF3D8BFD;
+        LIGHT = light ? 0xFF1D5FC2 : 0xFF7FB5FF;
+        TEXT = light ? 0xFF16202E : WHITE;
+        DIM = light ? 0xFF566273 : 0xFFA8B4C4;
+        WARM = light ? 0xFF955400 : 0xFFFFC83D;
+        GREEN = light ? 0xFF17773F : 0xFF6FD68F;
+        CHOSEN = light ? 0xFFD6E4FB : 0xFF2B3E5C;
+        QUIET = light ? 0xFFE3EBF7 : 0xFF2B3A52;
+        BANNER = light ? 0xFFD6E4FB : 0xFF1E437E;
+        // Dark signs in Android's own bars; an older Android has only white ones, which need a dark bar
+        getWindow().setStatusBarColor(light && Build.VERSION.SDK_INT < 23 ? 0xFF34455F : BG);
+        getWindow().setNavigationBarColor(light && Build.VERSION.SDK_INT < 26 ? 0xFF34455F : BG);
+        getWindow().setBackgroundDrawable(new ColorDrawable(BG));
+        int signs = (Build.VERSION.SDK_INT >= 23 ? View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR : 0) | (Build.VERSION.SDK_INT >= 26 ? View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR : 0);
+        getWindow().getDecorView().setSystemUiVisibility(light ? signs : 0);
+    }
+
     private void build() {
+        colors(Phone.prefs(this).getBoolean("light", false));
         wide = getResources().getConfiguration().screenWidthDp;
         high = getResources().getConfiguration().screenHeightDp;
         LinearLayout root = column();
@@ -317,6 +331,31 @@ public class StoreActivity extends Activity {
         top.addView(refresh, new LinearLayout.LayoutParams(dp(44), dp(44)));
         page.addView(top);
 
+        LinearLayout bar = row();
+        bar.setBackground(round(CARD, 20));
+        bar.setPadding(dp(3), dp(3), dp(3), dp(3));
+        for (int i = 0; i < TABS.length; i++) {
+            final int t = i;
+            LinearLayout b = row();
+            b.setGravity(Gravity.CENTER);
+            ImageView v = new ImageView(this);
+            v.setImageResource(TAB_ICONS[i]);
+            int size = dp(roomy() ? 20 : 16);
+            b.addView(v, new LinearLayout.LayoutParams(size, size));
+            TextView name = line(TABS[i], roomy() ? 14 : wide < 300 ? 12 : 13, DIM);
+            name.setPadding(dp(roomy() ? 7 : wide < 300 ? 3 : 5), 0, 0, 0);
+            b.addView(name, new LinearLayout.LayoutParams(-2, -2));
+            b.setFocusable(false);      // the keys 4/6 and left/right change tab
+            b.setOnClickListener(x -> tab(t));
+            tabs[i] = b;
+            bar.addView(b, new LinearLayout.LayoutParams(0, dp(roomy() ? 38 : 30), i == MINE ? 1.3f : 1));
+        }
+        tabBar = bar;
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-1, -2);
+        lp.topMargin = dp(roomy() ? 4 : 2);
+        lp.bottomMargin = dp(roomy() ? 4 : 2);
+        page.addView(bar, lp);
+
         LinearLayout find = row();      // on a large screen; on a small one the magnifier is enough
         find.setBackground(round(CARD, 24));
         find.setPadding(dp(14), 0, dp(14), 0);
@@ -330,7 +369,7 @@ public class StoreActivity extends Activity {
         find.setOnClickListener(v -> search());
         find.setFocusable(false);
         pill = find;
-        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-1, dp(46));
+        lp = new LinearLayout.LayoutParams(-1, dp(46));
         lp.topMargin = dp(6);
         lp.bottomMargin = dp(4);
         page.addView(find, lp);
@@ -369,28 +408,6 @@ public class StoreActivity extends Activity {
         scroll.addView(list);
         page.addView(scroll, new LinearLayout.LayoutParams(-1, 0, 1));
 
-        LinearLayout bar = row();
-        bar.setBackgroundColor(CARD);
-        bar.setPadding(dp(4), dp(3), dp(4), dp(3));
-        for (int i = 0; i < TABS.length; i++) {
-            final int t = i;
-            LinearLayout b = row();
-            b.setOrientation(roomy() ? LinearLayout.VERTICAL : LinearLayout.HORIZONTAL);
-            b.setGravity(Gravity.CENTER);
-            ImageView v = new ImageView(this);
-            v.setImageResource(TAB_ICONS[i]);
-            int size = dp(roomy() ? 24 : 16);
-            b.addView(v, new LinearLayout.LayoutParams(size, size));
-            TextView name = line(TABS[i], roomy() || wide < 300 ? 12 : 13, DIM);
-            name.setPadding(roomy() ? 0 : dp(wide < 300 ? 3 : 5), 0, 0, 0);
-            b.addView(name, new LinearLayout.LayoutParams(-2, -2));
-            b.setFocusable(false);      // the keys 4/6 and left/right change tab
-            b.setOnClickListener(x -> tab(t));
-            tabs[i] = b;
-            bar.addView(b, new LinearLayout.LayoutParams(0, dp(roomy() ? 50 : 30), i == MINE ? 1.3f : 1));
-        }
-        tabBar = bar;
-        root.addView(bar);
         setContentView(root);
     }
 
@@ -479,7 +496,7 @@ public class StoreActivity extends Activity {
             name.setText(i == MINE && updates > 0 ? TABS[i] + " (" + updates + ")" : TABS[i]);
             name.setTextColor(on ? TEXT : i == MINE && updates > 0 ? WARM : DIM);
             name.setTypeface(Typeface.DEFAULT, on ? Typeface.BOLD : Typeface.NORMAL);
-            tabs[i].setBackground(on ? round(Color.rgb(0x2B, 0x3E, 0x5C), 14) : new ColorDrawable(Color.TRANSPARENT));
+            tabs[i].setBackground(on ? round(CHOSEN, 17) : new ColorDrawable(Color.TRANSPARENT));
         }
         header();
         // Without this the search box would take the selection while the rows are changed
@@ -565,18 +582,9 @@ public class StoreActivity extends Activity {
 
     private List<App> inSection(String name) {
         if (name.equals(PLAY)) return apart();
-        if (name.equals(NEW)) return newest();
         List<App> some = new ArrayList<>();
         for (App a : shown()) if (name.equals(ALL) || (name.equals(KEYPAD) ? a.keypad : a.section.equals(name))) some.add(a);
         return byName(some);
-    }
-
-    /** The apps whose developers brought out a version last, the newest first. */
-    private List<App> newest() {
-        List<App> some = new ArrayList<>();
-        for (App a : shown()) if (!a.play && !a.released.isEmpty() && Phone.problem(this, a) == null) some.add(a);
-        Collections.sort(some, (a, b) -> b.released.compareTo(a.released));
-        return some.size() > NEWEST ? new ArrayList<>(some.subList(0, NEWEST)) : some;
     }
 
     private static List<App> byName(List<App> some) {
@@ -602,7 +610,7 @@ public class StoreActivity extends Activity {
             LinearLayout c = card();
             c.setOrientation(LinearLayout.HORIZONTAL);
             c.setGravity(Gravity.CENTER_VERTICAL);
-            c.setBackground(selectable(14, Color.rgb(0x1E, 0x43, 0x7E)));
+            c.setBackground(selectable(14, BANNER));
             c.setTag("updates");
             c.addView(text(n == 1 ? "1 update is ready" : n + " updates are ready", 15, TEXT, true), new LinearLayout.LayoutParams(0, -2, 1));
             c.addView(text("Show", 14, LIGHT, true));
@@ -615,7 +623,7 @@ public class StoreActivity extends Activity {
         grid(tiles);
         heading("More lists");
         tiles = new ArrayList<>();
-        for (String s : new String[]{NEW, KEYPAD, ALL}) section(tiles, s);
+        for (String s : new String[]{KEYPAD, ALL}) section(tiles, s);
         tiles.add(tile(MAKER_LIST, makers().size() + " in all", v -> go(MAKERS, null)));
         section(tiles, PLAY);
         grid(tiles);
@@ -638,7 +646,6 @@ public class StoreActivity extends Activity {
             case "Phone and Keyboard": return new int[]{R.drawable.cat_phone, 0xFF1F93A3};
             case "Maps and Travel": return new int[]{R.drawable.cat_maps, 0xFFCF6A2C};
             case "Tools": return new int[]{R.drawable.cat_tools, 0xFF64748B};
-            case NEW: return new int[]{R.drawable.cat_new, 0xFF34455F};
             case KEYPAD: return new int[]{R.drawable.cat_keypad, 0xFF34455F};
             case ALL: return new int[]{R.drawable.cat_all, 0xFF34455F};
             case MAKER_LIST: return new int[]{R.drawable.cat_makers, 0xFF34455F};
@@ -797,7 +804,7 @@ public class StoreActivity extends Activity {
         else if (why != null) under = line(why, 12, DIM);
         else if (s == Phone.OLD) under = line("Update ready", 12, WARM);
         else if (s != Phone.NONE) under = line("On your phone", 12, GREEN);
-        else under = line(roomy() ? a.about : section != null && page == SECTION && section.equals(NEW) ? date(a.released) : a.sizeText(), 12, DIM);
+        else under = line(roomy() ? a.about : a.sizeText(), 12, DIM);
         t.addView(under);
         c.addView(t, new LinearLayout.LayoutParams(0, -2, 1));
         if (roomy()) quick(c, a, why, s, j != null && j.step != Installer.DONE);
@@ -811,9 +818,9 @@ public class StoreActivity extends Activity {
         boolean own = s != Phone.NONE && getPackageManager().getLaunchIntentForPackage(a.pkg) != null && !a.pkg.equals(getPackageName());
         String name = !a.play && why == null && s == Phone.OLD ? "Update" : own ? "Open" : a.play || why != null || s != Phone.NONE ? null : "Install";
         if (name == null) return;
-        TextView b = text(name, 13, name.equals("Open") ? LIGHT : TEXT, true);
+        TextView b = text(name, 13, name.equals("Open") ? LIGHT : WHITE, true);
         b.setPadding(dp(14), dp(8), dp(14), dp(8));
-        b.setBackground(round(name.equals("Open") ? Color.rgb(0x2B, 0x3A, 0x52) : BLUE, 16));
+        b.setBackground(round(name.equals("Open") ? QUIET : BLUE, 16));
         b.setTag("quick:" + a.id);
         b.setFocusable(false);
         b.setOnClickListener(v -> {
@@ -844,7 +851,7 @@ public class StoreActivity extends Activity {
             v.setLayoutParams(lp);
             return v;
         }
-        TextView t = text(a.name.substring(0, 1), size / 2, TEXT, true);
+        TextView t = text(a.name.substring(0, 1), size / 2, WHITE, true);
         t.setIncludeFontPadding(false);
         t.setGravity(Gravity.CENTER);
         int[] colors = {0xFF2F6FB5, 0xFF2E8B68, 0xFF8A5BB5, 0xFFB5682F, 0xFF3A7F8C, 0xFFA8475E};
@@ -1101,6 +1108,15 @@ public class StoreActivity extends Activity {
         });
         c.setTag("set:auto");
         add(c);
+        boolean light = Phone.prefs(this).getBoolean("light", false);
+        c = action("Colours: " + (light ? "Light" : "Dark"), light ? "Dark writing on a light page" : "Light writing on a dark page", v -> {
+            Phone.prefs(this).edit().putBoolean("light", !light).apply();
+            build();
+            draw(false);
+            select(list.findViewWithTag("set:light"));
+        });
+        c.setTag("set:light");
+        add(c);
         setting("Look for updates", "wifi", true, "On Wi-Fi only", "On mobile data too", "Not on Shabbos or Yom Tov");
         setting("Apps that don't fit this phone", "unfit", true, "Shown", "Hidden", "");
         setting("Apps from Google Play", "play", Phone.store(this) != null, "With the others", "In a section of their own", Phone.store(this) != null ? "" : "This phone has no Google Play");
@@ -1157,7 +1173,9 @@ public class StoreActivity extends Activity {
     }
 
     private View button(String name, View.OnClickListener click) {
+        boolean quiet = name.equals("Remove") || name.equals("Stop");
         TextView t = text(name, 16, TEXT, true);
+        t.setTextColor(new ColorStateList(new int[][]{{android.R.attr.state_focused}, {android.R.attr.state_pressed}, {}}, new int[]{WHITE, WHITE, quiet ? TEXT : WHITE}));
         t.setGravity(Gravity.CENTER);
         t.setPadding(dp(12), dp(9), dp(12), dp(9));
         StateListDrawable s = new StateListDrawable();
@@ -1165,7 +1183,7 @@ public class StoreActivity extends Activity {
         on.setStroke(dp(2), TEXT);
         s.addState(new int[]{android.R.attr.state_focused}, on);
         s.addState(new int[]{android.R.attr.state_pressed}, on);
-        s.addState(new int[]{}, round(name.equals("Remove") || name.equals("Stop") ? CARD : BLUE, 12));
+        s.addState(new int[]{}, round(quiet ? CARD : BLUE, 12));
         t.setBackground(s);
         t.setTag("button:" + name);
         t.setOnClickListener(click);

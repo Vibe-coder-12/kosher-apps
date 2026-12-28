@@ -31,6 +31,17 @@ final class App {
     /** What it does, line by line, and what its maker wrote about the newest version. */
     final List<String> more = new ArrayList<>(), news = new ArrayList<>();
 
+    /** A bundle (XAPK, APKM, APKS or ZIP): the APK files in it; empty for an ordinary APK. */
+    final List<Part> parts = new ArrayList<>();
+    /** The SHA-256 of the file that will be on the phone: for a bundle, of the base APK in it. */
+    String base;
+
+    /** One of the APK files in a bundle. Without a split name it is the base, which every phone needs. */
+    static final class Part {
+        String file, split, abi;
+        int dpi;
+    }
+
     /** What is searched, each with the one before it; made when first needed. */
     private String[] sounds;
 
@@ -76,6 +87,35 @@ final class App {
         target = o.getInt("target");
         abis.clear();
         fill(abis, o.optJSONArray("abis"));
+        base = o.optString("base", sha256);
+        parts.clear();
+        JSONArray all = o.optJSONArray("parts");
+        for (int i = 0; all != null && i < all.length(); i++) {
+            JSONObject x = all.getJSONObject(i);
+            Part p = new Part();
+            p.file = x.getString("file");
+            p.split = x.optString("split");
+            p.abi = x.optString("abi");
+            p.dpi = x.optInt("dpi");
+            parts.add(p);
+        }
+    }
+
+    /**
+     * The files of the bundle that a phone needs: the base, all that is for every phone (also the languages), one
+     * kind of processor, and one screen density, the nearest that is not too coarse.
+     */
+    List<Part> parts(String[] phone, int dpi) {
+        String abi = "";
+        for (int i = phone.length - 1; i >= 0; i--) for (Part p : parts) if (p.abi.equals(phone[i])) abi = phone[i];
+        int best = 0;
+        for (Part p : parts) {
+            if (p.dpi == 0) continue;
+            if (best == 0 || (best < dpi ? p.dpi > best : p.dpi >= dpi && p.dpi < best)) best = p.dpi;
+        }
+        List<Part> some = new ArrayList<>();
+        for (Part p : parts) if ((p.abi.isEmpty() || p.abi.equals(abi)) && (p.dpi == 0 || p.dpi == best)) some.add(p);
+        return some;
     }
 
     /** Whether it is made for this phone's kind of processor. */
