@@ -15,7 +15,7 @@ from the browser, and later to allow Kosher Apps to install apps.
 - **Sections and search**, in English and Hebrew, also with other spellings.
 - **Details of each app:** version, size, what it can ask to use, and whether it fits your phone. "More details"
   has what the app does, what is new in it and where it comes from.
-- **Who made it** is on every app, with whose work it is built on, and a list of all the makers.
+- **Who made it** is on every app, with whose work it is built on, and the makers have a tab of their own.
 - **Install, open and remove.** The file comes straight from the page where the app's maker publishes it,
   or, for a few apps with a free licence, from the [free-apps](https://github.com/Vibe-coder-12/kosher-apps/releases/tag/free-apps)
   release here. It is installed only if it has the signature written in the list.
@@ -39,7 +39,7 @@ Being in the list is not a hechsher: nobody has checked every zman, halacha or t
 | `tools/look.py`, `tools/look.txt` | Looks at makers' pages for apps that could be added |
 | `app/src/main/assets/catalog.json` | The list the store shows; the phones download it from here |
 | `app/src/main/java/org/kosherapps/` | The store's code (Java) |
-| `.github/workflows/` | How GitHub builds the APK, and updates the list every day |
+| `.github/workflows/` | How GitHub builds the APK, and updates the list every six hours |
 | `CLAUDE.md` | Technical notes |
 | `LICENSE`, `THIRD-PARTY.md` | The licence, and what belongs to others |
 

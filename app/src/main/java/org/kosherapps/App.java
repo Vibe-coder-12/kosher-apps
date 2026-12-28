@@ -101,11 +101,14 @@ final class App {
         String[] words = sound(typed).split(" ");
         if (sounds == null) {
             sounds = new String[]{name + " " + other, maker, section + " " + about, credit + " " + TextUtils.join(" ", more)};
-            for (int i = 0; i < sounds.length; i++) sounds[i] = (i == 0 ? "" : sounds[i - 1] + " ") + sound(sounds[i]);
+            for (int i = 0; i < sounds.length; i++) {
+                String s = sound(sounds[i]);
+                sounds[i] = (i == 0 ? "" : sounds[i - 1] + " ") + s + " " + thin(s);
+            }
         }
         for (int i = 0; i < sounds.length; i++) {
             boolean every = true;
-            for (String w : words) every &= sounds[i].contains(w);
+            for (String w : words) every &= sounds[i].contains(w) || sounds[i].contains(thin(w));
             if (every) return i;
         }
         return -1;
@@ -119,6 +122,16 @@ final class App {
                 .replace("shiurs", "shiurim").replace("kashrut", "kashrus");
         return s.replace("ck", "k").replace("ch", "h").replace("kh", "h").replace("c", "k").replace("ph", "f").replace("tz", "z")
                 .replace("ts", "z").replace("w", "v").replace("y", "i").replaceAll("([a-z])\\1+", "$1").trim();
+    }
+
+    /** Hebrew words without vov and yud, which some write and some leave out. Short words stay as they are. */
+    private static String thin(String s) {
+        StringBuilder all = new StringBuilder();
+        for (String w : s.split(" ")) {
+            String t = w.matches("[\u05D0-\u05EA]+") ? w.replaceAll("[\u05D5\u05D9]", "") : w;
+            all.append(all.length() > 0 ? " " : "").append(t.length() < 3 ? w : t);
+        }
+        return all.toString();
     }
 
     /** Whether version a is later than b: 1.10 is later than 1.9. */

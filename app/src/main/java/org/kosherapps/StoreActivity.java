@@ -56,7 +56,7 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
 /**
- * The one screen: three tabs (Apps, My apps, Settings) and the pages that open from them. No adverts, no
+ * The one screen: four tabs (Apps, Makers, My apps, Settings) and the pages that open from them. No adverts, no
  * links and no web pages; an app that only Google Play has is opened in Google Play.
  *
  * Keys: 2/8 or up/down move, 4/6 or left/right change tab, OK/5 chooses, 1/3 jump five rows, 0 looks for
@@ -72,8 +72,8 @@ public class StoreActivity extends Activity {
     private static final int WARM = Color.rgb(0xFF, 0xC8, 0x3D);
     private static final int GREEN = Color.rgb(0x6F, 0xD6, 0x8F);
 
-    static final int APPS = 0, MINE = 1, SETTINGS = 2, SECTION = 3, DETAILS = 4, SEARCH = 5, ABOUT = 6, MORE = 7, MAKERS = 8, MAKER = 9;
-    private static final String[] TABS = {"Apps", "My apps", "Settings"};
+    static final int APPS = 0, MAKERS = 1, MINE = 2, SETTINGS = 3, SECTION = 4, DETAILS = 5, SEARCH = 6, ABOUT = 7, MORE = 8, MAKER = 9;
+    private static final String[] TABS = {"Apps", "Makers", "My apps", "Settings"};
     private static final String ALL = "All apps, A to Z", KEYPAD = "Good with a keypad", PLAY = "Only in Google Play";
     private static final long STALE = 6 * 3600_000L;
 
@@ -309,7 +309,7 @@ public class StoreActivity extends Activity {
             Button b = new Button(this);
             b.setText(TABS[i]);
             b.setAllCaps(false);
-            b.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
+            b.setTextSize(TypedValue.COMPLEX_UNIT_SP, getResources().getConfiguration().screenWidthDp < 300 ? 12 : 14);
             b.setSingleLine(true);
             b.setPadding(0, 0, 0, 0);
             b.setMinWidth(0);
@@ -320,7 +320,7 @@ public class StoreActivity extends Activity {
             b.setFocusable(false);      // the keys 4/6 and left/right change tab
             b.setOnClickListener(v -> tab(t));
             tabs[i] = b;
-            bar.addView(b, new LinearLayout.LayoutParams(0, dp(34), i == MINE ? 1.35f : 1));
+            bar.addView(b, new LinearLayout.LayoutParams(0, dp(34), new float[]{0.8f, 1.05f, 1.45f, 1.15f}[i]));
         }
         tabBar = bar;
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-1, -2);
@@ -476,8 +476,8 @@ public class StoreActivity extends Activity {
         App a = catalog.of(open);
         boolean one = (page == DETAILS || page == MORE) && a != null;
         title.setText(page == SECTION || page == MAKER ? section : one ? a.name : page == ABOUT ? "About" : page == SEARCH ? "Search"
-                : page == MAKERS ? "Who made them" : "Kosher Apps");
-        String s = one ? "by " + a.maker : page == MAKER ? "All of their apps in this list" : shown().size() + " apps, list of " + date(catalog.made);
+                : "Kosher Apps");
+        String s = one ? "by " + a.maker : page == MAKER ? "All of their apps in this list" : page == MAKERS ? makers().size() + " makers, by name" : shown().size() + " apps, list of " + date(catalog.made);
         state.setText(news.isEmpty() || one ? s : news);
     }
 
@@ -507,39 +507,42 @@ public class StoreActivity extends Activity {
     private List<App> apart() {
         List<App> some = new ArrayList<>();
         if (!mixed()) for (App a : catalog.apps) if (a.play) some.add(a);
-        return some;
+        return byName(some);
     }
 
     private List<App> inSection(String name) {
         if (name.equals(PLAY)) return apart();
         List<App> some = new ArrayList<>();
         for (App a : shown()) if (name.equals(ALL) || (name.equals(KEYPAD) ? a.keypad : a.section.equals(name))) some.add(a);
-        if (name.equals(ALL)) Collections.sort(some, (a, b) -> a.name.compareToIgnoreCase(b.name));
+        return byName(some);
+    }
+
+    private static List<App> byName(List<App> some) {
+        Collections.sort(some, (a, b) -> a.name.compareToIgnoreCase(b.name));
         return some;
     }
 
     private List<App> by(String maker) {
         List<App> some = new ArrayList<>();
         for (App a : catalog.apps) if (a.maker.equals(maker)) some.add(a);
-        return some;
+        return byName(some);
     }
 
     private List<App> updates() {
         List<App> some = new ArrayList<>();
         for (App a : catalog.apps) if (!a.play && stateOf(a) == Phone.OLD && Phone.problem(this, a) == null) some.add(a);
-        return some;
+        return byName(some);
     }
 
     private void drawSections() {
-        List<String> all = new ArrayList<>(catalog.sections);
-        all.add(KEYPAD);
-        all.add(ALL);
-        all.add(PLAY);
-        for (String s : all) {
-            int n = inSection(s).size();
-            if (n > 0) counted(s, n, v -> go(SECTION, s));
-            if (s.equals(ALL)) counted("Who made them", makers().size(), v -> go(MAKERS, null));
-        }
+        for (String s : catalog.sections) section(s);
+        heading("More lists");
+        for (String s : new String[]{KEYPAD, ALL, PLAY}) section(s);
+    }
+
+    private void section(String name) {
+        int n = inSection(name).size();
+        if (n > 0) counted(name, n, v -> go(SECTION, name));
     }
 
     /** A row with a name and how many there are. */
@@ -555,9 +558,12 @@ public class StoreActivity extends Activity {
         add(c);
     }
 
-    /** All the makers, by name, with how many apps each has here. */
+    /** All the makers, by name (those that begin with a number last), with how many apps each has here. */
     private Map<String, Integer> makers() {
-        Map<String, Integer> all = new TreeMap<>(String.CASE_INSENSITIVE_ORDER);
+        Map<String, Integer> all = new TreeMap<>((a, b) -> {
+            boolean x = Character.isDigit(a.charAt(0)), y = Character.isDigit(b.charAt(0));
+            return x == y ? a.compareToIgnoreCase(b) : x ? 1 : -1;
+        });
         for (App a : catalog.apps) {
             Integer n = all.get(a.maker);
             all.put(a.maker, n == null ? 1 : n + 1);
@@ -670,6 +676,7 @@ public class StoreActivity extends Activity {
             if (j != null && j.step != Installer.DONE) busy.add(a);
             else if (stateOf(a) != Phone.NONE) rest.add(a);
         }
+        byName(rest);
         if (!busy.isEmpty()) heading("Installing");
         for (App a : busy) app(a);
         if (!old.isEmpty()) {
