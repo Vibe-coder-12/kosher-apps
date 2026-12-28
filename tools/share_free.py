@@ -25,7 +25,11 @@ def main():
     if seen.returncode:
         gh('release', 'create', TAG, '--title', 'Free apps', '--notes', NOTES, '--latest=false')
     have = {a['name'] for a in json.loads(seen.stdout)['assets']} if not seen.returncode else set()
-    for package in (HERE / 'free.txt').read_text('utf-8').split():
+    packages = (HERE / 'free.txt').read_text('utf-8').split()
+    for n in have:       # apps no longer in free.txt
+        if n.split('_')[0] not in packages:
+            gh('release', 'delete-asset', TAG, n, '-y')
+    for package in packages:
         try:
             code = json.loads(fetch(f'https://f-droid.org/api/v1/packages/{package}'))['suggestedVersionCode']
             names = [f'{package}_{code}_src.tar.gz', f'{package}_{code}.apk']      # the source first

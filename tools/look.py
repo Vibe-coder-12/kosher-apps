@@ -2,7 +2,8 @@
 """Looks for apps that could be added: python3 -I tools/look.py <Android build-tools folder>
 
 For every maker or repository in look.txt, prints the APK files of its newest release, and what is inside
-the ones that aren't too big. Nothing is added by itself: apps.json is written by hand.
+the ones that aren't too big. Then the apps in F-Droid (all with a free licence) that have to do with
+Yiddishkeit. Nothing is added by itself: apps.json is written by hand.
 """
 import json, re, sys, tempfile
 from concurrent.futures import ThreadPoolExecutor
@@ -38,6 +39,16 @@ def one(tools, repo):
     return '\n'.join(out)
 
 
+def free():
+    words = re.compile(r'\b(jew|jewish|judaism|hebrew|yiddish|zmanim|siddur|torah|tehillim|talmud|halach\w*|shabb\w*|kosher|omer|luach|mishnah?)\b', re.I)
+    for package, app in json.loads(fetch('https://f-droid.org/repo/index-v2.json'))['packages'].items():
+        m = app['metadata']
+        texts = [str(m.get(k, {}).get('en-US', '')) for k in ('name', 'summary', 'description')]
+        if found := words.findall(' '.join(texts)):
+            print('F-Droid:', package, '|', texts[0], '|', texts[1], '|', m.get('license'), '|', m.get('sourceCode'), '|',
+                  ' '.join(sorted({f.lower() for f in found})))
+
+
 def main():
     repos = []
     for name in (HERE / 'look.txt').read_text('utf-8').split():
@@ -48,6 +59,7 @@ def main():
     with ThreadPoolExecutor(4) as pool:
         for text in pool.map(lambda r: one(sys.argv[1], r), repos):
             print(text, flush=True)
+    free()
 
 
 if __name__ == '__main__':

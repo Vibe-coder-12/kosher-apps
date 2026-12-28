@@ -115,7 +115,7 @@ def make(app, old, tools, ready):
     before = old.get(app['id'])
     try:
         url, digest = address(app)
-        if digest and before and digest == before['sha256'] and before['cert'] == app.get('cert'):
+        if digest and before and (digest, app.get('cert')) == (before.get('sha256'), before.get('cert')):
             return dict(before, **base, url=url), None      # not changed: no need to download it again
         with tempfile.TemporaryDirectory() as tmp:
             apk = f"{ready}/{app['id']}.apk" if ready else f'{tmp}/app.apk'
