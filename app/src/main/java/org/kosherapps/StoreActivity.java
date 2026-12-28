@@ -34,7 +34,6 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.InputMethodManager;
-import android.widget.Button;
 import android.widget.EditText;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
@@ -56,25 +55,29 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
 /**
- * The one screen: four tabs (Apps, Makers, My apps, Settings) and the pages that open from them. No adverts, no
+ * The one screen: three tabs at the bottom (Apps, My apps, Settings) and the pages that open from them. No adverts, no
  * links and no web pages; an app that only Google Play has is opened in Google Play.
  *
- * Keys: 2/8 or up/down move, 4/6 or left/right change tab, OK/5 chooses, 1/3 jump five rows, 0 looks for
+ * Keys: 2/8 or up/down move, 4/6 or left/right move sideways, and at the side change tab, OK/5 chooses, 1/3 jump five rows, 0 looks for
  * newer versions, # searches, Menu opens the settings, Back goes back.
  */
 public class StoreActivity extends Activity {
-    private static final int BG = Color.rgb(0x12, 0x1A, 0x26);
-    private static final int CARD = Color.rgb(0x1F, 0x2B, 0x3D);
+    private static final int BG = Color.rgb(0x0E, 0x14, 0x1F);
+    private static final int CARD = Color.rgb(0x1B, 0x25, 0x36);
     private static final int ACCENT = Color.rgb(0x3D, 0x8B, 0xFD);
+    private static final int BLUE = Color.rgb(0x2A, 0x64, 0xC4);
     private static final int LIGHT = Color.rgb(0x7F, 0xB5, 0xFF);
     private static final int TEXT = Color.WHITE;
     private static final int DIM = Color.rgb(0xA8, 0xB4, 0xC4);
     private static final int WARM = Color.rgb(0xFF, 0xC8, 0x3D);
     private static final int GREEN = Color.rgb(0x6F, 0xD6, 0x8F);
 
-    static final int APPS = 0, MAKERS = 1, MINE = 2, SETTINGS = 3, SECTION = 4, DETAILS = 5, SEARCH = 6, ABOUT = 7, MORE = 8, MAKER = 9;
-    private static final String[] TABS = {"Apps", "Makers", "My apps", "Settings"};
-    private static final String ALL = "All apps, A to Z", KEYPAD = "Good with a keypad", PLAY = "Only in Google Play";
+    static final int APPS = 0, MINE = 1, SETTINGS = 2, SECTION = 3, DETAILS = 4, SEARCH = 5, ABOUT = 6, MORE = 7, MAKERS = 8, MAKER = 9;
+    private static final String[] TABS = {"Apps", "My apps", "Settings"};
+    private static final int[] TAB_ICONS = {R.drawable.ic_apps, R.drawable.ic_mine, R.drawable.ic_options};
+    private static final String ALL = "All apps, A to Z", KEYPAD = "Good with a keypad", PLAY = "Only in Google Play",
+            NEW = "Newest versions", MAKER_LIST = "Developers";
+    private static final int NEWEST = 40;        // how many apps "Newest versions" shows
     private static final long STALE = 6 * 3600_000L;
 
     /** A page that was left to open another one, to come back to the same place. */
@@ -96,7 +99,12 @@ public class StoreActivity extends Activity {
     private String waiting;
 
     private TextView title, state;
-    private final Button[] tabs = new Button[TABS.length];
+    private View back, seek, refresh, pill;
+    private final LinearLayout[] tabs = new LinearLayout[TABS.length];
+    /** The rows and tiles that can be chosen, in the order they are on the page. */
+    private final List<View> spots = new ArrayList<>();
+    /** The size of the screen in dp. */
+    private int wide, high;
     private View tabBar;
     private EditText box;
     private ScrollView scroll;
@@ -115,7 +123,7 @@ public class StoreActivity extends Activity {
         super.onCreate(saved);
         catalog = Catalog.get(this);
         getWindow().setStatusBarColor(BG);
-        getWindow().setNavigationBarColor(BG);
+        getWindow().setNavigationBarColor(CARD);
         build();
         Updates.schedule(this, false);
         PackageInfo own = Phone.info(this, getPackageName());
@@ -285,50 +293,50 @@ public class StoreActivity extends Activity {
     // --- the parts that stay
 
     private void build() {
+        wide = getResources().getConfiguration().screenWidthDp;
+        high = getResources().getConfiguration().screenHeightDp;
         LinearLayout root = column();
         root.setBackgroundColor(BG);
-        root.setPadding(dp(6), dp(4), dp(6), 0);
+        LinearLayout page = column();
+        page.setPadding(dp(roomy() ? 12 : 6), dp(roomy() ? 8 : 4), dp(roomy() ? 12 : 6), 0);
+        root.addView(page, new LinearLayout.LayoutParams(-1, 0, 1));
 
         LinearLayout top = row();
+        back = icon(R.drawable.ic_back, "Back", v -> back());
+        top.addView(back, new LinearLayout.LayoutParams(dp(wide < 300 ? 32 : 40), dp(44)));
         LinearLayout names = column();
-        names.setPadding(dp(8), dp(2), dp(4), dp(2));
-        title = line("", 18, TEXT, true);
+        names.setPadding(dp(6), dp(2), dp(4), dp(2));
+        title = line("", roomy() ? 22 : wide < 300 ? 16 : 18, TEXT, true);
         state = line("", 12, DIM);
         names.addView(title);
         names.addView(state);
         top.addView(names, new LinearLayout.LayoutParams(0, -2, 1));
-        top.addView(icon(R.drawable.ic_search, "Search", v -> search()), new LinearLayout.LayoutParams(dp(44), dp(44)));
-        top.addView(icon(R.drawable.ic_refresh, "Look for newer versions", v -> look()), new LinearLayout.LayoutParams(dp(44), dp(44)));
-        root.addView(top);
+        seek = icon(R.drawable.ic_search, "Search", v -> search());
+        refresh = icon(R.drawable.ic_refresh, "Look for newer versions", v -> look());
+        top.addView(seek, new LinearLayout.LayoutParams(dp(44), dp(44)));
+        top.addView(refresh, new LinearLayout.LayoutParams(dp(44), dp(44)));
+        page.addView(top);
 
-        LinearLayout bar = row();
-        bar.setBackground(round(CARD, 18));
-        bar.setPadding(dp(3), dp(3), dp(3), dp(3));
-        for (int i = 0; i < TABS.length; i++) {
-            final int t = i;
-            Button b = new Button(this);
-            b.setText(TABS[i]);
-            b.setAllCaps(false);
-            b.setTextSize(TypedValue.COMPLEX_UNIT_SP, getResources().getConfiguration().screenWidthDp < 300 ? 12 : 14);
-            b.setSingleLine(true);
-            b.setPadding(0, 0, 0, 0);
-            b.setMinWidth(0);
-            b.setMinimumWidth(0);
-            b.setMinHeight(0);
-            b.setMinimumHeight(0);
-            b.setStateListAnimator(null);
-            b.setFocusable(false);      // the keys 4/6 and left/right change tab
-            b.setOnClickListener(v -> tab(t));
-            tabs[i] = b;
-            bar.addView(b, new LinearLayout.LayoutParams(0, dp(34), new float[]{0.8f, 1.05f, 1.45f, 1.15f}[i]));
-        }
-        tabBar = bar;
-        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-1, -2);
-        lp.topMargin = dp(3);
-        root.addView(bar, lp);
+        LinearLayout find = row();      // on a large screen; on a small one the magnifier is enough
+        find.setBackground(round(CARD, 24));
+        find.setPadding(dp(14), 0, dp(14), 0);
+        ImageView glass = new ImageView(this);
+        glass.setImageResource(R.drawable.ic_search);
+        glass.setImageTintList(ColorStateList.valueOf(DIM));
+        find.addView(glass);
+        TextView hint = text("Search apps and developers", 15, DIM, false);
+        hint.setPadding(dp(10), 0, 0, 0);
+        find.addView(hint);
+        find.setOnClickListener(v -> search());
+        find.setFocusable(false);
+        pill = find;
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-1, dp(46));
+        lp.topMargin = dp(6);
+        lp.bottomMargin = dp(4);
+        page.addView(find, lp);
 
         box = new EditText(this);
-        box.setHint("Name, maker or subject");
+        box.setHint("Name, developer or subject");
         box.setSingleLine(true);
         box.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
         box.setImeOptions(EditorInfo.IME_ACTION_SEARCH | EditorInfo.IME_FLAG_NO_EXTRACT_UI);
@@ -352,15 +360,43 @@ public class StoreActivity extends Activity {
         });
         lp = new LinearLayout.LayoutParams(-1, -2);
         lp.topMargin = dp(3);
-        root.addView(box, lp);
+        page.addView(box, lp);
 
         scroll = new ScrollView(this);
         scroll.setFocusable(false);
         list = column();
         list.setPadding(0, dp(4), 0, dp(8));
         scroll.addView(list);
-        root.addView(scroll, new LinearLayout.LayoutParams(-1, 0, 1));
+        page.addView(scroll, new LinearLayout.LayoutParams(-1, 0, 1));
+
+        LinearLayout bar = row();
+        bar.setBackgroundColor(CARD);
+        bar.setPadding(dp(4), dp(3), dp(4), dp(3));
+        for (int i = 0; i < TABS.length; i++) {
+            final int t = i;
+            LinearLayout b = row();
+            b.setOrientation(roomy() ? LinearLayout.VERTICAL : LinearLayout.HORIZONTAL);
+            b.setGravity(Gravity.CENTER);
+            ImageView v = new ImageView(this);
+            v.setImageResource(TAB_ICONS[i]);
+            int size = dp(roomy() ? 24 : 16);
+            b.addView(v, new LinearLayout.LayoutParams(size, size));
+            TextView name = line(TABS[i], roomy() || wide < 300 ? 12 : 13, DIM);
+            name.setPadding(roomy() ? 0 : dp(wide < 300 ? 3 : 5), 0, 0, 0);
+            b.addView(name, new LinearLayout.LayoutParams(-2, -2));
+            b.setFocusable(false);      // the keys 4/6 and left/right change tab
+            b.setOnClickListener(x -> tab(t));
+            tabs[i] = b;
+            bar.addView(b, new LinearLayout.LayoutParams(0, dp(roomy() ? 50 : 30), i == MINE ? 1.3f : 1));
+        }
+        tabBar = bar;
+        root.addView(bar);
         setContentView(root);
+    }
+
+    /** A smartphone's screen, and not a small one with keys under it. */
+    private boolean roomy() {
+        return wide >= 340 && high >= 520;
     }
 
     // --- moving between pages
@@ -378,7 +414,7 @@ public class StoreActivity extends Activity {
         p.page = page;
         p.section = section;
         p.app = open;
-        p.row = list.indexOfChild(list.getFocusedChild());
+        p.row = spots.indexOf(current());
         p.y = scroll.getScrollY();
         path.push(p);
         page = to;
@@ -409,10 +445,10 @@ public class StoreActivity extends Activity {
         open = p.app;
         hideKeyboard();
         draw(false);
-        View v = p.row >= 0 && p.row < list.getChildCount() ? list.getChildAt(p.row) : null;
+        View v = p.row >= 0 && p.row < spots.size() ? spots.get(p.row) : null;
         scroll.post(() -> {
             scroll.scrollTo(0, p.y);
-            if (v != null && v.isFocusable()) v.requestFocus();
+            if (v != null) v.requestFocus();
         });
         return true;
     }
@@ -425,25 +461,32 @@ public class StoreActivity extends Activity {
     // --- drawing
 
     private void draw(boolean keep) {
-        View had = list.getFocusedChild();
-        int row = list.indexOfChild(had), y = scroll.getScrollY();
+        View had = current();
+        int row = spots.indexOf(had), y = scroll.getScrollY();
         Object tag = had == null ? null : had.getTag();
+        boolean home = page < TABS.length;
         box.setVisibility(page == SEARCH ? View.VISIBLE : View.GONE);
-        tabBar.setVisibility(page == SEARCH || page == DETAILS || page == MORE ? View.GONE : View.VISIBLE);
-        int under = page < TABS.length ? page : path.isEmpty() ? APPS : path.peekLast().page;
+        pill.setVisibility(page == APPS && roomy() ? View.VISIBLE : View.GONE);
+        back.setVisibility(home ? View.GONE : View.VISIBLE);
+        seek.setVisibility(page == SEARCH || page == APPS && roomy() ? View.GONE : View.VISIBLE);
+        refresh.setVisibility(home ? View.VISIBLE : View.GONE);
+        tabBar.setVisibility(home || page == SECTION || page == MAKERS || page == MAKER ? View.VISIBLE : View.GONE);
+        int under = home ? page : path.isEmpty() ? APPS : path.peekLast().page, updates = updates().size();
         for (int i = 0; i < tabs.length; i++) {
             boolean on = i == under;
-            tabs[i].setTextColor(on ? TEXT : DIM);
-            tabs[i].setTypeface(Typeface.DEFAULT, on ? Typeface.BOLD : Typeface.NORMAL);
-            tabs[i].setBackground(on ? round(ACCENT, 15) : new ColorDrawable(Color.TRANSPARENT));
+            ((ImageView) tabs[i].getChildAt(0)).setImageTintList(ColorStateList.valueOf(on ? LIGHT : DIM));
+            TextView name = (TextView) tabs[i].getChildAt(1);
+            name.setText(i == MINE && updates > 0 ? TABS[i] + " (" + updates + ")" : TABS[i]);
+            name.setTextColor(on ? TEXT : i == MINE && updates > 0 ? WARM : DIM);
+            name.setTypeface(Typeface.DEFAULT, on ? Typeface.BOLD : Typeface.NORMAL);
+            tabs[i].setBackground(on ? round(Color.rgb(0x2B, 0x3E, 0x5C), 14) : new ColorDrawable(Color.TRANSPARENT));
         }
-        int updates = updates().size();
-        tabs[MINE].setText(updates == 0 ? TABS[MINE] : TABS[MINE] + " (" + updates + ")");
         header();
         // Without this the search box would take the selection while the rows are changed
         list.setDescendantFocusability(ViewGroup.FOCUS_AFTER_DESCENDANTS);
         boolean typing = box.hasFocus() && page == SEARCH;
         list.removeAllViews();
+        spots.clear();
         switch (page) {
             case APPS: drawSections(); break;
             case MINE: drawMine(); break;
@@ -459,7 +502,7 @@ public class StoreActivity extends Activity {
         if (typing) return;
         View to = null;
         if (keep && tag != null) to = list.findViewWithTag(tag);       // the same row, wherever it is now
-        if (to == null && keep && row >= 0 && row < list.getChildCount()) to = list.getChildAt(row);
+        if (to == null && keep && row >= 0 && row < spots.size()) to = spots.get(row);
         if (to == null || !to.isFocusable()) to = firstRow();
         if (to != null) to.requestFocus();
         final int at = keep ? y : 0;
@@ -468,17 +511,27 @@ public class StoreActivity extends Activity {
     }
 
     private View firstRow() {
-        for (int i = 0; i < list.getChildCount(); i++) if (list.getChildAt(i).isFocusable()) return list.getChildAt(i);
-        return null;
+        return spots.isEmpty() ? null : spots.get(0);
+    }
+
+    /** What the keys have selected, or null. */
+    private View current() {
+        View v = list.findFocus();
+        return spots.contains(v) ? v : null;
     }
 
     private void header() {
         App a = catalog.of(open);
         boolean one = (page == DETAILS || page == MORE) && a != null;
         title.setText(page == SECTION || page == MAKER ? section : one ? a.name : page == ABOUT ? "About" : page == SEARCH ? "Search"
-                : "Kosher Apps");
-        String s = one ? "by " + a.maker : page == MAKER ? "All of their apps in this list" : page == MAKERS ? makers().size() + " makers, by name" : shown().size() + " apps, list of " + date(catalog.made);
+                : page == MAKERS ? MAKER_LIST : page == APPS ? "Kosher Apps" : TABS[page]);
+        String s = one ? "by " + a.maker : page == SECTION ? count(inSection(section).size()) : page == MAKER ? count(by(section).size())
+                : page == MAKERS ? makers().size() + " developers, by name" : shown().size() + " apps, list of " + date(catalog.made);
         state.setText(news.isEmpty() || one ? s : news);
+    }
+
+    private static String count(int n) {
+        return n == 1 ? "1 app" : n + " apps";
     }
 
     private static String date(String iso) {
@@ -512,9 +565,18 @@ public class StoreActivity extends Activity {
 
     private List<App> inSection(String name) {
         if (name.equals(PLAY)) return apart();
+        if (name.equals(NEW)) return newest();
         List<App> some = new ArrayList<>();
         for (App a : shown()) if (name.equals(ALL) || (name.equals(KEYPAD) ? a.keypad : a.section.equals(name))) some.add(a);
         return byName(some);
+    }
+
+    /** The apps whose developers brought out a version last, the newest first. */
+    private List<App> newest() {
+        List<App> some = new ArrayList<>();
+        for (App a : shown()) if (!a.play && !a.released.isEmpty() && Phone.problem(this, a) == null) some.add(a);
+        Collections.sort(some, (a, b) -> b.released.compareTo(a.released));
+        return some.size() > NEWEST ? new ArrayList<>(some.subList(0, NEWEST)) : some;
     }
 
     private static List<App> byName(List<App> some) {
@@ -535,44 +597,146 @@ public class StoreActivity extends Activity {
     }
 
     private void drawSections() {
-        for (String s : catalog.sections) section(s);
+        int n = updates().size();
+        if (n > 0) {
+            LinearLayout c = card();
+            c.setOrientation(LinearLayout.HORIZONTAL);
+            c.setGravity(Gravity.CENTER_VERTICAL);
+            c.setBackground(selectable(14, Color.rgb(0x1E, 0x43, 0x7E)));
+            c.setTag("updates");
+            c.addView(text(n == 1 ? "1 update is ready" : n + " updates are ready", 15, TEXT, true), new LinearLayout.LayoutParams(0, -2, 1));
+            c.addView(text("Show", 14, LIGHT, true));
+            c.setOnClickListener(v -> tab(MINE));
+            add(c);
+            if (roomy()) ((LinearLayout.LayoutParams) c.getLayoutParams()).bottomMargin = dp(8);
+        }
+        List<View> tiles = new ArrayList<>();
+        for (String s : catalog.sections) section(tiles, s);
+        grid(tiles);
         heading("More lists");
-        for (String s : new String[]{KEYPAD, ALL, PLAY}) section(s);
+        tiles = new ArrayList<>();
+        for (String s : new String[]{NEW, KEYPAD, ALL}) section(tiles, s);
+        tiles.add(tile(MAKER_LIST, makers().size() + " in all", v -> go(MAKERS, null)));
+        section(tiles, PLAY);
+        grid(tiles);
     }
 
-    private void section(String name) {
+    private void section(List<View> to, String name) {
         int n = inSection(name).size();
-        if (n > 0) counted(name, n, v -> go(SECTION, name));
+        if (n > 0) to.add(tile(name, count(n), v -> go(SECTION, name)));
     }
 
-    /** A row with a name and how many there are. */
-    private void counted(String name, int n, View.OnClickListener click) {
+    /** The picture and the colour of a category; one that is new in the list gets the plain ones. */
+    private static int[] look(String name) {
+        switch (name) {
+            case "Siddur and Tehillim": return new int[]{R.drawable.cat_siddur, 0xFF3D7DE0};
+            case "Zmanim and Luach": return new int[]{R.drawable.cat_zmanim, 0xFFC98A1B};
+            case "Torah and Shiurim": return new int[]{R.drawable.cat_torah, 0xFF8559C9};
+            case "Kashrus": return new int[]{R.drawable.cat_kashrus, 0xFF2F9A5F};
+            case "News and Radio": return new int[]{R.drawable.cat_news, 0xFFC4504F};
+            case "Music": return new int[]{R.drawable.cat_music, 0xFFC04B8C};
+            case "Phone and Keyboard": return new int[]{R.drawable.cat_phone, 0xFF1F93A3};
+            case "Maps and Travel": return new int[]{R.drawable.cat_maps, 0xFFCF6A2C};
+            case "Tools": return new int[]{R.drawable.cat_tools, 0xFF64748B};
+            case NEW: return new int[]{R.drawable.cat_new, 0xFF34455F};
+            case KEYPAD: return new int[]{R.drawable.cat_keypad, 0xFF34455F};
+            case ALL: return new int[]{R.drawable.cat_all, 0xFF34455F};
+            case MAKER_LIST: return new int[]{R.drawable.cat_makers, 0xFF34455F};
+            case PLAY: return new int[]{R.drawable.cat_play, 0xFF34455F};
+            default: return new int[]{R.drawable.cat_other, 0xFF64748B};
+        }
+    }
+
+    /** A category: its picture, its name and how much is in it. */
+    private View tile(String name, String under, View.OnClickListener click) {
+        int size = roomy() ? 40 : 32;
         LinearLayout c = card();
         c.setOrientation(LinearLayout.HORIZONTAL);
         c.setGravity(Gravity.CENTER_VERTICAL);
-        c.setPadding(dp(12), dp(10), dp(12), dp(10));
+        c.setBackground(selectable(14));
+        c.setPadding(dp(roomy() ? 10 : 7), dp(roomy() ? 12 : 5), dp(6), dp(roomy() ? 12 : 5));
+        c.setMinimumHeight(dp(roomy() ? 74 : columns() == 1 ? 42 : 54));
         c.setTag("row:" + name);
-        c.addView(text(name, 16, TEXT, true), new LinearLayout.LayoutParams(0, -2, 1));
-        c.addView(text(String.valueOf(n), 14, DIM, false));
+        ImageView v = new ImageView(this);
+        int[] look = look(name);
+        v.setImageResource(look[0]);
+        v.setPadding(dp(size / 5), dp(size / 5), dp(size / 5), dp(size / 5));
+        v.setBackground(round(look[1], size / 3));
+        c.addView(v, new LinearLayout.LayoutParams(dp(size), dp(size)));
+        LinearLayout t = column();
+        t.setPadding(dp(roomy() ? 10 : 8), 0, 0, 0);
+        TextView n = text(name, roomy() || columns() == 1 ? 15 : 13, TEXT, true);
+        n.setMaxLines(2);
+        n.setEllipsize(TextUtils.TruncateAt.END);
+        t.addView(n);
+        t.addView(line(under, roomy() ? 12 : 11, DIM));
+        c.addView(t, new LinearLayout.LayoutParams(0, -2, 1));
         c.setOnClickListener(click);
+        return c;
+    }
+
+    private int columns() {
+        return wide >= 600 ? 3 : wide >= 300 ? 2 : 1;
+    }
+
+    /** Puts tiles beside each other, as many as the screen has room for. */
+    private void grid(List<View> tiles) {
+        int columns = columns(), gap = dp(roomy() ? 4 : 2);
+        for (int i = 0; i < tiles.size(); i += columns) {
+            LinearLayout r = new LinearLayout(this);
+            r.setBaselineAligned(false);
+            for (int j = i; j < i + columns; j++) {
+                LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(0, -1, 1);     // all as high as the highest
+                lp.setMargins(j == i ? 0 : gap, 0, j == i + columns - 1 ? 0 : gap, 0);
+                r.addView(j < tiles.size() ? spot(tiles.get(j)) : new View(this), lp);
+            }
+            LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-1, -2);
+            lp.bottomMargin = 2 * gap;
+            list.addView(r, lp);
+        }
+    }
+
+    /** A developer, with the names of the apps. */
+    private void maker(String name, List<App> apps) {
+        LinearLayout c = card();
+        c.setOrientation(LinearLayout.HORIZONTAL);
+        c.setGravity(Gravity.CENTER_VERTICAL);
+        c.setTag("row:" + name);
+        LinearLayout t = column();
+        t.addView(line(name, 16, TEXT, true));
+        List<String> names = new ArrayList<>();
+        for (App a : byName(apps)) names.add(a.name);
+        t.addView(line(TextUtils.join(", ", names), 12, DIM));
+        c.addView(t, new LinearLayout.LayoutParams(0, -2, 1));
+        TextView n = text(String.valueOf(apps.size()), 14, DIM, false);
+        n.setPadding(dp(8), 0, dp(4), 0);
+        c.addView(n);
+        c.setOnClickListener(v -> go(MAKER, name));
         add(c);
     }
 
-    /** All the makers, by name (those that begin with a number last), with how many apps each has here. */
-    private Map<String, Integer> makers() {
-        Map<String, Integer> all = new TreeMap<>((a, b) -> {
+    /** All the makers, by name (those that begin with a number last), with their apps. */
+    private Map<String, List<App>> makers() {
+        Map<String, List<App>> all = new TreeMap<>((a, b) -> {
             boolean x = Character.isDigit(a.charAt(0)), y = Character.isDigit(b.charAt(0));
             return x == y ? a.compareToIgnoreCase(b) : x ? 1 : -1;
         });
         for (App a : catalog.apps) {
-            Integer n = all.get(a.maker);
-            all.put(a.maker, n == null ? 1 : n + 1);
+            List<App> some = all.get(a.maker);
+            if (some == null) all.put(a.maker, some = new ArrayList<>());
+            some.add(a);
         }
         return all;
     }
 
     private void drawMakers() {
-        for (Map.Entry<String, Integer> m : makers().entrySet()) counted(m.getKey(), m.getValue(), v -> go(MAKER, m.getKey()));
+        String now = "";
+        for (Map.Entry<String, List<App>> m : makers().entrySet()) {
+            char c = Character.toUpperCase(m.getKey().charAt(0));
+            String s = Character.isLetter(c) ? String.valueOf(c) : "0 to 9";
+            if (!s.equals(now)) heading(now = s);
+            maker(m.getKey(), m.getValue());
+        }
     }
 
     private void drawSection() {
@@ -580,8 +744,8 @@ public class StoreActivity extends Activity {
             drawApps(inSection(section), "");
             return;
         }
-        note(Phone.store(this) == null ? "The makers of these give them only through Google Play, which is not on this phone, so they can't be installed from here."
-                : "The makers of these give them only through Google Play. Choosing one opens it there.");
+        note(Phone.store(this) == null ? "The developers of these give them only through Google Play, which is not on this phone, so they can't be installed from here."
+                : "The developers of these give them only through Google Play. Choosing one opens it there.");
         String now = "";
         for (String s : catalog.sections) {
             for (App a : apart()) {
@@ -620,9 +784,9 @@ public class StoreActivity extends Activity {
         c.setOrientation(LinearLayout.HORIZONTAL);
         c.setGravity(Gravity.CENTER_VERTICAL);
         c.setTag("app:" + a.id);
-        c.addView(picture(a, 40));
+        c.addView(picture(a, roomy() ? 52 : 40));
         LinearLayout t = column();
-        t.setPadding(dp(10), 0, 0, 0);
+        t.setPadding(dp(roomy() ? 12 : 10), 0, 0, 0);
         t.addView(line(a.name, 16, why == null ? TEXT : DIM, true));
         t.addView(line("by " + a.maker, 12, LIGHT));
         TextView under;
@@ -633,11 +797,32 @@ public class StoreActivity extends Activity {
         else if (why != null) under = line(why, 12, DIM);
         else if (s == Phone.OLD) under = line("Update ready", 12, WARM);
         else if (s != Phone.NONE) under = line("On your phone", 12, GREEN);
-        else under = line(a.sizeText(), 12, DIM);
+        else under = line(roomy() ? a.about : section != null && page == SECTION && section.equals(NEW) ? date(a.released) : a.sizeText(), 12, DIM);
         t.addView(under);
         c.addView(t, new LinearLayout.LayoutParams(0, -2, 1));
+        if (roomy()) quick(c, a, why, s, j != null && j.step != Installer.DONE);
         c.setOnClickListener(v -> go(DETAILS, a.id));
         add(c);
+    }
+
+    /** For a finger: what can be done with an app straight from the list. With keys it is on the app's page. */
+    private void quick(LinearLayout row, App a, String why, int s, boolean busy) {
+        if (busy) return;
+        boolean own = s != Phone.NONE && getPackageManager().getLaunchIntentForPackage(a.pkg) != null && !a.pkg.equals(getPackageName());
+        String name = !a.play && why == null && s == Phone.OLD ? "Update" : own ? "Open" : a.play || why != null || s != Phone.NONE ? null : "Install";
+        if (name == null) return;
+        TextView b = text(name, 13, name.equals("Open") ? LIGHT : TEXT, true);
+        b.setPadding(dp(14), dp(8), dp(14), dp(8));
+        b.setBackground(round(name.equals("Open") ? Color.rgb(0x2B, 0x3A, 0x52) : BLUE, 16));
+        b.setTag("quick:" + a.id);
+        b.setFocusable(false);
+        b.setOnClickListener(v -> {
+            if (name.equals("Open")) openApp(a);
+            else install(a);
+        });
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-2, -2);
+        lp.leftMargin = dp(8);
+        row.addView(b, lp);
     }
 
     /** The app's own icon, or its first letter. */
@@ -705,16 +890,16 @@ public class StoreActivity extends Activity {
 
         LinearLayout top = row();
         top.setPadding(dp(8), dp(6), dp(8), dp(8));
-        top.addView(picture(a, 56));
+        top.addView(picture(a, roomy() ? 76 : 56));
         LinearLayout t = column();
         t.setPadding(dp(12), 0, 0, 0);
-        t.addView(text(a.name, 18, TEXT, true));
+        t.addView(text(a.name, roomy() ? 21 : 18, TEXT, true));
         if (a.other != null && !a.other.isEmpty()) {
             TextView o = text(a.other, 14, LIGHT, false);
             o.setTextDirection(View.TEXT_DIRECTION_LTR);        // beside the icon, not at the far side
             t.addView(o, new LinearLayout.LayoutParams(-2, -2));
         }
-        t.addView(text("Made by " + a.maker, 14, LIGHT, true));
+        t.addView(text("Developer: " + a.maker, 14, LIGHT, true));
         t.addView(text(a.section, 12, DIM, false));
         top.addView(t, new LinearLayout.LayoutParams(0, -2, 1));
         list.addView(top);
@@ -754,23 +939,30 @@ public class StoreActivity extends Activity {
             }
         }
 
-        // Whether it fits
         LinearLayout c = card();
+        c.setTag("about");
+        c.addView(text(a.about, 14, TEXT, false));
+        add(c);
+
+        // Whether it fits
+        c = card();
         c.setTag("fit");
         c.addView(text(why != null ? "Not for this phone" : a.play ? "From Google Play" : "Fits this phone", 15, why == null ? GREEN : WARM, true));
         StringBuilder b = new StringBuilder(why == null ? "" : why);
         if (why == null && a.play) b.append("Google Play shows whether it fits this phone");
         if (s == Phone.OTHER) line(b, "The one on your phone came from another place, such as Google Play, and has to be updated there");
         for (String w : Phone.warnings(this, a)) line(b, w);
-        for (String n : a.notes) line(b, n);
         if (a.keypad && why == null) line(b, "Works with the keys of a keypad phone");
         if (b.length() > 0) c.addView(text(b.toString(), 13, DIM, false));
         add(c);
 
-        c = card();
-        c.setTag("about");
-        c.addView(text(a.about, 14, TEXT, false));
-        add(c);
+        if (!a.notes.isEmpty()) {
+            c = card();
+            c.setTag("notes");
+            c.addView(text("Good to know", 15, WARM, true));
+            for (String n : a.notes) c.addView(text(n, 13, DIM, false));
+            add(c);
+        }
 
         if (!a.play || !a.more.isEmpty()) {
             List<String> in = new ArrayList<>();
@@ -784,11 +976,11 @@ public class StoreActivity extends Activity {
         int others = by(a.maker).size() - 1;
         String credit = a.credit == null ? "" : a.credit;
         if (others > 0) {
-            c = action("Made by " + a.maker, credit, v -> go(MAKER, a.maker));
+            c = action("Developer: " + a.maker, credit, v -> go(MAKER, a.maker));
             c.addView(text(others == 1 ? "See their other app" : "See their " + others + " other apps", 13, LIGHT, false));
         } else if (!credit.isEmpty()) {
             c = card();
-            c.addView(text("Made by " + a.maker, 16, TEXT, true));
+            c.addView(text("Developer: " + a.maker, 16, TEXT, true));
             c.addView(text(credit, 12, DIM, false));
         } else c = null;
         if (c != null) {
@@ -822,7 +1014,7 @@ public class StoreActivity extends Activity {
             return;
         }
         lines("What it does", a.more);
-        lines("New in version " + a.version + ", in the maker's words", a.news);
+        lines("New in version " + a.version + ", in the developer's words", a.news);
         heading("The app");
         List<String[]> all = new ArrayList<>();
         if (!a.play) {
@@ -833,7 +1025,7 @@ public class StoreActivity extends Activity {
         }
         all.add(new String[]{"Without a touch screen", a.keypad ? "Works with keys" : "Not known"});
         facts(all);
-        note("Made by " + a.maker + (a.credit.isEmpty() ? "" : "\n" + a.credit) + "\nComes from " + (a.play ? "Google Play" : "the maker's page on GitHub: " + a.page())
+        note("Developer: " + a.maker + (a.credit.isEmpty() ? "" : "\n" + a.credit) + "\nComes from " + (a.play ? "Google Play" : "the developer's page on GitHub: " + a.page())
                 + "\nAndroid's name for it: " + a.pkg);
     }
 
@@ -942,16 +1134,23 @@ public class StoreActivity extends Activity {
     private void drawAbout() {
         PackageInfo own = Phone.info(this, getPackageName());
         note("Kosher Apps " + (own == null ? "" : own.versionName) + "\nA store of heimish apps, and apps made to suit a frum home. No adverts, no links and no browser.");
-        note("Where the apps come from: the store downloads each app straight from the page where its maker publishes it, and installs it only if it is signed by that maker. Apps that only Google Play has are opened there.");
-        note("The apps belong to their makers, whose names are on each one, and who have not approved this store. Being in the list is not a hechsher: nobody has checked every zman, halacha or text in them. For halacha, ask your Rav.");
-        note("Keys: 2 and 8 move, 4 and 6 change tab, 5 or OK opens, 1 and 3 jump, 0 looks for newer versions, # searches, Menu opens the settings.");
+        note("Where the apps come from: the store downloads each app straight from the page where its developer publishes it, and installs it only if it is signed by that developer. Apps that only Google Play has are opened there.");
+        note("The apps belong to their developers, whose names are on each one, and who have not approved this store. Being in the list is not a hechsher: nobody has checked every zman, halacha or text in them. For halacha, ask your Rav.");
+        note("Keys: 2 and 8 move, 4 and 6 move sideways and change tab, 5 or OK opens, 1 and 3 jump, 0 looks for newer versions, # searches, Menu opens the settings.");
     }
 
     // --- pieces
 
-    private void add(View v) {
+    /** Makes something one of those that the keys can select. */
+    private View spot(View v) {
         v.setFocusable(true);
         v.setFocusableInTouchMode(false);
+        spots.add(v);
+        return v;
+    }
+
+    private void add(View v) {
+        spot(v);
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-1, -2);
         lp.bottomMargin = dp(4);
         list.addView(v, lp);
@@ -962,11 +1161,11 @@ public class StoreActivity extends Activity {
         t.setGravity(Gravity.CENTER);
         t.setPadding(dp(12), dp(9), dp(12), dp(9));
         StateListDrawable s = new StateListDrawable();
-        GradientDrawable on = (GradientDrawable) round(ACCENT, 10);
+        GradientDrawable on = (GradientDrawable) round(ACCENT, 12);
         on.setStroke(dp(2), TEXT);
         s.addState(new int[]{android.R.attr.state_focused}, on);
         s.addState(new int[]{android.R.attr.state_pressed}, on);
-        s.addState(new int[]{}, round(name.equals("Remove") || name.equals("Stop") ? CARD : Color.rgb(0x2A, 0x5F, 0xAE), 10));
+        s.addState(new int[]{}, round(name.equals("Remove") || name.equals("Stop") ? CARD : BLUE, 12));
         t.setBackground(s);
         t.setTag("button:" + name);
         t.setOnClickListener(click);
@@ -1114,14 +1313,14 @@ public class StoreActivity extends Activity {
         if (typing) return super.dispatchKeyEvent(e);
         switch (k) {
             case KeyEvent.KEYCODE_5: case KeyEvent.KEYCODE_DPAD_CENTER: case KeyEvent.KEYCODE_ENTER: {
-                View v = list.getFocusedChild();
+                View v = current();
                 if (first && v == null) move(1);
                 else if (first && v.hasOnClickListeners()) v.performClick();
                 return true;
             }
             case KeyEvent.KEYCODE_4: case KeyEvent.KEYCODE_DPAD_LEFT:
             case KeyEvent.KEYCODE_6: case KeyEvent.KEYCODE_DPAD_RIGHT:
-                if (first && page < TABS.length) tab((page + (k == KeyEvent.KEYCODE_4 || k == KeyEvent.KEYCODE_DPAD_LEFT ? TABS.length - 1 : 1)) % TABS.length);
+                if (first) sideways(k == KeyEvent.KEYCODE_4 || k == KeyEvent.KEYCODE_DPAD_LEFT ? -1 : 1);
                 return true;
             case KeyEvent.KEYCODE_1: case KeyEvent.KEYCODE_3:
                 if (down) for (int i = 0; i < 5; i++) move(k == KeyEvent.KEYCODE_1 ? -1 : 1);
@@ -1140,9 +1339,22 @@ public class StoreActivity extends Activity {
         }
     }
 
+    /** To the tile beside this one; where there is none, to the next tab. */
+    private void sideways(int by) {
+        View now = current();
+        int i = spots.indexOf(now) + by;
+        if (now != null && now.getParent() != list && i >= 0 && i < spots.size() && spots.get(i).getParent() == now.getParent()) select(spots.get(i));
+        else if (page < TABS.length) tab((page + by + TABS.length) % TABS.length);
+    }
+
+    /** The row of the page that something is in. */
+    private View line(View v) {
+        return v.getParent() == list ? v : (View) v.getParent();
+    }
+
     /** To the next row; a row taller than the screen is scrolled through first. */
     private void move(int by) {
-        View now = list.getFocusedChild();
+        View now = current();
         if (page == SEARCH && box.hasFocus()) {
             if (by > 0 && firstRow() != null) {
                 hideKeyboard();
@@ -1155,15 +1367,22 @@ public class StoreActivity extends Activity {
             return;
         }
         int height = scroll.getHeight(), y = scroll.getScrollY(), step = height / 2;
-        if (by > 0 && now.getBottom() > y + height || by < 0 && now.getTop() < y) {
-            scroll.smoothScrollBy(0, by * Math.min(step, by > 0 ? now.getBottom() - y - height + dp(8) : y - now.getTop() + dp(8)));
+        View row = line(now);
+        if (by > 0 && row.getBottom() > y + height || by < 0 && row.getTop() < y) {
+            scroll.smoothScrollBy(0, by * Math.min(step, by > 0 ? row.getBottom() - y - height + dp(8) : y - row.getTop() + dp(8)));
             return;
         }
-        for (int i = list.indexOfChild(now) + by; i >= 0 && i < list.getChildCount(); i += by) {
-            if (list.getChildAt(i).isFocusable()) {
-                select(list.getChildAt(i));
-                return;
+        for (int i = spots.indexOf(now) + by; i >= 0 && i < spots.size(); i += by) {
+            View next = line(spots.get(i));
+            if (next == row) continue;
+            int column = row == now ? 0 : ((ViewGroup) row).indexOfChild(now);      // the same column, if that row has it
+            while (by > 0 && column > 0 && i + 1 < spots.size() && line(spots.get(i + 1)) == next) {
+                i++;
+                column--;
             }
+            if (by < 0) while (next != spots.get(i) && ((ViewGroup) next).indexOfChild(spots.get(i)) > column) i--;
+            select(spots.get(i));
+            return;
         }
         if (by < 0 && page == SEARCH) box.requestFocus();
         else scroll.smoothScrollTo(0, by < 0 ? 0 : list.getHeight());
@@ -1177,7 +1396,8 @@ public class StoreActivity extends Activity {
             v.requestFocus();
         }
         int height = scroll.getHeight(), y = scroll.getScrollY();
-        int top = v.getTop() - dp(26), bottom = v.getBottom() + dp(8);      // with a heading above it
+        View row = line(v);
+        int top = row.getTop() - dp(26), bottom = row.getBottom() + dp(8);      // with a heading above it
         if (top < y || v.getHeight() + dp(34) > height) scroll.smoothScrollTo(0, Math.max(0, top));
         else if (bottom > y + height) scroll.smoothScrollTo(0, bottom - height);
     }

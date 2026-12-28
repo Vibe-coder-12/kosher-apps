@@ -135,7 +135,7 @@ final class Installer {
         } catch (Problem e) {
             fail(j, e.getMessage());
         } catch (Net.Refused e) {
-            fail(j, e.code == 404 ? "The maker has taken this file away" : "The maker's site did not answer properly. Try again later");
+            fail(j, e.code == 404 ? "The developer has taken this file away" : "The developer's site did not answer properly. Try again later");
         } catch (IOException e) {
             if (j.stop) jobs.remove(a.id, j);
             else fail(j, "The download did not work. Check the connection and try again");
@@ -164,7 +164,7 @@ final class Installer {
         PackageInfo i = c.getPackageManager().getPackageArchiveInfo(file.getPath(), 0);
         if (i == null) throw new Problem("The file did not arrive properly. Try again");
         if (!a.pkg.equals(i.packageName)) throw new Problem("Not installed: the file is not the app it should be");
-        if (!Phone.certificates(c, a.pkg, file).contains(a.cert)) throw new Problem("Not installed: the file is not signed by the app's maker");
+        if (!Phone.certificates(c, a.pkg, file).contains(a.cert)) throw new Problem("Not installed: the file is not signed by the app's developer");
         PackageInfo own = Phone.info(c, a.pkg);
         if (own != null && Phone.code(own) > Phone.code(i)) throw new Problem("The phone already has a newer one");
         // The maker's newest file may already be another than the one in the list: don't offer the listed one again
