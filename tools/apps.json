@@ -501,6 +501,19 @@
    "file": "Licht-[\\d.]+\\.apk"
   },
   {
+   "id": "hebrew-calendar",
+   "name": "Hebrew Calendar",
+   "other": "לוח עברי",
+   "maker": "attam5740",
+   "section": "Zmanim and Luach",
+   "about": "A luach with the date, parsha and zmanim on the lock screen and home screen, Yomim Tovim, yahrzeits with reminders, and a reader for Chumash, Tehillim, Tanya and Daf Yomi. In Hebrew and English.",
+   "package": "com.hebrewcal",
+   "cert": "ee18a6f0bf933b57909c998112e3729684bddab36d856246045e3fcf27323a60",
+   "url": "https://github.com/attam5740/hebrewcal-android/releases/download/v1.29/Hebrew-Calendar-v1.29.apk",
+   "repo": "attam5740/hebrewcal-android",
+   "file": "Hebrew-Calendar-v[\\d.]+\\.apk"
+  },
+  {
    "id": "halacha-clock",
    "name": "Halacha Clock",
    "maker": "motiml77",

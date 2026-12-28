@@ -482,7 +482,7 @@ public class StoreActivity extends Activity {
 
     /** Those the settings allow: without the ones that don't fit, or that need Google Play, if chosen so. */
     private List<App> shown() {
-        boolean all = Phone.prefs(this).getBoolean("unfit", true), play = Phone.prefs(this).getBoolean("play", true);
+        boolean all = Phone.prefs(this).getBoolean("unfit", true), play = Phone.prefs(this).getBoolean("play", Phone.store(this) != null);
         List<App> some = new ArrayList<>();
         for (App a : catalog.apps) if ((play || !a.play) && (all || Phone.problem(this, a) == null)) some.add(a);
         return some;
@@ -744,6 +744,9 @@ public class StoreActivity extends Activity {
         List<App> found = new ArrayList<>();
         for (App a : shown()) if (a.matches(typed)) found.add(a);
         drawApps(found, "Nothing found");
+        List<String> hidden = new ArrayList<>();
+        for (App a : catalog.apps) if (a.play && a.matches(typed) && !found.contains(a)) hidden.add(a.name);
+        if (!hidden.isEmpty()) note("Only in Google Play: " + TextUtils.join(", ", hidden));
     }
 
     private void drawSettings() {
@@ -762,7 +765,7 @@ public class StoreActivity extends Activity {
         add(c);
         setting("Look for updates", "wifi", true, "On Wi-Fi only", "On mobile data too", "Not on Shabbos or Yom Tov");
         setting("Apps that don't fit this phone", "unfit", true, "Shown", "Hidden", "");
-        setting("Apps from Google Play", "play", true, "Shown", "Hidden", "");
+        setting("Apps from Google Play", "play", Phone.store(this) != null, "Shown", "Hidden", Phone.store(this) != null ? "" : "This phone has no Google Play");
         if (!Phone.mayInstall(this)) {
             c = action("Allow installing apps", "Android has not allowed the store to install apps yet", v -> {
                 try {

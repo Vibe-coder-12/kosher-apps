@@ -6,9 +6,9 @@
 
 - `tools/apps.json` is written by hand: id, name, maker, section, about, `package`, `cert` (SHA-256 of the maker's signing certificate) and where the file is: `url` (a fixed address), or also `repo` + `file` (GitHub's newest release with a file name matching the pattern; `url` is then only the last one known). `play: true`: only in Google Play, nothing is downloaded. `keypad`: known to work with keys. `other`: a Hebrew name, for the search.
 - `tools/make_catalog.py` downloads each file, reads it with aapt2 and apksigner, and writes `app/src/main/assets/catalog.json`. A file with another package name or certificate is refused and the old entry stays. To add an app: write it without `cert`, run the script, check what it prints, then fill in `package` and `cert`. `tools/icons/<id>.png` (96 px) is for apps whose icon is only a drawing.
-- `catalog.yml` runs it every day and pushes the new list; the phones download it from `raw.githubusercontent.com` (`Catalog.ADDRESS`). If its form ever changes, old stores must still read it: raise `format` only with a new address.
+- `catalog.yml` runs it every day (what it printed, such as refused files, is on the `list-log` branch) and pushes the new list; the phones download it from `raw.githubusercontent.com` (`Catalog.ADDRESS`). If its form ever changes, old stores must still read it: raise `format` only with a new address.
 - `tools/free.txt` (package names): apps with a free licence that F-Droid has. `share_free.py` puts F-Droid's APK and its source on the `free-apps` release; the app's entry then has `repo` = this repository. F-Droid signs with its own key, so such a copy doesn't update one from Google Play.
-- `tools/look.txt` (makers or repositories): `look.yml` prints what their newest releases hold, to `found.txt` on the `look` branch. Nothing is added by itself.
+- `tools/look.txt` (makers or repositories): `look.yml` prints what their newest releases hold, to `found.txt` on the `look` branch. Nothing is added by itself. It also lists the apps in F-Droid that have to do with Yiddishkeit.
 - Only files from the makers' own pages on GitHub, or free ones as above. Not APKMirror (doesn't allow other apps to download) or Uptodown (terms forbid it), and no copies uploaded by others.
 
 ## Files (app/src/main/java/org/kosherapps)

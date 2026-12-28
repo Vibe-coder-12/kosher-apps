@@ -19,7 +19,7 @@ from the browser, and later to allow Kosher Apps to install apps.
   release here. It is installed only if it has the signature written in the list.
 - **Updates:** one tap for all, a notification, or by itself on Android 12 and newer where Android allows
   it. Nothing is done by itself on Shabbos or Yom Tov.
-- **Google Play:** apps that only Google Play has are opened there. They can be hidden in the settings.
+- **Google Play:** apps that only Google Play has are opened there. On a phone without Google Play they are hidden; the settings can show or hide them.
 - **Keypad phones:** 2/8 move, 4/6 change tab, OK or 5 opens, 1/3 jump, 0 looks for newer versions,
   # searches, Menu opens the settings.
 
