@@ -3459,6 +3459,29 @@
    "file": "jtech-v[\\d.]+\\.apk"
   },
   {
+   "id": "mitmachim-plus",
+   "name": "Mitmachim+",
+   "other": "מתמחים+ מתמחים טופ",
+   "maker": "elchanan1816",
+   "section": "Phone and Keyboard",
+   "about": "The forum Mitmachim Top, about computers, phones and technology, in an app of its own. In Hebrew.",
+   "more": [
+    "Read, search, write and answer",
+    "Keeps threads on the phone, to read without the internet",
+    "Private messages, chats and alerts for new answers",
+    "Also works on phones filtered by NetFree, says the developer"
+   ],
+   "credit": "Not made by the forum itself. © רב יהודה פרחים",
+   "notes": [
+    "An open forum with pictures: anyone can write there, and nobody checks it first. Links to other sites open in the phone's browser, if it has one"
+   ],
+   "package": "community.mitmachim.reader",
+   "cert": "0af6f3e3379f1d10fe640537ce186f6288fff587d9e97e8367c7364344a45f77",
+   "url": "https://github.com/elchanan1816/mitmachim-plus-releases/releases/download/v0.7.1/mitmachim-plus-0.7.1-build54-release.apk",
+   "repo": "elchanan1816/mitmachim-plus-releases",
+   "file": "mitmachim-plus-[\\d.]+-build\\d+-release\\.apk"
+  },
+  {
    "id": "movitop",
    "name": "Movitop",
    "other": "מובי טופ תחבורה ציבורית",
