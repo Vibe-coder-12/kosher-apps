@@ -45,4 +45,5 @@ jobs:
           git config user.name "build bot"
           git config user.email "build@users.noreply.github.com"
           git commit -m "Newer versions in the list"
+          git pull -q --rebase
           git push
