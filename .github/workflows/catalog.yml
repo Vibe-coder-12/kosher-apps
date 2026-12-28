@@ -1,5 +1,5 @@
-# Every six hours (and when the list of apps is changed): asks the makers' pages for newer versions, checks each
-# file's package name and signature, and saves the new list, which the store on the phones then downloads.
+# Every six hours (and when the list of apps is changed): asks the makers' pages for newer versions, checks
+# each file's package name and signature, and saves the new list, which the store on the phones then downloads.
 name: Update the list of apps
 
 on:
@@ -26,6 +26,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main     # as it is now, not as it was when this run was asked for: another run may have just finished
       - name: Pass on apps with a free licence
         env:
           GH_TOKEN: ${{ github.token }}
