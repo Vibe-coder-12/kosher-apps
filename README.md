@@ -15,7 +15,11 @@ from the browser, and later to allow Kosher Apps to install apps.
 - **Sections and search**, in English and Hebrew, also with other spellings.
 - **Details of each app:** version, size, what it can ask to use, and whether it fits your phone. "More details"
   has what the app does, what is new in it and where it comes from.
-- **New:** a tab with the apps that came into the store lately.
+- **New:** a list of the apps that came into the store lately.
+- **Safety scan:** every app's file is scanned before it comes into the list, and again every week: for viruses (ClamAV),
+  spying apps (Echap's list) and addresses of bad websites. The app's page shows the day, and also whether there is code for adverts or for
+  counting its use in it. An app in which something harmful is found is taken out, and the store tells whoever has it.
+  No scan finds everything.
 - **Similar apps:** a siddur's page leads to the other siddurim, a zmanim app's to the other zmanim apps, and so on.
 - **Who made it** is on every app, with whose work it is built on, and there is a list of all the developers.
 - **Install, open and remove.** The file comes straight from the page or website where the app's maker publishes it,
@@ -26,7 +30,7 @@ from the browser, and later to allow Kosher Apps to install apps.
 - **New apps** on GitHub are looked for every day, and added after somebody has looked at them. Developers: give your
   repository the topic `kosher-apps`, or fill in the "Suggest an app" form under Issues.
 - **Google Play:** apps that only Google Play has are opened there. On a phone without Google Play they have a section of their own.
-- **Keypad phones:** 2/8 move, 4/6 change tab, OK or 5 opens, 1/3 jump, 0 looks for newer versions,
+- **Keypad phones:** 2/8 move, 4/6 change tab (4 goes back from an app's page), OK or 5 opens, 1/3 jump, 0 looks for newer versions,
   # searches, Menu opens the settings.
 
 Being in the list is not a hechsher: nobody has checked every zman, halacha or text in the apps.
@@ -40,6 +44,7 @@ Being in the list is not a hechsher: nobody has checked every zman, halacha or t
 | `tools/apps.json` | The list of apps, written by hand |
 | `tools/make_catalog.py` | Looks up the newest versions, checks them and makes `catalog.json` |
 | `tools/share_free.py`, `tools/free.txt` | Passes on apps whose free licence allows it, with their source code |
+| `tools/scan.py` | The safety scan |
 | `tools/look.py`, `tools/look.txt` | Looks at makers' pages for apps that could be added |
 | `app/src/main/assets/catalog.json` | The list the store shows; the phones download it from here |
 | `app/src/main/java/org/kosherapps/` | The store's code (Java) |

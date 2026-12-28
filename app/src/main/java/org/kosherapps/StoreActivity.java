@@ -65,19 +65,19 @@ import java.util.concurrent.Executors;
 public class StoreActivity extends Activity {
     private static final int WHITE = Color.WHITE;      // on blue, and on the coloured pictures
     /** From one colour to the other: the top of the page, what can be pressed, and the news of updates. */
-    private static final int[] TOP = {0xFF2C4BCB, 0xFF7A3FD0}, PRESS = {0xFF2F62E0, 0xFF6A45DB}, BANNER = {0xFFB4470F, 0xFFC02F62};
-    private static final int PALE = 0xFFDDE3FF;      // small writing on those
+    private static final int[] TOP = {0xFF24385A, 0xFF2E556D}, PRESS = {0xFF2F62E0, 0xFF6A45DB}, BANNER = {0xFFB4470F, 0xFFC02F62};
+    private static final int PALE = 0xFFD5DFEA;      // small writing on those
     /** The colours, dark or light: LIGHT is for small headings, QUIET lies under "Open", SHADE is a card's shadow. */
     private int BG, CARD, ACCENT, LIGHT, TEXT, DIM, WARM, GREEN, QUIET, SHADE;
     /** Rubik, which has Hebrew letters too. */
     private static Typeface plain, strong;
 
-    static final int APPS = 0, FRESH = 1, MINE = 2, SETTINGS = 3, SECTION = 4, DETAILS = 5, SEARCH = 6, ABOUT = 7, MORE = 8, MAKERS = 9,
-            MAKER = 10, KIND = 11;
-    private static final String[] TABS = {"Apps", "New", "My apps", "Settings"};
-    private static final int[] TAB_ICONS = {R.drawable.ic_apps, R.drawable.ic_new, R.drawable.ic_mine, R.drawable.ic_options};
+    static final int APPS = 0, MINE = 1, SETTINGS = 2, SECTION = 3, DETAILS = 4, SEARCH = 5, ABOUT = 6, MORE = 7, MAKERS = 8,
+            MAKER = 9, KIND = 10, FRESH = 11;
+    private static final String[] TABS = {"Apps", "My apps", "Settings"};
+    private static final int[] TAB_ICONS = {R.drawable.ic_apps, R.drawable.ic_mine, R.drawable.ic_options};
     private static final String ALL = "All apps, A to Z", KEYPAD = "Good with a keypad", PLAY = "Only in Google Play",
-            MAKER_LIST = "Developers";
+            MAKER_LIST = "Developers", NEW = "New";
     private static final long STALE = 6 * 3600_000L;
     private static final int MOST_NEW = 40;
 
@@ -458,7 +458,10 @@ public class StoreActivity extends Activity {
     }
 
     private void search() {
-        if (page == SEARCH) return;
+        if (page == SEARCH) {
+            box.requestFocus();
+            return;
+        }
         go(SEARCH, null);
         box.setText("");
         box.requestFocus();
@@ -503,14 +506,14 @@ public class StoreActivity extends Activity {
         back.setVisibility(home ? View.GONE : View.VISIBLE);
         seek.setVisibility(page == SEARCH || page == APPS && roomy() ? View.GONE : View.VISIBLE);
         refresh.setVisibility(home ? View.VISIBLE : View.GONE);
-        tabBar.setVisibility(home || page == SECTION || page == MAKERS || page == MAKER || page == KIND ? View.VISIBLE : View.GONE);
-        int under = home ? page : path.isEmpty() ? APPS : path.peekLast().page, updates = updates().size();
+        tabBar.setVisibility(home || page == SECTION || page == MAKERS || page == MAKER || page == KIND || page == FRESH ? View.VISIBLE : View.GONE);
+        int under = under(), updates = updates().size();
         for (int i = 0; i < tabs.length; i++) {
             boolean on = i == under;
-            ((ImageView) tabs[i].getChildAt(0)).setImageTintList(ColorStateList.valueOf(on ? 0xFF3F4FD6 : PALE));
+            ((ImageView) tabs[i].getChildAt(0)).setImageTintList(ColorStateList.valueOf(on ? 0xFF2A4A66 : PALE));
             TextView name = (TextView) tabs[i].getChildAt(1);
             name.setText(i == MINE && updates > 0 ? TABS[i] + " (" + updates + ")" : TABS[i]);
-            name.setTextColor(on ? 0xFF1F2A6B : i == MINE && updates > 0 ? 0xFFFFDC73 : PALE);
+            name.setTextColor(on ? 0xFF1F3350 : i == MINE && updates > 0 ? 0xFFFFDC73 : PALE);
             name.setTypeface(on ? strong : plain);
             tabs[i].setBackground(on ? round(WHITE, 17) : new ColorDrawable(Color.TRANSPARENT));
         }
@@ -545,6 +548,11 @@ public class StoreActivity extends Activity {
         scroll.post(() -> scroll.scrollTo(0, at));
     }
 
+    /** The tab that the page belongs to. */
+    private int under() {
+        return page < TABS.length ? page : path.isEmpty() ? APPS : path.peekLast().page;
+    }
+
     private View firstRow() {
         return spots.isEmpty() ? null : spots.get(0);
     }
@@ -561,7 +569,7 @@ public class StoreActivity extends Activity {
         title.setText(page == SECTION || page == MAKER || page == KIND ? section : one ? a.name : page == ABOUT ? "About" : page == SEARCH ? "Search"
                 : page == MAKERS ? MAKER_LIST : page == APPS ? "Kosher Apps" : page == FRESH ? "New in the store" : TABS[page]);
         String s = one ? "by " + a.maker : page == SECTION ? count(inSection(section).size()) : page == MAKER ? count(by(section).size())
-                : page == KIND ? count(kind(section).size()) : page == FRESH ? count(fresh().size()) + ", the newest first" : page == MAKERS ? makers().size() + " developers, by name" : shown().size() + " apps, list of " + date(catalog.made);
+                : page == KIND ? count(kind(section).size()) : page == FRESH ? (fresh().isEmpty() ? "None yet" : count(fresh().size()) + ", the newest first") : page == MAKERS ? makers().size() + " developers, by name" : shown().size() + " apps, list of " + date(catalog.made);
         state.setText(news.isEmpty() || one ? s : news);
     }
 
@@ -641,7 +649,7 @@ public class StoreActivity extends Activity {
             if (!a.added.equals(now)) heading("Added " + date(now = a.added));
             app(a);
         }
-        if (now.isEmpty()) note("Apps that are added to the store show here.");
+        if (now.isEmpty()) note("Nothing yet. Apps that are added to the store from now on show here.");
     }
 
     private List<App> updates() {
@@ -650,7 +658,24 @@ public class StoreActivity extends Activity {
         return byName(some);
     }
 
+    /** Apps on this phone in which the scan found something harmful. */
+    private void harmful() {
+        for (App a : catalog.harmful) {
+            PackageInfo own = Phone.info(this, a.pkg);
+            if (own == null || Phone.code(own) != a.code) continue;
+            LinearLayout c = card();
+            c.setTag("harmful:" + a.pkg);
+            c.addView(text("Better to remove " + a.name, 15, WARM, true));
+            c.addView(text("The safety scan found something harmful in version " + a.version + ", which is on your phone. It was taken out of the store.", 13, TEXT, false));
+            c.addView(text("Remove", 14, LIGHT, true));
+            c.setBackground(selectable(14));
+            c.setOnClickListener(v -> remove(a));
+            add(c);
+        }
+    }
+
     private void drawSections() {
+        harmful();
         int n = updates().size();
         if (n > 0) {
             LinearLayout c = card();
@@ -672,6 +697,8 @@ public class StoreActivity extends Activity {
         tiles = new ArrayList<>();
         for (String s : new String[]{KEYPAD, ALL}) section(tiles, s);
         tiles.add(tile(MAKER_LIST, makers().size() + " in all", v -> go(MAKERS, null)));
+        int fresh = fresh().size();
+        tiles.add(tile(NEW, fresh == 0 ? "Nothing yet" : count(fresh), v -> go(FRESH, null)));
         section(tiles, PLAY);
         grid(tiles);
     }
@@ -696,6 +723,7 @@ public class StoreActivity extends Activity {
             case KEYPAD: return new int[]{R.drawable.cat_keypad, 0xFF10808F, 0xFF0E5C78, 0};
             case ALL: return new int[]{R.drawable.cat_all, 0xFF2F6FDB, 0xFF2A4BB0, 0};
             case MAKER_LIST: return new int[]{R.drawable.cat_makers, 0xFF8350D0, 0xFF5B35A5, 0};
+            case NEW: return new int[]{R.drawable.ic_new, 0xFFC23F88, 0xFF8E2F87, 0};
             case PLAY: return new int[]{R.drawable.cat_play, 0xFF1F8450, 0xFF12633F, 0};
             default: return new int[]{R.drawable.cat_other, 0xFF5D6B85, 0xFF414C68};
         }
@@ -1062,6 +1090,25 @@ public class StoreActivity extends Activity {
         if (own != null) all.add(new String[]{"On your phone", own.versionName == null ? "Yes" : own.versionName});
         if (!all.isEmpty()) facts(all);
 
+        c = card();
+        c.setTag("scan");
+        boolean clean = !a.play && !a.scanned.isEmpty();
+        c.addView(text(clean ? "Safety scan: nothing harmful found" : a.play ? "Not scanned by this store" : "Not scanned yet", 15, clean ? GREEN : DIM, true));
+        b = new StringBuilder();
+        if (a.play) b.append("Google Play has scans of its own");
+        if (clean) {
+            b.append("Looked for viruses, spying apps and bad websites on ").append(date(a.scanned));
+            if (a.partly) line(b, "It is very large, so not every part was scanned");
+            if (!a.ads.isEmpty()) line(b, "Has code for adverts in it: " + TextUtils.join(", ", a.ads));
+            if (!a.counts.isEmpty()) line(b, "Can report how it is used, through " + TextUtils.join(", ", a.counts));
+            if (a.services.contains("accessibility")) line(b, "Can ask for accessibility: to see and press what is on the screen");
+            if (a.services.contains("notification-listener")) line(b, "Can ask to read your notifications");
+            if (a.services.contains("device-admin")) line(b, "Can ask to manage the phone, such as locking it");
+            line(b, "No scan finds everything");
+        }
+        if (b.length() > 0) c.addView(text(b.toString(), 13, DIM, false));
+        add(c);
+
         if (!a.play) {
             c = card();
             c.setTag("may");
@@ -1238,7 +1285,7 @@ public class StoreActivity extends Activity {
         note("Kosher Apps " + (own == null ? "" : own.versionName) + "\nA store of heimish apps, and apps made to suit a frum home. No adverts, no links and no browser.");
         note("Where the apps come from: the store downloads each app straight from the page where its developer publishes it, and installs it only if it is signed by that developer. Apps that only Google Play has are opened there.");
         note("The apps belong to their developers, whose names are on each one, and who have not approved this store. Being in the list is not a hechsher: nobody has checked every zman, halacha or text in them. For halacha, ask your Rav.");
-        note("Keys: 2 and 8 move, 4 and 6 move sideways and change tab, 5 or OK opens, 1 and 3 jump, 0 looks for newer versions, # searches, Menu opens the settings.");
+        note("Keys: 2 and 8 move, 4 and 6 move sideways and change tab (on an app's page 4 goes back), 5 or OK opens, 1 and 3 jump, 0 looks for newer versions, # searches, Menu opens the settings.");
     }
 
     // --- pieces
@@ -1426,6 +1473,7 @@ public class StoreActivity extends Activity {
     @Override
     public boolean dispatchKeyEvent(KeyEvent e) {
         int k = e.getKeyCode();
+        if (k >= KeyEvent.KEYCODE_NUMPAD_0 && k <= KeyEvent.KEYCODE_NUMPAD_9) k += KeyEvent.KEYCODE_0 - KeyEvent.KEYCODE_NUMPAD_0;
         boolean typing = page == SEARCH && box.hasFocus();
         boolean down = e.getAction() == KeyEvent.ACTION_DOWN, first = down && e.getRepeatCount() == 0;
         int move = k == KeyEvent.KEYCODE_DPAD_UP ? -1 : k == KeyEvent.KEYCODE_DPAD_DOWN ? 1 : 0;
@@ -1464,12 +1512,13 @@ public class StoreActivity extends Activity {
         }
     }
 
-    /** To the tile beside this one; where there is none, to the next tab. */
+    /** To the tile beside this one; where there is none, to the next tab. On an app's page, which has no tabs: left goes back. */
     private void sideways(int by) {
         View now = current();
         int i = spots.indexOf(now) + by;
         if (now != null && now.getParent() != list && i >= 0 && i < spots.size() && spots.get(i).getParent() == now.getParent()) select(spots.get(i));
-        else if (page < TABS.length) tab((page + by + TABS.length) % TABS.length);
+        else if (tabBar.getVisibility() == View.VISIBLE) tab((under() + by + TABS.length) % TABS.length);
+        else if (by < 0) back();
     }
 
     /** The row of the page that something is in. */
@@ -1493,7 +1542,7 @@ public class StoreActivity extends Activity {
         }
         int height = scroll.getHeight(), y = scroll.getScrollY(), step = height / 2;
         View row = line(now);
-        if (by > 0 && row.getBottom() > y + height || by < 0 && row.getTop() < y) {
+        if (row.getHeight() > height - dp(34) && (by > 0 && row.getBottom() > y + height || by < 0 && row.getTop() < y)) {
             scroll.smoothScrollBy(0, by * Math.min(step, by > 0 ? row.getBottom() - y - height + dp(8) : y - row.getTop() + dp(8)));
             return;
         }

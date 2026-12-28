@@ -23,6 +23,8 @@ final class Catalog {
 
     final List<String> sections = new ArrayList<>();
     final List<App> apps = new ArrayList<>();
+    /** Taken out because something harmful was found: only name, package and version. */
+    final List<App> harmful = new ArrayList<>();
     String made = "";
 
     private static Catalog now;
@@ -34,6 +36,15 @@ final class Catalog {
         JSONArray s = o.getJSONArray("sections"), a = o.getJSONArray("apps");
         for (int i = 0; i < s.length(); i++) sections.add(s.getString(i));
         for (int i = 0; i < a.length(); i++) apps.add(App.from(a.getJSONObject(i)));
+        JSONArray h = o.optJSONArray("harmful");
+        for (int i = 0; h != null && i < h.length(); i++) {
+            App x = new App();
+            x.name = h.getJSONObject(i).getString("name");
+            x.pkg = h.getJSONObject(i).getString("package");
+            x.code = h.getJSONObject(i).getLong("code");
+            x.version = h.getJSONObject(i).getString("version");
+            harmful.add(x);
+        }
         if (apps.isEmpty()) throw new JSONException("empty");
     }
 

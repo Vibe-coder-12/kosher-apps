@@ -5,6 +5,7 @@ name: Update the list of apps
 on:
   schedule:
     - cron: '17 */6 * * *'
+    - cron: '47 3 * * 0'      # every week all files are scanned again: newer signatures may find more
   push:
     branches: [main]
     paths: ['tools/**']
@@ -13,6 +14,10 @@ on:
     branches: [main]
     types: [completed]
   workflow_dispatch:
+    inputs:
+      again:
+        description: Scan all files again
+        type: boolean
 
 permissions:
   contents: write
@@ -23,7 +28,7 @@ concurrency:
 jobs:
   list:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
         with:
@@ -38,8 +43,10 @@ jobs:
       - name: Make the list
         env:
           GH_TOKEN: ${{ github.token }}
+          SCAN: 1
+          AGAIN: ${{ (github.event.schedule == '47 3 * * 0' || inputs.again) && '--again' || '' }}
         run: |
-          python3 -I tools/make_catalog.py "$(ls -d "$ANDROID_HOME"/build-tools/3* | sort -V | tail -1)" | tee list.log
+          python3 -I tools/make_catalog.py "$(ls -d "$ANDROID_HOME"/build-tools/3* | sort -V | tail -1)" $AGAIN | tee list.log
           { echo '```'; cat free.log list.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - name: Keep what was printed on the "list-log" branch
         run: |
@@ -55,3 +62,5 @@ jobs:
           git commit -m "Newer versions in the list"
           git pull -q --rebase
           git push
+      - name: Say so if something harmful was found
+        run: "! grep HARMFUL list.log"

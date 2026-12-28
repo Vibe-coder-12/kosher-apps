@@ -26,6 +26,11 @@ final class App {
     String released;
     /** The day it came into the store; empty for those that were there from the beginning. */
     String added;
+    /** The day its file was scanned for harmful things; empty if it wasn't. `partly`: too large to be scanned to the end. */
+    String scanned = "";
+    boolean partly;
+    /** Whose code for adverts and for counting is in it, and "accessibility", "device-admin", "notification-listener". */
+    final List<String> ads = new ArrayList<>(), counts = new ArrayList<>(), services = new ArrayList<>();
     /** The maker's own website, if the file comes from there and not from GitHub. */
     String site;
     String url, version, sha256, cert, icon;
@@ -72,6 +77,11 @@ final class App {
         fill(a.more, o.optJSONArray("more"));
         fill(a.news, o.optJSONArray("news"));
         if (a.play) return a;
+        a.scanned = o.optString("scanned");
+        a.partly = o.optBoolean("partly");
+        fill(a.ads, o.optJSONArray("ads"));
+        fill(a.counts, o.optJSONArray("counts"));
+        fill(a.services, o.optJSONArray("services"));
         a.cert = o.getString("cert");
         a.icon = o.optString("icon");
         fill(a.permissions, o.optJSONArray("permissions"));

@@ -9,6 +9,9 @@ problem is printed. An app without "cert" is not added: its details are printed,
 written in by hand. GH_TOKEN is used to ask GitHub for the newest release ("repo" + "file"; without the token, "url", the last one known).
 "file2" and "url2": a second file of the same version, for phones with another kind of processor.
 With Pillow installed, the icons are made smaller.
+With SCAN set (as on GitHub), every new file is looked at by scan.py first, and what was not scanned before is
+downloaded for it. A harmful file does not come into the list; if it was in it already, the app is taken out and
+written under "harmful", so that the store warns whoever has it. "--again": all are downloaded and scanned anew.
 """
 import base64, datetime, hashlib, io, json, os, re, shutil, struct, subprocess, sys, tempfile, urllib.request, zipfile
 from concurrent.futures import ThreadPoolExecutor
@@ -19,6 +22,10 @@ except ImportError:
     Image = None
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import scan
+
+SCAN, AGAIN = bool(os.environ.get('SCAN')), '--again' in sys.argv
 OUT = HERE.parent / 'app/src/main/assets/catalog.json'
 ICON = 96           # the smallest icon size wanted, in pixels
 MOST_ICON = 30_000  # bytes
@@ -252,10 +259,44 @@ def look(tools, apk):
         'version': one(r"versionName='([^']*)'").lstrip('vV'), 'min': int(one(r"\n(?:minSdkVersion|sdkVersion):'(\d+)'", default='1')),
         'target': int(one(r"targetSdkVersion:'(\d+)'", default='1')), 'abis': abis, 'size': len(data),
         'sha256': hashlib.sha256(data).hexdigest(), 'certs': certificates(c.stdout),
+        'sha1s': re.findall(r'\bcertificate SHA-1 digest: ([0-9a-f]{40})\b', c.stdout),
         'permissions': sorted({p.split('.')[-1] for p in re.findall(r"uses-permission(?:-sdk-23)?: name='(android\.permission\.[^']+)'", b)}),
         'features': sorted(set(re.findall(r"\n  uses-feature: name='(android\.hardware\.(?:microphone|camera|telephony|bluetooth|nfc))'", b))),
         'icon': icon(tools, apk, b),
     }
+
+
+def safe(app, got, before, files):
+    """Has the files scanned; writes down what was found out. Raises IOError if they may not come into the list, and
+    Harmful if there is something harmful in them."""
+    hosts, partly = [], False
+    for file, x in files:
+        harm, told, h, p = scan.look(file, x['package'], x['sha1s'])
+        if harm:
+            raise Harmful('HARMFUL: ' + ', '.join(harm))
+        hosts += h
+        partly |= p
+        for k, v in told.items():
+            got[k] = sorted({*got.get(k, ()), *v})
+    if hosts and set(hosts) - set(app.get('allow', ())):
+        raise IOError('HELD, has addresses of bad websites in it: ' + ' '.join(sorted(set(hosts))[:10]))
+    if before and 'services' in before:
+        more = scan.SERIOUS & {*got['permissions'], *got['services']} - {*before['permissions'], *before['services'], *app.get('allow', ())}
+        if more:
+            raise IOError('HELD, the newer version also wants: ' + ' '.join(sorted(more)))
+    for k in ('ads', 'counts'):
+        if not got[k]:
+            del got[k]
+    if partly:
+        got['partly'] = True        # too large to be scanned to the end
+    got['scanned'] = datetime.date.today().isoformat()
+
+
+class Harmful(IOError):
+    pass
+
+
+BAD = []        # harmful, and in the list until now
 
 
 def make(app, old, tools, ready):
@@ -272,13 +313,13 @@ def make(app, old, tools, ready):
         base.update(news(rel, app))
         if app.get('direct'):       # from the maker's own website: looked at by hand, not again by every run
             base.update({k: app[k] for k in ('play', 'direct', 'site', 'released') if k in app})
-            if before and (before.get('url'), before.get('cert')) == (app['url'], app['cert']):
+            if before and (before.get('url'), before.get('cert')) == (app['url'], app['cert']) and not AGAIN and (not SCAN or 'scanned' in before):
                 got = dict(before, **base)
                 own_icon(app, got)
                 return got, None
         url, digest = file['browser_download_url'], (file.get('digest') or '').removeprefix('sha256:')
         same = not second or 'second' in before and (second.get('digest') or '').removeprefix('sha256:') == before['second']['sha256'] if before else False
-        if digest and same and (digest, app.get('cert')) == (before.get('sha256'), before.get('cert')):
+        if digest and same and not AGAIN and (not SCAN or 'scanned' in before) and (digest, app.get('cert')) == (before.get('sha256'), before.get('cert')):
             got = dict(before, **base, url=url)     # not changed: no need to download it again
             own_icon(app, got)
             if second:
@@ -287,21 +328,32 @@ def make(app, old, tools, ready):
                 got.pop('second', None)
             return got, None
         with tempfile.TemporaryDirectory() as tmp:
+            files = []
+
             def read(url, name):
                 apk = f'{ready or tmp}/{name}.apk'
                 if not ready:
                     fetch(url, apk)
-                return look_at(tools, apk)
+                x = look_at(tools, apk)
+                files.append((apk, x))
+                return x
             got = read(url, app['id'])
             two = second and read(second['browser_download_url'], app['id'] + '-2')
+            if not app.get('cert'):
+                return None, f"{app['id']}: new. package {got['package']}, cert {' '.join(got['certs'])}, wants {got['permissions']}"
+            for x in (got, two):
+                if x and (x['package'] != app['package'] or app['cert'] not in x['certs']):
+                    return kept, f"{app['id']}: REFUSED, package {x['package']} cert {' '.join(x['certs'])} is not the one expected"
+            if SCAN:
+                safe(app, got, before, files)
+    except Harmful as e:
+        if kept and kept.get('sha256') != got['sha256']:
+            return kept, f"{app['id']}: {e} (the version before it stays)"
+        BAD.append({k: got[k] for k in ('package', 'code', 'version')} | {'name': app['name']})
+        return None, f"{app['id']}: {e}"
     except Exception as e:
         return kept, f"{app['id']}: {e}"
-    certs = got.pop('certs')
-    if not app.get('cert'):
-        return None, f"{app['id']}: new. package {got['package']}, cert {' '.join(certs)}, wants {got['permissions']}"
-    for x in (dict(got, certs=certs), two):
-        if x and (x['package'] != app['package'] or app['cert'] not in x['certs']):
-            return kept, f"{app['id']}: REFUSED, package {x['package']} cert {' '.join(x['certs'])} is not the one expected"
+    del got['certs'], got['sha1s']
     got['cert'] = app['cert']
     own_icon(app, got)
     if two:
@@ -310,7 +362,7 @@ def make(app, old, tools, ready):
 
 
 def main():
-    tools, ready = sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None
+    tools, ready = sys.argv[1], next((x for x in sys.argv[2:] if x[0] != '-'), None)
     apps = json.loads((HERE / 'apps.json').read_text('utf-8'))
     saved = json.loads(OUT.read_text('utf-8')) if OUT.exists() else {}
     old = {a['id']: a for a in saved.get('apps', [])}
@@ -324,7 +376,11 @@ def main():
             a['added'] = datetime.date.today().isoformat()
         elif a and 'added' in old[a['id']]:
             a['added'] = old[a['id']]['added']
+    listed = {(a['package'], a.get('code')) for a, _ in made if a}
+    bad = {(b['package'], b['code']): b for b in saved.get('harmful', []) + BAD if (b['package'], b['code']) not in listed}
     new = {'format': 1, 'sections': apps['sections'], 'apps': [a for a, _ in made if a]}
+    if bad:
+        new['harmful'] = list(bad.values())
     if {k: v for k, v in saved.items() if k != 'made'} == new:
         print('nothing new')
         return
