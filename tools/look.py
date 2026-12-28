@@ -4,8 +4,10 @@
 For every maker or repository in look.txt, prints the APK files of its newest release, and what is inside
 the ones that aren't too big. Then the apps in F-Droid (all with a free licence) that have to do with
 Yiddishkeit. Nothing is added by itself: apps.json is written by hand.
+
+With REPOS set to a list of repositories, it only names the APK files on their release pages.
 """
-import json, re, sys, tempfile
+import json, os, re, sys, tempfile, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -49,7 +51,36 @@ def free():
                   ' '.join(sorted({f.lower() for f in found})))
 
 
+def wide(repos):
+    """Only names the APK files in the newest releases of many repositories: nothing is downloaded."""
+    ask = """%s: repository(owner: "%s", name: "%s") { nameWithOwner description stargazerCount licenseInfo { spdxId }
+      releases(first: 4, orderBy: {field: CREATED_AT, direction: DESC}) { nodes { tagName isDraft isPrerelease publishedAt
+        releaseAssets(first: 30) { nodes { name size downloadUrl downloadCount } } } } }"""
+    for i in range(0, len(repos), 40):
+        parts = [ask % ('r%d' % n, *re.sub(r'[^\w./-]', '', r).split('/')) for n, r in enumerate(repos[i:i + 40])]
+        req = urllib.request.Request(API + 'graphql', json.dumps({'query': '{' + ' '.join(parts) + '}'}).encode(),
+                                     {'Authorization': 'Bearer ' + os.environ['GH_TOKEN'], 'User-Agent': 'kosher-apps-catalog'})
+        try:
+            with urllib.request.urlopen(req, timeout=90) as r:
+                data = json.load(r).get('data') or {}
+        except Exception as e:
+            print('problem:', repos[i], e)
+            continue
+        for repo in filter(None, data.values()):
+            for rel in repo['releases']['nodes']:
+                files = [a for a in rel['releaseAssets']['nodes'] if a['name'].lower().endswith('.apk')]
+                if files and not rel['isDraft']:
+                    print('==', repo['nameWithOwner'], '|', repo['stargazerCount'], '|', (repo['licenseInfo'] or {}).get('spdxId'), '|',
+                          (repo['description'] or '').replace('\n', ' ')[:200], '|', rel['tagName'], (rel['publishedAt'] or '')[:10],
+                          'prerelease' if rel['isPrerelease'] else '')
+                    for a in files[:8]:
+                        print(a['downloadUrl'], a['size'], a['downloadCount'])
+                    break
+
+
 def main():
+    if os.environ.get('REPOS'):
+        return wide([r for r in os.environ['REPOS'].split() if r.count('/') == 1])
     repos = []
     for name in (HERE / 'look.txt').read_text('utf-8').split():
         if '/' in name:

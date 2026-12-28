@@ -6,6 +6,10 @@ on:
     branches: [main]
     paths: ['tools/look.*', '.github/workflows/look.yml']
   workflow_dispatch:
+    inputs:
+      repos:
+        description: Repositories to look through quickly, in place of look.txt
+        required: false
 
 permissions:
   contents: write
@@ -23,6 +27,7 @@ jobs:
       - name: Look
         env:
           GH_TOKEN: ${{ github.token }}
+          REPOS: ${{ inputs.repos }}
         run: python3 -I tools/look.py "$(ls -d "$ANDROID_HOME"/build-tools/3* | sort -V | tail -1)" 2>&1 | tee /tmp/found.txt
       - name: Save it
         run: |
