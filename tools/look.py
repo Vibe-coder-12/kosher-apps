@@ -5,7 +5,8 @@ For every maker or repository in look.txt, prints the APK files of its newest re
 the ones that aren't too big. Then the apps in F-Droid (all with a free licence) that have to do with
 Yiddishkeit. Nothing is added by itself: apps.json is written by hand.
 
-With REPOS set to a list of repositories, it only names the APK files on their release pages.
+With REPOS set to a list of repositories, it only names the APK files on their release pages, with the
+beginning of what the maker wrote about the app (and nothing about repositories without an APK).
 """
 import json, os, re, sys, tempfile, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -54,6 +55,7 @@ def free():
 def wide(repos):
     """Only names the APK files in the newest releases of many repositories: nothing is downloaded."""
     ask = """%s: repository(owner: "%s", name: "%s") { nameWithOwner description stargazerCount licenseInfo { spdxId }
+      about: object(expression: "HEAD:README.md") { ... on Blob { text } }
       releases(first: 4, orderBy: {field: CREATED_AT, direction: DESC}) { nodes { tagName isDraft isPrerelease publishedAt
         releaseAssets(first: 30) { nodes { name size downloadUrl downloadCount } } } } }"""
     for i in range(0, len(repos), 40):
@@ -75,6 +77,7 @@ def wide(repos):
                           'prerelease' if rel['isPrerelease'] else '')
                     for a in files[:8]:
                         print(a['downloadUrl'], a['size'], a['downloadCount'])
+                    print('  ', re.sub(r'<[^>]+>|https?://\S+|\s+', ' ', (repo['about'] or {}).get('text') or '')[:1500])
                     break
 
 
