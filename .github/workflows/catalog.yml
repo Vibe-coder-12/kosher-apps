@@ -8,6 +8,10 @@ on:
   push:
     branches: [main]
     paths: ['tools/**']
+  workflow_run:     # a new version of the store itself
+    workflows: ['Build APK']
+    branches: [main]
+    types: [completed]
   workflow_dispatch:
 
 permissions:

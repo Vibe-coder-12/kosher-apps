@@ -79,6 +79,8 @@ def address(app):
 # Lines in a maker's release text that say nothing to someone who uses the app
 NOT_NEWS = re.compile(r"""https?:|www\.|\||[0-9a-f]{32}|\b(apks?|aab|sdk|api|r8|gpl\w*|adb|ci|sha-?256|magisk|github|readme|windows|linux|macos)\b
     |@\w|\b(porn|sex|nud(e|ity)|dating|casino|gambl)\w*
+    |\.(zip|png|xml|kt|java|json)\b|(?-i:\b[a-z]+[A-Z][a-z]+[A-Z])|\(introduced\ with
+    |updated\ the\ release|לא\ השתנ|הגרסה\ הציבורית|גרסה\ ציבורית|^first\ release
     |changelog|new\ contributors|first\ contribution|co-authored|version\ ?code|built?\ (from|on)|automatic\ build|\bsign(ed|ing)\b|debug|download|install|commit
     |workflow|unreleased|nightly|pre-?release|robolectric|unit\ test|keystore|licen[cs]e|google\ play|bump|min\ ?sdk|automatically\ when|new\ in\ this|translations:|^merge\b|refactor|minif
     |הורד|מוריד|התקנ|מתקינ|מעדכנים|חתו[םמ]|בנייה|ווינדוס|גרסת\ ניסיון|רישיון|לבודקים|פותח\ על\ ידי|גרסת\ (תוכנה|ספרייה|קדם)|למי\ שיש|^גרסה\ [\d.]+\ של|בדיקות\ אוטומטיות
