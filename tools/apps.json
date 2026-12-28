@@ -652,7 +652,8 @@
    "cert": "bfc9e28b973b4dfc319d2d3c4ebc90f95ed8715c62cb93c2a1a13c59bdc3d378",
    "url": "https://github.com/SYKhayyat/Chovos_Hayom/releases/download/v1.0.2-main.d1ac05a/chovos-hayom-1.0.2-main.d1ac05a.apk",
    "repo": "SYKhayyat/Chovos_Hayom",
-   "file": "chovos-hayom-.+\\.apk"
+   "file": "chovos-hayom-.+\\.apk",
+   "prerelease": true
   },
   {
    "id": "torah-reader",
@@ -1086,6 +1087,57 @@
    "url": "https://github.com/AshiVered/QinPad/releases/download/1.1/app-debug.apk",
    "repo": "AshiVered/QinPad",
    "file": "app-debug\\.apk"
+  },
+  {
+   "id": "chinook",
+   "name": "Chinook Weather",
+   "maker": "auker-web",
+   "section": "Tools",
+   "about": "Weather for flip phones with keys, not for touchscreens: now, by the hour, by the day, and a rain map.",
+   "keypad": true,
+   "package": "com.novatool.chinook",
+   "cert": "087541078daf97d0d3abf35507c2550d2a7e35205fc896f7ce7e4a2960d8a477",
+   "url": "https://github.com/auker-web/chinook/releases/download/v1.0.50/chinook.apk",
+   "repo": "auker-web/chinook",
+   "file": "chinook\\.apk"
+  },
+  {
+   "id": "word-otzaria",
+   "name": "Word for Otzaria",
+   "other": "וורד לאוצריא",
+   "maker": "Yair Daniel",
+   "section": "Tools",
+   "about": "Writes and opens Word files, with a Hebrew spelling check. In Hebrew, works offline.",
+   "package": "com.otzaria_word_editor.android",
+   "cert": "9f43939365af56812ad5feccd072b6fa22d176f66e16c9da8154777b2d7a6765",
+   "url": "https://github.com/YairDaniel11/Word-for-Android/releases/download/v1.6.0/word-android-v1.6.0.apk",
+   "repo": "YairDaniel11/Word-for-Android",
+   "file": "word-android-v[\\d.]+\\.apk"
+  },
+  {
+   "id": "rimon-pdf",
+   "name": "RimonPDF",
+   "maker": "rimon5624",
+   "section": "Tools",
+   "about": "Opens PDF files and seforim, and lets you mark, write on, sign and join them. In Hebrew and English.",
+   "package": "com.rimon.pdf",
+   "cert": "ac515ef47703031b5674f0b49c079b6820a395a410a7a51f51ab1a0b2a77fc9b",
+   "url": "https://github.com/rimon5624/rimonpdf/releases/download/v1.5.1-build35/RimonPDF-v1.5.1.apk",
+   "repo": "rimon5624/rimonpdf",
+   "file": "RimonPDF-v[\\d.]+\\.apk"
+  },
+  {
+   "id": "totp",
+   "name": "Authenticator",
+   "maker": "flipphoneguy",
+   "section": "Tools",
+   "about": "Gives the six-digit sign-in codes that banks and websites ask for. Made for flip phones, works offline.",
+   "keypad": true,
+   "package": "com.flipphoneguy.totp",
+   "cert": "8ab313b6c589085ed0dece6da205e199aae5af93e0993b14092a5f729f0ca718",
+   "url": "https://github.com/flipphoneguy/totp_app/releases/download/v1.0.3/TotpApp.apk",
+   "repo": "flipphoneguy/totp_app",
+   "file": "TotpApp\\.apk"
   }
  ]
 }
