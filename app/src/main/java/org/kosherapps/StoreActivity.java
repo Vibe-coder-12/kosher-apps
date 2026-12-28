@@ -467,7 +467,7 @@ public class StoreActivity extends Activity {
     private void header() {
         App a = catalog.of(open);
         title.setText(page == SECTION ? section : page == DETAILS && a != null ? a.name : page == ABOUT ? "About" : page == SEARCH ? "Search" : "Kosher Apps");
-        String s = page == DETAILS && a != null ? a.maker : catalog.apps.size() + " apps, list of " + date(catalog.made);
+        String s = page == DETAILS && a != null ? a.maker : shown().size() + " apps, list of " + date(catalog.made);
         state.setText(news.isEmpty() || page == DETAILS ? s : news);
     }
 
