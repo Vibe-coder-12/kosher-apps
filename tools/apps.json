@@ -1087,6 +1087,23 @@
    "url": "https://github.com/Vibe-coder-12/kosher-music/releases/download/apk-latest/KosherMusic.apk"
   },
   {
+   "id": "frum-radio",
+   "name": "FrumRadio",
+   "maker": "jlgoldberg",
+   "section": "Music",
+   "about": "Plays a fixed list of Jewish music and radio stations. No adverts, no links, and no other stations can be added.",
+   "more": [
+    "Tap a station to play it, tap again to stop",
+    "Shows what is playing, if the station says so",
+    "Kol Chai Music, Kol Barama, Toker, Chabad.org Jewish Music, Jewish Music Stream and more"
+   ],
+   "package": "com.example.frum_radio",
+   "cert": "49e55bc3607964c29987043e0156107ffa8aedfca5b972a2be12ae8eaddc16b2",
+   "url": "https://github.com/Leib-Goldberg/jewish-radio/releases/download/v1.0.1.apk/FrumRadio.apk",
+   "repo": "Leib-Goldberg/jewish-radio",
+   "file": "FrumRadio\\.apk"
+  },
+  {
    "id": "niggun",
    "name": "Niggun",
    "other": "ניגון",

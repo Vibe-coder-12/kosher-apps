@@ -7,6 +7,7 @@ already in the list. Those with an APK on their release page are written to new.
 seen.txt there has the ones of earlier days. Nothing is added to the store by itself: a person looks at each app.
 """
 import datetime, json, re, sys, time, urllib.parse
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -14,12 +15,17 @@ sys.path.insert(0, str(HERE))
 from make_catalog import fetch      # noqa: E402
 from look import API, with_apk      # noqa: E402
 
-DAYS = 30       # how far back; long enough for a repository that got its first APK some time after it was begun
+DAYS = 21       # how far back; long enough for a repository that got its first APK some time after it was begun
 PLAIN = '''zmanim siddur sidur tehillim tehilim halacha halachic mishnah mishna mishnayos mishnayot gemara talmud daf-yomi
     parsha chumash torah shabbos shabbat yahrzeit minyan minyanim luach "hebrew calendar" "jewish calendar" yiddish heimish
     frum chabad sefaria hebcal kosherjava kashrus kashrut "kosher phone" "kosher android" jtech jtechforums mitmachim netfree
     זמנים סידור תהילים תהלים הלכה משנה גמרא תורה שבת יארצייט מניין מנין "לוח שנה" שיעורים חרדי כשר נטפרי "מתמחים טופ" אידיש'''
 WITH = 'jewish hebrew kosher shiurim shiur omer rabbi dumbphone "flip phone" keypad dpad'      # too wide without "android"
+
+# What a page has to speak of to be worth a look; the searches also bring much that only has the same letters
+FRUM = re.compile(r'''zmanim|siddur|tehill?im|mishna|halach|gemara|talmud|daf.yomi|shabb[aoe]|kosher|frum\b|heimish|yiddish|torah|jewish|judaism
+    |hebrew.calendar|minyan|luach|kashr|jtech|mitmachim|netfree|shiurim|chabad|סידור|תהילים|תהלים|זמני|הלכ|משנה|גמרא|תורה|שבת|חרד|כשר|נטפרי|שיעורי.תורה|לוח.שנה
+    |אידיש|מתמחים.טופ|מניין''', re.I | re.X)
 
 
 def words(s):
@@ -57,13 +63,16 @@ def main():
         time.sleep(2.1)     # GitHub allows 30 searches a minute
     known = {r.lower() for r in seen | listed}
     fresh = sorted(r for r in found if r.lower() not in known)
-    print(len(found), 'repositories,', len(fresh), 'not looked at before')
-    have = with_apk(fresh)
+    print(len(found), 'repositories,', len(fresh), 'not looked at before', flush=True)
+    with ThreadPoolExecutor(4) as pool:
+        have = [x for some in pool.map(with_apk, [fresh[i:i + 40] for i in range(0, len(fresh), 40)]) for x in some]
     lines = []
+    makers = {o.lower() for o in owners}
     for repo, text in have:
-        lines.append(text)
+        if repo.split('/')[0].lower() in makers or len(set(w.lower() for w in FRUM.findall(text))) > 1 or FRUM.search(text.split('\n')[0]):
+            lines.append(text)
         seen.add(repo)      # one without an APK is looked at again: it may get one
-    if lines:
+    if have:
         old = new_file.read_text('utf-8') if new_file.exists() else ''
         new_file.write_text(f'##### {datetime.date.today().isoformat()}: {len(lines)}\n' + '\n'.join(lines) + '\n' + old[:400_000], 'utf-8')
         seen_file.write_text('\n'.join(sorted(seen, key=str.lower)) + '\n', 'utf-8')

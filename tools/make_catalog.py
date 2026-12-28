@@ -10,7 +10,7 @@ written in by hand. GH_TOKEN is used to ask GitHub for the newest release ("repo
 "file2" and "url2": a second file of the same version, for phones with another kind of processor.
 With Pillow installed, the icons are made smaller.
 """
-import base64, datetime, hashlib, io, json, os, re, struct, subprocess, sys, tempfile, urllib.request, zipfile
+import base64, datetime, hashlib, io, json, os, re, shutil, struct, subprocess, sys, tempfile, urllib.request, zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 try:
@@ -184,6 +184,57 @@ def certificates(printed):
     return list(dict.fromkeys(found))
 
 
+DENSITIES = {'ldpi': 120, 'mdpi': 160, 'tvdpi': 213, 'hdpi': 240, 'xhdpi': 320, 'xxhdpi': 480, 'xxxhdpi': 640}
+ABIS = {'armeabi': 'armeabi', 'armeabi_v7a': 'armeabi-v7a', 'arm64_v8a': 'arm64-v8a', 'x86': 'x86', 'x86_64': 'x86_64'}
+
+
+def look_at(tools, file):
+    """An APK, or a bundle: a ZIP file (also called XAPK, APKM or APKS) with the APK files that one app was split
+    into. Of a bundle: what its base APK says, and which APK files there are (`parts`), for the phone to choose from."""
+    if not zipfile.is_zipfile(file):
+        raise IOError('not an APK or a bundle that can be read')
+    with zipfile.ZipFile(file) as z, tempfile.TemporaryDirectory() as tmp:
+        names = z.namelist()
+        if 'AndroidManifest.xml' in names:
+            return look(tools, file)
+        if any(n.lower().endswith('.obb') for n in names):
+            raise IOError('a bundle with extra data files (OBB), which a store may not put in their place')
+        apks = [n for n in names if n.lower().endswith('.apk')]
+        if any(n.startswith('splits/') for n in apks):      # made by bundletool: the others are for Android 4
+            apks = [n for n in apks if n.startswith('splits/')]
+        base, parts, abis, package = None, [], [], set()
+        for i, n in enumerate(apks):
+            one = f'{tmp}/{i}.apk'
+            with z.open(n) as r, open(one, 'wb') as w:
+                shutil.copyfileobj(r, w)
+            c = subprocess.run([tools + '/apksigner', 'verify', '--print-certs', '--min-sdk-version', '24', one], capture_output=True, text=True)
+            if c.returncode:
+                raise IOError(f'not properly signed: {n}')
+            first = subprocess.run([tools + '/aapt2', 'dump', 'badging', one], capture_output=True, text=True).stdout.split('\n')[0]
+            split = re.search(r" split='([^']*)'", first)
+            split = split[1] if split else ''
+            package.add((re.search(r"name='([^']+)'", first)[1], re.search(r"versionCode='(\d*)'", first)[1], tuple(certificates(c.stdout))))
+            kind = split.rsplit('config.', 1)[1] if 'config.' in split else ''
+            part = {'file': n}
+            if split:
+                part['split'] = split
+            elif base:
+                raise IOError('a bundle with more than one app in it')
+            else:
+                base = one
+            if kind in ABIS:
+                part['abi'] = ABIS[kind]
+                abis += [ABIS[kind]] if ABIS[kind] not in abis else []
+            if kind in DENSITIES:
+                part['dpi'] = DENSITIES[kind]
+            parts.append(part)
+        if not base or len(package) != 1 or len({p.get('split') for p in parts}) != len(parts):
+            raise IOError('a bundle whose parts do not belong together')
+        got = look(tools, base)
+        data = Path(file).read_bytes()
+        return dict(got, base=got['sha256'], sha256=hashlib.sha256(data).hexdigest(), size=len(data), abis=abis or got['abis'], parts=parts)
+
+
 def look(tools, apk):
     b = subprocess.run([tools + '/aapt2', 'dump', 'badging', apk], capture_output=True, text=True).stdout
     c = subprocess.run([tools + '/apksigner', 'verify', '--print-certs', apk], capture_output=True, text=True)
@@ -234,7 +285,7 @@ def make(app, old, tools, ready):
                 apk = f'{ready or tmp}/{name}.apk'
                 if not ready:
                     fetch(url, apk)
-                return look(tools, apk)
+                return look_at(tools, apk)
             got = read(url, app['id'])
             two = second and read(second['browser_download_url'], app['id'] + '-2')
     except Exception as e:
@@ -248,7 +299,7 @@ def make(app, old, tools, ready):
     got['cert'] = app['cert']
     own_icon(app, got)
     if two:
-        got['second'] = dict({k: two[k] for k in ('code', 'version', 'min', 'target', 'abis', 'size', 'sha256')}, url=second['browser_download_url'])
+        got['second'] = dict({k: two[k] for k in ('code', 'version', 'min', 'target', 'abis', 'size', 'sha256', 'base', 'parts') if k in two}, url=second['browser_download_url'])
     return dict(base, url=url, **{k: v for k, v in got.items() if v is not None}), None
 
 

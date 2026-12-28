@@ -14,9 +14,10 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from make_catalog import fetch, look      # noqa: E402
+from make_catalog import fetch, look_at      # noqa: E402
 
 API = 'https://api.github.com/'
+APK = re.compile(r'\.(apk|xapk|apkm|apks)$', re.I)       # an app, or a bundle of its parts
 MOST = 200_000_000      # bytes; bigger files are only named
 
 
@@ -24,17 +25,17 @@ def one(tools, repo):
     out = [f'== {repo}']
     try:
         rels = json.loads(fetch(f'{API}repos/{repo}/releases?per_page=10'))
-        rel = next((r for r in rels if not r['draft'] and any(a['name'].endswith('.apk') for a in r['assets'])), None)
+        rel = next((r for r in rels if not r['draft'] and any(APK.search(a['name']) for a in r['assets'])), None)
         if not rel:
             return '\n'.join(out + ['no release with an APK'])
         out.append(f"{rel['tag_name']} {rel['published_at'][:10]}{' prerelease' if rel['prerelease'] else ''}")
-        for a in [a for a in rel['assets'] if a['name'].endswith('.apk')][:6]:
+        for a in [a for a in rel['assets'] if APK.search(a['name'])][:6]:
             out.append(f"{a['browser_download_url']} {a['size']}")
             if a['size'] > MOST:
                 continue
             with tempfile.TemporaryDirectory() as tmp:
                 fetch(a['browser_download_url'], tmp + '/a.apk')
-                got = look(tools, tmp + '/a.apk')
+                got = look_at(tools, tmp + '/a.apk')
             got['icon'] = bool(got['icon'])
             out.append(json.dumps(got, ensure_ascii=False))
     except Exception as e:
@@ -72,7 +73,7 @@ def with_apk(repos):
             continue
         for repo in filter(None, data.values()):
             for rel in repo['releases']['nodes']:
-                files = [a for a in rel['releaseAssets']['nodes'] if a['name'].lower().endswith('.apk')]
+                files = [a for a in rel['releaseAssets']['nodes'] if APK.search(a['name'])]
                 if files and not rel['isDraft']:
                     lines = [' '.join(['==', repo['nameWithOwner'], '|', str(repo['stargazerCount']), '|', str((repo['licenseInfo'] or {}).get('spdxId')), '|',
                                        (repo['description'] or '').replace('\n', ' ')[:200], '|', rel['tagName'], (rel['publishedAt'] or '')[:10],
