@@ -747,10 +747,7 @@
     "The week's times for Shacharis, Mincha and Maariv",
     "20 zmanim to choose from"
    ],
-   "released": "2026-06-11",
-   "news": [
-    "Fixed a crash when opening the Admin tab (introduced with swipe-between-tabs)."
-   ]
+   "released": "2026-06-11"
   },
   {
    "id": "mag-luach",
@@ -1791,12 +1788,10 @@
    "other": "אוצריא",
    "released": "2026-11-02",
    "news": [
-    "חלק מהחבילה המלאה לאנדרואיד - otzaria-android-full-part1.zip",
-    "חלק מהחבילה המלאה לאנדרואיד - otzaria-android-full-part2.zip",
-    "חלק מהחבילה המלאה לאנדרואיד - otzaria-android-full-part3.zip",
     "חבילת RPM ללינוקס - otzaria-0.9.98+99803-99803.x86 64.rpm",
     "סקריפט הרכבה - assemble split asset.ps1",
-    "סקריפט הרכבה - assemble split asset.sh"
+    "סקריפט הרכבה - assemble split asset.sh",
+    "חילוץ: tar --zstd -xf ואז./run-otzaria.sh."
    ]
   },
   {
@@ -1838,12 +1833,12 @@
    "keypad": true,
    "released": "2026-12-28",
    "news": [
-    "הגרסה הציבורית הראשונה של אפליקציה לקריאה רציפה בספרי קודש, מתוך הטלפון ובלי אינטרנט. היא בנויה קודם כל למכשירי מקשים (מסך 240 על 320), ויש בה גם מסכים למגע. עובדת מאנדרואיד...",
     "דף אחרי דף: הספר מוצג בעמודים שלמים, והחצים מדפדפים. במגע מחליקים.",
     "המשך קריאה: האפליקציה זוכרת איפה עצרתם בכל ספר. אפשר להסתיר את \"להמשיך לקרוא\" במסך הראשון.",
     "תוכן הספר: בוחרים פרק מהרשימה, או מקלידים את המספר שלו.",
     "פירושים ליד הקטע: המקש 3, או נגיעה בקטע, פותחים את הפירושים שיש בטלפון על אותו מקום.",
-    "סימניות, וגלילה לבד במהירות שבוחרים."
+    "סימניות, וגלילה לבד במהירות שבוחרים.",
+    "מראה: גופן, גודל, ניקוד וטעמים, יום ולילה, וצבעים."
    ]
   },
   {
@@ -2455,13 +2450,13 @@
    "released": "2026-12-28",
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/apk-latest/KosherApps.apk",
    "package": "org.kosherapps",
-   "code": 205,
-   "version": "1.0.205",
+   "code": 206,
+   "version": "1.0.206",
    "min": 21,
    "target": 34,
    "abis": [],
-   "size": 345367,
-   "sha256": "2cfc7875751e406fba39ae9d0fa1b3ad55633e07df1b575e2e0ab52be447ad06",
+   "size": 365455,
+   "sha256": "78b74f49de4ac9703af5a1827a87808d0ddd36b82b5a6c064306dde7b71f3d1b",
    "permissions": [
     "ACCESS_NETWORK_STATE",
     "FOREGROUND_SERVICE",
@@ -2631,7 +2626,6 @@
    "keypad": true,
    "released": "2026-12-25",
    "news": [
-    "שאר האפליקציה לא השתנתה.",
     "הפתקים, התזכורות וההגדרות נשמרים."
    ]
   },
@@ -2679,7 +2673,6 @@
    "keypad": true,
    "released": "2026-12-25",
    "news": [
-    "שאר האפליקציה לא השתנתה.",
     "ההקלטות, הסימניות וההגדרות נשמרים."
    ]
   },
@@ -3424,7 +3417,6 @@
    ],
    "released": "2026-07-22",
    "news": [
-    "מסך פתיחה: מוצגת תמונת splash.png המלאה בזמן טעינת המיקום",
     "אייקון: הוקטן כדי שלא ייחתך ב-Adaptive Icon"
    ]
   },
@@ -3812,9 +3804,6 @@
    ],
    "credit": "Zmanim worked out with KosherJava. By the maker of the Rabbi Ovadiah Yosef Calendar",
    "released": "2021-08-16",
-   "news": [
-    "Updated the release version to the latest version of the app with all of the updated features and bug fixes."
-   ],
    "url": "https://github.com/Elyahu41/Rabbeinu-Tam-Android-App/releases/download/2.4/app-release.apk",
    "package": "com.EJ.rabbeinutam",
    "code": 10,
@@ -4401,10 +4390,7 @@
     "Keys: arrows, search on the left soft key, menu on the right"
    ],
    "keypad": true,
-   "released": "2026-12-24",
-   "news": [
-    "First release: D-pad design, PDF reader, link blocking."
-   ]
+   "released": "2026-12-24"
   },
   {
    "id": "mishna-yomit",
@@ -5172,12 +5158,12 @@
    "keypad": true,
    "released": "2026-12-07",
    "news": [
-    "Removed enforceStatusBarContrast / enforceNavigationBarContrast from values/themes.xml",
     "Widget resize crash fixed — coerceIn empty-range guards on narrow screens",
     "Feather Keyboard suggests the next word as you type (T9: press Right to see, OK to choose)",
     "Keyboard fixes more typos when you press Space: \"dont\", \"wierd\", \"i\"",
     "Keyboard suggests contacts\\' last names, app names and email addresses",
-    "New Appearance page in Settings: background/accent color, match to wallpaper, transparency"
+    "New Appearance page in Settings: background/accent color, match to wallpaper, transparency",
+    "Dock background on/off (Settings > Home screen)"
    ]
   },
   {
@@ -5532,9 +5518,8 @@
    "released": "2026-12-17",
    "news": [
     "זיהוי דיבור בעברית לכל הטלפון, בלי רשת: המקלדת, החייגן, מפות, Translate, הנגן, וכל אפליקציה שמשתמשת בזיהוי הדיבור של אנדרואיד.",
-    "המודל (73MB) הוא קובץ נפרד, ב-Release \"מודל עברית 1.0\", והוא לא השתנה. קולמוס יודע גם להוריד אותו לבד.",
     "הקרדיט ליאיר דניאל במסך המידע: נוסף הרעיון השלישי שבא ממנו, ההמתנה הארוכה באמצע מספר טלפון, ונוסף שהרעיונות כאן ברשותו, ובתנאי שאחרים לא ייקחו מהם דבר.",
-    "הזיהוי לא השתנה. בטלפון שמותקנת בו 2.2.0, העדכון מופיע ב\"בדיקת עדכון\" שבאפליקציה."
+    "המנוע: sherpa-onnx ‏(Apache 2.0) ו-ONNX Runtime ‏(MIT). גלאי הדיבור: Silero VAD ‏(MIT). השהיית המוזיקה, סינון הדיבור הרחוק וההמתנה הארוכה באמצע מספר טלפון נכתבו לפי רעיונות..."
    ]
   },
   {
@@ -5797,7 +5782,6 @@
    ],
    "released": "2026-12-24",
    "news": [
-    "גרסה ציבורית ראשונה של עד מתי? — אפליקציה לניהול מועדים ותזכורות באופליין.",
     "קליטת הודעות מתפריט השיתוף וזיהוי מועדים בעברית.",
     "חישוב ימי עסקים לפי ימי השבוע, חגים וחריגים מותאמים.",
     "מעקב אחר מועדים, תזכורות מקומיות, חיפוש וגיבוי ושחזור.",
