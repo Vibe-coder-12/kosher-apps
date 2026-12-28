@@ -1,7 +1,7 @@
 # Kosher Apps
 
 An Android store of heimish apps, and apps made to suit a frum home: siddurim, zmanim, shiurim, kashrus,
-news and tools. No adverts, no links and no browser.
+news, music, keyboards, maps and tools. No adverts, no links and no browser.
 
 ## Download
 
@@ -12,14 +12,16 @@ from the browser, and later to allow Kosher Apps to install apps.
 
 ## What it does
 
-- **Sections and search**, in English and Hebrew.
-- **Details of each app:** version, size, what it can ask to use, and whether it fits your phone.
+- **Sections and search**, in English and Hebrew, also with other spellings.
+- **Details of each app:** version, size, what it can ask to use, and whether it fits your phone. "More details"
+  has what the app does, what is new in it and where it comes from.
+- **Who made it** is on every app, with whose work it is built on, and a list of all the makers.
 - **Install, open and remove.** The file comes straight from the page where the app's maker publishes it,
   or, for a few apps with a free licence, from the [free-apps](https://github.com/Vibe-coder-12/kosher-apps/releases/tag/free-apps)
   release here. It is installed only if it has the signature written in the list.
 - **Updates:** one tap for all, a notification, or by itself on Android 12 and newer where Android allows
   it. Nothing is done by itself on Shabbos or Yom Tov.
-- **Google Play:** apps that only Google Play has are opened there. On a phone without Google Play they are hidden; the settings can show or hide them.
+- **Google Play:** apps that only Google Play has are opened there. On a phone without Google Play they have a section of their own.
 - **Keypad phones:** 2/8 move, 4/6 change tab, OK or 5 opens, 1/3 jump, 0 looks for newer versions,
   # searches, Menu opens the settings.
 

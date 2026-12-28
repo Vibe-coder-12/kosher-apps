@@ -1,10 +1,15 @@
 package org.kosherapps;
 
+import android.os.Build;
+import android.text.TextUtils;
+
 import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
 import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Collections;
 import java.util.List;
 import java.util.Locale;
 
@@ -15,10 +20,19 @@ final class App {
     boolean play;
     /** Known to work with the keys of a phone without a touch screen. */
     boolean keypad;
+    /** Whose work the app is built on, if the maker says so. */
+    String credit;
+    /** The day the newest version came out, such as 2026-12-28. */
+    String released;
     String url, version, sha256, cert, icon;
     long code, size;
     int min, target;
     final List<String> abis = new ArrayList<>(), permissions = new ArrayList<>(), features = new ArrayList<>(), notes = new ArrayList<>();
+    /** What it does, line by line, and what its maker wrote about the newest version. */
+    final List<String> more = new ArrayList<>(), news = new ArrayList<>();
+
+    /** What is searched, each with the one before it; made when first needed. */
+    private String[] sounds;
 
     static App from(JSONObject o) throws JSONException {
         App a = new App();
@@ -32,41 +46,79 @@ final class App {
         a.pkg = o.getString("package");
         a.play = o.optBoolean("play");
         a.keypad = o.optBoolean("keypad");
+        a.credit = o.optString("credit");
+        a.released = o.optString("released");
         fill(a.notes, o.optJSONArray("notes"));
+        fill(a.more, o.optJSONArray("more"));
+        fill(a.news, o.optJSONArray("news"));
         if (a.play) return a;
-        a.url = o.getString("url");
-        if (!Net.allowed(a.url)) throw new JSONException("not a place to download from");
-        a.version = o.getString("version");
-        a.sha256 = o.getString("sha256");
         a.cert = o.getString("cert");
         a.icon = o.optString("icon");
-        a.code = o.getLong("code");
-        a.size = o.getLong("size");
-        a.min = o.getInt("min");
-        a.target = o.getInt("target");
-        fill(a.abis, o.optJSONArray("abis"));
         fill(a.permissions, o.optJSONArray("permissions"));
         fill(a.features, o.optJSONArray("features"));
+        a.file(o);
+        // Some makers have one file for newer phones and another for older ones
+        if (!a.fits() && o.has("second")) {
+            a.file(o.getJSONObject("second"));
+            if (!a.fits()) a.file(o);
+        }
         return a;
+    }
+
+    private void file(JSONObject o) throws JSONException {
+        url = o.getString("url");
+        if (!Net.allowed(url)) throw new JSONException("not a place to download from");
+        version = o.getString("version");
+        sha256 = o.getString("sha256");
+        code = o.getLong("code");
+        size = o.getLong("size");
+        min = o.getInt("min");
+        target = o.getInt("target");
+        abis.clear();
+        fill(abis, o.optJSONArray("abis"));
+    }
+
+    /** Whether it is made for this phone's kind of processor. */
+    boolean fits() {
+        return abis.isEmpty() || !Collections.disjoint(abis, Arrays.asList(Build.SUPPORTED_ABIS));
+    }
+
+    /** The maker's page that the file comes from: "somebody/some-app". */
+    String page() {
+        String[] p = url.split("/");
+        return p[3] + "/" + p[4];
     }
 
     private static void fill(List<String> to, JSONArray from) throws JSONException {
         for (int i = 0; from != null && i < from.length(); i++) to.add(from.getString(i));
     }
 
-    /** Every word typed must be somewhere in the name, the maker, the section or the description. */
-    boolean matches(String typed) {
-        String all = plain(name + " " + other + " " + maker + " " + section + " " + about);
-        for (String w : plain(typed).split("\\s+")) if (!all.contains(w)) return false;
-        return true;
+    /**
+     * How well it fits what was typed, 0 the best: every word is in the name (0), also with the maker (1), also with
+     * the section and the description (2), or also with the details (3). -1: not found.
+     */
+    int match(String typed) {
+        String[] words = sound(typed).split(" ");
+        if (sounds == null) {
+            sounds = new String[]{name + " " + other, maker, section + " " + about, credit + " " + TextUtils.join(" ", more)};
+            for (int i = 0; i < sounds.length; i++) sounds[i] = (i == 0 ? "" : sounds[i - 1] + " ") + sound(sounds[i]);
+        }
+        for (int i = 0; i < sounds.length; i++) {
+            boolean every = true;
+            for (String w : words) every &= sounds[i].contains(w);
+            if (every) return i;
+        }
+        return -1;
     }
 
-    /** Small letters, and the same spelling for words that are written in several ways. */
-    private static String plain(String s) {
-        s = s.toLowerCase(Locale.ROOT).replaceAll("[\u0591-\u05C7'\"\u05F3\u05F4\u2019]", "").replaceAll("[-:,.()/]", " ");
-        return s.replace("tehilim", "tehillim").replace("sidur", "siddur").replace("shabbat", "shabbos").replace("parasha", "parsha")
-                .replace("parshah", "parsha").replace("brocho", "bracha").replace("berachah", "bracha").replace("yartzeit", "yahrzeit")
-                .replace("yortzeit", "yahrzeit").replace("shiurs", "shiurim").replace("kashrut", "kashrus").trim();
+    /** Small letters, and the same spelling for what is written in several ways: Tehilim, Tehillim; CalJ, Kalj. */
+    private static String sound(String s) {
+        s = s.toLowerCase(Locale.ROOT).replaceAll("[\u0591-\u05C7'\"\u05F3\u05F4\u2019]", "").replaceAll("[-:,.()/\\s]+", " ");
+        s = s.replace("shabbat", "shabbos").replace("shabat", "shabbos").replace("parasha", "parsha").replace("parshah", "parsha")
+                .replace("brocho", "bracha").replace("berachah", "bracha").replace("yartzeit", "yahrzeit").replace("yortzeit", "yahrzeit")
+                .replace("shiurs", "shiurim").replace("kashrut", "kashrus");
+        return s.replace("ck", "k").replace("ch", "h").replace("kh", "h").replace("c", "k").replace("ph", "f").replace("tz", "z")
+                .replace("ts", "z").replace("w", "v").replace("y", "i").replaceAll("([a-z])\\1+", "$1").trim();
     }
 
     /** Whether version a is later than b: 1.10 is later than 1.9. */

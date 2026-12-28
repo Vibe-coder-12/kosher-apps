@@ -18,7 +18,6 @@ import java.io.InputStream;
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
 import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
@@ -132,12 +131,7 @@ final class Phone {
     static String problem(Context c, App a) {
         if (a.play) return store(c) == null && info(c, a.pkg) == null ? "Only from Google Play, which is not on this phone" : null;
         if (a.min > Build.VERSION.SDK_INT) return "Needs Android " + android(a.min) + " or newer. This phone has Android " + Build.VERSION.RELEASE;
-        if (!a.abis.isEmpty()) {
-            Set<String> own = new HashSet<>(Arrays.asList(Build.SUPPORTED_ABIS));
-            boolean one = false;
-            for (String x : a.abis) one |= own.contains(x);
-            if (!one) return "Not made for this phone's kind of processor (" + Build.SUPPORTED_ABIS[0] + ")";
-        }
+        if (!a.fits()) return "Not made for this phone's kind of processor (" + Build.SUPPORTED_ABIS[0] + ")";
         return null;
     }
 

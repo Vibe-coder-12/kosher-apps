@@ -51,6 +51,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
+import java.util.TreeMap;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
@@ -71,9 +72,9 @@ public class StoreActivity extends Activity {
     private static final int WARM = Color.rgb(0xFF, 0xC8, 0x3D);
     private static final int GREEN = Color.rgb(0x6F, 0xD6, 0x8F);
 
-    static final int APPS = 0, MINE = 1, SETTINGS = 2, SECTION = 3, DETAILS = 4, SEARCH = 5, ABOUT = 6;
+    static final int APPS = 0, MINE = 1, SETTINGS = 2, SECTION = 3, DETAILS = 4, SEARCH = 5, ABOUT = 6, MORE = 7, MAKERS = 8, MAKER = 9;
     private static final String[] TABS = {"Apps", "My apps", "Settings"};
-    private static final String ALL = "All apps, A to Z", KEYPAD = "Good with a keypad";
+    private static final String ALL = "All apps, A to Z", KEYPAD = "Good with a keypad", PLAY = "Only in Google Play";
     private static final long STALE = 6 * 3600_000L;
 
     /** A page that was left to open another one, to come back to the same place. */
@@ -84,7 +85,7 @@ public class StoreActivity extends Activity {
 
     private Catalog catalog;
     private int page = APPS;
-    private String section, open;       // the open section, and the id of the open app
+    private String section, open;       // the open section or maker, and the id of the open app
     private final Deque<Place> path = new ArrayDeque<>();
     /** Phone.state by app id; empty until it has been worked out. */
     private volatile Map<String, Integer> states = new HashMap<>();
@@ -117,6 +118,10 @@ public class StoreActivity extends Activity {
         getWindow().setNavigationBarColor(BG);
         build();
         Updates.schedule(this, false);
+        PackageInfo own = Phone.info(this, getPackageName());
+        if (own != null && Phone.prefs(this).getLong("own", 0) != Phone.code(own)) {    // a new store: get the newest list too
+            Phone.prefs(this).edit().putLong("own", Phone.code(own)).remove("looked").apply();
+        }
         tab(getIntent().getBooleanExtra("mine", false) ? MINE : APPS);
     }
 
@@ -377,8 +382,8 @@ public class StoreActivity extends Activity {
         p.y = scroll.getScrollY();
         path.push(p);
         page = to;
-        if (to == SECTION) section = what;
-        if (to == DETAILS) open = what;
+        if (to == SECTION || to == MAKER) section = what;
+        if (to == DETAILS || to == MORE) open = what;
         hideKeyboard();
         draw(false);
     }
@@ -424,7 +429,7 @@ public class StoreActivity extends Activity {
         int row = list.indexOfChild(had), y = scroll.getScrollY();
         Object tag = had == null ? null : had.getTag();
         box.setVisibility(page == SEARCH ? View.VISIBLE : View.GONE);
-        tabBar.setVisibility(page == SEARCH || page == DETAILS ? View.GONE : View.VISIBLE);
+        tabBar.setVisibility(page == SEARCH || page == DETAILS || page == MORE ? View.GONE : View.VISIBLE);
         int under = page < TABS.length ? page : path.isEmpty() ? APPS : path.peekLast().page;
         for (int i = 0; i < tabs.length; i++) {
             boolean on = i == under;
@@ -443,7 +448,10 @@ public class StoreActivity extends Activity {
             case APPS: drawSections(); break;
             case MINE: drawMine(); break;
             case SETTINGS: drawSettings(); break;
-            case SECTION: drawApps(inSection(section), ""); break;
+            case SECTION: drawSection(); break;
+            case MAKER: drawApps(by(section), "Nothing"); break;
+            case MAKERS: drawMakers(); break;
+            case MORE: drawMore(); break;
             case SEARCH: drawSearch(); break;
             case ABOUT: drawAbout(); break;
             default: drawDetails();
@@ -466,9 +474,11 @@ public class StoreActivity extends Activity {
 
     private void header() {
         App a = catalog.of(open);
-        title.setText(page == SECTION ? section : page == DETAILS && a != null ? a.name : page == ABOUT ? "About" : page == SEARCH ? "Search" : "Kosher Apps");
-        String s = page == DETAILS && a != null ? a.maker : shown().size() + " apps, list of " + date(catalog.made);
-        state.setText(news.isEmpty() || page == DETAILS ? s : news);
+        boolean one = (page == DETAILS || page == MORE) && a != null;
+        title.setText(page == SECTION || page == MAKER ? section : one ? a.name : page == ABOUT ? "About" : page == SEARCH ? "Search"
+                : page == MAKERS ? "Who made them" : "Kosher Apps");
+        String s = one ? "by " + a.maker : page == MAKER ? "All of their apps in this list" : shown().size() + " apps, list of " + date(catalog.made);
+        state.setText(news.isEmpty() || one ? s : news);
     }
 
     private static String date(String iso) {
@@ -480,18 +490,37 @@ public class StoreActivity extends Activity {
         }
     }
 
-    /** Those the settings allow: without the ones that don't fit, or that need Google Play, if chosen so. */
+    /** Whether the apps that only Google Play has are among the others; if not, they have a section of their own. */
+    private boolean mixed() {
+        return Phone.prefs(this).getBoolean("play", Phone.store(this) != null);
+    }
+
+    /** Those in the ordinary sections: without the ones that don't fit, if chosen so. */
     private List<App> shown() {
-        boolean all = Phone.prefs(this).getBoolean("unfit", true), play = Phone.prefs(this).getBoolean("play", Phone.store(this) != null);
+        boolean all = Phone.prefs(this).getBoolean("unfit", true), play = mixed();
         List<App> some = new ArrayList<>();
-        for (App a : catalog.apps) if ((play || !a.play) && (all || Phone.problem(this, a) == null)) some.add(a);
+        for (App a : catalog.apps) if (a.play ? play : all || Phone.problem(this, a) == null) some.add(a);
+        return some;
+    }
+
+    /** Those that only Google Play has, when they are not among the others. */
+    private List<App> apart() {
+        List<App> some = new ArrayList<>();
+        if (!mixed()) for (App a : catalog.apps) if (a.play) some.add(a);
         return some;
     }
 
     private List<App> inSection(String name) {
+        if (name.equals(PLAY)) return apart();
         List<App> some = new ArrayList<>();
         for (App a : shown()) if (name.equals(ALL) || (name.equals(KEYPAD) ? a.keypad : a.section.equals(name))) some.add(a);
         if (name.equals(ALL)) Collections.sort(some, (a, b) -> a.name.compareToIgnoreCase(b.name));
+        return some;
+    }
+
+    private List<App> by(String maker) {
+        List<App> some = new ArrayList<>();
+        for (App a : catalog.apps) if (a.maker.equals(maker)) some.add(a);
         return some;
     }
 
@@ -505,27 +534,65 @@ public class StoreActivity extends Activity {
         List<String> all = new ArrayList<>(catalog.sections);
         all.add(KEYPAD);
         all.add(ALL);
+        all.add(PLAY);
         for (String s : all) {
-            List<App> some = inSection(s);
-            if (some.isEmpty()) continue;
-            LinearLayout c = card();
-            c.setOrientation(LinearLayout.HORIZONTAL);
-            c.setGravity(Gravity.CENTER_VERTICAL);
-            c.setPadding(dp(12), dp(10), dp(12), dp(10));
-            c.setTag("section:" + s);
-            c.addView(text(s, 16, TEXT, true), new LinearLayout.LayoutParams(0, -2, 1));
-            c.addView(text(String.valueOf(some.size()), 14, DIM, false));
-            c.setOnClickListener(v -> go(SECTION, s));
-            add(c);
+            int n = inSection(s).size();
+            if (n > 0) counted(s, n, v -> go(SECTION, s));
+            if (s.equals(ALL)) counted("Who made them", makers().size(), v -> go(MAKERS, null));
+        }
+    }
+
+    /** A row with a name and how many there are. */
+    private void counted(String name, int n, View.OnClickListener click) {
+        LinearLayout c = card();
+        c.setOrientation(LinearLayout.HORIZONTAL);
+        c.setGravity(Gravity.CENTER_VERTICAL);
+        c.setPadding(dp(12), dp(10), dp(12), dp(10));
+        c.setTag("row:" + name);
+        c.addView(text(name, 16, TEXT, true), new LinearLayout.LayoutParams(0, -2, 1));
+        c.addView(text(String.valueOf(n), 14, DIM, false));
+        c.setOnClickListener(click);
+        add(c);
+    }
+
+    /** All the makers, by name, with how many apps each has here. */
+    private Map<String, Integer> makers() {
+        Map<String, Integer> all = new TreeMap<>(String.CASE_INSENSITIVE_ORDER);
+        for (App a : catalog.apps) {
+            Integer n = all.get(a.maker);
+            all.put(a.maker, n == null ? 1 : n + 1);
+        }
+        return all;
+    }
+
+    private void drawMakers() {
+        for (Map.Entry<String, Integer> m : makers().entrySet()) counted(m.getKey(), m.getValue(), v -> go(MAKER, m.getKey()));
+    }
+
+    private void drawSection() {
+        if (!section.equals(PLAY)) {
+            drawApps(inSection(section), "");
+            return;
+        }
+        note(Phone.store(this) == null ? "The makers of these give them only through Google Play, which is not on this phone, so they can't be installed from here."
+                : "The makers of these give them only through Google Play. Choosing one opens it there.");
+        String now = "";
+        for (String s : catalog.sections) {
+            for (App a : apart()) {
+                if (!a.section.equals(s)) continue;
+                if (!now.equals(s)) heading(now = s);
+                app(a);
+            }
         }
     }
 
     /** The apps that fit the phone first. */
     private void drawApps(List<App> some, String none) {
-        List<App> unfit = new ArrayList<>();
+        List<App> unfit = new ArrayList<>(), play = new ArrayList<>();
         int n = 0;
         for (App a : some) {
-            if (Phone.problem(this, a) != null) unfit.add(a);
+            if (a.play && Phone.problem(this, a) != null) play.add(a);
+            else if (Phone.problem(this, a) != null) unfit.add(a);
             else {
                 app(a);
                 n++;
@@ -533,7 +600,9 @@ public class StoreActivity extends Activity {
         }
         if (!unfit.isEmpty()) heading("Not for this phone");
         for (App a : unfit) app(a);
-        if (n + unfit.size() == 0) note(none);
+        if (!play.isEmpty()) heading(PLAY);
+        for (App a : play) app(a);
+        if (n + unfit.size() + play.size() == 0) note(none);
     }
 
     /** One app in a list. */
@@ -549,14 +618,16 @@ public class StoreActivity extends Activity {
         LinearLayout t = column();
         t.setPadding(dp(10), 0, 0, 0);
         t.addView(line(a.name, 16, why == null ? TEXT : DIM, true));
+        t.addView(line("by " + a.maker, 12, LIGHT));
         TextView under;
         if (j != null && j.step != Installer.DONE) {
             under = line(j.text(), 12, j.step == Installer.FAILED ? WARM : LIGHT);
             under.setTag("text:" + a.id);
-        } else if (why != null) under = line(why, 12, DIM);
+        } else if (a.play && s == Phone.NONE) under = line("Google Play", 12, DIM);
+        else if (why != null) under = line(why, 12, DIM);
         else if (s == Phone.OLD) under = line("Update ready", 12, WARM);
         else if (s != Phone.NONE) under = line("On your phone", 12, GREEN);
-        else under = line(a.maker + " \u00b7 " + (a.play ? "Google Play" : a.sizeText()), 12, DIM);
+        else under = line(a.sizeText(), 12, DIM);
         t.addView(under);
         c.addView(t, new LinearLayout.LayoutParams(0, -2, 1));
         c.setOnClickListener(v -> go(DETAILS, a.id));
@@ -634,9 +705,10 @@ public class StoreActivity extends Activity {
         if (a.other != null && !a.other.isEmpty()) {
             TextView o = text(a.other, 14, LIGHT, false);
             o.setTextDirection(View.TEXT_DIRECTION_LTR);        // beside the icon, not at the far side
-            t.addView(o);
+            t.addView(o, new LinearLayout.LayoutParams(-2, -2));
         }
-        t.addView(text(a.maker + " \u00b7 " + a.section, 12, DIM, false));
+        t.addView(text("Made by " + a.maker, 14, LIGHT, true));
+        t.addView(text(a.section, 12, DIM, false));
         top.addView(t, new LinearLayout.LayoutParams(0, -2, 1));
         list.addView(top);
 
@@ -693,6 +765,30 @@ public class StoreActivity extends Activity {
         c.addView(text(a.about, 14, TEXT, false));
         add(c);
 
+        if (!a.play || !a.more.isEmpty()) {
+            List<String> in = new ArrayList<>();
+            if (!a.more.isEmpty()) in.add("what it does");
+            if (!a.news.isEmpty()) in.add("what is new");
+            if (!a.play) in.add("where it comes from");
+            c = action("More details", sentence(in), v -> go(MORE, a.id));
+            c.setTag("more");
+            add(c);
+        }
+        int others = by(a.maker).size() - 1;
+        String credit = a.credit == null ? "" : a.credit;
+        if (others > 0) {
+            c = action("Made by " + a.maker, credit, v -> go(MAKER, a.maker));
+            c.addView(text(others == 1 ? "See their other app" : "See their " + others + " other apps", 13, LIGHT, false));
+        } else if (!credit.isEmpty()) {
+            c = card();
+            c.addView(text("Made by " + a.maker, 16, TEXT, true));
+            c.addView(text(credit, 12, DIM, false));
+        } else c = null;
+        if (c != null) {
+            c.setTag("maker");
+            add(c);
+        }
+
         List<String[]> all = new ArrayList<>();
         if (!a.play) {
             all.add(new String[]{"Version", a.version});
@@ -700,8 +796,7 @@ public class StoreActivity extends Activity {
             all.add(new String[]{"Needs", "Android " + Phone.android(a.min) + " or newer"});
         }
         if (own != null) all.add(new String[]{"On your phone", own.versionName == null ? "Yes" : own.versionName});
-        all.add(new String[]{"Comes from", a.play ? "Google Play" : "The maker's own page"});
-        facts(all);
+        if (!all.isEmpty()) facts(all);
 
         if (!a.play) {
             c = card();
@@ -710,6 +805,42 @@ public class StoreActivity extends Activity {
             c.addView(text(permissions(a), 14, TEXT, false));
             add(c);
         }
+    }
+
+    /** What there is to tell about an app, over what its own page has. */
+    private void drawMore() {
+        App a = catalog.of(open);
+        if (a == null) {
+            note("This app is no longer in the list.");
+            return;
+        }
+        lines("What it does", a.more);
+        lines("New in version " + a.version, a.news);
+        heading("The app");
+        List<String[]> all = new ArrayList<>();
+        if (!a.play) {
+            all.add(new String[]{"Version", a.version});
+            if (!a.released.isEmpty()) all.add(new String[]{"Came out", date(a.released)});
+            all.add(new String[]{"Size", a.sizeText()});
+            all.add(new String[]{"Needs", "Android " + Phone.android(a.min) + " or newer"});
+        }
+        all.add(new String[]{"Without a touch screen", a.keypad ? "Works with keys" : "Not known"});
+        facts(all);
+        note("Made by " + a.maker + (a.credit.isEmpty() ? "" : "\n" + a.credit) + "\nComes from " + (a.play ? "Google Play" : "the maker's page on GitHub: " + a.page())
+                + "\nAndroid's name for it: " + a.pkg);
+    }
+
+    private void lines(String name, List<String> all) {
+        if (all.isEmpty()) return;
+        heading(name);
+        LinearLayout c = card();
+        c.setTag("lines:" + name);
+        for (String s : all) {
+            TextView t = text("\u2022 " + s, 14, TEXT, false);
+            t.setPadding(0, dp(2), 0, dp(3));
+            c.addView(t);
+        }
+        add(c);
     }
 
     private static void line(StringBuilder b, String s) {
@@ -730,8 +861,11 @@ public class StoreActivity extends Activity {
             if (n[1].equals("your location") && all.contains("your location, also when it is closed")) continue;
             all.add(n[1]);
         }
-        if (all.isEmpty()) return "Nothing";
-        String s = TextUtils.join(", ", all);
+        return all.isEmpty() ? "Nothing" : sentence(all);
+    }
+
+    private static String sentence(List<String> parts) {
+        String s = TextUtils.join(", ", parts);
         return s.substring(0, 1).toUpperCase(Locale.UK) + s.substring(1);
     }
 
@@ -741,12 +875,17 @@ public class StoreActivity extends Activity {
             note("Search in English or Hebrew.");
             return;
         }
-        List<App> found = new ArrayList<>();
-        for (App a : shown()) if (a.matches(typed)) found.add(a);
-        drawApps(found, "Nothing found");
-        List<String> hidden = new ArrayList<>();
-        for (App a : catalog.apps) if (a.play && a.matches(typed) && !found.contains(a)) hidden.add(a.name);
-        if (!hidden.isEmpty()) note("Only in Google Play: " + TextUtils.join(", ", hidden));
+        List<List<App>> found = new ArrayList<>();
+        for (int i = 0; i < 4; i++) found.add(new ArrayList<>());
+        List<App> all = shown();
+        all.addAll(apart());
+        for (App a : all) {
+            int m = a.match(typed);
+            if (m >= 0) found.get(m).add(a);
+        }
+        List<App> some = new ArrayList<>();
+        for (List<App> f : found) some.addAll(f);
+        drawApps(some, "Nothing found");
     }
 
     private void drawSettings() {
@@ -765,7 +904,7 @@ public class StoreActivity extends Activity {
         add(c);
         setting("Look for updates", "wifi", true, "On Wi-Fi only", "On mobile data too", "Not on Shabbos or Yom Tov");
         setting("Apps that don't fit this phone", "unfit", true, "Shown", "Hidden", "");
-        setting("Apps from Google Play", "play", Phone.store(this) != null, "Shown", "Hidden", Phone.store(this) != null ? "" : "This phone has no Google Play");
+        setting("Apps from Google Play", "play", Phone.store(this) != null, "With the others", "In a section of their own", Phone.store(this) != null ? "" : "This phone has no Google Play");
         if (!Phone.mayInstall(this)) {
             c = action("Allow installing apps", "Android has not allowed the store to install apps yet", v -> {
                 try {
@@ -797,7 +936,7 @@ public class StoreActivity extends Activity {
         PackageInfo own = Phone.info(this, getPackageName());
         note("Kosher Apps " + (own == null ? "" : own.versionName) + "\nA store of heimish apps, and apps made to suit a frum home. No adverts, no links and no browser.");
         note("Where the apps come from: the store downloads each app straight from the page where its maker publishes it, and installs it only if it is signed by that maker. Apps that only Google Play has are opened there.");
-        note("The apps belong to their makers, who have not approved this store. Being in the list is not a hechsher: nobody has checked every zman, halacha or text in them. For halacha, ask your Rav.");
+        note("The apps belong to their makers, whose names are on each one, and who have not approved this store. Being in the list is not a hechsher: nobody has checked every zman, halacha or text in them. For halacha, ask your Rav.");
         note("Keys: 2 and 8 move, 4 and 6 change tab, 5 or OK opens, 1 and 3 jump, 0 looks for newer versions, # searches, Menu opens the settings.");
     }
 

@@ -5,16 +5,25 @@
   "Torah and Shiurim",
   "Kashrus",
   "News, Radio and Music",
+  "Phone and Keyboard",
+  "Maps and Travel",
   "Tools"
  ],
  "apps": [
   {
    "id": "amud",
    "name": "Amud",
+   "other": "סידור עמוד",
    "maker": "Nt-f",
    "section": "Siddur and Tehillim",
    "about": "A siddur that shows each day's davening as it is said, with what is added and left out that day. Four nusachim, zmanim, a Jewish calendar, Tehillim and Chumash. Works offline, in English, Hebrew or Yiddish.",
-   "other": "סידור עמוד",
+   "more": [
+    "Shows why each thing is said or left out that day",
+    "Zmanim by the GRA, Magen Avraham or Baal HaTanya",
+    "Shnayim mikra, Daf Yomi, Mishna Yomis, Rambam and Kitzur Yomi",
+    "Widgets for the home screen: next zman, Shabbos, Omer and more",
+    "Can print a siddur for any date"
+   ],
    "package": "page.amud",
    "cert": "9530f3483b279d8689cb78c98295736ac42fc6417d1df0007e9d15cc20252c3a",
    "url": "https://github.com/Nt-f/amud/releases/latest/download/amud-android.apk"
@@ -22,10 +31,10 @@
   {
    "id": "mag-siddur",
    "name": "Siddur: Daily Prayers",
+   "other": "סידור תפילה לימות החול",
    "maker": "Magmanet",
    "section": "Siddur and Tehillim",
    "about": "Weekday tefillos with the day's additions marked.",
-   "other": "סידור תפילה לימות החול",
    "package": "com.magmanet.siddur",
    "cert": "787fb8e6f6b2dabb3f252156f9b4f7c1bce7157548b73f70e2f444649761cabd",
    "url": "https://github.com/Shauls/magmanet-apps/releases/download/siddur/Siddur.apk"
@@ -33,10 +42,10 @@
   {
    "id": "mag-tehillim",
    "name": "Tehillim",
+   "other": "תהילים",
    "maker": "Magmanet",
    "section": "Siddur and Tehillim",
    "about": "The whole of Tehillim with nekudos, to say every day.",
-   "other": "תהילים",
    "package": "com.magmanet.tehillim",
    "cert": "a2f0310d567350dc83bcdecdf85c541da60aa5b55d54ad2419ed87b94059b74a",
    "url": "https://github.com/Shauls/magmanet-apps/releases/download/tehillim/Tehillim.apk"
@@ -44,10 +53,10 @@
   {
    "id": "mag-chainlearn",
    "name": "Learning Chain",
+   "other": "שרשרת תהילים ולימוד",
    "maker": "Magmanet",
    "section": "Siddur and Tehillim",
    "about": "Share out Tehillim or learning among friends and finish it together.",
-   "other": "שרשרת תהילים ולימוד",
    "package": "com.magmanet.chainlearn",
    "cert": "22a93bfc771153615a5e0978b587c919ee98c2279069937600a364f110c8c2e5",
    "url": "https://github.com/Shauls/magmanet-apps/releases/download/chainlearn/LearningChain.apk"
@@ -55,10 +64,10 @@
   {
    "id": "mag-brachot",
    "name": "Blessings Guide: Which Bracha",
+   "other": "איזו ברכה",
    "maker": "Magmanet",
    "section": "Siddur and Tehillim",
    "about": "Which bracha to say on food, before and after.",
-   "other": "איזו ברכה",
    "package": "com.magmanet.brachot",
    "cert": "313c9a19c166cb5be53334e80af5216cd04b3b46ed9a9a9b7d0e18e4b0be6643",
    "url": "https://github.com/Shauls/magmanet-apps/releases/download/brachot/Blessings.apk"
@@ -66,10 +75,10 @@
   {
    "id": "mag-omer",
    "name": "Omer Counter",
+   "other": "ספירת העומר",
    "maker": "Magmanet",
    "section": "Siddur and Tehillim",
    "about": "Count the Omer each night, with a reminder.",
-   "other": "ספירת העומר",
    "package": "com.magmanet.omer",
    "cert": "53c7176185e8493304d74d0dfb8ad6bcc4e6907064d735d6dec8ace6596c4358",
    "url": "https://github.com/Shauls/magmanet-apps/releases/download/omer/OmerCounter.apk"
@@ -80,8 +89,8 @@
    "maker": "Shulert Inc.",
    "section": "Siddur and Tehillim",
    "about": "A siddur in several nusachos, a minyan finder for shuls worldwide, zmanim and a compass towards Yerushalayim.",
-   "package": "com.shulert",
-   "play": true
+   "play": true,
+   "package": "com.shulert"
   },
   {
    "id": "smart-siddur",
@@ -89,8 +98,8 @@
    "maker": "Karri Apps",
    "section": "Siddur and Tehillim",
    "about": "A siddur that shows the tefillah for the day.",
-   "package": "com.karriapps.smartsiddurlite",
-   "play": true
+   "play": true,
+   "package": "com.karriapps.smartsiddurlite"
   },
   {
    "id": "godaven",
@@ -98,16 +107,16 @@
    "maker": "GoDaven",
    "section": "Siddur and Tehillim",
    "about": "Finds minyanim near you.",
-   "package": "com.godaven.app",
-   "play": true
+   "play": true,
+   "package": "com.godaven.app"
   },
   {
    "id": "nexgen-siddur",
    "name": "Siddur Nusach Sefard",
+   "other": "סידור נוסח ספרד",
    "maker": "Nex-Gen-Dev",
    "section": "Siddur and Tehillim",
    "about": "A whole siddur, nusach Sefard, with davening for Yom Tov, brochos and a compass towards Yerushalayim. Works offline, with menus in English and Yiddish.",
-   "other": "סידור נוסח ספרד",
    "package": "com.siddur.app",
    "cert": "899be45d9cb796e825ec8520880f8ebdcdf8bfe25af904f8d878ba6d23db94de",
    "url": "https://raw.githubusercontent.com/Nex-Gen-Dev/Siddur-apk-updates/main/Siddur.apk"
@@ -115,10 +124,17 @@
   {
    "id": "usher-siddur",
    "name": "PureFlip Siddur",
+   "other": "סידור",
    "maker": "UsherK62",
    "section": "Siddur and Tehillim",
    "about": "A siddur made for keypad flip phones, in nusach Ashkenaz, Sefard, Edot HaMizrach and Ari. Opens at the tefillah for the time of day, with Tehillim, zmanim and brochos. Doesn't use the internet.",
-   "other": "סידור",
+   "more": [
+    "Parts that aren't said today are folded away",
+    "The top of each tefillah lists what is added today",
+    "Tehillim by the day of the month, the day of the week, or by perek",
+    "Sefiras HaOmer and Kiddush Levana show in their time",
+    "You choose what the first page shows"
+   ],
    "keypad": true,
    "package": "com.pureflip.siddur",
    "cert": "c7a5833f27e9df5b28a493717cc866ca14a5b6a9ec64c576b71989ad9241a53c",
@@ -129,10 +145,17 @@
   {
    "id": "hegyon-libi",
    "name": "Hegyon Libi",
+   "other": "הגיון ליבי",
    "maker": "Yair Daniel",
    "section": "Siddur and Tehillim",
    "about": "A quick siddur made for keypad phones, also old ones. Opens at the tefillah for the time of day, with zmanim and Tehillim. In Hebrew, works offline.",
-   "other": "הגיון ליבי",
+   "more": [
+    "Nusach Ashkenaz, Sefard and Edot HaMizrach, and the weekdays in Baladi",
+    "With a minyan or alone",
+    "Can put the phone on silent or vibrate during davening, and back afterwards",
+    "Chanukah lights, megillos, kinnos and havdalah come up on their days",
+    "Numbers 1 to 9 open the tefillos"
+   ],
    "keypad": true,
    "package": "il.hegyonlibi",
    "cert": "9a8cbe548d2641732a715a78bf030716e894aaeb309cb76944994c1077b7343a",
@@ -143,10 +166,16 @@
   {
    "id": "minyanim-krovim",
    "name": "Minyanim Krovim",
+   "other": "מניינים קרובים",
    "maker": "Yair Daniel",
    "section": "Siddur and Tehillim",
    "about": "Shows which minyan starts next, with zmanim and reminders, from a list of minyanim that you load into it. In Hebrew.",
-   "other": "מניינים קרובים",
+   "more": [
+    "How long is left until the next minyan, or since the last one began",
+    "By town or neighbourhood, and how far around it",
+    "Any day of the week, and Shabbos",
+    "Zmanim with alerts"
+   ],
    "keypad": true,
    "package": "com.meir.minyanimkrovim",
    "cert": "07084dee33c9622565620434d920025ed46b97d0bcc95c7a2cefd42c940c04a9",
@@ -161,6 +190,12 @@
    "maker": "tp-yp",
    "section": "Siddur and Tehillim",
    "about": "A quick siddur for small screens and keypad phones. Opens at the tefillah for the time of day and shows what is special today. In Hebrew, works offline.",
+   "more": [
+    "Says what is added that day, and until when Kiddush Levana can be said",
+    "Scrolls by itself, at the speed you like",
+    "Its own screen brightness while you daven",
+    "Sefiras HaOmer and Selichos show in their season"
+   ],
    "keypad": true,
    "package": "com.siduri.app",
    "cert": "9a8cbe548d2641732a715a78bf030716e894aaeb309cb76944994c1077b7343a",
@@ -190,18 +225,18 @@
    "notes": [
     "Has adverts"
    ],
-   "package": "com.mattaniahbeezy.icecreamsiddur",
-   "play": true
+   "play": true,
+   "package": "com.mattaniahbeezy.icecreamsiddur"
   },
   {
    "id": "tfilon",
    "name": "Tfilon",
+   "other": "תפילון",
    "maker": "Tfilon",
    "section": "Siddur and Tehillim",
    "about": "A siddur that shows the tefillos for the Hebrew date. Works offline.",
-   "other": "תפילון",
-   "package": "tfilon.tfilon",
-   "play": true
+   "play": true,
+   "package": "tfilon.tfilon"
   },
   {
    "id": "brochos",
@@ -209,16 +244,23 @@
    "maker": "Yossie's Apps",
    "section": "Siddur and Tehillim",
    "about": "Looks up brochos on food and other things.",
-   "package": "com.brochos.app",
-   "play": true
+   "play": true,
+   "package": "com.brochos.app"
   },
   {
    "id": "ozer-luach",
    "name": "Ozer Luach",
+   "other": "לוח שנה עברי",
    "maker": "Yair Daniel",
    "section": "Zmanim and Luach",
    "about": "A Hebrew and secular calendar made for keypad phones: zmanim, parsha, daf yomi, yahrzeits and birthdays with reminders. In Hebrew.",
-   "other": "לוח שנה עברי",
+   "more": [
+    "Hebrew or English months; # changes between them",
+    "Zmanim by town, candle lighting and the end of Shabbos",
+    "Daf Yomi in Bavli and Yerushalmi, and Mishna Yomis",
+    "Events that repeat by the Hebrew or English date, with reminders",
+    "Asks how you count Adar in a leap year, and the 30th of a short month"
+   ],
    "keypad": true,
    "package": "il.ozerishi.luach",
    "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a",
@@ -227,10 +269,16 @@
   {
    "id": "galaxy-luach",
    "name": "Galaxy Jewish Calendar Revived",
+   "other": "לוח שנה עברי",
    "maker": "Amihay Hassan",
    "section": "Zmanim and Luach",
    "about": "A simple Hebrew calendar: Yomim Tovim, Shabbos times, zmanim and your own events with reminders. In Hebrew. Not made by Samsung.",
-   "other": "לוח שנה עברי",
+   "more": [
+    "Reminders before or after any zman, silent on Shabbos and Yom Tov",
+    "Counts the Omer",
+    "Daily learning for any date: Daf Yomi, Yerushalmi, Dirshu, Mishna and more",
+    "Keep a copy of your events, and bring them back"
+   ],
    "package": "com.galaxyjewishcalendar.revived",
    "cert": "645ea2d505d8f602e6bff622e19c29f41bac6e15502781c46ab49d8797c926f8",
    "url": "https://github.com/AmihayHassan/Galaxy-Jewish-Calendar-Revived/releases/download/v2.0.1/galaxy-jewish-calendar-2.0.1.apk",
@@ -240,10 +288,16 @@
   {
    "id": "yoman-yehudi",
    "name": "Yoman Yehudi",
+   "other": "יומן יהודי",
    "maker": "rimon5624",
    "section": "Zmanim and Luach",
    "about": "A Jewish calendar and diary: zmanim, tasks, yahrzeits, daily learning and a date converter. In Hebrew, works offline.",
-   "other": "יומן יהודי",
+   "more": [
+    "Works out everything on the phone",
+    "A compass for davening",
+    "Can also show the events of the phone's own calendar",
+    "Year, month, week and day pages"
+   ],
    "package": "com.rimon.yomanyehudi",
    "cert": "f440d94d79ef3bca097aa0abef54410d4d1f5bc2588e55c591bf8d00738ab8ba",
    "url": "https://github.com/rimon5624/yoman-yehudi-app/releases/latest/download/yoman-yehudi.apk"
@@ -251,10 +305,15 @@
   {
    "id": "kiddush-levana",
    "name": "Luach HaZmanim",
+   "other": "קידוש לבנה",
    "maker": "261Hz",
    "section": "Zmanim and Luach",
    "about": "Zmanim, the moon and the Hebrew calendar. Shows the time for Kiddush Levana and when the moon should be seen.",
-   "other": "קידוש לבנה",
+   "more": [
+    "How likely it is that the moon can be seen each night, from several forecasts",
+    "The molad, and the first and last times",
+    "Shows how each number was worked out"
+   ],
    "package": "com.kiddushlevana.predictor",
    "cert": "29cc0a6ad63c0e279f391d9b4747bc0474b8a3a3a7995d8e9946b9cba35cdda7",
    "url": "https://github.com/261Hz/Kiddush-Levana/releases/download/latest-build/kiddush-levana.apk"
@@ -265,6 +324,11 @@
    "maker": "Shalom Karr",
    "section": "Zmanim and Luach",
    "about": "Minyanim, shiurim, zmanim and Shabbos times of a few American shuls on the home screen. Without a shul, it shows zmanim and weather for where you are.",
+   "more": [
+    "Today's minyanim, shiurim and events; any other day too",
+    "The week's times for Shacharis, Mincha and Maariv",
+    "20 zmanim to choose from"
+   ],
    "package": "com.luach.widget.debug",
    "cert": "aa111752e88145006dc4e1ff7e93df7a661fda423121ff68b0b1ee7705b634df",
    "url": "https://github.com/Shalom-Karr/Shul-Widget-Published-App/releases/download/v3.1.1/shul-widget-v3.1.1.apk",
@@ -274,10 +338,10 @@
   {
    "id": "mag-luach",
    "name": "Hebrew Calendar and Zmanim",
+   "other": "לוח שנה עברי",
    "maker": "Magmanet",
    "section": "Zmanim and Luach",
    "about": "Hebrew date, Yomim Tovim, zmanim and Shabbos times, offline.",
-   "other": "לוח שנה עברי",
    "package": "com.magmanet.luach",
    "cert": "23a905c05fbfa3f89165e3856dfa3b46014b069b33b8eb27df1f53a331243ccb",
    "url": "https://github.com/Shauls/magmanet-apps/releases/download/luach/Luach.apk"
@@ -285,10 +349,10 @@
   {
    "id": "mag-hebrewdates",
    "name": "Hebrew Dates",
+   "other": "תאריכים עבריים",
    "maker": "Magmanet",
    "section": "Zmanim and Luach",
    "about": "Birthdays, yahrzeits and anniversaries by the Hebrew date.",
-   "other": "תאריכים עבריים",
    "package": "com.magmanet.hebrewdates",
    "cert": "759d98c82817d7db62b100d44be4634086b8b67c3aefd198da44fdc82f6a460d",
    "url": "https://github.com/Shauls/magmanet-apps/releases/download/hebrewdates/HebrewDates.apk"
@@ -296,10 +360,10 @@
   {
    "id": "mag-yahrzeit",
    "name": "Yahrzeit",
+   "other": "יארצייט",
    "maker": "Magmanet",
    "section": "Zmanim and Luach",
    "about": "Remembers yahrzeits by the Hebrew date.",
-   "other": "יארצייט",
    "package": "com.magmanet.yahrzeit",
    "cert": "d1f1854391063f5eb1dc88b1895cd327ced0027ecd358ce339fedeea43edab4f",
    "url": "https://github.com/Shauls/magmanet-apps/releases/download/yahrzeit/Yahrzeit.apk"
@@ -310,8 +374,8 @@
    "maker": "MyZmanim",
    "section": "Zmanim and Luach",
    "about": "Zmanim for where you are, from MyZmanim.com.",
-   "package": "com.myzmanim.hybrid",
-   "play": true
+   "play": true,
+   "package": "com.myzmanim.hybrid"
   },
   {
    "id": "zmanim-gindin",
@@ -319,8 +383,8 @@
    "maker": "Jay Gindin",
    "section": "Zmanim and Luach",
    "about": "Zmanim and Yom Tov times for where you are, with alerts before a zman.",
-   "package": "com.gindin.zmanim.android",
-   "play": true
+   "play": true,
+   "package": "com.gindin.zmanim.android"
   },
   {
    "id": "simple-luach",
@@ -328,16 +392,20 @@
    "maker": "KosherDev",
    "section": "Zmanim and Luach",
    "about": "A Jewish calendar.",
-   "package": "com.kosherdev.simpleluach",
-   "play": true
+   "play": true,
+   "package": "com.kosherdev.simpleluach"
   },
   {
    "id": "ovadiah-yosef",
    "name": "Rabbi Ovadiah Yosef Calendar",
+   "other": "זמני יוסף",
    "maker": "Zemaneh Yosef",
    "section": "Zmanim and Luach",
    "about": "Zmanim and dates according to Rav Ovadiah Yosef zt\"l.",
-   "other": "זמני יוסף",
+   "more": [
+    "An explanation of each zman inside the app",
+    "Widgets and alerts"
+   ],
    "package": "com.EJ.ROvadiahYosefCalendar",
    "cert": "f46710b75cd07c92c25da69f104477f6f7dc7c7c29fa02ab9a6908cfa01dff4c",
    "url": "https://github.com/Zemaneh-Yosef/RabbiOvadiahYosefCalendarAndroidApp/releases/download/28.9/app-release.apk",
@@ -350,8 +418,8 @@
    "maker": "Josh Grosinger",
    "section": "Zmanim and Luach",
    "about": "Puts the phone on vibrate when you come into shul, and turns the ringer back on when you leave.",
-   "package": "com.joshgrosinger.focused",
-   "play": true
+   "play": true,
+   "package": "com.joshgrosinger.focused"
   },
   {
    "id": "visible-zmanim",
@@ -359,23 +427,16 @@
    "maker": "flipphoneguy",
    "section": "Zmanim and Luach",
    "about": "Sunrise and sunset as really seen over the hills around you, with zmanim worked out from them. Very small, and needs the internet.",
+   "more": [
+    "Uses the shape of the hills and mountains around you",
+    "Search for an address, or use where you are",
+    "One day or a whole month",
+    "Under 100 KB"
+   ],
    "keypad": true,
    "package": "com.flipphoneguy.visiblezmanim",
    "cert": "8ab313b6c589085ed0dece6da205e199aae5af93e0993b14092a5f729f0ca718",
    "url": "https://github.com/flipphoneguy/visible-zmanim-android/releases/latest/download/VisibleZmanim.apk"
-  },
-  {
-   "id": "hebrewcal",
-   "name": "Hebrew Calendar",
-   "maker": "attam5740",
-   "section": "Zmanim and Luach",
-   "about": "Hebrew date, zmanim, Yomim Tovim and shul times, with a siddur and a Torah, Tehillim and Daf Yomi reader. Can show the date on the home screen.",
-   "other": "הלוח העברי",
-   "package": "com.hebrewcal",
-   "cert": "ee18a6f0bf933b57909c998112e3729684bddab36d856246045e3fcf27323a60",
-   "url": "https://github.com/attam5740/hebrewcal-android/releases/download/v1.29/Hebrew-Calendar-v1.29.apk",
-   "repo": "attam5740/hebrewcal-android",
-   "file": "Hebrew-Calendar-v[\\d.]+\\.apk"
   },
   {
    "id": "levana",
@@ -383,6 +444,12 @@
    "maker": "Daniel Brodie",
    "section": "Zmanim and Luach",
    "about": "A Hebrew calendar with zmanim, Yomim Tovim, yahrzeits and Hebrew birthdays. No adverts.",
+   "more": [
+    "Eretz Yisroel or outside",
+    "Reminders for candle lighting, Yomim Tovim, fasts and the Omer",
+    "Shows the phone's own calendar beside the Jewish dates",
+    "Widgets, and a button at the top of the phone with the Hebrew date"
+   ],
    "package": "ninja.doskey.app.levana",
    "cert": "ab02841e88825c51c8f0b0f013ff4e312bca47ea1bfbffa894b51890ad5a5117",
    "url": "https://github.com/dbrodie/levana/releases/download/v0.4.8/levana-v0.4.8.apk",
@@ -392,10 +459,16 @@
   {
    "id": "shabbos-alarm",
    "name": "Shabbat Alarm",
+   "other": "שעון מעורר לשבת",
    "maker": "Maoz Epstein",
    "section": "Zmanim and Luach",
    "about": "An alarm clock set before Shabbos, which rings once and stops by itself. In Hebrew. Ask your Rav about using it.",
-   "other": "שעון מעורר לשבת",
+   "more": [
+    "Up to 5 alarms, each ringing 5 to 60 seconds",
+    "Once or every week",
+    "Gets louder slowly; can also vibrate",
+    "Zmanim for 8 towns in Eretz Yisroel, with a reminder before candle lighting"
+   ],
    "package": "com.example.shabbatalarm",
    "cert": "5d77c60e2906af1edc8f3e7c1ccd3c1aba3a99e3640ea7e4e3a808661ac32879",
    "url": "https://github.com/MaozEpstein/Shabbat-Alarm/releases/latest/download/ShabbatAlarm.apk"
@@ -403,10 +476,17 @@
   {
    "id": "yiddish-calendar",
    "name": "Yiddish Calendar",
+   "other": "אידישער קאלענדאר",
    "maker": "UsherK62",
    "section": "Zmanim and Luach",
    "about": "A Jewish calendar in Yiddish, made for keypad flip phones: Hebrew months, parsha, Yomim Tovim and your own events. Doesn't use the internet.",
-   "other": "אידישער קאלענדאר",
+   "more": [
+    "Hebrew months, or English ones",
+    "Yomim Tovim, fasts and Rosh Chodesh on the month page",
+    "Daf Yomi and Sefiras HaOmer",
+    "After nightfall it shows the next Hebrew date",
+    "For Eretz Yisroel or outside"
+   ],
    "keypad": true,
    "package": "com.yiddishcalendar.app",
    "cert": "90c0c449f4df1133f91bcead3abe7ae12e2d1472c7ae36f1b8de808179a302ab",
@@ -417,10 +497,10 @@
   {
    "id": "zmanim-aac",
    "name": "Zmanim",
+   "other": "זמנים",
    "maker": "aac137",
    "section": "Zmanim and Luach",
    "about": "Zmanim and a Jewish calendar.",
-   "other": "זמנים",
    "package": "app.zmanim.luach",
    "cert": "67818595f5ab9f53b361ee36f89c109f5eeba66a30997b5a3bdb9fba9cfe5fc0",
    "url": "https://github.com/aac137/zmanim-releases/releases/download/v2.8/Zmanim-40.apk",
@@ -430,10 +510,10 @@
   {
    "id": "luach-mordechai",
    "name": "Luach",
+   "other": "לוח עברי",
    "maker": "Mordechai",
    "section": "Zmanim and Luach",
    "about": "A Hebrew calendar, which can also show the events in your phone's calendar. An early version.",
-   "other": "לוח עברי",
    "package": "il.mordechai.luach",
    "cert": "c55252eaf4008f77dea4256d98283c8312e10fb90a6c344e6240c879951ad68e",
    "url": "https://github.com/mcdl1818-star/hebrew-calendar-apk/releases/download/v0.5.6-preview/luach-0.5.6-preview.apk",
@@ -446,8 +526,8 @@
    "maker": "Gabriel Zerbib",
    "section": "Zmanim and Luach",
    "about": "Shabbos and Yom Tov times, zmanim, and yahrzeit reminders.",
-   "package": "net.calj.android",
-   "play": true
+   "play": true,
+   "package": "net.calj.android"
   },
   {
    "id": "halachic-times",
@@ -455,6 +535,12 @@
    "maker": "Moshe Waisberg",
    "section": "Zmanim and Luach",
    "about": "Zmanim for where you are, by day, week, month or year.",
+   "more": [
+    "Alos, misheyakir, krias shema, tefillah, chatzos, mincha, plag, shkia, tzais and more",
+    "Several shitos to choose from for each zman",
+    "Reminders before a zman",
+    "For Eretz Yisroel or outside"
+   ],
    "package": "net.sf.times",
    "cert": "f15c2e905bfc984c5886306a553dcea3dd2d000526ba0665bd0fce5ac253bcbb",
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/free-apps/net.sf.times_1501.apk",
@@ -464,10 +550,16 @@
   {
    "id": "ozer-clock",
    "name": "Ozer Clock",
+   "other": "שעון",
    "maker": "Yair Daniel",
    "section": "Zmanim and Luach",
    "about": "An alarm clock and timers for keypad phones. Can ring by the zmanim, and stay quiet on Shabbos and Yom Tov. In Hebrew.",
-   "other": "שעון",
+   "more": [
+    "Alarms for weekdays only, by the Hebrew calendar",
+    "Rings by zmanim such as netz or shkia, by town",
+    "Several timers at once",
+    "Keys: * or a number to snooze, # to stop"
+   ],
    "keypad": true,
    "package": "il.ozerishi.clock",
    "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a",
@@ -478,10 +570,10 @@
   {
    "id": "zmanim-hayom",
    "name": "Zmanei Hayom",
+   "other": "זמני היום",
    "maker": "yoszi14",
    "section": "Zmanim and Luach",
    "about": "Zmanim for where you are. In Hebrew.",
-   "other": "זמני היום",
    "package": "com.zmanim.app",
    "cert": "68c6568c480f229ae38965078100def621c8d6db7d9b457bb3032864ccc7c716",
    "url": "https://github.com/yoszi14-boop/zmanim-hayom/releases/download/1.0.1/default.apk",
@@ -494,6 +586,11 @@
    "maker": "Daniel Cohen",
    "section": "Zmanim and Luach",
    "about": "Candle lighting and the end of Shabbos in the quick settings at the top of the phone, and a page of the weeks ahead with the parsha.",
+   "more": [
+    "Shows as \"Candles 4:22 / Ends Sat 5:22\"",
+    "Goes on to the next week when Shabbos ends",
+    "Times from Chabad.org or Hebcal"
+   ],
    "package": "com.djcohen.licht",
    "cert": "688879b09b0c4b0cb8243c1da7b774c9d8eaaec95b770e303a433ff8db146327",
    "url": "https://github.com/DanielCohen002/licht/releases/download/v1.2.1/Licht-1.2.1.apk",
@@ -507,6 +604,13 @@
    "maker": "attam5740",
    "section": "Zmanim and Luach",
    "about": "A luach with the date, parsha and zmanim on the lock screen and home screen, Yomim Tovim, yahrzeits with reminders, and a reader for Chumash, Tehillim, Tanya and Daf Yomi. In Hebrew and English.",
+   "more": [
+    "Choose exactly which zmanim show",
+    "A countdown to candle lighting",
+    "Your shul's times, fixed or by a zman",
+    "Daily tefillos by your nusach",
+    "The sun, the moon and the way to face for davening"
+   ],
    "package": "com.hebrewcal",
    "cert": "ee18a6f0bf933b57909c998112e3729684bddab36d856246045e3fcf27323a60",
    "url": "https://github.com/attam5740/hebrewcal-android/releases/download/v1.29/Hebrew-Calendar-v1.29.apk",
@@ -516,12 +620,12 @@
   {
    "id": "halacha-clock",
    "name": "Halacha Clock",
+   "other": "שעון מעורר זמנים הלכתיים",
    "maker": "motiml77",
    "section": "Zmanim and Luach",
    "about": "An alarm clock that goes by the zmanim, with a Hebrew calendar. In Hebrew.",
-   "other": "שעון מעורר זמנים הלכתיים",
-   "package": "com.motiml77.halachaclock",
-   "play": true
+   "play": true,
+   "package": "com.motiml77.halachaclock"
   },
   {
    "id": "chabad-shabbos",
@@ -529,8 +633,8 @@
    "maker": "Chabad.org",
    "section": "Zmanim and Luach",
    "about": "Candle lighting times for Shabbos and Yom Tov.",
-   "package": "org.chabad.shabbattimes",
-   "play": true
+   "play": true,
+   "package": "org.chabad.shabbattimes"
   },
   {
    "id": "kosher-audio",
@@ -538,6 +642,12 @@
    "maker": "Vibe-coder-12",
    "section": "Torah and Shiurim",
    "about": "Hundreds of series of heimish shiurim and podcasts, with search, favorites and downloads. No pictures, video or links.",
+   "more": [
+    "Over 370 series and 170,000 recordings",
+    "Search by speaker, series or title, also with other spellings",
+    "Goes on from where you left off",
+    "Save recordings to hear without the internet"
+   ],
    "keypad": true,
    "package": "org.kosheraudio",
    "cert": "319cb5010aae919d0ac49a772d40a1a5865d17ef61d0a35813c3b08a085ef6d0",
@@ -546,10 +656,16 @@
   {
    "id": "siyum",
    "name": "Siyum",
+   "other": "סיום",
    "maker": "Siyumapp",
    "section": "Torah and Shiurim",
    "about": "Keeps track of your learning, from Daf Yomi to Mishna and Tehillim: goals, streaks and siyumim. Works offline.",
-   "other": "סיום",
+   "more": [
+    "Your place in each sefer, with one tap for done",
+    "Daf Yomi, Mishna Yomis, Nach, Yerushalmi, Rambam, Mishna Berura, Chofetz Chaim and more",
+    "Set a date to finish by, and see how much a day it needs",
+    "Chazaros are counted as well"
+   ],
    "package": "com.siyum.app",
    "cert": "7e17cdaea39dcd23b89b99155d854f1820472ff9acc7671d44b65d1ff2d90aa4",
    "url": "https://github.com/Siyumapp/siyum/releases/latest/download/Siyum.apk"
@@ -579,10 +695,10 @@
   {
    "id": "mag-parasha",
    "name": "Parasha of the Week",
+   "other": "פרשת השבוע",
    "maker": "Magmanet",
    "section": "Torah and Shiurim",
    "about": "The week's parsha with its haftarah, and a little for every day.",
-   "other": "פרשת השבוע",
    "package": "com.magmanet.parasha",
    "cert": "e4d31f89984a26eb3aafdfee657f7a94059021a0b1b5926923f82b61bd2dbc65",
    "url": "https://github.com/Shauls/magmanet-apps/releases/download/parasha/Parasha.apk"
@@ -590,10 +706,10 @@
   {
    "id": "mag-torahreading",
    "name": "Torah Reading Practice",
+   "other": "קוראים בתורה",
    "maker": "Magmanet",
    "section": "Torah and Shiurim",
    "about": "Practise leining, posuk by posuk.",
-   "other": "קוראים בתורה",
    "package": "com.magmanet.torahreading",
    "cert": "4f331ca27d8307d3d81f57abc1fd24e067c526353739cce50ff570a24aa517c8",
    "url": "https://github.com/Shauls/magmanet-apps/releases/download/torahreading/TorahReading.apk"
@@ -601,12 +717,12 @@
   {
    "id": "kol-halashon",
    "name": "Kol Halashon",
+   "other": "קול הלשון",
    "maker": "Kol Halashon Ltd.",
    "section": "Torah and Shiurim",
    "about": "The Kol Halashon library of shiurim.",
-   "other": "קול הלשון",
-   "package": "com.khl.www2",
-   "play": true
+   "play": true,
+   "package": "com.khl.www2"
   },
   {
    "id": "all-daf",
@@ -617,8 +733,8 @@
    "notes": [
     "Has video"
    ],
-   "package": "org.ou.all.daf",
-   "play": true
+   "play": true,
+   "package": "org.ou.all.daf"
   },
   {
    "id": "torahanytime",
@@ -629,8 +745,8 @@
    "notes": [
     "Has video"
    ],
-   "package": "com.torahanytime.betaapp",
-   "play": true
+   "play": true,
+   "package": "com.torahanytime.betaapp"
   },
   {
    "id": "artscroll",
@@ -641,8 +757,8 @@
    "notes": [
     "The seforim cost money"
    ],
-   "package": "com.artscroll.digitallibrary",
-   "play": true
+   "play": true,
+   "package": "com.artscroll.digitallibrary"
   },
   {
    "id": "ou-torah",
@@ -650,16 +766,21 @@
    "maker": "Orthodox Union",
    "section": "Torah and Shiurim",
    "about": "Shiurim from the OU.",
-   "package": "org.ou.torah",
-   "play": true
+   "play": true,
+   "package": "org.ou.torah"
   },
   {
    "id": "chovos-hayom",
    "name": "Chovos Hayom",
+   "other": "חובות היום",
    "maker": "SYKhayyat",
    "section": "Torah and Shiurim",
    "about": "Keeps track of your learning, daf by daf and perek by perek, and works out when you will finish. Works offline.",
-   "other": "חובות היום",
+   "more": [
+    "How much you learn a day, and when you will finish at that pace",
+    "Set a date for any sefer and see if you are on track",
+    "Daily learning cycles"
+   ],
    "keypad": true,
    "package": "com.sykhayyat.chovos_hayom",
    "cert": "bfc9e28b973b4dfc319d2d3c4ebc90f95ed8715c62cb93c2a1a13c59bdc3d378",
@@ -671,10 +792,16 @@
   {
    "id": "torah-reader",
    "name": "Torah Reader",
+   "other": "קריאה בתורה",
    "maker": "Sai GUI Creations",
    "section": "Torah and Shiurim",
    "about": "Practise leining: listen with the words marked, then read, and it shows words and trop you missed. In Hebrew.",
-   "other": "קריאה בתורה",
+   "more": [
+    "Listen with the words marked, then read by yourself",
+    "Shows words you skipped or changed, and trop mistakes",
+    "With nekudos, or as in a sefer Torah",
+    "The checking is done on the phone, without the internet"
+   ],
    "notes": [
     "Very large download"
    ],
@@ -687,10 +814,10 @@
   {
    "id": "otzaria",
    "name": "Otzaria",
+   "other": "אוצריא",
    "maker": "Otzaria",
    "section": "Torah and Shiurim",
    "about": "A large library of seforim with search, to read on the phone. In Hebrew. The seforim are a further download.",
-   "other": "אוצריא",
    "package": "org.otzaria.otzaria",
    "cert": "3f8f3260622bcc744645700ad9a0e802bd0ab222e865d51310b82347d23774f3",
    "url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/app-release.apk",
@@ -700,10 +827,16 @@
   {
    "id": "ner-leragli",
    "name": "Ner Leragli",
+   "other": "נר לרגלי",
    "maker": "Yair Daniel",
    "section": "Torah and Shiurim",
    "about": "Reads the seforim of the Otzaria library, made for keypad phones: search, bookmarks and meforshim beside the text. In Hebrew. The seforim are a further download.",
-   "other": "נר לרגלי",
+   "more": [
+    "Choose which folders or seforim to search in",
+    "Type the number of a perek to go there",
+    "Goes on from where you stopped"
+   ],
+   "credit": "Seforim from Otzaria",
    "keypad": true,
    "package": "il.ozerishi.seforim",
    "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a",
@@ -714,10 +847,16 @@
   {
    "id": "mishna-berura-qa",
    "name": "Mishna Berura Questions",
+   "other": "שו״ת משנה ברורה",
    "maker": "hillelzj",
    "section": "Torah and Shiurim",
    "about": "Questions and answers for learning Mishna Berura, siman by siman, each with its source. In Hebrew, works offline.",
-   "other": "שו״ת משנה ברורה",
+   "more": [
+    "7,895 questions and answers on all of Orach Chaim, simanim 1 to 697",
+    "A short version of each siman for chazarah",
+    "A plan by days, by minutes a day or by questions a day",
+    "Test yourself with cards"
+   ],
    "package": "com.hillel.mbqa",
    "cert": "f291f2066cc8d2813ec10421bb0004d0cd39a5dad9c0a47d386dbf89a2b63c3a",
    "url": "https://github.com/hillelzj-pixel/mishna-berura-qa/releases/download/v1.6/MishnaBeruraQA-1.6.apk",
@@ -727,10 +866,15 @@
   {
    "id": "shamor-zachor",
    "name": "Shamor Vezachor",
+   "other": "שמור וזכור",
    "maker": "NHLOCAL",
    "section": "Torah and Shiurim",
    "about": "Keeps track of what you have learnt and of three chazaros, daf by daf. In Hebrew.",
-   "other": "שמור וזכור",
+   "more": [
+    "Shows what you are in the middle of, with how much is done",
+    "Marks a whole masechta at once",
+    "The Hebrew date you finished"
+   ],
    "package": "top.zekal.shamor_vezachor",
    "cert": "776f59321a061e81237a160193d94cbba1d13b5fb7a47f0a2345219efd6a34e9",
    "url": "https://github.com/NHLOCAL/Shamor-Zachor/releases/download/0.11.0/shamor-vezachor-0.11.0.apk",
@@ -740,10 +884,16 @@
   {
    "id": "shmirat-sedarim",
    "name": "Shmiras Sedarim",
+   "other": "שמירת סדרים",
    "maker": "Yair Daniel",
    "section": "Torah and Shiurim",
    "about": "Writes down when you came to seder and when you left, and adds up the month for the kollel. In Hebrew, works offline.",
-   "other": "שמירת סדרים",
+   "more": [
+    "One button: arrived, left",
+    "Correct any day, or fill in several days together",
+    "Hours, lateness and missed sedarim, sent as a message or an Excel file",
+    "Works out what the kollel should pay"
+   ],
    "keypad": true,
    "package": "il.ozerishi.sedarim",
    "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a",
@@ -754,10 +904,14 @@
   {
    "id": "rav-tzadok",
    "name": "Kisvei Rav Tzadok",
+   "other": "כתבי רב צדוק",
    "maker": "Akiva Publishing",
    "section": "Torah and Shiurim",
    "about": "The seforim of Rav Tzadok HaKohen, to read on the phone. Needs the internet.",
-   "other": "כתבי רב צדוק",
+   "more": [
+    "Searches in all the seforim",
+    "Some with English between the lines"
+   ],
    "package": "org.akivapublishing.reader",
    "cert": "4a42de63e449eeff229aa8d53935bcd638e9c13e0b1a6667762f88d31b928338",
    "url": "https://github.com/akivagutnicki-crypto/akiva-publishing-kisvei-rav-tzadok/releases/download/android-v1.0.5/Akiva-Publishing-1.0.5-GitHub-Pages-SIGNED.apk",
@@ -771,6 +925,9 @@
    "maker": "AshiVered",
    "section": "Torah and Shiurim",
    "about": "A mishnah to learn each day, with a reminder.",
+   "more": [
+    "By the maker of QinPad"
+   ],
    "package": "aiv.reem.mymishna",
    "cert": "ec31e9d64704a2dcc8e1c6a1d55d120609d5f3284b1a2f9708ae837ad8de3e30",
    "url": "https://github.com/AshiVered/MyMishna/releases/download/V1/app-release.apk",
@@ -783,8 +940,8 @@
    "maker": "Orthodox Union",
    "section": "Torah and Shiurim",
    "about": "Shiurim on Mishnayos.",
-   "package": "org.ou.allmishna",
-   "play": true
+   "play": true,
+   "package": "org.ou.allmishna"
   },
   {
    "id": "all-parsha",
@@ -792,18 +949,18 @@
    "maker": "Orthodox Union",
    "section": "Torah and Shiurim",
    "about": "Shiurim on the parsha.",
-   "package": "org.ou.allparsha",
-   "play": true
+   "play": true,
+   "package": "org.ou.allparsha"
   },
   {
    "id": "portal-daf",
    "name": "Portal HaDaf HaYomi",
+   "other": "פורטל הדף היומי",
    "maker": "Portal HaDaf HaYomi",
    "section": "Torah and Shiurim",
    "about": "Daf Yomi: the text of the daf and shiurim to listen to.",
-   "other": "פורטל הדף היומי",
-   "package": "com.mogy.dafyomi",
-   "play": true
+   "play": true,
+   "package": "com.mogy.dafyomi"
   },
   {
    "id": "real-clear-daf",
@@ -811,8 +968,8 @@
    "maker": "Real Clear Daf",
    "section": "Torah and Shiurim",
    "about": "Daf Yomi shiurim.",
-   "package": "com.realcleardaf.mobile",
-   "play": true
+   "play": true,
+   "package": "com.realcleardaf.mobile"
   },
   {
    "id": "crc",
@@ -820,8 +977,8 @@
    "maker": "Chicago Rabbinical Council",
    "section": "Kashrus",
    "about": "The hechsherim the cRc recommends, food and drink lists, and kashrus alerts.",
-   "package": "com.rocketouch.CRCKosher2013",
-   "play": true
+   "play": true,
+   "package": "com.rocketouch.CRCKosher2013"
   },
   {
    "id": "ou-kosher",
@@ -829,8 +986,8 @@
    "maker": "Orthodox Union",
    "section": "Kashrus",
    "about": "Looks up products with an OU hechsher.",
-   "package": "org.ou.kosherproducts",
-   "play": true
+   "play": true,
+   "package": "org.ou.kosherproducts"
   },
   {
    "id": "klbd",
@@ -838,8 +995,8 @@
    "maker": "isitkosher.uk",
    "section": "Kashrus",
    "about": "Searches the London Beth Din (KLBD) list of kosher products. Works offline on most phones.",
-   "package": "uk.isitkosher.isitkosheruk",
-   "play": true
+   "play": true,
+   "package": "uk.isitkosher.isitkosheruk"
   },
   {
    "id": "koshergator",
@@ -850,8 +1007,8 @@
    "notes": [
     "Has adverts"
    ],
-   "package": "com.kosherdev.koshergator",
-   "play": true
+   "play": true,
+   "package": "com.kosherdev.koshergator"
   },
   {
    "id": "star-k",
@@ -859,8 +1016,8 @@
    "maker": "STAR-K",
    "section": "Kashrus",
    "about": "Kashrus information from the STAR-K.",
-   "package": "com.star_k",
-   "play": true
+   "play": true,
+   "package": "com.star_k"
   },
   {
    "id": "kosher-news",
@@ -868,6 +1025,12 @@
    "maker": "Vibe-coder-12",
    "section": "News, Radio and Music",
    "about": "Headlines and whole articles from frum news sites in English and Hebrew, as plain text with a strict word filter. No pictures or links.",
+   "more": [
+    "Yeshiva World News, Matzav, VIN News, Kikar HaShabbat and HaMechadesh",
+    "Hebrew articles can be shown in English",
+    "Keeps the latest news, to read without the internet",
+    "New headlines every 15 minutes while it is open"
+   ],
    "keypad": true,
    "package": "org.koshernews.koshernews",
    "cert": "63f7221a95420a8cbe78e53c096493bf7e07fec7c36546f506e4cc712883dfb6",
@@ -879,6 +1042,11 @@
    "maker": "Vibe-coder-12",
    "section": "News, Radio and Music",
    "about": "As Kosher Jewish News, with general news sites added. Plain text with a strict word filter.",
+   "more": [
+    "Also BBC, Fox, NBC and CBS",
+    "Hebrew articles can be shown in English",
+    "Keeps the latest news, to read without the internet"
+   ],
    "keypad": true,
    "package": "org.koshernews.koshernewsplus",
    "cert": "63f7221a95420a8cbe78e53c096493bf7e07fec7c36546f506e4cc712883dfb6",
@@ -890,6 +1058,12 @@
    "maker": "Vibe-coder-12",
    "section": "News, Radio and Music",
    "about": "British and American news and talk stations, and news podcasts. Sound only.",
+   "more": [
+    "BBC, LBC, GB News, Times Radio, Talk, NPR, Fox News Radio, Bloomberg and more",
+    "Go back to the start of the hour or the programme",
+    "News podcasts, to hear or to save",
+    "Plays with the screen off"
+   ],
    "keypad": true,
    "package": "org.kosherradio",
    "cert": "9f7523ce8d140bb6eb895e6aac5289a2711357fc244cfe2d9b7c58bcad856c24",
@@ -901,6 +1075,11 @@
    "maker": "Vibe-coder-12",
    "section": "News, Radio and Music",
    "about": "Live Jewish music stations. Sound only.",
+   "more": [
+    "Kol Chai Music, Nachum Segal, Kol Barama, Radio Breslev and more",
+    "Kol Chai Music's channels by style, occasion or singer",
+    "Plays with the screen off"
+   ],
    "keypad": true,
    "package": "org.koshermusic",
    "cert": "8ac063fec7a2a5feb30814e912ba1d527d9b161f344bd1f249a14e2ac615f35e",
@@ -909,18 +1088,24 @@
   {
    "id": "niggun",
    "name": "Niggun",
+   "other": "ניגון",
    "maker": "sh774",
    "section": "News, Radio and Music",
    "about": "Streams chosen Jewish music. No adverts.",
-   "other": "ניגון",
+   "more": [
+    "Over 2,000 singers",
+    "A filter that leaves out Kol Isha; it has to be turned on in the settings",
+    "Shuffle, repeat and a sleep timer",
+    "An account is only needed to keep songs on several devices"
+   ],
+   "notes": [
+    "Turn on its Kol Isha filter in the settings"
+   ],
    "package": "uk.sh774.niggun",
    "cert": "814af59346c515a705820d097cfc1061d0008a0e5f3b9784621ac984e6ceb0f9",
    "url": "https://github.com/adminsh774/niggun-android/releases/download/v2026.12.28.2/Niggun-2026.12.28.2.apk",
    "repo": "adminsh774/niggun-android",
-   "file": "Niggun-[\\d.]+\\.apk",
-   "notes": [
-    "Turn on its Kol Isha filter in the settings"
-   ]
+   "file": "Niggun-[\\d.]+\\.apk"
   },
   {
    "id": "yiddish24",
@@ -928,8 +1113,8 @@
    "maker": "Yiddish 24",
    "section": "News, Radio and Music",
    "about": "News and podcasts in Yiddish.",
-   "package": "com.yiddish24",
-   "play": true
+   "play": true,
+   "package": "com.yiddish24"
   },
   {
    "id": "naki",
@@ -937,8 +1122,8 @@
    "maker": "Naki Radio",
    "section": "News, Radio and Music",
    "about": "Jewish audio programmes.",
-   "package": "com.nakiradio.mobile",
-   "play": true
+   "play": true,
+   "package": "com.nakiradio.mobile"
   },
   {
    "id": "24six",
@@ -946,8 +1131,8 @@
    "maker": "24Six",
    "section": "News, Radio and Music",
    "about": "Jewish music.",
-   "package": "app.tfs.prod",
-   "play": true
+   "play": true,
+   "package": "app.tfs.prod"
   },
   {
    "id": "kosher-weather",
@@ -955,6 +1140,13 @@
    "maker": "Vibe-coder-12",
    "section": "Tools",
    "about": "The weather, from the source you choose: Met Office, BBC, Yr and more. Drawn symbols only.",
+   "more": [
+    "Met Office, BBC, Yr, NOAA, DWD, ECMWF, Canada and the US Weather Service",
+    "By the hour and by the day, and all the sources side by side",
+    "Works for 170,000 towns, or where you are",
+    "A widget, and a morning message if you want it (never on Shabbos or Yom Tov)"
+   ],
+   "credit": "Forecasts from the services it names, mostly through Open-Meteo",
    "keypad": true,
    "package": "org.kosherweather",
    "cert": "1118c758a7f3663f058b8455c563201fd3fc6afa2ade580bf428f43b6822344a",
@@ -966,6 +1158,12 @@
    "maker": "Vibe-coder-12",
    "section": "Tools",
    "about": "Turns halachic measures into modern ones, by several shitos, and works out coins at the live silver price.",
+   "more": [
+    "Length, area, volume, weight and coins",
+    "R' Chaim Naeh, the Chazon Ish, Rav Moshe Feinstein and more",
+    "The value of a coin in pounds, dollars, euros or shekels",
+    "A calculator, and names in English or Hebrew"
+   ],
    "keypad": true,
    "package": "org.halachicconverter.halachicconverter",
    "cert": "0d5b28a749a90fd4d0b511344cd357f79bd951d66f2c163ac7daa747efaabaa1",
@@ -975,8 +1173,15 @@
    "id": "smart-t9",
    "name": "Smart T9",
    "maker": "flipphoneguy",
-   "section": "Tools",
+   "section": "Phone and Keyboard",
    "about": "A keyboard for phones with number keys, in English and Yiddish, which guesses the word you want.",
+   "more": [
+    "Learns the words you use, and suggests the next one",
+    "One key changes between English and Yiddish",
+    "Corrects mistakes and finishes long words",
+    "Works with only the arrow keys, or by touch",
+    "Under 3 MB"
+   ],
    "keypad": true,
    "package": "com.flipphoneguy.t9",
    "cert": "3e5ddee7744e72541857ed6edb8ed98ac7f47df771f0334b693742b13fb947ea",
@@ -985,10 +1190,10 @@
   {
    "id": "yiddish-keyboard",
    "name": "Yiddish Keyboard",
-   "maker": "Jochen Peters",
-   "section": "Tools",
-   "about": "A keyboard with the Yiddish letters, for touch screens.",
    "other": "ייִדיש",
+   "maker": "Jochen Peters",
+   "section": "Phone and Keyboard",
+   "about": "A keyboard with the Yiddish letters, for touch screens.",
    "package": "click.dummer.yidkey",
    "cert": "063525d936f3b593d491494a9508e147df778ac4483bc84eb4715aa4c2fdbffc",
    "url": "https://raw.githubusercontent.com/alltagshack/YiddishKeyboard/master/app/release/click.dummer.yidkey.apk"
@@ -1007,10 +1212,16 @@
   {
    "id": "mahasrot",
    "name": "Maaser",
+   "other": "מעשרות",
    "maker": "jacobel640",
    "section": "Tools",
    "about": "Keeps track of income and maaser, with Hebrew dates. In Hebrew.",
-   "other": "מעשרות",
+   "more": [
+    "10%, 20% or any part you choose, for each income",
+    "What was given extra goes towards months that are behind",
+    "Months by the Hebrew or English calendar",
+    "Standing payments every month"
+   ],
    "package": "com.jel.mahasrot",
    "cert": "413be4e2cc7ec9323bad3994e8a0189817eb7d6c3c8d10e7e4ff5a1a679af941",
    "url": "https://github.com/jacobel640/Mahasrot/releases/download/v2.2.1/Mahasrot-v2.2.1.apk",
@@ -1020,10 +1231,16 @@
   {
    "id": "ozer-ishi",
    "name": "Ozer Ishi",
+   "other": "עוזר אישי",
    "maker": "Yair Daniel",
    "section": "Tools",
    "about": "An assistant that you talk or type to, without the internet: the time, Hebrew date, zmanim, parsha, alarms and calls. In Hebrew. Also for old keypad phones.",
-   "other": "עוזר אישי",
+   "more": [
+    "Ask \"when is shkia\", \"what is this week's parsha\" or \"how many days to Pesach\"",
+    "Calls people and sends texts",
+    "Alarms, timers and reminders",
+    "Everything stays on the phone"
+   ],
    "keypad": true,
    "package": "il.ozerishi",
    "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a",
@@ -1034,10 +1251,16 @@
   {
    "id": "ozer-notes",
    "name": "Ozer Notes",
+   "other": "פנקס",
    "maker": "Yair Daniel",
    "section": "Tools",
    "about": "Notes, lists and reminders with the Hebrew date, made for keypad phones. In Hebrew, works offline.",
-   "other": "פנקס",
+   "more": [
+    "Folders, search, colours and lists to tick",
+    "Reminders",
+    "Shows at the bottom what each key does",
+    "Reads a note aloud"
+   ],
    "keypad": true,
    "package": "il.ozerishi.notes",
    "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a",
@@ -1048,10 +1271,16 @@
   {
    "id": "ozer-recorder",
    "name": "Ozer Recorder",
+   "other": "מקליט קול",
    "maker": "Yair Daniel",
    "section": "Tools",
    "about": "A voice recorder for keypad phones, good for recording shiurim. Goes on with the screen off. In Hebrew.",
-   "other": "מקליט קול",
+   "more": [
+    "Mark places while it records",
+    "Stops for a phone call and goes on afterwards",
+    "Shows how much room is left on the phone",
+    "Small files, or a kind good for typing up"
+   ],
    "keypad": true,
    "package": "il.ozerishi.recorder",
    "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a",
@@ -1062,10 +1291,15 @@
   {
    "id": "tefillin-mirror",
    "name": "Tefillin Mirror",
-   "maker": "Yair Daniel",
-   "section": "Tools",
-   "about": "Shows lines on the screen to help you set your tefillin straight, over black or over the camera.",
    "other": "מראה לתפילין",
+   "maker": "Yair Daniel",
+   "section": "Siddur and Tehillim",
+   "about": "Shows lines on the screen to help you set your tefillin straight, over black or over the camera.",
+   "more": [
+    "Keeps the screen on and bright",
+    "The camera is only used if you turn it on",
+    "No internet at all"
+   ],
    "keypad": true,
    "package": "com.tefillinmirror.app",
    "cert": "cb168b928786401d042de17f023f78f454c585c729a7142ea7f5e96907128846",
@@ -1078,8 +1312,14 @@
    "name": "Moovidos",
    "other": "מובידוס אוטובוסים",
    "maker": "Moovitdos",
-   "section": "Tools",
+   "section": "Maps and Travel",
    "about": "Bus times in Eretz Yisroel, made for kosher and keypad phones: search by stop, line or address, and timetables that work offline. In Hebrew.",
+   "more": [
+    "When the next bus comes to a stop",
+    "The stops around you, and how far they are",
+    "Search by street, town, hospital or kever",
+    "Plans a journey"
+   ],
    "keypad": true,
    "package": "ari.moovidos.com",
    "cert": "2093467ffd148753a7ef3bb9ff176c71968adbc6e94ab90179b38f0ee7dac59a",
@@ -1092,8 +1332,12 @@
    "name": "QinPad",
    "other": "מקלדת",
    "maker": "AshiVered",
-   "section": "Tools",
+   "section": "Phone and Keyboard",
    "about": "A keyboard for typing Hebrew and English with the keys of a Qin or similar phone. Turn it on afterwards in the phone's language settings.",
+   "more": [
+    "# changes the language, * makes capitals",
+    "Android 4.4 and up"
+   ],
    "keypad": true,
    "package": "us.chronovir.qinpad",
    "cert": "ef651a86f82ef026acfb08d012d93a607d6894b9855db84328b16cee2868e773",
@@ -1107,6 +1351,11 @@
    "maker": "auker-web",
    "section": "Tools",
    "about": "Weather for flip phones with keys, not for touchscreens: now, by the hour, by the day, and a rain map.",
+   "more": [
+    "48 hours by the hour, and up to 16 days",
+    "A moving rain map, worked with the arrow keys",
+    "Can show the temperature at the top of the phone"
+   ],
    "keypad": true,
    "package": "com.novatool.chinook",
    "cert": "087541078daf97d0d3abf35507c2550d2a7e35205fc896f7ce7e4a2960d8a477",
@@ -1133,6 +1382,12 @@
    "maker": "rimon5624",
    "section": "Tools",
    "about": "Opens PDF files and seforim, and lets you mark, write on, sign and join them. In Hebrew and English.",
+   "more": [
+    "Mark, underline and write on the page, also in Hebrew",
+    "Sign, stamp and fill in forms",
+    "Turn, delete, reorder and join pages",
+    "Reads aloud; light, dark and sepia"
+   ],
    "package": "com.rimon.pdf",
    "cert": "ac515ef47703031b5674f0b49c079b6820a395a410a7a51f51ab1a0b2a77fc9b",
    "url": "https://github.com/rimon5624/rimonpdf/releases/download/v1.5.1-build35/RimonPDF-v1.5.1.apk",
@@ -1145,12 +1400,1920 @@
    "maker": "flipphoneguy",
    "section": "Tools",
    "about": "Gives the six-digit sign-in codes that banks and websites ask for. Made for flip phones, works offline.",
+   "more": [
+    "Type the code or scan it with the camera",
+    "Keep a locked copy of your accounts",
+    "Works fully with the keys"
+   ],
    "keypad": true,
    "package": "com.flipphoneguy.totp",
    "cert": "8ab313b6c589085ed0dece6da205e199aae5af93e0993b14092a5f729f0ca718",
    "url": "https://github.com/flipphoneguy/totp_app/releases/download/v1.0.3/TotpApp.apk",
    "repo": "flipphoneguy/totp_app",
    "file": "TotpApp\\.apk"
+  },
+  {
+   "id": "zemer",
+   "name": "Zemer",
+   "other": "זמר",
+   "maker": "Zemer Team",
+   "section": "News, Radio and Music",
+   "about": "Jewish music to stream: over 80,000 songs by more than 1,600 singers, with albums, playlists and your own library.",
+   "more": [
+    "The makers call it a kosher YouTube Music app: the songs come from YouTube, but only from its own list of Jewish singers",
+    "Free, with no subscription",
+    "Search, quick picks, featured singers and albums",
+    "Its own library of songs and playlists you like"
+   ],
+   "credit": "Built on Metrolist, a free music app",
+   "notes": [
+    "Shows album pictures"
+   ],
+   "package": "com.jtech.zemer",
+   "cert": "89cd74c05a2bf5d50e742614926d5e5d015b9b344d8576963f130310347b10f5",
+   "url": "https://github.com/ZemerTeam/zemer-app/releases/download/v42/app-release.apk",
+   "repo": "ZemerTeam/zemer-app",
+   "file": "app-release\\.apk"
+  },
+  {
+   "id": "music-radio",
+   "name": "Music Radio",
+   "other": "מיוזיק רדיו",
+   "maker": "abaye123",
+   "section": "News, Radio and Music",
+   "about": "Jewish radio from the internet: 16 stations, some with many channels of their own.",
+   "more": [
+    "Favourite stations, search and categories",
+    "Kol Chai Music alone has 38 channels in it",
+    "In Hebrew, English and French",
+    "Keeps playing with the screen off"
+   ],
+   "credit": "A new version of KdroidRadio by kdroidFilter",
+   "package": "co.abaye.musicradio",
+   "cert": "2d5f647dbb815ca22c2283d00645e49f0cd2ed1ae3408a77b33b760bd9e40d93",
+   "url": "https://github.com/abaye123/MusicRadio/releases/download/v1.0.13/MusicRadio-1.0.13.apk",
+   "repo": "abaye123/MusicRadio",
+   "file": "MusicRadio-[\\d.-]+\\.apk"
+  },
+  {
+   "id": "shir-player",
+   "name": "Shir Player",
+   "maker": "RSKosher",
+   "section": "News, Radio and Music",
+   "about": "Plays the music already on your phone. No account, no adverts, and it sends nothing to the internet.",
+   "more": [
+    "Songs, albums, singers, folders and playlists, also from an SD card",
+    "A fresh mix each time, and listening figures",
+    "Equaliser, speed and pitch, fades and a sleep timer",
+    "Also made to fit small, tall MP3-player phones"
+   ],
+   "package": "com.binnyrose.shirplayer",
+   "cert": "fb41346c7f32b3b807be5361f780d5a3e21d01550eb47e21001c43cb3426a317",
+   "url": "https://github.com/RSKosher/Shir-Player/releases/download/v0.6.5.111/shir-player-0.6.5.111.apk",
+   "repo": "RSKosher/Shir-Player",
+   "file": "shir-player-[\\d.-]+\\.apk"
+  },
+  {
+   "id": "song-sorter",
+   "name": "Song Sorter",
+   "other": "מסדר שירים",
+   "maker": "shmuel-sinay",
+   "section": "News, Radio and Music",
+   "about": "Sorts the music files on your phone into folders by singer, without the internet. In Hebrew.",
+   "more": [
+    "Finds the singer from the file name, its tags, the folder and the files around it",
+    "Knows about 3,800 singers, with the many ways their names are spelled",
+    "Repairs old Hebrew tags that show as gibberish",
+    "Handles duets and whole albums; what it is not sure of is left for you to check"
+   ],
+   "package": "il.songsorter",
+   "cert": "80a49168850406ba22f12010e7b5c6c25228211e71cea33f351dbca564116670",
+   "url": "https://github.com/shmuel-sinay/seder/releases/download/v1.1.3/SongSorter-1.1.3.apk",
+   "repo": "shmuel-sinay/seder",
+   "file": "SongSorter-[\\d.-]+\\.apk"
+  },
+  {
+   "id": "frumfeed",
+   "name": "FrumFeed",
+   "maker": "Nochlab",
+   "section": "News, Radio and Music",
+   "about": "Headlines and whole articles from Yeshiva World News, Anash.org, COLlive and CrownHeights.info, with zmanim.",
+   "more": [
+    "Articles open inside the app; it does not follow links out",
+    "Search old articles by word, date or site",
+    "Keeps articles, so you can read without the internet"
+   ],
+   "notes": [
+    "The sites' news is shown as it is, with their pictures, not filtered"
+   ],
+   "package": "com.discoverfeed.app",
+   "cert": "128ebf7f4d0ca65de0b8536a9798ff5f4e422cf2e76a372afef38b36bfa96195",
+   "url": "https://github.com/Nochlab/Project-Discover-News-Feed-FrumFeed-/releases/download/apk/FrumFeed-debug.apk",
+   "repo": "Nochlab/Project-Discover-News-Feed-FrumFeed-",
+   "file": "FrumFeed-debug\\.apk"
+  },
+  {
+   "id": "baksimha-siddur",
+   "name": "Siddur",
+   "other": "סידור",
+   "maker": "baksimha",
+   "section": "Siddur and Tehillim",
+   "about": "Siddur in Nusach Sefard, Ashkenaz and Edot HaMizrach that adds what is said each day by itself. Works without the internet.",
+   "more": [
+    "Tehillim and haftaros",
+    "The day's Mishna Berura",
+    "Zmanim for your place",
+    "Can put the phone on silent for davening"
+   ],
+   "package": "com.baksimha.siddur",
+   "cert": "076129cce8929aad07560e3a2975737311e34b05b83e3d4b1b2bca478a07acf0",
+   "url": "https://github.com/baksimha/siddur/releases/download/build-162/siddur-3.38.6.apk",
+   "repo": "baksimha/siddur",
+   "file": "siddur-[\\d.-]+\\.apk"
+  },
+  {
+   "id": "torah-daily",
+   "name": "Torah Daily",
+   "maker": "avisteinsfoods-cpu",
+   "section": "Siddur and Tehillim",
+   "about": "Shabbos times, a siddur in all nusachim, Tehillim and daily learning in one app.",
+   "more": [
+    "Ashkenaz to begin with; other nusachim can be chosen",
+    "Times from Hebcal, texts from Sefaria"
+   ],
+   "package": "com.avi.torah_daily",
+   "cert": "fa54213a59f655480dbe45d112cda65c9e0e8ffa0509f86ce02ef3e7c718862b",
+   "url": "https://github.com/avisteinsfoods-cpu/torah-daily/releases/download/latest/app-release.apk",
+   "repo": "avisteinsfoods-cpu/torah-daily",
+   "file": "app-release\\.apk"
+  },
+  {
+   "id": "tehilim-daily",
+   "name": "Tehillim Daily",
+   "other": "תהילים יומי",
+   "maker": "ohadsam",
+   "section": "Siddur and Tehillim",
+   "about": "Tehillim by the day of the month, the day of the week, or in order. In Hebrew.",
+   "more": [
+    "Lists of your own, such as for a refuah or l'ilui nishmas",
+    "Reminders that keep quiet on Shabbos and Yom Tov",
+    "Bookmarks, and a record of what was said",
+    "Widgets for the home screen"
+   ],
+   "package": "com.ohadsam.tehilim",
+   "cert": "632fb98b4212b7c5ddc6316e3a8c42a6fe037d05c987115e7d43526fa6785587",
+   "url": "https://github.com/ohadsam/Tehilim_Daily/releases/download/v0.19.1-b195/tehilim-daily.apk",
+   "repo": "ohadsam/Tehilim_Daily",
+   "file": "tehilim-daily\\.apk"
+  },
+  {
+   "id": "tehillim-baderech",
+   "name": "Tehillim on the Way",
+   "other": "תהילים בדרך",
+   "maker": "ymalka82810",
+   "section": "Siddur and Tehillim",
+   "about": "Reads Tehillim aloud posuk by posuk, with a pause after each for you to say it. Good for driving. In Hebrew.",
+   "more": [
+    "The day's Tehillim by the month or the week, or any perakim you choose",
+    "The pause is as long as the posuk needs, and can be changed",
+    "Several parts one after the other, in your own order"
+   ],
+   "notes": [
+    "One of its two recorded voices is a woman's"
+   ],
+   "package": "io.github.ymalka82810.tehillim",
+   "cert": "898e1f9281a66fe6b6e3198d57e5a634c420b863a8ebf4604dc9ee4ca135b21c",
+   "url": "https://github.com/ymalka82810/tehillim-whisper/releases/download/v1.0.17/tehillim.apk",
+   "repo": "ymalka82810/tehillim-whisper",
+   "file": "tehillim\\.apk"
+  },
+  {
+   "id": "tfilati",
+   "name": "Tfilati",
+   "other": "תפילתי",
+   "maker": "Itzko",
+   "section": "Siddur and Tehillim",
+   "about": "Keeps count of the week's 21 tefillos: how many with a minyan, how many in all, with reminders. In Hebrew.",
+   "more": [
+    "Set your own goals",
+    "Reminders by the time of day in your town",
+    "Works without the internet"
+   ],
+   "package": "com.luachsport.tfilati",
+   "cert": "b667fd7fcc2042fe140880830dab2a1a38051086bbf0b9a00b0a92b96827104a",
+   "url": "https://github.com/luach-sport/tfilati/releases/download/v1.0.4/tfilati.apk",
+   "repo": "luach-sport/tfilati",
+   "file": "tfilati\\.apk"
+  },
+  {
+   "id": "haminyan",
+   "name": "HaMinyan",
+   "other": "המניין",
+   "maker": "AharonGon",
+   "section": "Siddur and Tehillim",
+   "about": "Finds minyanim near you in Israel, from the Nedarim Plus list of shuls. In Hebrew.",
+   "more": [
+    "By where you are, or by the name of the shul",
+    "Each shul's full times for the week",
+    "Favourite shuls"
+   ],
+   "package": "com.haminyan.app",
+   "cert": "7546611367b3703a8d8146330d83fc70898b2f9ef2cc9ec90fcf8e0da5acac62",
+   "url": "https://github.com/AharonGon/HaMinyan/releases/download/v1.4.3/HaMinyan-1.4.3-code9.apk",
+   "repo": "AharonGon/HaMinyan",
+   "file": "HaMinyan-[\\d.-]+-code[\\d.-]+\\.apk"
+  },
+  {
+   "id": "lev-prayers",
+   "name": "Tefillos Lev",
+   "other": "תפילות לב",
+   "maker": "Matanel Saltsman",
+   "section": "Siddur and Tehillim",
+   "about": "A home screen widget with the next minyan in the beis medrash of Machon Lev in Jerusalem, and where it is.",
+   "more": [
+    "Tap it for all of the day's minyanim and their rooms",
+    "The times come from the beis medrash's own page"
+   ],
+   "package": "com.saltsman.levprayers",
+   "cert": "18421e7d91f4ab85cc4d2f9ee19db99f615e581f9c445144e436a05353aca54d",
+   "url": "https://github.com/matanel24/LevPrayers/releases/download/v1.0.15/LevPrayers.apk",
+   "repo": "matanel24/LevPrayers",
+   "file": "LevPrayers\\.apk"
+  },
+  {
+   "id": "ukshartem",
+   "name": "Ukshartem",
+   "other": "וקשרתם",
+   "maker": "Henachti",
+   "section": "Siddur and Tehillim",
+   "about": "Keeps the phone closed in the morning until you have put on tefillin. In Hebrew.",
+   "more": [
+    "Begins at the time of misheyakir in your town, or later if you choose",
+    "Up to three delays of half an hour",
+    "Open by itself on Shabbos, Yom Tov, Chol Hamoed and Tisha B'Av",
+    "Has a siddur, Nusach Sefard"
+   ],
+   "notes": [
+    "It uses the camera to see that the tefillin were put on; its maker says nothing leaves the phone",
+    "It covers other apps, so try it out on a quiet day first"
+   ],
+   "package": "app.henachti",
+   "cert": "5a82334f810612142b8f8184cabe21346aab333a34d939cb1438fb814d6d176d",
+   "url": "https://github.com/adamusik44-ship-it/ukshartem/releases/download/latest/ukshartem.apk",
+   "repo": "adamusik44-ship-it/ukshartem",
+   "file": "ukshartem\\.apk"
+  },
+  {
+   "id": "bein-einecha",
+   "name": "Bein Einecha",
+   "other": "בין עיניך",
+   "maker": "sgbmzm",
+   "section": "Siddur and Tehillim",
+   "about": "A mirror with a line down the middle of the face, to help centre the tefillin shel rosh. In Hebrew.",
+   "more": [
+    "The line follows the face, also when the head is a little turned",
+    "Works without the internet, and sends no pictures anywhere",
+    "A fixed line on weaker phones"
+   ],
+   "package": "com.sgbmzm.beineinecha",
+   "cert": "b411d6df63d7191952b3985102d404be4beedbb686622ef97b85c958789fc777",
+   "url": "https://github.com/sgbmzm/bein-einecha/releases/download/v1.0.3/bein-einecha.apk",
+   "repo": "sgbmzm/bein-einecha",
+   "file": "bein-einecha\\.apk"
+  },
+  {
+   "id": "bachur-calendar",
+   "name": "Hebrew Calendar",
+   "maker": "bachur205",
+   "section": "Zmanim and Luach",
+   "about": "A small, quick Hebrew calendar made for phones with keys. Under 100 KB.",
+   "more": [
+    "Add events, with reminders that repeat",
+    "Turn Hebrew dates into English ones and back",
+    "Arrows change the month and year; the soft keys add an event and open the menu",
+    "Also works by touch"
+   ],
+   "keypad": true,
+   "package": "com.example.hebrewcalendar",
+   "cert": "748ce849c0c3ae7d14c4bd672d24ceb0305e4d997d84a6ec0026792a0f66db52",
+   "url": "https://github.com/bachur205-glitch/hebrew-calendar/releases/download/latest/HebrewCalendar.apk",
+   "repo": "bachur205-glitch/hebrew-calendar",
+   "file": "HebrewCalendar\\.apk"
+  },
+  {
+   "id": "zmanimgo",
+   "name": "ZmanimGo",
+   "maker": "shlomo1383",
+   "section": "Zmanim and Luach",
+   "about": "Zmanim app made for the TCL Flip 2 and its keys: simple and quick.",
+   "more": [
+    "Choose which times show",
+    "Alerts for the zmanim you want, and a reminder before Shabbos",
+    "Go from day to day by the Hebrew calendar",
+    "Tap a time to see how long until it, or how long ago it was",
+    "Counts the Omer in its season"
+   ],
+   "keypad": true,
+   "package": "com.zmanimapp.app",
+   "cert": "dd0a3e9d8ef12a1b2d5d0a7b2946579f6b93e276f341fda9d7e13c45039779ad",
+   "url": "https://github.com/shlomo1383/zmanimgo/releases/download/v5.0/ZmanimGo-5.0.apk",
+   "repo": "shlomo1383/zmanimgo",
+   "file": "ZmanimGo-[\\d.-]+\\.apk"
+  },
+  {
+   "id": "chabad-zmanim",
+   "name": "Zmanim (Baal HaTanya)",
+   "maker": "emkay5771",
+   "section": "Zmanim and Luach",
+   "about": "The day's zmanim by the Baal HaTanya, with the GRA and Magen Avraham to choose from.",
+   "more": [
+    "The next zman, with how long is left",
+    "An alert before any zman, as many minutes ahead as you like",
+    "Candle lighting and the end of Shabbos and Yom Tov",
+    "Two widgets for the home screen",
+    "Your place, or towns you save"
+   ],
+   "credit": "Zmanim worked out with KosherJava",
+   "package": "com.aistudio.chabadzmanim.kvrtxm",
+   "cert": "b2ff52608705c5408052bc44d7a23bee2c1ef1830533cc9ebbae8431c85775e9",
+   "url": "https://github.com/emkay5771/Zmanim-App/releases/download/v7.0/Zmanim-v7.0.apk",
+   "repo": "emkay5771/Zmanim-App",
+   "file": "Zmanim-v[\\d.-]+\\.apk"
+  },
+  {
+   "id": "jewishday",
+   "name": "JewishDay",
+   "maker": "noamtu123",
+   "section": "Zmanim and Luach",
+   "about": "The Hebrew date, the day's zmanim and daily learning, in Hebrew or English. Free, with its code open to all.",
+   "more": [
+    "Choose the way each zman is worked out",
+    "Parsha, Yom Tov, fasts, the Omer and Rosh Chodesh",
+    "Daf Yomi, the daily Rambam and more",
+    "A compass towards Yerushalayim",
+    "Can keep the Hebrew date showing at the top of the phone"
+   ],
+   "credit": "Zmanim worked out with KosherJava",
+   "package": "com.noamtu.jewishday",
+   "cert": "82350d8137cba4b0121cdb439e0dccb5611eb4c28385db28f8404f9831fa5a98",
+   "url": "https://github.com/noamtu123/JewishDay/releases/download/v1.5.0/JewishDay-1.5.0.apk",
+   "repo": "noamtu123/JewishDay",
+   "file": "JewishDay-[\\d.-]+\\.apk"
+  },
+  {
+   "id": "kompakt-luach",
+   "name": "Zmanim & Luach",
+   "maker": "michael412133",
+   "section": "Zmanim and Luach",
+   "about": "The Hebrew month and the day's zmanim in black and white, drawn for e-ink phones such as the Mudita Kompakt.",
+   "more": [
+    "Parsha and Daf Yomi",
+    "A star beside a zman shows the other opinions",
+    "Candle lighting, fasts and the chametz times on their days",
+    "Turns pages instead of scrolling"
+   ],
+   "package": "io.github.michael412133.zmanim",
+   "cert": "f050311f99c7d03079fd9699be98d3c63538192f7176de1a5ef20641890be7e7",
+   "url": "https://github.com/michael412133/zmanim-luach/releases/download/v0.3.0/zmanim-luach.apk",
+   "repo": "michael412133/zmanim-luach",
+   "file": "zmanim-luach\\.apk"
+  },
+  {
+   "id": "ohav-calendar",
+   "name": "Luach Shana Ivri",
+   "other": "לוח שנה עברי",
+   "maker": "ohav",
+   "section": "Zmanim and Luach",
+   "about": "Hebrew calendar with Yomim Tovim, Shabbos times by place, and your own events. In Hebrew.",
+   "more": [
+    "Month, year and list views",
+    "Events with reminders, colours and repeats",
+    "Search, also without exact spelling",
+    "Dark at night"
+   ],
+   "package": "com.ohav.hebcal",
+   "cert": "410eb5528189d3cd7d22641825ff4b7fb5a202e8409553c171b2c89a1b14bfca",
+   "url": "https://github.com/ohavs/HEB-CALENDAR-2026/releases/download/android-latest/heb-calendar-1.0.111.apk",
+   "repo": "ohavs/HEB-CALENDAR-2026",
+   "file": "heb-calendar-[\\d.-]+\\.apk"
+  },
+  {
+   "id": "rabbeinu-tam",
+   "name": "Rabbeinu Tam",
+   "other": "רבינו תם",
+   "maker": "Elyahu Jacobi",
+   "section": "Zmanim and Luach",
+   "about": "Shows when the day ends according to Rabbeinu Tam, for where you are.",
+   "more": [
+    "Can take the height of your place into account"
+   ],
+   "credit": "Zmanim worked out with KosherJava. By the maker of the Rabbi Ovadiah Yosef Calendar",
+   "package": "com.EJ.rabbeinutam",
+   "cert": "f46710b75cd07c92c25da69f104477f6f7dc7c7c29fa02ab9a6908cfa01dff4c",
+   "url": "https://github.com/Elyahu41/Rabbeinu-Tam-Android-App/releases/download/2.4/app-release.apk",
+   "repo": "Elyahu41/Rabbeinu-Tam-Android-App",
+   "file": "app-release\\.apk"
+  },
+  {
+   "id": "shabbos-ends",
+   "name": "Shabbos Mode",
+   "maker": "notapelican",
+   "section": "Zmanim and Luach",
+   "about": "Keeps the time Shabbos or Yom Tov ends on the lock screen, to see without touching the phone.",
+   "more": [
+    "Can show candle lighting first",
+    "Knows a two-day Yom Tov, and Yom Tov next to Shabbos",
+    "Makes no sound",
+    "Can put the phone in a Shabbos mode and back by itself",
+    "Works in flight mode"
+   ],
+   "notes": [
+    "Made and tested on a Samsung Galaxy"
+   ],
+   "package": "app.shabbosends",
+   "cert": "c7ad8b873e4d414c1094943aa747545858589f62bab190ad8000477a6210e3c8",
+   "url": "https://github.com/notapelican/shabbos-mode/releases/download/latest/shabbos-ends.apk",
+   "repo": "notapelican/shabbos-mode",
+   "file": "shabbos-ends\\.apk"
+  },
+  {
+   "id": "nevo-shabbat-alarm",
+   "name": "Shabbos Alarm",
+   "other": "שעון שבת",
+   "maker": "NevoKlein",
+   "section": "Zmanim and Luach",
+   "about": "An alarm clock for Shabbos that stops by itself. In Hebrew.",
+   "more": [
+    "Tiny: about 100 KB",
+    "The maker gives no more details on their page"
+   ],
+   "package": "com.nevo.shabbatalarm",
+   "cert": "e71c7bd5099ac94218c10ebd541e05c538d992690c4647cd2151734a251628eb",
+   "url": "https://github.com/NevoKlein/shabbat-alarm-releases/releases/download/v1.2/shabbat-alarm-1.2-code3.apk",
+   "repo": "NevoKlein/shabbat-alarm-releases",
+   "file": "shabbat-alarm-[\\d.-]+-code[\\d.-]+\\.apk"
+  },
+  {
+   "id": "yoel-shabbos-alarm",
+   "name": "Alarm Clock for Shabbos",
+   "other": "שעון מעורר לשבת",
+   "maker": "Yoel",
+   "section": "Zmanim and Luach",
+   "about": "Alarm clock that rings for as many seconds as you set and then stops by itself. In Hebrew.",
+   "more": [
+    "Rings also when the phone is on silent or the screen is off",
+    "Once, or on days you choose",
+    "Any sound from the phone, getting louder slowly if you like",
+    "Can also only vibrate"
+   ],
+   "package": "il.yoel.shabatalarm",
+   "cert": "4ac2071bfcba1dea139c033439247241ab64a66af6343716c6661cc653b580b1",
+   "url": "https://github.com/yoeldru/shabat-alarm-clock/releases/download/v1.0.6/shabat-alarm-clock.apk",
+   "repo": "yoeldru/shabat-alarm-clock",
+   "file": "shabat-alarm-clock\\.apk"
+  },
+  {
+   "id": "home-clock",
+   "name": "HomeClock",
+   "maker": "eldadkd",
+   "section": "Zmanim and Luach",
+   "about": "A full-screen clock for a tablet at home, with the Hebrew date, weather and candle lighting.",
+   "more": [
+    "The Hebrew date changes at shkia",
+    "Birthdays and reminders",
+    "Large numbers, in two styles"
+   ],
+   "package": "io.github.eldadkd.homeclock",
+   "cert": "1325ad566baf1fbb9572b1aa0e65e7c7d978c256cff101734f1f01f0215f3e6c",
+   "url": "https://github.com/eldadkd/HomeClock/releases/download/v1.1.0/HomeClock-v1.1.0.apk",
+   "repo": "eldadkd/HomeClock",
+   "file": "HomeClock-v[\\d.-]+\\.apk"
+  },
+  {
+   "id": "present-simple",
+   "name": "Special Days",
+   "other": "אירועים מיוחדים",
+   "maker": "ohadsam",
+   "section": "Zmanim and Luach",
+   "about": "Birthdays, anniversaries and yahrzeits by the Hebrew or English date, with reminders. In Hebrew.",
+   "more": [
+    "By day, week, month or year",
+    "Groups such as family, friends and work",
+    "Ready greetings to send"
+   ],
+   "package": "com.ohadsam.specialevents",
+   "cert": "dc9e8450f60a30ae499a877231d226900c085f623a45c4b5f3a53a246169b634",
+   "url": "https://github.com/ohadsam/special_events/releases/download/latest/SpecialEvents.apk",
+   "repo": "ohadsam/special_events",
+   "file": "SpecialEvents\\.apk",
+   "prerelease": true
+  },
+  {
+   "id": "tefilas-haderech-car",
+   "name": "Tefillas Haderech for the Car",
+   "other": "תפילת הדרך",
+   "maker": "as0583210-blip",
+   "section": "Maps and Travel",
+   "about": "Reminds you to say Tefillas Haderech when you drive out of town. For Android screens in cars. In Hebrew.",
+   "more": [
+    "Shows the words on the screen",
+    "Tells you of zmanim that come up while you drive"
+   ],
+   "notes": [
+    "Follows your location while you drive, and shows over other apps"
+   ],
+   "package": "com.derech.poc",
+   "cert": "73f4b0ebea83dd0159b0b8b78141d2eb40317a91b00149fb3bbcd328b4c481ce",
+   "url": "https://github.com/as0583210-blip/derech/releases/download/v0.17/derech.apk",
+   "repo": "as0583210-blip/derech",
+   "file": "derech\\.apk"
+  },
+  {
+   "id": "soferbooks",
+   "name": "SoferBooks Library",
+   "maker": "Sofer Books LLC",
+   "section": "Torah and Shiurim",
+   "about": "Tanach, Gemara, halacha and commentaries to read online or keep on the phone. Built from Sefaria's own app, with a content filter added.",
+   "more": [
+    "The filter hides books, translations and sheets you don't want to see, and can be changed in its settings",
+    "No account needed",
+    "What you read last and what you saved stay on the phone",
+    "Can open Sefaria links inside the app"
+   ],
+   "credit": "Based on the Sefaria app; texts from Sefaria",
+   "package": "com.soferbooks.library",
+   "cert": "613b8233fadf1c1b8cffa69ac91faf80d5764587875a80a82bb95f09862fb138",
+   "url": "https://github.com/soferbooks/soferbooks-library/releases/download/app-1.0.2-e650e36/sofer-library-beta.apk",
+   "repo": "soferbooks/soferbooks-library",
+   "file": "sofer-library-beta\\.apk",
+   "url2": "https://github.com/soferbooks/soferbooks-library/releases/download/app-1.0.2-e650e36/sofer-library-beta-32bit.apk",
+   "file2": "sofer-library-beta-32bit\\.apk"
+  },
+  {
+   "id": "sefaria-reader",
+   "name": "Sefaria Reader",
+   "other": "קורא ספריא",
+   "maker": "nrbnlulu",
+   "section": "Torah and Shiurim",
+   "about": "A Hebrew reader for the Sefaria library: seforim, commentaries and daily learning. Not made by Sefaria.",
+   "more": [
+    "Opens at the week's parsha or the day's daf, and where you left off",
+    "Marks what you have read, and how many times",
+    "Shnayim mikra v'echad targum",
+    "Your own notes",
+    "No account needed"
+   ],
+   "credit": "Texts from Sefaria",
+   "package": "com.example.sefaria_reader",
+   "cert": "7e8549e0421b5a69ad036d9a5c57ee2768478908917497c669894e29ea623c5c",
+   "url": "https://github.com/nrbnlulu/sefaria-flutter/releases/download/v0.5.0/sefaria-v0.5.0.apk",
+   "repo": "nrbnlulu/sefaria-flutter",
+   "file": "sefaria-v[\\d.-]+\\.apk"
+  },
+  {
+   "id": "zilgmor",
+   "name": "Zil Gmor",
+   "maker": "Jon Traum",
+   "section": "Torah and Shiurim",
+   "about": "Tanach, Mishna and Gemara with many commentaries, made for going quickly between places you are learning.",
+   "more": [
+    "Remembers where you were, and which commentaries were open",
+    "One button back to what you learned lately",
+    "Needs the internet"
+   ],
+   "credit": "Texts from Sefaria",
+   "package": "us.traumatic.ZilGmor",
+   "cert": "fac61745dc0903786fb9ede62a962b399f7348f0bb6f899b8332667591033b9c",
+   "url": "https://github.com/jontraum/ZilGmor/releases/download/RC2024.01.26/ZilGmor.apk",
+   "repo": "jontraum/ZilGmor",
+   "file": "ZilGmor\\.apk"
+  },
+  {
+   "id": "pardes",
+   "name": "Pardes",
+   "other": "פרדס",
+   "maker": "efrul",
+   "section": "Torah and Shiurim",
+   "about": "A large Torah library with full search, for phones from 3 inches up to tablets. In Hebrew.",
+   "more": [
+    "Commentaries, translations and links beside the text, with nekudos and trop",
+    "Your own notes and marks",
+    "Zmanim, luach and a dictionary",
+    "Widgets for the home screen"
+   ],
+   "credit": "Based on Zayit by Elyahou Gambache, but not made by them",
+   "notes": [
+    "The library itself is a download of about 5.5 GB; it needs about 14 GB free while it is put in"
+   ],
+   "package": "io.github.efrul.pardes",
+   "cert": "293bf2a28ff954ef624cbee0292deb5b0d23819a93d4122a33483e2bc2d52772",
+   "url": "https://github.com/efrul/Pardes/releases/download/android-0.10.5-24/pardes-android-0.10.5-24.apk",
+   "repo": "efrul/Pardes",
+   "file": "pardes-android-[\\d.-]+\\.apk",
+   "prerelease": true
+  },
+  {
+   "id": "keren-zavit",
+   "name": "Keren Zavit",
+   "other": "קרן זוית",
+   "maker": "Neriya Frank",
+   "section": "Torah and Shiurim",
+   "about": "Torah library that works without the internet, after its books are downloaded once. In Hebrew.",
+   "more": [
+    "Several seforim open at once",
+    "Search in all the books",
+    "Nekudos and trop in a clear letter; light, sepia and dark"
+   ],
+   "credit": "Books from Otzaria",
+   "package": "com.kerenzavit.app",
+   "cert": "1e5fd109f948af7915275d003782bac7126c0f4332dc699fda4a7476cca3466e",
+   "url": "https://github.com/neriyafrank/kodeshRead/releases/download/app-latest/keren-zavit-latest.apk",
+   "repo": "neriyafrank/kodeshRead",
+   "file": "keren-zavit-latest\\.apk"
+  },
+  {
+   "id": "chassidushub",
+   "name": "ChassidusHub",
+   "maker": "ChassidusHub",
+   "section": "Torah and Shiurim",
+   "about": "A free library of Chabad Torah: seforim, scans, farbrengens and recordings with their words.",
+   "more": [
+    "Many printings of each sefer, to search and read",
+    "Recordings that follow the text",
+    "Anyone can point out a mistake; every change is checked"
+   ],
+   "package": "org.chassidushub.app",
+   "cert": "bcae46360ace37c47154e5e998ebe62b7fd0282457ed3d8da900f1b906d515a4",
+   "url": "https://github.com/ChassidusHub/ChassidusHub/releases/download/reader-v3.0.0/chassidushub-3.0.0-arm64-v8a.apk",
+   "repo": "ChassidusHub/ChassidusHub",
+   "file": "chassidushub-[\\d.-]+-arm64-v8a\\.apk"
+  },
+  {
+   "id": "kosher-mafteiach",
+   "name": "Kosher Mafteiach",
+   "maker": "shlomo1383",
+   "section": "Torah and Shiurim",
+   "about": "Opens mafteiach.app, an index to the Rebbe's sichos, on flip phones with keys.",
+   "more": [
+    "Reads PDF files inside the app",
+    "YouTube and other video sites are blocked",
+    "Keys: arrows, search on the left soft key, menu on the right"
+   ],
+   "keypad": true,
+   "package": "com.apple.six",
+   "cert": "dd0a3e9d8ef12a1b2d5d0a7b2946579f6b93e276f341fda9d7e13c45039779ad",
+   "url": "https://github.com/shlomo1383/kosher-mafteiach-tcl-flip/releases/download/v1.0/mafteiach.apk",
+   "repo": "shlomo1383/kosher-mafteiach-tcl-flip",
+   "file": "mafteiach\\.apk"
+  },
+  {
+   "id": "mishna-yomit",
+   "name": "Mishna Yomit",
+   "other": "משנה יומית",
+   "maker": "Yairkad",
+   "section": "Torah and Shiurim",
+   "about": "Daily Mishna in order, from Brachos to Uktzin, with commentaries. In Hebrew.",
+   "more": [
+    "Keeps track of what you learned, day after day",
+    "Reminders by the time of day",
+    "Works without the internet"
+   ],
+   "credit": "Text from Toras Emes, through Sefaria",
+   "package": "app.mishna",
+   "cert": "8ec11952cbb6c965ade41e31a985f0d69a8a9ed986ff40371475d144aa010073",
+   "url": "https://github.com/Yairkad/Mishna/releases/download/build-18/mishna.apk",
+   "repo": "Yairkad/Mishna",
+   "file": "mishna\\.apk"
+  },
+  {
+   "id": "limud-yomi",
+   "name": "Limud Yomi",
+   "other": "הלימוד היומי",
+   "maker": "michalevi6",
+   "section": "Torah and Shiurim",
+   "about": "The day's learning: shnayim mikra v'echad targum, Mishna with Bartenura, and Peninei Halacha. In Hebrew.",
+   "more": [
+    "A reminder at the time you choose"
+   ],
+   "credit": "Peninei Halacha by Rabbi Eliezer Melamed",
+   "package": "il.limud.yomi",
+   "cert": "1437169b57bb1e3e032d1e255e569d0ebe4a45498134803c19c8ffe265fb747b",
+   "url": "https://github.com/michalevi6-sys/limud-yomi/releases/download/v1.1/limud-yomi.apk",
+   "repo": "michalevi6-sys/limud-yomi",
+   "file": "limud-yomi\\.apk"
+  },
+  {
+   "id": "fetzel-shnayim-mikra",
+   "name": "Shnayim Mikra",
+   "other": "שנים מקרא",
+   "maker": "Ludmir",
+   "section": "Torah and Shiurim",
+   "about": "Shnayim mikra v'echad targum as a page to read, with Onkelos and Rashi. Works without the internet.",
+   "more": [
+    "The Torah text also in the letters of a sefer Torah",
+    "Divided by aliyos"
+   ],
+   "package": "com.ludmir.shnayimmikra",
+   "cert": "c435fdce1354983b52160c9407c2ca17ecef5d670cf1a9b934d090510ae58c94",
+   "url": "https://github.com/Fetzel/shnayim-mikra/releases/download/build-3/shnayim-mikra.apk",
+   "repo": "Fetzel/shnayim-mikra",
+   "file": "shnayim-mikra\\.apk"
+  },
+  {
+   "id": "masa-daf",
+   "name": "Masa Daf",
+   "other": "מסע דף",
+   "maker": "Shmuli2015",
+   "section": "Torah and Shiurim",
+   "about": "Keeps track of your Daf Yomi through the whole of Shas. In Hebrew.",
+   "more": [
+    "Today's daf with the Hebrew date; go back to days you missed",
+    "Go straight to any masechta and daf",
+    "Asks about yesterday's daf if it wasn't marked",
+    "Reminders"
+   ],
+   "package": "com.masadaf.app",
+   "cert": "5d3a1117312d891a06b79ef4e3dcc512edb778dcea78161dad1c0593135c7f6c",
+   "url": "https://github.com/Shmuli2015/daf-yomi-app/releases/download/v1.6.1/masa-daf-1.6.1.apk",
+   "repo": "Shmuli2015/daf-yomi-app",
+   "file": "masa-daf-[\\d.-]+\\.apk"
+  },
+  {
+   "id": "veshinantam",
+   "name": "VeShinantam",
+   "other": "ושננתם",
+   "maker": "Aaron Engelman",
+   "section": "Torah and Shiurim",
+   "about": "Plan your learning and chazarah, and see each day what is due. In English and Hebrew.",
+   "more": [
+    "Schedules for new learning and for going over it",
+    "Reads the day's piece inside the app",
+    "Widgets for the home screen",
+    "Works without the internet; an account is only needed to share between devices"
+   ],
+   "credit": "Texts from Sefaria",
+   "package": "app.veshinantam",
+   "cert": "d0db60030f9f6328d00ecb84bdc4d35e3a12af583f8c7f050d7617bc44b9e8cf",
+   "url": "https://github.com/rosegmp/VeShinantam/releases/download/v1.0.18/VeShinantam-1.0.18-35-release.apk",
+   "repo": "rosegmp/VeShinantam",
+   "file": "VeShinantam-[\\d.-]+-release\\.apk"
+  },
+  {
+   "id": "chovotai",
+   "name": "Chovotai",
+   "other": "חובותיי",
+   "maker": "Itzko",
+   "section": "Torah and Shiurim",
+   "about": "Your own daily learning: choose what you took on, mark it each day, and be reminded. In Hebrew.",
+   "more": [
+    "Add a PDF or a series of shiurim to each, and it opens at the right page",
+    "A summary once a day",
+    "Works without the internet"
+   ],
+   "package": "com.luachsport.chovotai",
+   "cert": "727d5bd1e82c5cca74bb796463a35807064956fb60ea534687e0e51c51361469",
+   "url": "https://github.com/luach-sport/chovotai/releases/download/v1.0.2/chovotai.apk",
+   "repo": "luach-sport/chovotai",
+   "file": "chovotai\\.apk"
+  },
+  {
+   "id": "sedarim",
+   "name": "Sedarim",
+   "other": "סדרים",
+   "maker": "Shneor Wilhelm",
+   "section": "Torah and Shiurim",
+   "about": "What to learn today, what is still left, and how long to the siyum. In Hebrew.",
+   "more": [
+    "A daf or amud a day of any masechta, going on to the next one",
+    "Rambam, three perakim or one a day",
+    "So many pages a day of any sefer, or a list of your own",
+    "Made for e-ink readers such as the BOOX, and for phones"
+   ],
+   "package": "com.chdv.madaf",
+   "cert": "744f123a873587e1ea80602a5ceb6b0fc39c787b34a0ce4569c3b2652b953060",
+   "url": "https://github.com/sw0555041250-code/Bookshelf/releases/download/v1.0.6/Sedarim.apk",
+   "repo": "sw0555041250-code/Bookshelf",
+   "file": "Sedarim\\.apk"
+  },
+  {
+   "id": "spekim",
+   "name": "HaSpekim",
+   "other": "הספקים",
+   "maker": "Haalfasi",
+   "section": "Torah and Shiurim",
+   "about": "A kollel man's learning plan, summaries and hours, made for small phones with keys. In Hebrew.",
+   "more": [
+    "Marks each piece done, partly done or not done",
+    "A clock for the hours of kollel",
+    "Your own summary for each piece",
+    "Keys: arrows and OK, and 1 to 4 for the screens",
+    "Works without the internet"
+   ],
+   "credit": "From the HaSpekim add-on for Otzaria",
+   "keypad": true,
+   "package": "il.haalfasi.spekim",
+   "cert": "a5d8790bbe06a623900bf0252feb57af1677f5d0ecaf450bc44e6bee9cf3bcd4",
+   "url": "https://github.com/emuna-emet/sPekim-for-Android/releases/download/latest/Spekim.apk",
+   "repo": "emuna-emet/sPekim-for-Android",
+   "file": "Spekim\\.apk"
+  },
+  {
+   "id": "parsha-recorder",
+   "name": "Parsha Recorder",
+   "maker": "abegumbo",
+   "section": "Torah and Shiurim",
+   "about": "A voice recorder with a folder for every parsha, Yom Tov and daf.",
+   "more": [
+    "Quick buttons for this week's parsha, the next Yom Tov and today's Daf Yomi",
+    "Play, rename, move or delete recordings",
+    "A calendar of the parshiyos, for Israel or outside"
+   ],
+   "package": "com.parsharec",
+   "cert": "37823e32ce441caa5a44158aa00a7c2aa6453a270470e53628b3d8a5ed06ffc4",
+   "url": "https://github.com/abegumbo-ui/parsha-recorder/releases/download/v1.12.0/parsha-recorder-1.12.0.apk",
+   "repo": "abegumbo-ui/parsha-recorder",
+   "file": "parsha-recorder-[\\d.-]+\\.apk"
+  },
+  {
+   "id": "pirkei-avos",
+   "name": "Pirkei Avos by Heart",
+   "other": "שינון מסכת אבות",
+   "maker": "Shmenig",
+   "section": "Torah and Shiurim",
+   "about": "Helps you learn Pirkei Avos by heart, with the first letter of each word as a hint. In Hebrew.",
+   "more": [
+    "Brings each mishna back at the right time to go over it",
+    "Works without the internet",
+    "Tiny: about 150 KB"
+   ],
+   "package": "com.shmenig.pirkeiavot",
+   "cert": "f96bc5829a19988ee453385ff762092a38cd3f005526d7a0d09be6e0af129a66",
+   "url": "https://github.com/shmenig/PIRKEY_AVOT/releases/download/latest-apk/pirkei-avot-offline.apk",
+   "repo": "shmenig/PIRKEY_AVOT",
+   "file": "pirkei-avot-offline\\.apk"
+  },
+  {
+   "id": "masechta-megillah",
+   "name": "Maseches Megillah by Heart",
+   "other": "שינון מסכת מגילה",
+   "maker": "Shmenig",
+   "section": "Torah and Shiurim",
+   "about": "Helps you learn the mishnayos of Megillah by heart: 33 mishnayos with nekudos. In Hebrew.",
+   "more": [
+    "Hints about the subject of each mishna and each part",
+    "Works without the internet",
+    "Tiny: about 150 KB"
+   ],
+   "package": "com.shmenig.megillah",
+   "cert": "88fa283ef6078729405ed2c0d000f8f2e167131e0dfd8337d7cdd86c9e101f7f",
+   "url": "https://github.com/shmenig/MEGILLAH/releases/download/latest-apk/masechet-megillah-offline.apk",
+   "repo": "shmenig/MEGILLAH",
+   "file": "masechet-megillah-offline\\.apk"
+  },
+  {
+   "id": "milon",
+   "name": "Milon",
+   "other": "מילון",
+   "maker": "Milon",
+   "section": "Torah and Shiurim",
+   "about": "Dictionary of lashon hakodesh and Aramaic into French, for Tanach, Mishna, Gemara and Targum.",
+   "more": [
+    "The root, the grammar and several meanings, with sources",
+    "Finds words with or without nekudos",
+    "Works without the internet"
+   ],
+   "notes": [
+    "The meanings are in French"
+   ],
+   "package": "io.github.milon.dictionnaire",
+   "cert": "72e79dae67009bab85c46d7a9cc4c210f67b079e2947b9b5449dd16574ebd862",
+   "url": "https://github.com/eliahousmietanski-crypto/milon/releases/download/v8/milon.apk",
+   "repo": "eliahousmietanski-crypto/milon",
+   "file": "milon\\.apk"
+  },
+  {
+   "id": "gematria",
+   "name": "Gematria Calculator",
+   "other": "מחשבון גימטריא",
+   "maker": "Lishkod",
+   "section": "Torah and Shiurim",
+   "about": "Works out gematrias, and finds pesukim in Tanach with the same sum. In Hebrew.",
+   "more": [
+    "All 23,204 pesukim are inside the app",
+    "Works without the internet"
+   ],
+   "package": "app.lishkod.gematria",
+   "cert": "b529e7ff31524b3ea464716c6882ee13eeee92fcd032bad32119695c4e8b20c9",
+   "url": "https://github.com/dvdhll/gematria-apk/releases/download/latest/gimatria.apk",
+   "repo": "dvdhll/gematria-apk",
+   "file": "gimatria\\.apk"
+  },
+  {
+   "id": "search-plus",
+   "name": "Search Plus",
+   "other": "חיפוש פלוס",
+   "maker": "Shneor Wilhelm",
+   "section": "Torah and Shiurim",
+   "about": "Searches inside the PDF seforim on your phone, by words or by meaning. In Hebrew.",
+   "more": [
+    "Exact words, words near each other, or a question in your own words",
+    "Results divided by your folders",
+    "Free, for the good of the public"
+   ],
+   "notes": [
+    "Needs to read all the files on the phone"
+   ],
+   "package": "com.chdv.searchplus",
+   "cert": "082a93b7f442df223dc9fbcc9632e1a64c947bd948222aefae86d22a06a066b3",
+   "url": "https://github.com/chdv770-ctrl/Search-Plus/releases/download/v1.0.4/SearchPlus.apk",
+   "repo": "chdv770-ctrl/Search-Plus",
+   "file": "SearchPlus\\.apk"
+  },
+  {
+   "id": "heimish-messages",
+   "name": "Heimish Messages",
+   "maker": "848848448",
+   "section": "Phone and Keyboard",
+   "about": "A clean app for texts and picture messages, in place of the phone's own.",
+   "more": [
+    "Its page gives no more details"
+   ],
+   "package": "com.heimish.messages",
+   "cert": "0e6aa116fcdc8fcbade316f5e66462c972560625de44bf8cd7923ef0968b8041",
+   "url": "https://github.com/848848448/heimish-messages/releases/download/v3.6-b270/app-debug.apk",
+   "repo": "848848448/heimish-messages",
+   "file": "app-debug\\.apk"
+  },
+  {
+   "id": "d-sms",
+   "name": "D-SMS (NovaLox)",
+   "maker": "theOnionsAreWatching",
+   "section": "Phone and Keyboard",
+   "about": "Texts and picture messages with only the keys. Made with kosher and flip phones in mind; also works by touch.",
+   "more": [
+    "Opens quickly even with years of messages",
+    "Group messages, scheduled messages and a bin for deleted ones",
+    "A sound of its own for each person; block words you don't want",
+    "Uses the soft keys of the phone"
+   ],
+   "keypad": true,
+   "package": "io.github.theonionsarewatching.nova",
+   "cert": "d131a35123d5bb2711c0c67a96753036b2c63d359bbfc5297dff528af71912d1",
+   "url": "https://github.com/theOnionsAreWatching/NovaLox/releases/download/v0.9.114/NovaLox-v0.9.114.apk",
+   "repo": "theOnionsAreWatching/NovaLox",
+   "file": "NovaLox-v[\\d.-]+\\.apk"
+  },
+  {
+   "id": "d-mail-kosher",
+   "name": "D-Mail Kosher",
+   "maker": "theOnionsAreWatching",
+   "section": "Phone and Keyboard",
+   "about": "Email without pictures or attachments, for phones with keys. No Google account or Google Play needed on the phone.",
+   "more": [
+    "Pictures never load and attachments are never downloaded",
+    "Several email accounts",
+    "Works fully with the arrows and soft keys"
+   ],
+   "keypad": true,
+   "package": "io.github.theonionsarewatching.shtigletz",
+   "cert": "4ef0ea0a9936790c0048cd888af2185ebd60cc1931cfeadfa30e40027422d01b",
+   "url": "https://github.com/theOnionsAreWatching/Shtigletz/releases/download/v0.8.1/D-Mail-Kosher-v0.8.1.apk",
+   "repo": "theOnionsAreWatching/Shtigletz",
+   "file": "D-Mail-Kosher-v[\\d.]+\\.apk"
+  },
+  {
+   "id": "mailtice",
+   "name": "Mailtice",
+   "maker": "abaye123",
+   "section": "Phone and Keyboard",
+   "about": "All your mailboxes in one place: Gmail, Outlook, Yahoo and others. In Hebrew, Yiddish or English.",
+   "more": [
+    "New mail alerts",
+    "See at a glance what is unread in each",
+    "Folders and labels",
+    "Can translate a letter written in another language"
+   ],
+   "package": "co.abaye.mailtice",
+   "cert": "536ff9560774dba224cc36542ae4ce059ca7dab2266a03e1ccefac0b1b73c7a7",
+   "url": "https://github.com/abaye123/Mailtice/releases/download/v1.7.1/Mailtice-1.7.1.apk",
+   "repo": "abaye123/Mailtice",
+   "file": "Mailtice-[\\d.-]+\\.apk"
+  },
+  {
+   "id": "feather-launcher",
+   "name": "Feather Launcher",
+   "maker": "ktdi",
+   "section": "Phone and Keyboard",
+   "about": "A home screen for phones with keys such as the TIQ M5 and Qin F22, with zmanim, the Hebrew date and a Yiddish keyboard.",
+   "more": [
+    "The clock shows the Hebrew date, the parsha and the next zman",
+    "Type a name on the keys to find a person, an app or a setting",
+    "Hold a number key to open an app or call someone",
+    "Its keyboard has English, Hebrew and Yiddish",
+    "Can block apps, or make you wait before they open"
+   ],
+   "keypad": true,
+   "package": "app.featherlauncher",
+   "cert": "3f1d0732ad8ca0f47c4ad6f88e0b5de7929f8c7a6cf5679d9cde1cd38b089d93",
+   "url": "https://github.com/ktdi/feather-launcher-1/releases/download/v1.9-sdk28/feather-launcher-release.apk",
+   "repo": "ktdi/feather-launcher-1",
+   "file": "feather-launcher-release\\.apk"
+  },
+  {
+   "id": "my-launcher",
+   "name": "My Launcher",
+   "maker": "848848448",
+   "section": "Phone and Keyboard",
+   "about": "A light home screen in the style of the Qin phones, with the Hebrew date. For keys or touch.",
+   "more": [
+    "Short ways to messages, calls and contacts",
+    "No adverts and no account"
+   ],
+   "keypad": true,
+   "package": "com.mylauncher.app",
+   "cert": "02d7d203f232bf9516e87d16522234cd4fb39beb9198d4975fafcc5a88246afb",
+   "url": "https://github.com/848848448/my-launcher-app/releases/download/v1.0.4/MYLAUNCHER.apk",
+   "repo": "848848448/my-launcher-app",
+   "file": "MYLAUNCHER\\.apk"
+  },
+  {
+   "id": "monolaunch",
+   "name": "MonoLauncher",
+   "maker": "AshiVered",
+   "section": "Phone and Keyboard",
+   "about": "A tiny home screen for the Qin 1s and phones like it.",
+   "more": [
+    "Only about 40 KB",
+    "Works with the keys"
+   ],
+   "credit": "Based on monolaunch by monobogdan",
+   "keypad": true,
+   "package": "com.monobogdan.monolaunch",
+   "cert": "37ed78a9402e4ad837418318b4b056ab13d53cb136c872bfea02238a3529cc5f",
+   "url": "https://github.com/AshiVered/monolaunch/releases/download/1.0.4/app-debug.apk",
+   "repo": "AshiVered/monolaunch",
+   "file": "app-debug\\.apk"
+  },
+  {
+   "id": "qinboard-t9",
+   "name": "QinBoard T9",
+   "maker": "AshiVered",
+   "section": "Phone and Keyboard",
+   "about": "A T9 keyboard for the keys of the Qin 1s+ and F21 Pro, in several languages with Hebrew.",
+   "more": [
+    "Guesses the word as you type",
+    "By the maker of QinPad"
+   ],
+   "keypad": true,
+   "package": "aiv.ashivered.qinboard.t9",
+   "cert": "158b716ad69565a2c3008f59774c9bdfdd3b6c17dc246999a027420d1acadd98",
+   "url": "https://github.com/AshiVered/QinBoard-T9/releases/download/V7/QinBoard.T9.V7.apk",
+   "repo": "AshiVered/QinBoard-T9",
+   "file": "QinBoard\\.T9.*\\.apk"
+  },
+  {
+   "id": "puretech-dialer",
+   "name": "PureTech Dialer",
+   "maker": "PureTech",
+   "section": "Phone and Keyboard",
+   "about": "A phone app for the TIQ Mini M5 and Qin F21, in place of the phone's own.",
+   "more": [
+    "Made for phones with keys",
+    "Its page gives no more details"
+   ],
+   "keypad": true,
+   "package": "com.puretech.dialer",
+   "cert": "b66feda338ffb4c40b08987a677cbf88704e4817488706ce83528e8683493d61",
+   "url": "https://github.com/puretech10952/PureTech-Dialer-Releases/releases/download/v1.2.13/M5-F21-Dialer-1.2.13.apk",
+   "repo": "puretech10952/PureTech-Dialer-Releases",
+   "file": "M5-F21-Dialer-[\\d.-]+\\.apk"
+  },
+  {
+   "id": "missed-calls",
+   "name": "Missed Calls",
+   "other": "שיחות שלא נענו",
+   "maker": "BSDBSDBSDBSD",
+   "section": "Phone and Keyboard",
+   "about": "One screen with all the calls you missed, on Qin phones and others with keys. In Hebrew.",
+   "more": [
+    "Shows by itself after a missed call, also when the phone is locked",
+    "Several calls from one number are one line",
+    "Call back with OK or the green key"
+   ],
+   "keypad": true,
+   "package": "com.missedcalls.screen",
+   "cert": "f1ce5e199b26ff77221aff5d43810a0c6e583680bd933656a24412f21c98853b",
+   "url": "https://github.com/BSDBSDBSDBSD/-A/releases/download/build-8/MissedCalls.apk",
+   "repo": "BSDBSDBSDBSD/-A",
+   "file": "MissedCalls\\.apk"
+  },
+  {
+   "id": "q8-handsfree",
+   "name": "Q8 Hands-free",
+   "other": "דיבורית Q8",
+   "maker": "shlomoraviv",
+   "section": "Phone and Keyboard",
+   "about": "Makes an Android 13 player work with a Q8 kosher phone by Bluetooth: dial, answer and see who is calling. In Hebrew.",
+   "more": [
+    "Shows contacts and the last calls",
+    "On most players the talking itself stays on the phone; on some it also goes through the player"
+   ],
+   "notes": [
+    "Only useful with a second, kosher phone"
+   ],
+   "package": "com.q8.handsfree",
+   "cert": "3431ed9e60e7610c58e5ddf22c81de7cb713773a1dbfa12f2bcd36ea7be1af4b",
+   "url": "https://github.com/shlomoraviv/q8-handsfree/releases/download/v1.0.2/Q8Handsfree.apk",
+   "repo": "shlomoraviv/q8-handsfree",
+   "file": "Q8Handsfree\\.apk"
+  },
+  {
+   "id": "baby-sitter",
+   "name": "Phone Babysitter",
+   "other": "בייביסיטר טלפוני",
+   "maker": "Yair Daniel",
+   "section": "Phone and Keyboard",
+   "about": "Listens in the children's room and phones you when it hears crying. In Hebrew.",
+   "more": [
+    "The phone it calls needs no app",
+    "Learns the sounds of the room",
+    "Can answer by itself, so you can listen in",
+    "Works without the internet"
+   ],
+   "package": "com.babysitter.app",
+   "cert": "f2b4c4c420b9680286b896f217dd7c0c1e3c8a38e5c2c5555b780cd5669a2c9d",
+   "url": "https://github.com/YairDaniel11/BabySitterApp/releases/download/build-9/_.-debug.apk",
+   "repo": "YairDaniel11/BabySitterApp",
+   "file": "_\\.-debug\\.apk"
+  },
+  {
+   "id": "kulmus",
+   "name": "Kulmus",
+   "other": "קולמוס",
+   "maker": "efrul",
+   "section": "Phone and Keyboard",
+   "about": "Types what you say in Hebrew, in any app, without the internet.",
+   "more": [
+    "Everything is worked out on the phone"
+   ],
+   "notes": [
+    "Its Hebrew speech files are downloaded once after installing"
+   ],
+   "package": "io.github.efrul.kulmus",
+   "cert": "6c976e824deb3f32add8ad04bcb2907f846abc94f60e631021162784ec4d22b8",
+   "url": "https://github.com/efrul/efrul.github.io/releases/download/kulmus-v2.2.1/kulmus-2.2.1.apk",
+   "repo": "efrul/efrul.github.io",
+   "file": "kulmus-[\\d.-]+\\.apk"
+  },
+  {
+   "id": "ozer-koli",
+   "name": "Voice Helper",
+   "other": "עוזר קולי",
+   "maker": "0548494151es",
+   "section": "Phone and Keyboard",
+   "about": "A Hebrew voice helper: phone someone, set an alarm, a timer or a reminder. In Hebrew.",
+   "more": [
+    "Asks before it dials",
+    "Counts down to candle lighting",
+    "Listens only when you press, so it uses little battery"
+   ],
+   "package": "il.ozer.koli",
+   "cert": "48af830973288241b3892adefee3439c82cc4462afe8c586ae2fef82cead53e1",
+   "url": "https://github.com/0548494151es-png/OzerKoli/releases/download/v18/app-debug.apk",
+   "repo": "0548494151es-png/OzerKoli",
+   "file": "app-debug\\.apk"
+  },
+  {
+   "id": "haarnak",
+   "name": "HaArnak",
+   "other": "הארנק",
+   "maker": "Xnet2",
+   "section": "Tools",
+   "about": "A wallet for yeshiva bochurim: small spending, income, debts and maaser. In Hebrew.",
+   "more": [
+    "A budget by the week, the month or the zman",
+    "Works out maaser or chomesh from each income",
+    "Who owes you, and whom you owe",
+    "Works without the internet; everything stays on the phone"
+   ],
+   "package": "com.yeshiva.wallet",
+   "cert": "5cdeaa5e84233f63bf248d42c9e9e5ec994488d4c9b3809f001fc67bcca90a8f",
+   "url": "https://github.com/Xnet2/HaArnak/releases/download/v2.1/HaArnak.apk",
+   "repo": "Xnet2/HaArnak",
+   "file": "HaArnak\\.apk"
+  },
+  {
+   "id": "sofer-vmone",
+   "name": "Sofer Vemoneh",
+   "other": "סופר ומונה",
+   "maker": "soferstam-app",
+   "section": "Tools",
+   "about": "For sofrim: keep track of the writing of sifrei Torah, tefillin, mezuzos and megillos. In Hebrew.",
+   "more": [
+    "Hours, output and earnings",
+    "A weekly writing diary and an order book",
+    "Print it or send it to Excel"
+   ],
+   "package": "com.example.stamsofer",
+   "cert": "3efa1d009182da591ca9e580fad0a209bbe84f52ce817d6ca994b6b128448272",
+   "url": "https://github.com/soferstam-app/sofer-vmone/releases/download/V0.7.6-beta.1/sofer-vmone-0.7.6-android-voice.apk",
+   "repo": "soferstam-app/sofer-vmone",
+   "file": "sofer-vmone-[\\d.-]+-android-voice\\.apk",
+   "prerelease": true
+  },
+  {
+   "id": "lingo-yiddish",
+   "name": "Yiddish Offline",
+   "other": "יידיש אָפליין",
+   "maker": "uriuri323232",
+   "section": "Torah and Shiurim",
+   "about": "Learn Yiddish words without the internet: cards, quizzes and matching. In Hebrew.",
+   "more": [
+    "Brings words back at the right time",
+    "Search and favourites"
+   ],
+   "package": "com.example.yiddishoffline",
+   "cert": "fac61745dc0903786fb9ede62a962b399f7348f0bb6f899b8332667591033b9c",
+   "url": "https://github.com/uriuri323232/LingoYiddish/releases/download/v26/yiddish-offline.apk",
+   "repo": "uriuri323232/LingoYiddish",
+   "file": "yiddish-offline\\.apk"
+  },
+  {
+   "id": "linkit",
+   "name": "LinkIt",
+   "maker": "uriuri323232",
+   "section": "Tools",
+   "about": "Short ways on the home screen to files, folders, phone numbers and texts. In Hebrew.",
+   "more": [
+    "Also a small file manager",
+    "Does not use the internet"
+   ],
+   "package": "com.lnk.shortcuts",
+   "cert": "c46c2b3cbd252aff792f53b5bbf15292e95ce33ba3b9b3d4342e996d0032a8a3",
+   "url": "https://github.com/uriuri323232/LinkIt/releases/download/v21/linkit.apk",
+   "repo": "uriuri323232/LinkIt",
+   "file": "linkit\\.apk"
+  },
+  {
+   "id": "kulmus-pdf",
+   "name": "Kulmus PDF",
+   "other": "קולמוס PDF",
+   "maker": "Kulmus PDF",
+   "section": "Tools",
+   "about": "Join, split, sign and change PDF files in Hebrew, on the phone itself.",
+   "more": [
+    "No internet, no uploading of files and no payments"
+   ],
+   "package": "il.kulmus.pdf",
+   "cert": "ee9e02d05414a379ea2e0d2ddfbb36f7f461902c0f20fc66e00164eadfb8acf8",
+   "url": "https://github.com/kulmus-pdf/kulmus-pdf.github.io/releases/download/v1.3.4/KulmusPDF.apk",
+   "repo": "kulmus-pdf/kulmus-pdf.github.io",
+   "file": "KulmusPDF\\.apk"
+  },
+  {
+   "id": "admatai",
+   "name": "Ad Matai",
+   "other": "עד מתי?",
+   "maker": "hasharferyf",
+   "section": "Tools",
+   "about": "Keeps track of last dates. It finds the date in a text you share with it, and skips Shabbos and Yom Tov when counting days. In Hebrew.",
+   "more": [
+    "A reminder before each one",
+    "Works without the internet; everything stays on the phone"
+   ],
+   "package": "il.admatai",
+   "cert": "5f03bc1d8ca39751c02ef53f343a314f27b5b633ea41482dc277080571b0d043",
+   "url": "https://github.com/hasharferyf-hash/AdMatai/releases/download/v1.2/AdMatai-1.2-release.apk",
+   "repo": "hasharferyf-hash/AdMatai",
+   "file": "AdMatai-[\\d.-]+-release\\.apk"
+  },
+  {
+   "id": "pocketil",
+   "name": "PocketIL",
+   "maker": "jcool-j",
+   "section": "Maps and Travel",
+   "about": "Maps of Israel without the internet: roads, addresses, businesses and driving directions. In Hebrew.",
+   "more": [
+    "Finds businesses, addresses and phone numbers",
+    "Shows what is near you"
+   ],
+   "notes": [
+    "The maps are downloaded once after installing"
+   ],
+   "package": "io.github.jcool_j.pocketil",
+   "cert": "cb0028150362313daeb9f9d556f66d21671f4a2a260c0668ae6c32675304ba6d",
+   "url": "https://github.com/jcool-j/PocketIL/releases/download/app-latest/app-arm64-v8a-release.apk",
+   "repo": "jcool-j/PocketIL",
+   "file": ".*arm64.*\\.apk",
+   "url2": "https://github.com/jcool-j/PocketIL/releases/download/app-latest/app-armeabi-v7a-release.apk",
+   "file2": "app-armeabi-v7a-release\\.apk",
+   "prerelease": true
+  },
+  {
+   "id": "mapsoffline",
+   "name": "Maps Offline",
+   "other": "מפות אופליין",
+   "maker": "yossi8765",
+   "section": "Maps and Travel",
+   "about": "Maps and directions for Israel without the internet, by car, on foot or by bicycle, with public transport. In Hebrew.",
+   "more": [
+    "Search for addresses",
+    "Can keep away from toll roads and from areas A and B",
+    "Light, dark and night colours"
+   ],
+   "notes": [
+    "The maps are downloaded once after installing: about 0.6 GB"
+   ],
+   "package": "il.mapsoffline.app",
+   "cert": "0d11c5fcf9ab33a47e55e6629ab9818fa6254d74d2dfc3b0a332e631745d8ecb",
+   "url": "https://github.com/yossi8765/MapsOffline/releases/download/v2.0.18/MapsOffline-android.apk",
+   "repo": "yossi8765/MapsOffline",
+   "file": "MapsOffline-android\\.apk"
+  },
+  {
+   "id": "nekudot-inyan",
+   "name": "Points of Interest in Israel",
+   "other": "נקודות עניין",
+   "maker": "Shlomo Raviv and Zvi Dorsz-Zion",
+   "section": "Maps and Travel",
+   "about": "A directory of businesses and places in Israel that needs no internet. In Hebrew.",
+   "more": [
+    "Search such as \"bakery in Beit Shemesh\", with phone numbers",
+    "Shuls and mikvaos in several towns",
+    "Checks kosher certificates for places to eat, where they are listed",
+    "Shows what is near you"
+   ],
+   "credit": "First made by Shlomo Raviv of the Mitmachim Top forum; this wider version is by Zvi Dorsz-Zion, with permission",
+   "package": "il.nekudot.guide",
+   "cert": "746bfb400018d5a55ab0a469aef63cb9a08aaaeedbb734b0b7fa68aa92307dbe",
+   "url": "https://github.com/Zvi-Dorsz-Zion/nekudot-iniyan/releases/download/v1.1.6/nekudot-iniyan-1.1.6.apk",
+   "repo": "Zvi-Dorsz-Zion/nekudot-iniyan",
+   "file": "nekudot-iniyan-[\\d.-]+\\.apk"
+  },
+  {
+   "id": "derech-kohanim",
+   "name": "Derech Kohanim",
+   "other": "דרך כהנים",
+   "maker": "Derech Kohanim",
+   "section": "Maps and Travel",
+   "about": "Directions for kohanim, by roads that keep away from places a kohen may not go. In Hebrew.",
+   "more": [
+    "Follows you as you drive"
+   ],
+   "notes": [
+    "Ask a Rav how far to rely on it"
+   ],
+   "package": "com.abaye.derechkohanim",
+   "cert": "1576ff26779c0f0e929b7da663f998183e4d6d3c3b78a42efe5dc91fc99f41ee",
+   "url": "https://github.com/derech-kohanim/derech-kohanim-android/releases/download/v0.3.0/com.abaye.derechkohanim_v0.3.0.apk",
+   "repo": "derech-kohanim/derech-kohanim-android",
+   "file": "com\\.abaye\\.derechkohanim_v[\\d.-]+\\.apk"
+  },
+  {
+   "id": "kosher-vela",
+   "name": "Kosher Vela Maps",
+   "maker": "Toast-Machine",
+   "section": "Maps and Travel",
+   "about": "Vela Maps with pictures, reviews and website links locked off. Maps and spoken directions, without Google Play.",
+   "more": [
+    "Those settings can't be turned back on",
+    "Works with the soft keys of keypad phones",
+    "Doesn't need Google on the phone"
+   ],
+   "credit": "A version of Vela by PimpinPumpkin",
+   "notes": [
+    "It looks up places on Google's pages if you allow it"
+   ],
+   "package": "app.vela.kosher",
+   "cert": "bd3aeb249a8808fba86bb5a182a0a2903fe1cbbbb0249b7271ce32e9fee7984a",
+   "url": "https://github.com/Toast-Machine/Kosher-Vela/releases/download/v0.5.3424/kosher-vela-v0.5.3424.apk",
+   "repo": "Toast-Machine/Kosher-Vela",
+   "file": "kosher-vela-v[\\d.-]+\\.apk",
+   "prerelease": true
+  },
+  {
+   "id": "vela-nova",
+   "name": "Vela Maps Nova",
+   "maker": "auker-web",
+   "section": "Maps and Travel",
+   "about": "Vela Maps changed for flip phones with keys: no photos, reviews or Street View. By the maker of Chinook Weather.",
+   "more": [
+    "Made for phones such as the Kyocera DuraXE Epic (240×320)",
+    "Works with the arrow keys only"
+   ],
+   "credit": "A version of Vela by PimpinPumpkin",
+   "notes": [
+    "It looks up places on Google's pages if you allow it"
+   ],
+   "keypad": true,
+   "package": "app.vela.nova",
+   "cert": "25c6bf06cdd131e4a60f931c6c9b003f9ad66c396928d785dd50d91e6818f1d2",
+   "url": "https://github.com/auker-web/vela-maps-nova/releases/download/v0.5.2958-nova.8/vela-maps-nova-0.5.2958-nova.8-arm64-v8a.apk",
+   "repo": "auker-web/vela-maps-nova",
+   "file": ".*arm64-v8a\\.apk",
+   "url2": "https://github.com/auker-web/vela-maps-nova/releases/download/v0.5.2958-nova.8/vela-maps-nova-0.5.2958-nova.8-armeabi-v7a.apk",
+   "file2": ".*armeabi-v7a\\.apk"
+  },
+  {
+   "id": "vehicle-details",
+   "name": "Vehicle Details",
+   "other": "מידע רכב",
+   "maker": "a-true-man",
+   "section": "Maps and Travel",
+   "about": "Everything Israel's transport ministry publishes about a car, by its number, without the internet. In Hebrew.",
+   "more": [
+    "8.1 million cars: model, safety, open recalls, owners and kilometres",
+    "Works on Android 4.4 and up, small screens and phones with keys"
+   ],
+   "notes": [
+    "The list of cars is downloaded once after installing"
+   ],
+   "keypad": true,
+   "package": "com.vehicledetails.app",
+   "cert": "f336ae9710c3d8c642e973bd5c1774819dbf67fe8607c8bd24793a0fe6a071a3",
+   "url": "https://github.com/a-true-man/Vehicle_Details/releases/download/v1.0/vehicle-details-v1.0.apk",
+   "repo": "a-true-man/Vehicle_Details",
+   "file": "vehicle-details-v[\\d.-]+\\.apk"
+  },
+  {
+   "id": "az-kavanu",
+   "name": "Az Kavanu",
+   "other": "אז קבענו",
+   "maker": "joka-7",
+   "section": "Torah and Shiurim",
+   "about": "Learning schedules: about 20 known cycles, or your own pace in any masechta. In English, Hebrew and French.",
+   "more": [
+    "Daf Yomi, Mishna Yomi, Rambam, Nach Yomi, Tehillim, Tanya and more",
+    "A Hebrew or English month with a check for each day",
+    "Keeps its records in your own Google Drive if you want"
+   ],
+   "notes": [
+    "Its learning links open in a browser, if the phone has one"
+   ],
+   "package": "app.kavanu",
+   "cert": "beb6520490f4999834f9f3920c2a7f82efed7d3f7a6c4aa68d3feb89bf7afcac",
+   "url": "https://github.com/joka-7/AzKavanu/releases/download/android-1.0.125/AzKavanu.apk",
+   "repo": "joka-7/AzKavanu",
+   "file": "AzKavanu\\.apk"
+  },
+  {
+   "id": "zing",
+   "name": "Zing",
+   "maker": "Zing Music Inc.",
+   "section": "News, Radio and Music",
+   "about": "Jewish music to stream, with stories, podcasts and shiurim, in Yiddish, Hebrew and English.",
+   "more": [
+    "Parents can set limits",
+    "Premium, without adverts, is paid for"
+   ],
+   "notes": [
+    "Has adverts",
+    "Some of it has to be paid for"
+   ],
+   "play": true,
+   "package": "fm.jewishmusic.application"
+  },
+  {
+   "id": "jstream",
+   "name": "JStream",
+   "maker": "Yossie's Apps",
+   "section": "News, Radio and Music",
+   "about": "Jewish music and radio stations to listen to.",
+   "notes": [
+    "Has adverts"
+   ],
+   "play": true,
+   "package": "com.brochos.jstream"
+  },
+  {
+   "id": "jewish-music-stream",
+   "name": "Jewish Music Stream",
+   "maker": "Levtec",
+   "section": "News, Radio and Music",
+   "about": "Live Jewish music stations.",
+   "more": [
+    "Last changed in 2018"
+   ],
+   "notes": [
+    "Has adverts"
+   ],
+   "play": true,
+   "package": "com.levtec.jewishmusicstream"
+  },
+  {
+   "id": "ywn",
+   "name": "Yeshiva World News",
+   "maker": "YWN",
+   "section": "News, Radio and Music",
+   "about": "News of the frum world from the Yeshiva World website.",
+   "notes": [
+    "Has adverts"
+   ],
+   "play": true,
+   "package": "com.the.yeshiva.world.news"
+  },
+  {
+   "id": "sefaria",
+   "name": "Sefaria",
+   "other": "ספריא",
+   "maker": "Sefaria",
+   "section": "Torah and Shiurim",
+   "about": "A large library: Tanach, Gemara, halacha, Midrash and commentaries, in Hebrew and English.",
+   "more": [
+    "Seforim linked to each other, with search",
+    "The whole library can be kept on the phone (about 500 MB)",
+    "Free",
+    "Without Google Play: SoferBooks Library, Sefaria Reader and Zil Gmor in this list show the same texts"
+   ],
+   "notes": [
+    "Holds texts and translations of all kinds, not only heimish ones"
+   ],
+   "play": true,
+   "package": "org.sefaria.sefaria"
+  },
+  {
+   "id": "yutorah",
+   "name": "YUTorah",
+   "maker": "Yeshiva University",
+   "section": "Torah and Shiurim",
+   "about": "Over 450,000 shiurim to listen to, by speaker and subject.",
+   "play": true,
+   "package": "org.yutorah.app"
+  },
+  {
+   "id": "dirshu",
+   "name": "Daf Hayomi B'Halacha",
+   "other": "דף היומי בהלכה",
+   "maker": "RAW Media for Dirshu",
+   "section": "Torah and Shiurim",
+   "about": "Dirshu's daily Mishna Berura: the day's learning and shiurim.",
+   "play": true,
+   "package": "com.dirshu"
+  },
+  {
+   "id": "lakewood-daf",
+   "name": "Lakewood Daf Yomi",
+   "maker": "Sruly",
+   "section": "Torah and Shiurim",
+   "about": "The Lakewood Daf Yomi shiurim.",
+   "play": true,
+   "package": "com.lakewooddafyomi.app"
+  },
+  {
+   "id": "shas-illuminated",
+   "name": "Shas Illuminated",
+   "maker": "Shas Illuminated Inc.",
+   "section": "Torah and Shiurim",
+   "about": "Shiurim on all of Shas, to stream or to save for listening without the internet.",
+   "play": true,
+   "package": "com.app.shasilluminated"
+  },
+  {
+   "id": "daf-hachaim",
+   "name": "Daf HaChaim",
+   "maker": "Daf HaChaim",
+   "section": "Torah and Shiurim",
+   "about": "Daf Yomi shiurim with pictures and diagrams.",
+   "notes": [
+    "Shows videos"
+   ],
+   "play": true,
+   "package": "org.dafhachaim"
+  },
+  {
+   "id": "itorah",
+   "name": "iTorah",
+   "maker": "Torah Learning Resources",
+   "section": "Torah and Shiurim",
+   "about": "Shiurim from speakers such as Rabbi Eli Mansour, Rabbi Joey Haber and Rabbi Meyer Yedid.",
+   "more": [
+    "Save shiurim to hear without the internet",
+    "Faster or slower"
+   ],
+   "notes": [
+    "Shows videos"
+   ],
+   "play": true,
+   "package": "com.itorah.app"
+  },
+  {
+   "id": "all-halacha",
+   "name": "All Halacha",
+   "maker": "Orthodox Union",
+   "section": "Torah and Shiurim",
+   "about": "Halacha shiurim from under a minute to 45 minutes, with Mishna Berura and Dirshu's cycle.",
+   "more": [
+    "Choose speakers and subjects"
+   ],
+   "notes": [
+    "Shows videos"
+   ],
+   "play": true,
+   "package": "org.ou.allhalacha"
+  },
+  {
+   "id": "tat-daily-dose",
+   "name": "Daily Dose",
+   "maker": "TorahAnytime.com",
+   "section": "Torah and Shiurim",
+   "about": "A few short words of Torah each day, from TorahAnytime's speakers.",
+   "notes": [
+    "Shows videos"
+   ],
+   "play": true,
+   "package": "com.torahanytime.dailydose"
+  },
+  {
+   "id": "meaningful-minute",
+   "name": "Meaningful Minute",
+   "maker": "Meaningful Minute",
+   "section": "Torah and Shiurim",
+   "about": "Short words of chizuk from many speakers.",
+   "notes": [
+    "Shows videos"
+   ],
+   "play": true,
+   "package": "co.appventure.meaningfulminute.dev"
+  },
+  {
+   "id": "eight-min-daf",
+   "name": "8 Minute Daf",
+   "maker": "Shiur Cloud",
+   "section": "Torah and Shiurim",
+   "about": "The daf in about eight minutes.",
+   "play": true,
+   "package": "cloud.shiur.daf8min"
+  },
+  {
+   "id": "mdy",
+   "name": "MDY Shiurim",
+   "maker": "Hi Five Web",
+   "section": "Torah and Shiurim",
+   "about": "Rabbi Eli Stefansky's Daf Yomi shiurim.",
+   "notes": [
+    "Shows videos"
+   ],
+   "play": true,
+   "package": "mdy.shiurim.com"
+  },
+  {
+   "id": "peninei-halacha",
+   "name": "Peninei Halacha",
+   "other": "פניני הלכה",
+   "maker": "Janer",
+   "section": "Torah and Shiurim",
+   "about": "The seforim of Rabbi Eliezer Melamed. In Hebrew.",
+   "play": true,
+   "package": "com.rafraph.pnineyHalachaHashalem"
+  },
+  {
+   "id": "shnaim-mikra-play",
+   "name": "Shnayim Mikra",
+   "other": "שנים מקרא ואחד תרגום",
+   "maker": "Hebrew Apps",
+   "section": "Torah and Shiurim",
+   "about": "The week's parsha with Targum. In Hebrew.",
+   "more": [
+    "Last changed in 2017"
+   ],
+   "notes": [
+    "Has adverts"
+   ],
+   "play": true,
+   "package": "heb.apps.shnaimmikra"
+  },
+  {
+   "id": "chabad-daily-study",
+   "name": "Daily Torah Study",
+   "maker": "Chabad.org",
+   "section": "Torah and Shiurim",
+   "about": "Chitas, Rambam, Hayom Yom and Daf Yomi for each day, to read or listen to.",
+   "notes": [
+    "Some shiurim are videos"
+   ],
+   "play": true,
+   "package": "org.chabad.android.DailyStudy"
+  },
+  {
+   "id": "chabad-org",
+   "name": "Chabad.org",
+   "maker": "Chabad.org",
+   "section": "Torah and Shiurim",
+   "about": "Articles, shiurim, the parsha and the Jewish calendar from Chabad.org.",
+   "notes": [
+    "Shows videos and pictures"
+   ],
+   "play": true,
+   "package": "org.chabad.mobile"
+  },
+  {
+   "id": "shazak-parsha",
+   "name": "Shazak Parsha",
+   "maker": "RustyBrick",
+   "section": "Torah and Shiurim",
+   "about": "Stories of the parsha for children, told aloud with drawings and colouring pages.",
+   "more": [
+    "Last changed in 2021"
+   ],
+   "notes": [
+    "Some of it has to be paid for"
+   ],
+   "play": true,
+   "package": "com.rustybrick.shazak"
+  },
+  {
+   "id": "siddur-chabad",
+   "name": "Siddur Chabad Classic",
+   "maker": "Chabad.org",
+   "section": "Siddur and Tehillim",
+   "about": "Siddur Tehillas Hashem as it is printed, with zmanim, a tefillin mirror and a compass.",
+   "more": [
+    "Weekday tefillos and brochos, with instructions in English"
+   ],
+   "notes": [
+    "Costs $5.99"
+   ],
+   "play": true,
+   "package": "org.chabad.siddur.classic"
+  },
+  {
+   "id": "artscroll-siddur",
+   "name": "ArtScroll Smart Siddur",
+   "maker": "ArtScroll / Mesorah Publications",
+   "section": "Siddur and Tehillim",
+   "about": "The ArtScroll siddur as printed, with a translation and notes when you tap.",
+   "more": [
+    "Shows what to say that day",
+    "Zmanim, a luach and Torah readings",
+    "Finds minyanim",
+    "Search, notes and bookmarks"
+   ],
+   "notes": [
+    "Some of it has to be paid for"
+   ],
+   "play": true,
+   "package": "com.artscroll.SAEEI"
+  },
+  {
+   "id": "rustybrick-siddur",
+   "name": "RustyBrick Siddur",
+   "other": "סידור",
+   "maker": "RustyBrick",
+   "section": "Siddur and Tehillim",
+   "about": "The weekday tefillos in four nusachim: Ashkenaz, Sefard, Edot HaMizrach and Chabad, with zmanim, a luach and a minyan finder.",
+   "more": [
+    "Works without the internet"
+   ],
+   "notes": [
+    "Some of it has to be paid for"
+   ],
+   "play": true,
+   "package": "com.rustybrick.siddur"
+  },
+  {
+   "id": "tfilafinder",
+   "name": "TfilaFinder",
+   "maker": "Daniel Doitch",
+   "section": "Siddur and Tehillim",
+   "about": "Finds minyanim and shuls near you.",
+   "play": true,
+   "package": "com.dandodev.TfilaFinder"
+  },
+  {
+   "id": "tefilor",
+   "name": "Tefilor: The Smart Siddur",
+   "maker": "Siddurim.com",
+   "section": "Siddur and Tehillim",
+   "about": "A siddur that shows what is said by the date, the time and the place, with zmanim, a luach and Tehillim.",
+   "play": true,
+   "package": "com.siddurim.kavanathalev"
+  },
+  {
+   "id": "klilat-yofi",
+   "name": "Klilat Yofi",
+   "other": "כלילת יופי",
+   "maker": "Siddurim.com",
+   "section": "Siddur and Tehillim",
+   "about": "Siddur, nusach Ashkenaz.",
+   "play": true,
+   "package": "com.siddurim.klilat_yofi.ashkenaz"
+  },
+  {
+   "id": "toldot-siddur",
+   "name": "Toldot Siddur",
+   "maker": "Yehudim ve-Yahadut",
+   "section": "Siddur and Tehillim",
+   "about": "A siddur for Russian speakers, in Hebrew and Russian, nusach Ashkenaz, with short explanations.",
+   "more": [
+    "Some tefillos in Edot HaMizrach too",
+    "Krias Shema and bentching also in Russian letters"
+   ],
+   "play": true,
+   "package": "com.kosherdev.toldotsidur"
+  },
+  {
+   "id": "qin-yid",
+   "name": "Qin Yid",
+   "maker": "Kosher Qin Phone",
+   "section": "Zmanim and Luach",
+   "about": "Zmanim for where you are, plain and quick, for Qin phones.",
+   "play": true,
+   "package": "com.kosherqinphone.zmanim"
+  },
+  {
+   "id": "hebdate",
+   "name": "HebDate Hebrew Calendar",
+   "maker": "Lionscribe",
+   "section": "Zmanim and Luach",
+   "about": "A Hebrew calendar with month, week and day pages, your own events, Daf Yomi and zmanim for any place.",
+   "more": [
+    "A countdown to the next zman",
+    "A widget for the home screen"
+   ],
+   "notes": [
+    "Has adverts",
+    "Some of it has to be paid for"
+   ],
+   "play": true,
+   "package": "com.lionscribe.hebdate"
+  },
+  {
+   "id": "smartlist",
+   "name": "Smartlist Phone",
+   "maker": "Lionscribe",
+   "section": "Tools",
+   "about": "The phone books of more than 20 heimish communities, searched without the internet. Shows who is calling.",
+   "more": [
+    "Search by name, address, number or kind of business"
+   ],
+   "notes": [
+    "Has adverts"
+   ],
+   "play": true,
+   "package": "com.lionscribe.elist"
+  },
+  {
+   "id": "nedarim-plus",
+   "name": "Nedarim Plus",
+   "other": "נדרים פלוס",
+   "maker": "Matara Production",
+   "section": "Tools",
+   "about": "Donate to thousands of shuls and mosdos. In Hebrew.",
+   "more": [
+    "A page of your own donations",
+    "Pages for gabbaim"
+   ],
+   "play": true,
+   "package": "com.nedarim.nedarimplus"
+  },
+  {
+   "id": "ok-kosher",
+   "name": "OK Kosher Food Guide",
+   "maker": "OK Kosher",
+   "section": "Kashrus",
+   "about": "Search the products under the OK's hashgacha.",
+   "play": true,
+   "package": "com.okkosher.foodguide"
+  },
+  {
+   "id": "cor-kosher",
+   "name": "COR Kosher",
+   "maker": "Kashruth Council of Canada",
+   "section": "Kashrus",
+   "about": "Eating places under the COR, its kashrus guides and Pesach lists.",
+   "more": [
+    "Ask one of the COR's Rabbonim a question"
+   ],
+   "play": true,
+   "package": "ca.COR.app"
+  },
+  {
+   "id": "gokosher",
+   "name": "goKosher",
+   "maker": "GK Media",
+   "section": "Maps and Travel",
+   "about": "About 18,000 kosher hotels, eating places, shuls and mikvaos, with Pesach programmes.",
+   "more": [
+    "Candle lighting times for many towns"
+   ],
+   "notes": [
+    "Has adverts",
+    "Check each hechsher yourself"
+   ],
+   "play": true,
+   "package": "com.gokosher.app"
+  },
+  {
+   "id": "kehillafinder",
+   "name": "KehillaFinder",
+   "maker": "Cedric Studio2b",
+   "section": "Maps and Travel",
+   "about": "Finds shuls, kosher food, shops and mikvaos near you or in another town, with zmanim.",
+   "notes": [
+    "Check each hechsher yourself"
+   ],
+   "play": true,
+   "package": "com.kehillafinder.app"
   }
  ]
 }

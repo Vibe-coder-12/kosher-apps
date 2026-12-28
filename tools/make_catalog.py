@@ -7,15 +7,22 @@ For every app with a file, the maker's newest APK is downloaded and read. It is 
 package name and the signing certificate written in apps.json; otherwise the old entry stays and the
 problem is printed. An app without "cert" is not added: its details are printed, to be checked and
 written in by hand. GH_TOKEN is used to ask GitHub for the newest release ("repo" + "file"; without the token, "url", the last one known).
+"file2" and "url2": a second file of the same version, for phones with another kind of processor.
+With Pillow installed, the icons are made smaller.
 """
-import base64, datetime, hashlib, json, os, re, struct, subprocess, sys, tempfile, urllib.request, zipfile
+import base64, datetime, hashlib, io, json, os, re, struct, subprocess, sys, tempfile, urllib.request, zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+try:
+    from PIL import Image
+except ImportError:
+    Image = None
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE.parent / 'app/src/main/assets/catalog.json'
 ICON = 96           # the smallest icon size wanted, in pixels
 MOST_ICON = 30_000  # bytes
+MOST_NEWS = 600     # letters
 
 
 def fetch(url, to=None):
@@ -36,17 +43,68 @@ def fetch(url, to=None):
             raise IOError('download cut short')
 
 
+RELEASE = re.compile(r'https://github\.com/([^/]+/[^/]+)/releases/(?:(latest)/download|download/([^/]+))/[^/]+')
+
+
+def ask(path):
+    return json.loads(fetch('https://api.github.com/repos/' + path))
+
+
 def address(app):
-    """The address of the newest file, and its SHA-256 if GitHub gives it."""
-    if 'repo' not in app or not os.environ.get('GH_TOKEN'):
-        return app['url'], None
-    for rel in json.loads(fetch(f"https://api.github.com/repos/{app['repo']}/releases?per_page=20")):
+    """The maker's newest release, the file in it, and the second file if there is one. Without a release: the
+    address in apps.json."""
+    plain = {'browser_download_url': app['url']}, app.get('url2') and {'browser_download_url': app['url2']}
+    if not os.environ.get('GH_TOKEN'):
+        return None, *plain
+    if 'repo' not in app:
+        m = RELEASE.fullmatch(app['url'])
+        if not m:
+            return None, *plain
+        try:
+            rel = ask(m[1] + ('/releases/latest' if m[2] else '/releases/tags/' + m[3]))
+        except OSError:
+            return None, *plain
+        name = app['url'].rsplit('/', 1)[1]
+        digest = next((a.get('digest') for a in rel['assets'] if a['name'] == name), None)
+        return rel, {'browser_download_url': app['url'], 'digest': digest}, None
+    for rel in ask(app['repo'] + '/releases?per_page=20'):
         if rel['draft'] or rel['prerelease'] and not app.get('prerelease'):
             continue
         for a in rel['assets']:
             if re.fullmatch(app['file'], a['name']):
-                return a['browser_download_url'], (a.get('digest') or '').removeprefix('sha256:')
+                return rel, a, next((x for x in rel['assets'] if app.get('file2') and re.fullmatch(app['file2'], x['name'])), None)
     raise IOError('no release has such a file')
+
+
+def plain_text(s):
+    """What a maker wrote about a version, without links, headings, tables and other marks."""
+    s = re.sub(r'```.*?```|<!--.*?-->', '', s.replace('\r', ''), flags=re.S)
+    s = re.sub(r'!\[[^\]]*\]\([^)]*\)|<[^>]+>', '', s)
+    s = re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', s)
+    lines = []
+    for x in s.split('\n'):
+        if '|' in x or re.search(r'https?:|www\.|\.apk\b|sha-?256|[0-9a-f]{32}|full changelog|new contributors|made their first|download|install|commit|workflow|\bCI\b'
+                                 r'|להורד|הורדה|התקנ', x, re.I):
+            continue
+        x = re.sub(r'\s+', ' ', re.sub(r'[*_`#>]+|\(#\d+\)|\s+by @\S+.*|^\s*[-+•]\s+', ' ', x)).strip(' -:')
+        x = ''.join(c for c in x if ord(c) < 0x2190 or 0xFB1D <= ord(c) < 0xFB50).strip()
+        if len(re.findall(r'[^\W\d_]', x)) > 5 and x not in lines:
+            lines.append(x)
+    return lines
+
+
+def news(rel, app):
+    """The date of a release and what is new in it: a few short lines."""
+    if not rel:
+        return {}
+    got, size = [], 0
+    for x in plain_text(rel.get('body') or ''):
+        x = x if len(x) <= 160 else x[:157].rsplit(' ', 1)[0] + '...'
+        if size + len(x) > MOST_NEWS or len(got) == 8:
+            break
+        got.append(x)
+        size += len(x)
+    return {'released': (rel.get('published_at') or '')[:10]} | ({'news': got} if got else {})
 
 
 def png_size(b):
@@ -74,6 +132,27 @@ def icon(tools, apk, badging):
         return None
     big = [g for g in good if g[0] >= ICON]
     return base64.b64encode((min if big else max)(big or good, key=lambda g: g[0])[1]).decode()
+
+
+def smaller(icon):
+    """The same picture in 96 pixels, if that takes less room."""
+    raw = base64.b64decode(icon)
+    if not Image or len(raw) < 2500 or raw[8:12] == b'WEBP' and Image.open(io.BytesIO(raw)).width <= ICON:
+        return icon
+    picture = Image.open(io.BytesIO(raw)).convert('RGBA')
+    picture.thumbnail((ICON, ICON), Image.LANCZOS)
+    out = io.BytesIO()
+    picture.save(out, 'WEBP', quality=85, method=6)
+    return base64.b64encode(out.getvalue()).decode() if len(out.getvalue()) < len(raw) else icon
+
+
+def own_icon(app, got):
+    """tools/icons has the icons of apps that hold only a drawing."""
+    drawn = HERE / 'icons' / (app['id'] + '.png')
+    if drawn.exists():
+        got['icon'] = base64.b64encode(drawn.read_bytes()).decode()
+    if got.get('icon'):
+        got['icon'] = smaller(got['icon'])
 
 
 def certificates(printed):
@@ -109,30 +188,47 @@ def look(tools, apk):
 
 
 def make(app, old, tools, ready):
-    base = {k: app[k] for k in ('id', 'name', 'other', 'maker', 'section', 'about', 'notes', 'keypad') if k in app}
+    base = {k: app[k] for k in ('id', 'name', 'other', 'maker', 'section', 'about', 'more', 'credit', 'notes', 'keypad') if k in app}
     if app.get('play'):
         return dict(base, play=True, package=app['package']), None
     before = old.get(app['id'])
+    if before:      # what was found out about the file, without the words of apps.json, which may have been taken out
+        before = {k: v for k, v in before.items() if k not in ('other', 'more', 'credit', 'notes', 'keypad', 'released', 'news')}
+    kept = before and dict(base, **{k: v for k, v in before.items() if k not in base},
+                           **{k: old[app['id']][k] for k in ('released', 'news') if k in old[app['id']]})
     try:
-        url, digest = address(app)
-        if digest and before and (digest, app.get('cert')) == (before.get('sha256'), before.get('cert')):
-            return dict(before, **base, url=url), None      # not changed: no need to download it again
+        rel, file, second = address(app)
+        base.update(news(rel, app))
+        url, digest = file['browser_download_url'], (file.get('digest') or '').removeprefix('sha256:')
+        same = not second or 'second' in before and (second.get('digest') or '').removeprefix('sha256:') == before['second']['sha256'] if before else False
+        if digest and same and (digest, app.get('cert')) == (before.get('sha256'), before.get('cert')):
+            got = dict(before, **base, url=url)     # not changed: no need to download it again
+            own_icon(app, got)
+            if second:
+                got['second'] = dict(before['second'], url=second['browser_download_url'])
+            else:
+                got.pop('second', None)
+            return got, None
         with tempfile.TemporaryDirectory() as tmp:
-            apk = f"{ready}/{app['id']}.apk" if ready else f'{tmp}/app.apk'
-            if not ready:
-                fetch(url, apk)
-            got = look(tools, apk)
-        certs = got.pop('certs')
+            def read(url, name):
+                apk = f'{ready or tmp}/{name}.apk'
+                if not ready:
+                    fetch(url, apk)
+                return look(tools, apk)
+            got = read(url, app['id'])
+            two = second and read(second['browser_download_url'], app['id'] + '-2')
     except Exception as e:
-        return before and dict(before, **base), f"{app['id']}: {e}"
+        return kept, f"{app['id']}: {e}"
+    certs = got.pop('certs')
     if not app.get('cert'):
         return None, f"{app['id']}: new. package {got['package']}, cert {' '.join(certs)}, wants {got['permissions']}"
-    if got['package'] != app['package'] or app['cert'] not in certs:
-        return before and dict(before, **base), f"{app['id']}: REFUSED, package {got['package']} cert {' '.join(certs)} is not the one expected"
+    for x in (dict(got, certs=certs), two):
+        if x and (x['package'] != app['package'] or app['cert'] not in x['certs']):
+            return kept, f"{app['id']}: REFUSED, package {x['package']} cert {' '.join(x['certs'])} is not the one expected"
     got['cert'] = app['cert']
-    drawn = HERE / 'icons' / (app['id'] + '.png')      # for an app that has only a drawing inside
-    if drawn.exists():
-        got['icon'] = base64.b64encode(drawn.read_bytes()).decode()
+    own_icon(app, got)
+    if two:
+        got['second'] = dict({k: two[k] for k in ('code', 'version', 'min', 'target', 'abis', 'size', 'sha256')}, url=second['browser_download_url'])
     return dict(base, url=url, **{k: v for k, v in got.items() if v is not None}), None
 
 

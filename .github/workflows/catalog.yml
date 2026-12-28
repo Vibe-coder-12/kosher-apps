@@ -27,6 +27,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: python3 -I tools/share_free.py | tee free.log
+      - name: Get what makes the icons smaller
+        run: sudo apt-get install -y -q python3-pil || true
       - name: Make the list
         env:
           GH_TOKEN: ${{ github.token }}
