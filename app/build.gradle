@@ -1,0 +1,45 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'org.kosherapps'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'org.kosherapps'
+        minSdk 21
+        targetSdk 34
+        versionCode Integer.parseInt(System.getenv('VERSION_CODE') ?: '1')
+        versionName '1.0.' + (System.getenv('VERSION_CODE') ?: '0')
+    }
+
+    // The signing key is not in the repository. GitHub's build gets it from the repository secret
+    // SIGNING_KEY. Without it (a copy of the project, or a PC) the APK gets a debug key.
+    def signingKey = System.getenv('KEYSTORE_FILE')
+    signingConfigs {
+        release {
+            if (signingKey) {
+                storeFile file(signingKey)
+                storePassword System.getenv('KEYSTORE_PASSWORD')
+                keyAlias 'kosherapps'
+                keyPassword System.getenv('KEYSTORE_PASSWORD')
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true          // keeps the APK small
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            signingConfig signingKey ? signingConfigs.release : signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+

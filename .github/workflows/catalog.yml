@@ -1,0 +1,43 @@
+# Every day (and when the list of apps is changed): asks the makers' pages for newer versions, checks each
+# file's package name and signature, and saves the new list, which the store on the phones then downloads.
+name: Update the list of apps
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  push:
+    branches: [main]
+    paths: ['tools/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalog
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pass on apps with a free licence
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: python3 -I tools/share_free.py | tee free.log
+      - name: Make the list
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 -I tools/make_catalog.py "$(ls -d "$ANDROID_HOME"/build-tools/3* | sort -V | tail -1)" | tee list.log
+          { echo '```'; cat free.log list.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Save it
+        run: |
+          git add app/src/main/assets/catalog.json
+          git diff --cached --quiet && exit 0
+          git config user.name "build bot"
+          git config user.email "build@users.noreply.github.com"
+          git commit -m "Newer versions in the list"
+          git push
