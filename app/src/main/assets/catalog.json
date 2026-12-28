@@ -2447,8 +2447,6 @@
    "maker": "Vibe-coder-12",
    "section": "Tools",
    "about": "This store. No browser, links or adverts.",
-   "keypad": true,
-   "released": "2026-12-28",
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/apk-latest/KosherApps.apk",
    "package": "org.kosherapps",
    "code": 207,
@@ -2472,7 +2470,9 @@
    ],
    "features": [],
    "icon": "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",
-   "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1"
+   "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1",
+   "keypad": true,
+   "released": "2026-12-28"
   },
   {
    "id": "mahasrot",
@@ -6829,6 +6829,61 @@
    "news": [
     "Let the forum's dictation use the microphone"
    ]
+  },
+  {
+   "id": "mitmachim-plus",
+   "name": "Mitmachim+",
+   "other": "מתמחים+ מתמחים טופ",
+   "maker": "elchanan1816",
+   "section": "Phone and Keyboard",
+   "about": "The forum Mitmachim Top, about computers, phones and technology, in an app of its own. In Hebrew.",
+   "more": [
+    "Read, search, write and answer",
+    "Keeps threads on the phone, to read without the internet",
+    "Private messages, chats and alerts for new answers",
+    "Also works on phones filtered by NetFree, says the developer"
+   ],
+   "credit": "Not made by the forum itself. © רב יהודה פרחים",
+   "notes": [
+    "An open forum with pictures: anyone can write there, and nobody checks it first. Links to other sites open in the phone's browser, if it has one"
+   ],
+   "released": "2026-12-14",
+   "news": [
+    "בחיבור איטי האפליקציה ממתינה עד 12 שניות לתשובה ומנסה שוב במקרה של תקלה זמנית.",
+    "בחירה ב״אחר כך״ תאפשר תזכורת נוספת לאחר 24 שעות.",
+    "אם הבדיקה נכשלת, תוצג הודעת שגיאה במקום הודעה שהאפליקציה מעודכנת.",
+    "נוספו הסברים ברורים יותר לתקלות בחיבור דרך רשת מסוננת."
+   ],
+   "url": "https://github.com/elchanan1816/mitmachim-plus-releases/releases/download/v0.7.1/mitmachim-plus-0.7.1-build54-release.apk",
+   "package": "community.mitmachim.reader",
+   "code": 54,
+   "version": "0.7.1",
+   "min": 24,
+   "target": 35,
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+   ],
+   "size": 5499276,
+   "sha256": "6f87287bcd000f2119bc1d4a7b3129227711329b3c4af843c0105dfbc687960f",
+   "permissions": [
+    "ACCESS_NETWORK_STATE",
+    "FOREGROUND_SERVICE",
+    "FOREGROUND_SERVICE_DATA_SYNC",
+    "INTERNET",
+    "POST_NOTIFICATIONS",
+    "RECEIVE_BOOT_COMPLETED",
+    "RECORD_AUDIO",
+    "REQUEST_INSTALL_PACKAGES",
+    "WAKE_LOCK"
+   ],
+   "features": [
+    "android.hardware.microphone"
+   ],
+   "icon": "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",
+   "cert": "0af6f3e3379f1d10fe640537ce186f6288fff587d9e97e8367c7364344a45f77"
   },
   {
    "id": "movitop",
