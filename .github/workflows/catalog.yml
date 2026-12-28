@@ -33,6 +33,11 @@ jobs:
         run: |
           python3 -I tools/make_catalog.py "$(ls -d "$ANDROID_HOME"/build-tools/3* | sort -V | tail -1)" | tee list.log
           { echo '```'; cat free.log list.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Keep what was printed on the "list-log" branch
+        run: |
+          log=$(cat free.log list.log | git hash-object -w --stdin)
+          tree=$(printf '100644 blob %s\tlist.log\n' "$log" | git mktree)
+          git push -f origin "$(git -c user.name='build bot' -c user.email='build@users.noreply.github.com' commit-tree "$tree" -m 'What was printed'):refs/heads/list-log"
       - name: Save it
         run: |
           git add app/src/main/assets/catalog.json

@@ -76,6 +76,15 @@ def icon(tools, apk, badging):
     return base64.b64encode((min if big else max)(big or good, key=lambda g: g[0])[1]).decode()
 
 
+def certificates(printed):
+    """The signing certificates in what apksigner printed: "Signer #1 certificate SHA-256 digest: ...", in newer
+    versions with other words before "certificate"."""
+    found = re.findall(r'^(?!Source Stamp).*\bcertificate SHA-256 digest: ([0-9a-f]{64})\b', printed, re.M)
+    if not found:
+        raise IOError('no certificate in: ' + printed[:300].replace('\n', ' / '))
+    return list(dict.fromkeys(found))
+
+
 def look(tools, apk):
     b = subprocess.run([tools + '/aapt2', 'dump', 'badging', apk], capture_output=True, text=True).stdout
     c = subprocess.run([tools + '/apksigner', 'verify', '--print-certs', apk], capture_output=True, text=True)
@@ -92,7 +101,7 @@ def look(tools, apk):
         'package': one(r"package: name='([^']+)'"), 'code': int(one(r"versionCode='(\d+)'", default='0')),
         'version': one(r"versionName='([^']*)'").lstrip('vV'), 'min': int(one(r"\n(?:minSdkVersion|sdkVersion):'(\d+)'", default='1')),
         'target': int(one(r"targetSdkVersion:'(\d+)'", default='1')), 'abis': abis, 'size': len(data),
-        'sha256': hashlib.sha256(data).hexdigest(), 'cert': one(r'Signer #1 certificate SHA-256 digest: (\w+)', c.stdout),
+        'sha256': hashlib.sha256(data).hexdigest(), 'certs': certificates(c.stdout),
         'permissions': sorted({p.split('.')[-1] for p in re.findall(r"uses-permission(?:-sdk-23)?: name='(android\.permission\.[^']+)'", b)}),
         'features': sorted(set(re.findall(r"\n  uses-feature: name='(android\.hardware\.(?:microphone|camera|telephony|bluetooth|nfc))'", b))),
         'icon': icon(tools, apk, b),
@@ -113,12 +122,14 @@ def make(app, old, tools, ready):
             if not ready:
                 fetch(url, apk)
             got = look(tools, apk)
+        certs = got.pop('certs')
     except Exception as e:
         return before and dict(before, **base), f"{app['id']}: {e}"
-    if 'cert' not in app:
-        return None, f"{app['id']}: new. package {got['package']}, cert {got['cert']}, wants {got['permissions']}"
-    if (got['package'], got['cert']) != (app['package'], app['cert']):
-        return before and dict(before, **base), f"{app['id']}: REFUSED, package {got['package']} cert {got['cert']} is not the one expected"
+    if not app.get('cert'):
+        return None, f"{app['id']}: new. package {got['package']}, cert {' '.join(certs)}, wants {got['permissions']}"
+    if got['package'] != app['package'] or app['cert'] not in certs:
+        return before and dict(before, **base), f"{app['id']}: REFUSED, package {got['package']} cert {' '.join(certs)} is not the one expected"
+    got['cert'] = app['cert']
     drawn = HERE / 'icons' / (app['id'] + '.png')      # for an app that has only a drawing inside
     if drawn.exists():
         got['icon'] = base64.b64encode(drawn.read_bytes()).decode()

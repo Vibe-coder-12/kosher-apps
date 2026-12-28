@@ -121,7 +121,7 @@
    "other": "סידור",
    "keypad": true,
    "package": "com.pureflip.siddur",
-   "cert": "",
+   "cert": "c7a5833f27e9df5b28a493717cc866ca14a5b6a9ec64c576b71989ad9241a53c",
    "url": "https://github.com/UsherK62/Siddur-For-TCL/releases/download/0.2.3/Siddur.apk",
    "repo": "UsherK62/Siddur-For-TCL",
    "file": "Siddur\\.apk"
@@ -135,7 +135,7 @@
    "other": "הגיון ליבי",
    "keypad": true,
    "package": "il.hegyonlibi",
-   "cert": "",
+   "cert": "9a8cbe548d2641732a715a78bf030716e894aaeb309cb76944994c1077b7343a",
    "url": "https://github.com/YairDaniel11/Hegyon-Libi/releases/download/v1.4/hegyon-libi.apk",
    "repo": "YairDaniel11/Hegyon-Libi",
    "file": "hegyon-libi\\.apk"
@@ -149,10 +149,37 @@
    "other": "מניינים קרובים",
    "keypad": true,
    "package": "com.meir.minyanimkrovim",
-   "cert": "",
+   "cert": "07084dee33c9622565620434d920025ed46b97d0bcc95c7a2cefd42c940c04a9",
    "url": "https://github.com/YairDaniel11/minyanim-krovim/releases/download/build-59/minyanim-krovim-1.28-release.apk",
    "repo": "YairDaniel11/minyanim-krovim",
    "file": "minyanim-krovim-[\\d.]+-release\\.apk"
+  },
+  {
+   "id": "imrei-pi",
+   "name": "Imrei Pi",
+   "other": "אמרי פי",
+   "maker": "tp-yp",
+   "section": "Siddur and Tehillim",
+   "about": "A quick siddur for small screens and keypad phones. Opens at the tefillah for the time of day and shows what is special today. In Hebrew, works offline.",
+   "keypad": true,
+   "package": "com.siduri.app",
+   "cert": "9a8cbe548d2641732a715a78bf030716e894aaeb309cb76944994c1077b7343a",
+   "url": "https://github.com/tp-yp/Imrei-Pi/releases/download/v0.13.0/imrei-pi-0.13.0.apk",
+   "repo": "tp-yp/Imrei-Pi",
+   "file": "imrei-pi-[\\d.]+\\.apk"
+  },
+  {
+   "id": "efrul-minyanim",
+   "name": "Minyanim",
+   "other": "מניינים",
+   "maker": "efrul",
+   "section": "Siddur and Tehillim",
+   "about": "Finds minyanim near you in Eretz Yisroel, with times taken from Nedarim Plus. Check the times with the shul. In Hebrew.",
+   "package": "io.github.efrul.minyanim",
+   "cert": "cd75b8a14d458cf7e3b0c6811cbd07586fc7878b783bb1f80e083270fc0acbe7",
+   "url": "https://github.com/efrul/minyanim-releases/releases/download/v0.5.6/minyanim-0.5.6-full.apk",
+   "repo": "efrul/minyanim-releases",
+   "file": "minyanim-[\\d.]+-full\\.apk"
   },
   {
    "id": "siddur-one",
@@ -312,7 +339,7 @@
    "about": "Zmanim and dates according to Rav Ovadiah Yosef zt\"l.",
    "other": "זמני יוסף",
    "package": "com.EJ.ROvadiahYosefCalendar",
-   "cert": "",
+   "cert": "f46710b75cd07c92c25da69f104477f6f7dc7c7c29fa02ab9a6908cfa01dff4c",
    "url": "https://github.com/Zemaneh-Yosef/RabbiOvadiahYosefCalendarAndroidApp/releases/download/28.9/app-release.apk",
    "repo": "Zemaneh-Yosef/RabbiOvadiahYosefCalendarAndroidApp",
    "file": "app-release\\.apk"
@@ -382,7 +409,7 @@
    "other": "אידישער קאלענדאר",
    "keypad": true,
    "package": "com.yiddishcalendar.app",
-   "cert": "",
+   "cert": "90c0c449f4df1133f91bcead3abe7ae12e2d1472c7ae36f1b8de808179a302ab",
    "url": "https://github.com/UsherK62/Yiddish-Calendar-for-TCL-/releases/download/0.2.8/YiddishCalendar.apk",
    "repo": "UsherK62/Yiddish-Calendar-for-TCL-",
    "file": "YiddishCalendar\\.apk"
@@ -395,7 +422,7 @@
    "about": "Zmanim and a Jewish calendar.",
    "other": "זמנים",
    "package": "app.zmanim.luach",
-   "cert": "",
+   "cert": "67818595f5ab9f53b361ee36f89c109f5eeba66a30997b5a3bdb9fba9cfe5fc0",
    "url": "https://github.com/aac137/zmanim-releases/releases/download/v2.8/Zmanim-40.apk",
    "repo": "aac137/zmanim-releases",
    "file": "Zmanim-\\d+\\.apk"
@@ -408,7 +435,7 @@
    "about": "A Hebrew calendar, which can also show the events in your phone's calendar. An early version.",
    "other": "לוח עברי",
    "package": "il.mordechai.luach",
-   "cert": "",
+   "cert": "c55252eaf4008f77dea4256d98283c8312e10fb90a6c344e6240c879951ad68e",
    "url": "https://github.com/mcdl1818-star/hebrew-calendar-apk/releases/download/v0.5.6-preview/luach-0.5.6-preview.apk",
    "repo": "mcdl1818-star/hebrew-calendar-apk",
    "file": "luach-.+\\.apk"
@@ -443,7 +470,7 @@
    "other": "שעון",
    "keypad": true,
    "package": "il.ozerishi.clock",
-   "cert": "",
+   "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a",
    "url": "https://github.com/YairDaniel11/ozer-clock-android/releases/download/v1.8/ozer-clock.apk",
    "repo": "YairDaniel11/ozer-clock-android",
    "file": "ozer-clock\\.apk"
@@ -456,10 +483,22 @@
    "about": "Zmanim for where you are. In Hebrew.",
    "other": "זמני היום",
    "package": "com.zmanim.app",
-   "cert": "",
+   "cert": "68c6568c480f229ae38965078100def621c8d6db7d9b457bb3032864ccc7c716",
    "url": "https://github.com/yoszi14-boop/zmanim-hayom/releases/download/1.0.1/default.apk",
    "repo": "yoszi14-boop/zmanim-hayom",
    "file": "default\\.apk"
+  },
+  {
+   "id": "licht",
+   "name": "Licht",
+   "maker": "Daniel Cohen",
+   "section": "Zmanim and Luach",
+   "about": "Candle lighting and the end of Shabbos in the quick settings at the top of the phone, and a page of the weeks ahead with the parsha.",
+   "package": "com.djcohen.licht",
+   "cert": "688879b09b0c4b0cb8243c1da7b774c9d8eaaec95b770e303a433ff8db146327",
+   "url": "https://github.com/DanielCohen002/licht/releases/download/v1.2.1/Licht-1.2.1.apk",
+   "repo": "DanielCohen002/licht",
+   "file": "Licht-[\\d.]+\\.apk"
   },
   {
    "id": "halacha-clock",
@@ -501,6 +540,28 @@
    "package": "com.siyum.app",
    "cert": "7e17cdaea39dcd23b89b99155d854f1820472ff9acc7671d44b65d1ff2d90aa4",
    "url": "https://github.com/Siyumapp/siyum/releases/latest/download/Siyum.apk"
+  },
+  {
+   "id": "mag-dafyomi",
+   "name": "Daf Yomi",
+   "other": "דף יומי",
+   "maker": "Magmanet",
+   "section": "Torah and Shiurim",
+   "about": "Today's daf with its text, and how far you are in the cycle. In Hebrew and English. Needs the internet for the text.",
+   "package": "com.magmanet.dafyomi",
+   "cert": "86be9cf970236b11306b18f4e1edb1e6cf0b31f6c356388697c07ab227e4bcb0",
+   "url": "https://github.com/Shauls/magmanet-apps/releases/download/dafyomi/DafYomi.apk"
+  },
+  {
+   "id": "mag-mishnayomit",
+   "name": "Mishna Yomis",
+   "other": "משנה יומית",
+   "maker": "Magmanet",
+   "section": "Torah and Shiurim",
+   "about": "The two mishnayos of today with their text, and how far you are in the cycle. In Hebrew and English. Needs the internet for the text.",
+   "package": "com.magmanet.mishnayomit",
+   "cert": "293ba1006c697206a203c3eaef763baa44f6aa53fbd127d97bd7a69a470a3b85",
+   "url": "https://github.com/Shauls/magmanet-apps/releases/download/mishnayomit/MishnaYomit.apk"
   },
   {
    "id": "mag-parasha",
@@ -617,7 +678,7 @@
    "about": "A large library of seforim with search, to read on the phone. In Hebrew. The seforim are a further download.",
    "other": "אוצריא",
    "package": "org.otzaria.otzaria",
-   "cert": "",
+   "cert": "3f8f3260622bcc744645700ad9a0e802bd0ab222e865d51310b82347d23774f3",
    "url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/app-release.apk",
    "repo": "Otzaria/otzaria",
    "file": "app-release\\.apk"
@@ -631,7 +692,7 @@
    "other": "נר לרגלי",
    "keypad": true,
    "package": "il.ozerishi.seforim",
-   "cert": "",
+   "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a",
    "url": "https://github.com/YairDaniel11/ner-leragli/releases/download/v1.0/ner-leragli.apk",
    "repo": "YairDaniel11/ner-leragli",
    "file": "ner-leragli\\.apk"
@@ -644,7 +705,7 @@
    "about": "Questions and answers for learning Mishna Berura, siman by siman, each with its source. In Hebrew, works offline.",
    "other": "שו״ת משנה ברורה",
    "package": "com.hillel.mbqa",
-   "cert": "",
+   "cert": "f291f2066cc8d2813ec10421bb0004d0cd39a5dad9c0a47d386dbf89a2b63c3a",
    "url": "https://github.com/hillelzj-pixel/mishna-berura-qa/releases/download/v1.6/MishnaBeruraQA-1.6.apk",
    "repo": "hillelzj-pixel/mishna-berura-qa",
    "file": "MishnaBeruraQA-[\\d.]+\\.apk"
@@ -657,7 +718,7 @@
    "about": "Keeps track of what you have learnt and of three chazaros, daf by daf. In Hebrew.",
    "other": "שמור וזכור",
    "package": "top.zekal.shamor_vezachor",
-   "cert": "",
+   "cert": "776f59321a061e81237a160193d94cbba1d13b5fb7a47f0a2345219efd6a34e9",
    "url": "https://github.com/NHLOCAL/Shamor-Zachor/releases/download/0.11.0/shamor-vezachor-0.11.0.apk",
    "repo": "NHLOCAL/Shamor-Zachor",
    "file": "shamor-vezachor-[\\d.]+\\.apk"
@@ -671,7 +732,7 @@
    "other": "שמירת סדרים",
    "keypad": true,
    "package": "il.ozerishi.sedarim",
-   "cert": "",
+   "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a",
    "url": "https://github.com/YairDaniel11/shmirat-sedarim-android/releases/download/v1.3/shmirat-sedarim.apk",
    "repo": "YairDaniel11/shmirat-sedarim-android",
    "file": "shmirat-sedarim\\.apk"
@@ -684,10 +745,23 @@
    "about": "The seforim of Rav Tzadok HaKohen, to read on the phone. Needs the internet.",
    "other": "כתבי רב צדוק",
    "package": "org.akivapublishing.reader",
-   "cert": "",
+   "cert": "4a42de63e449eeff229aa8d53935bcd638e9c13e0b1a6667762f88d31b928338",
    "url": "https://github.com/akivagutnicki-crypto/akiva-publishing-kisvei-rav-tzadok/releases/download/android-v1.0.5/Akiva-Publishing-1.0.5-GitHub-Pages-SIGNED.apk",
    "repo": "akivagutnicki-crypto/akiva-publishing-kisvei-rav-tzadok",
    "file": "Akiva-Publishing-.+SIGNED\\.apk"
+  },
+  {
+   "id": "my-mishna",
+   "name": "MyMishna",
+   "other": "המשנה שלי",
+   "maker": "AshiVered",
+   "section": "Torah and Shiurim",
+   "about": "A mishnah to learn each day, with a reminder.",
+   "package": "aiv.reem.mymishna",
+   "cert": "ec31e9d64704a2dcc8e1c6a1d55d120609d5f3284b1a2f9708ae837ad8de3e30",
+   "url": "https://github.com/AshiVered/MyMishna/releases/download/V1/app-release.apk",
+   "repo": "AshiVered/MyMishna",
+   "file": "app-release\\.apk"
   },
   {
    "id": "all-mishnah",
@@ -826,7 +900,7 @@
    "about": "Streams chosen Jewish music. No adverts.",
    "other": "ניגון",
    "package": "uk.sh774.niggun",
-   "cert": "",
+   "cert": "814af59346c515a705820d097cfc1061d0008a0e5f3b9784621ac984e6ceb0f9",
    "url": "https://github.com/adminsh774/niggun-android/releases/download/v2026.12.28.2/Niggun-2026.12.28.2.apk",
    "repo": "adminsh774/niggun-android",
    "file": "Niggun-[\\d.]+\\.apk",
@@ -924,7 +998,7 @@
    "about": "Keeps track of income and maaser, with Hebrew dates. In Hebrew.",
    "other": "מעשרות",
    "package": "com.jel.mahasrot",
-   "cert": "",
+   "cert": "413be4e2cc7ec9323bad3994e8a0189817eb7d6c3c8d10e7e4ff5a1a679af941",
    "url": "https://github.com/jacobel640/Mahasrot/releases/download/v2.2.1/Mahasrot-v2.2.1.apk",
    "repo": "jacobel640/Mahasrot",
    "file": "Mahasrot-v[\\d.]+\\.apk"
@@ -938,7 +1012,7 @@
    "other": "עוזר אישי",
    "keypad": true,
    "package": "il.ozerishi",
-   "cert": "",
+   "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a",
    "url": "https://github.com/YairDaniel11/ozer-ishi-android/releases/download/v1.5/ozer-ishi.apk",
    "repo": "YairDaniel11/ozer-ishi-android",
    "file": "ozer-ishi\\.apk"
@@ -952,7 +1026,7 @@
    "other": "פנקס",
    "keypad": true,
    "package": "il.ozerishi.notes",
-   "cert": "",
+   "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a",
    "url": "https://github.com/YairDaniel11/ozer-notes-android/releases/download/v1.4/ozer-notes.apk",
    "repo": "YairDaniel11/ozer-notes-android",
    "file": "ozer-notes\\.apk"
@@ -966,7 +1040,7 @@
    "other": "מקליט קול",
    "keypad": true,
    "package": "il.ozerishi.recorder",
-   "cert": "",
+   "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a",
    "url": "https://github.com/YairDaniel11/ozer-recorder-android/releases/download/v1.6/ozer-recorder.apk",
    "repo": "YairDaniel11/ozer-recorder-android",
    "file": "ozer-recorder\\.apk"
@@ -980,9 +1054,37 @@
    "other": "מראה לתפילין",
    "keypad": true,
    "package": "com.tefillinmirror.app",
-   "cert": "",
+   "cert": "cb168b928786401d042de17f023f78f454c585c729a7142ea7f5e96907128846",
    "url": "https://github.com/YairDaniel11/tefillin-mirror/releases/download/build-7/app-debug.apk",
    "repo": "YairDaniel11/tefillin-mirror",
+   "file": "app-debug\\.apk"
+  },
+  {
+   "id": "moovidos",
+   "name": "Moovidos",
+   "other": "מובידוס אוטובוסים",
+   "maker": "Moovitdos",
+   "section": "Tools",
+   "about": "Bus times in Eretz Yisroel, made for kosher and keypad phones: search by stop, line or address, and timetables that work offline. In Hebrew.",
+   "keypad": true,
+   "package": "ari.moovidos.com",
+   "cert": "2093467ffd148753a7ef3bb9ff176c71968adbc6e94ab90179b38f0ee7dac59a",
+   "url": "https://github.com/moovitdos/moovidos/releases/download/v2.0.246/moovidos_full_v2.0.246.apk",
+   "repo": "moovitdos/moovidos",
+   "file": "moovidos_full_v[\\d.]+\\.apk"
+  },
+  {
+   "id": "qinpad",
+   "name": "QinPad",
+   "other": "מקלדת",
+   "maker": "AshiVered",
+   "section": "Tools",
+   "about": "A keyboard for typing Hebrew and English with the keys of a Qin or similar phone. Turn it on afterwards in the phone's language settings.",
+   "keypad": true,
+   "package": "us.chronovir.qinpad",
+   "cert": "ef651a86f82ef026acfb08d012d93a607d6894b9855db84328b16cee2868e773",
+   "url": "https://github.com/AshiVered/QinPad/releases/download/1.1/app-debug.apk",
+   "repo": "AshiVered/QinPad",
    "file": "app-debug\\.apk"
   }
  ]
