@@ -2243,15 +2243,6 @@
    "maker": "jlgoldberg",
    "section": "Music",
    "about": "Plays a fixed list of Jewish music and radio stations. No adverts, no links, and no other stations can be added.",
-   "more": [
-    "Tap a station to play it, tap again to stop",
-    "Shows what is playing, if the station says so",
-    "Kol Chai Music, Kol Barama, Toker, Chabad.org Jewish Music, Jewish Music Stream and more"
-   ],
-   "released": "2026-12-27",
-   "news": [
-    "App that streams some kosher radio sites. no images. just frum kosher radio."
-   ],
    "url": "https://github.com/Leib-Goldberg/jewish-radio/releases/download/v1.0.1.apk/FrumRadio.apk",
    "package": "com.example.frum_radio",
    "code": 2,
@@ -2270,7 +2261,16 @@
    ],
    "features": [],
    "icon": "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",
-   "cert": "49e55bc3607964c29987043e0156107ffa8aedfca5b972a2be12ae8eaddc16b2"
+   "cert": "49e55bc3607964c29987043e0156107ffa8aedfca5b972a2be12ae8eaddc16b2",
+   "more": [
+    "Tap a station to play it, tap again to stop",
+    "Shows what is playing, if the station says so",
+    "Kol Chai Music, Kol Barama, Toker, Chabad.org Jewish Music, Jewish Music Stream and more"
+   ],
+   "released": "2026-12-27",
+   "news": [
+    "App that streams some kosher radio sites. no images. just frum kosher radio."
+   ]
   },
   {
    "id": "niggun",
@@ -2482,15 +2482,17 @@
    "maker": "Vibe-coder-12",
    "section": "Tools",
    "about": "This store. No browser, links or adverts.",
+   "keypad": true,
+   "released": "2026-12-28",
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/apk-latest/KosherApps.apk",
    "package": "org.kosherapps",
-   "code": 209,
-   "version": "1.0.209",
+   "code": 210,
+   "version": "1.0.210",
    "min": 21,
    "target": 34,
    "abis": [],
-   "size": 406021,
-   "sha256": "bf6057bfca7e86bca7b4e0614f6364fba3f157886ad996e40da2b290e05bde90",
+   "size": 410132,
+   "sha256": "b47db70ffe1bcd1768fc76b410f0d41d018357338b4e651b4fdd2e3173f2b74a",
    "permissions": [
     "ACCESS_NETWORK_STATE",
     "FOREGROUND_SERVICE",
@@ -2505,9 +2507,7 @@
    ],
    "features": [],
    "icon": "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",
-   "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1",
-   "keypad": true,
-   "released": "2026-12-28"
+   "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1"
   },
   {
    "id": "mahasrot",
