@@ -815,7 +815,7 @@ public class StoreActivity extends Activity {
             return;
         }
         lines("What it does", a.more);
-        lines("New in version " + a.version, a.news);
+        lines("New in version " + a.version + ", in the maker's words", a.news);
         heading("The app");
         List<String[]> all = new ArrayList<>();
         if (!a.play) {

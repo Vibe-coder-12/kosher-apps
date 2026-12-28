@@ -3314,6 +3314,125 @@
    ],
    "play": true,
    "package": "com.kehillafinder.app"
+  },
+  {
+   "id": "torahapp",
+   "name": "TorahApp",
+   "maker": "Herztech",
+   "section": "Torah and Shiurim",
+   "about": "Over 6,000 seforim with English translations, and over 900,000 shiurim from YUTorah, Chabad and others.",
+   "more": [
+    "Texts can be kept to read without the internet",
+    "Daf Yomi and Nach Yomi calendars, and Sefiras HaOmer",
+    "Free"
+   ],
+   "notes": [
+    "Shows videos"
+   ],
+   "play": true,
+   "package": "org.thetorahapp.thetorahapp"
+  },
+  {
+   "id": "daf-23",
+   "name": "23 Minutes a Daf",
+   "maker": "Daf Yomi Shiur 23",
+   "section": "Torah and Shiurim",
+   "about": "A Daf Yomi shiur of about 23 minutes a day.",
+   "more": [
+    "See the daf while you listen",
+    "Goes on after a phone call",
+    "Slower or faster, from half speed to double"
+   ],
+   "play": true,
+   "package": "com.dafyomi23.android.daf"
+  },
+  {
+   "id": "daf-mishnayos",
+   "name": "Daf Mishnayos",
+   "other": "משניות דף היומי",
+   "maker": "Ace Web Optimization",
+   "section": "Torah and Shiurim",
+   "about": "Mishnayos to learn day by day, with reminders and marks for what is done.",
+   "more": [
+    "Goes on from where you left off",
+    "Tells of siyumim around the world"
+   ],
+   "play": true,
+   "package": "dafhayomi.mishnayos.ace"
+  },
+  {
+   "id": "taiglich",
+   "name": "Taiglich",
+   "other": "טעגליך",
+   "maker": "Datavelt Technologies",
+   "section": "Tools",
+   "about": "The simchas of heimish communities, with new shidduchim every day.",
+   "more": [
+    "Put a simcha in your calendar"
+   ],
+   "play": true,
+   "package": "com.karmickdroid.app.taiglich"
+  },
+  {
+   "id": "lehallel",
+   "name": "Lehallel",
+   "maker": "Kolbo Products",
+   "section": "News, Radio and Music",
+   "about": "Jewish music, radio, shiurim, seforim, Tehillim and zmanim in one app.",
+   "more": [
+    "Free, without adverts",
+    "Some seforim can be read without the internet"
+   ],
+   "notes": [
+    "Shows videos"
+   ],
+   "play": true,
+   "package": "com.filteredtube.app"
+  },
+  {
+   "id": "playtime613",
+   "name": "Playtime613",
+   "maker": "Yossi Freundlich",
+   "section": "Tools",
+   "about": "Jewish games for children from 4 to 15, such as Noach's Teivah and a chess academy.",
+   "more": [
+    "No adverts",
+    "Parents set times and choose the games, behind a PIN",
+    "Works without the internet once paid for"
+   ],
+   "notes": [
+    "Some of it has to be paid for"
+   ],
+   "play": true,
+   "package": "com.playtime613.app"
+  },
+  {
+   "id": "siddur-hayom",
+   "name": "Siddur Hayom",
+   "other": "סידור היום",
+   "maker": "Itamar Zerem",
+   "section": "Siddur and Tehillim",
+   "about": "A siddur in Ashkenaz, Sefard, Edot HaMizrach and Chabad nusach, with a library of over 700 seforim.",
+   "more": [
+    "Works without the internet",
+    "A compass that shows which way to daven",
+    "Free, without adverts"
+   ],
+   "play": true,
+   "package": "com.siddurhayom.app"
+  },
+  {
+   "id": "real-clear-mishnah",
+   "name": "Real Clear Mishnah",
+   "maker": "Real Clear Daf",
+   "section": "Torah and Shiurim",
+   "about": "Shiurim in English that follow the Mishnah Yomi.",
+   "more": [
+    "The words light up in the text as they are said",
+    "Keeps count of what you have learned"
+   ],
+   "play": true,
+   "package": "com.realclearmishnah.mobile"
   }
  ]
 }

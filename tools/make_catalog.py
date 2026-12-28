@@ -76,20 +76,38 @@ def address(app):
     raise IOError('no release has such a file')
 
 
+# Lines in a maker's release text that say nothing to someone who uses the app
+NOT_NEWS = re.compile(r"""https?:|www\.|\||[0-9a-f]{32}|\b(apks?|aab|sdk|api|r8|gpl\w*|adb|ci|sha-?256|magisk|github|readme|windows|linux|macos)\b
+    |@\w|\b(porn|sex|nud(e|ity)|dating|casino|gambl)\w*
+    |changelog|new\ contributors|first\ contribution|co-authored|version\ ?code|built?\ (from|on)|automatic\ build|\bsign(ed|ing)\b|debug|download|install|commit
+    |workflow|unreleased|nightly|pre-?release|robolectric|unit\ test|keystore|licen[cs]e|google\ play|bump|min\ ?sdk|automatically\ when|new\ in\ this|translations:|^merge\b|refactor|minif
+    |הורד|מוריד|התקנ|מתקינ|מעדכנים|חתו[םמ]|בנייה|ווינדוס|גרסת\ ניסיון|רישיון|לבודקים|פותח\ על\ ידי|גרסת\ (תוכנה|ספרייה|קדם)|למי\ שיש|^גרסה\ [\d.]+\ של|בדיקות\ אוטומטיות
+    |^[^.!,;]{0,40}\bv?\d+(\.\d+)+\S*$|^(what'?s|מה)\ (new|changed|חדש|תוקן|עודכן)|^(changes|features|fixes|improved|fixed|added|new)\W*$""", re.I | re.X)
+
+
 def plain_text(s):
-    """What a maker wrote about a version, without links, headings, tables and other marks."""
+    """What a maker wrote about a version: whole sentences, without headings, links and other marks."""
     s = re.sub(r'```.*?```|<!--.*?-->', '', s.replace('\r', ''), flags=re.S)
     s = re.sub(r'!\[[^\]]*\]\([^)]*\)|<[^>]+>', '', s)
     s = re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', s)
+    whole, joins = [], False
+    for x in s.split('\n'):     # a sentence may go on over several lines
+        x = x.rstrip()
+        starts = re.match(r'\s*([-+*•]|\d+[.)])\s+', x)
+        heading = re.match(r'\s*(#|\*\*[^*]+\*\*:?$)', x) or x.endswith(':')
+        if joins and x.strip() and not starts and not heading:
+            whole[-1] += ' ' + x.strip()
+        elif x.strip() and not heading:
+            whole.append(x[starts.end():] if starts else x)
+        joins = bool(x.strip()) and not heading
     lines = []
-    for x in s.split('\n'):
-        if '|' in x or re.search(r'https?:|www\.|\.apk\b|sha-?256|[0-9a-f]{32}|full changelog|new contributors|made their first|download|install|commit|workflow|\bCI\b'
-                                 r'|להורד|הורדה|התקנ', x, re.I):
-            continue
-        x = re.sub(r'\s+', ' ', re.sub(r'[*_`#>]+|\(#\d+\)|\s+by @\S+.*|^\s*[-+•]\s+', ' ', x)).strip(' -:')
-        x = ''.join(c for c in x if ord(c) < 0x2190 or 0xFB1D <= ord(c) < 0xFB50).strip()
-        if len(re.findall(r'[^\W\d_]', x)) > 5 and x not in lines:
-            lines.append(x)
+    for x in whole:
+        x = re.sub(r'^(feat|fix|perf)(\([^)]*\))?!?:\s*', '', x.strip())
+        x = re.sub(r'[*_`#]+|\(#\d+\)|\s+by @\S+.*', ' ', x).replace('→', '>').replace('←', '<')
+        x = ''.join(c if ord(c) < 0x2190 or 0xFB1D <= ord(c) < 0xFB50 else ' ' for c in x)
+        x = re.sub(r'\s+', ' ', re.sub(r'\s+([.,:;)])', r'\1', x)).strip(' -:>')
+        if len(x.split()) > 2 and x not in lines and not NOT_NEWS.search(x) and not re.match(r'(chore|docs|ci|build|test|style)\b.*:', x):
+            lines.append(x[0].upper() + x[1:])
     return lines
 
 
@@ -98,9 +116,9 @@ def news(rel, app):
     if not rel:
         return {}
     got, size = [], 0
-    for x in plain_text(rel.get('body') or ''):
-        x = x if len(x) <= 160 else x[:157].rsplit(' ', 1)[0] + '...'
-        if size + len(x) > MOST_NEWS or len(got) == 8:
+    for x in plain_text(rel.get('body') or '') if re.search(r'\d', rel['tag_name']) else ():     # a tag without a number: not about a version
+        x = x if len(x) <= 180 else x[:177].rsplit(' ', 1)[0] + '...'
+        if size + len(x) > MOST_NEWS or len(got) == 6:
             break
         got.append(x)
         size += len(x)
