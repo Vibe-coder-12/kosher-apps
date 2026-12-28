@@ -3449,7 +3449,7 @@
    ],
    "credit": "Soft keys by theOnionsAreWatching (Yapchik)",
    "notes": [
-    "An open forum: anyone can write there, and nobody checks it first. It has pictures and links"
+    "An open forum with pictures: anyone can write there, and nobody checks it first. Links to other sites open in the phone's browser, if it has one"
    ],
    "keypad": true,
    "package": "com.android.cts.jtech",
