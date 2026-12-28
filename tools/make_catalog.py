@@ -37,15 +37,15 @@ def fetch(url, to=None):
 
 
 def address(app):
-    """The address of the newest file."""
+    """The address of the newest file, and its SHA-256 if GitHub gives it."""
     if 'repo' not in app or not os.environ.get('GH_TOKEN'):
-        return app['url']
+        return app['url'], None
     for rel in json.loads(fetch(f"https://api.github.com/repos/{app['repo']}/releases?per_page=20")):
-        if rel['draft'] or rel['prerelease']:
+        if rel['draft'] or rel['prerelease'] and not app.get('prerelease'):
             continue
         for a in rel['assets']:
             if re.fullmatch(app['file'], a['name']):
-                return a['browser_download_url']
+                return a['browser_download_url'], (a.get('digest') or '').removeprefix('sha256:')
     raise IOError('no release has such a file')
 
 
@@ -105,7 +105,9 @@ def make(app, old, tools, ready):
         return dict(base, play=True, package=app['package']), None
     before = old.get(app['id'])
     try:
-        url = address(app)
+        url, digest = address(app)
+        if digest and before and digest == before['sha256'] and before['cert'] == app.get('cert'):
+            return dict(before, **base, url=url), None      # not changed: no need to download it again
         with tempfile.TemporaryDirectory() as tmp:
             apk = f"{ready}/{app['id']}.apk" if ready else f'{tmp}/app.apk'
             if not ready:
