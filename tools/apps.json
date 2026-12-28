@@ -113,6 +113,48 @@
    "url": "https://raw.githubusercontent.com/Nex-Gen-Dev/Siddur-apk-updates/main/Siddur.apk"
   },
   {
+   "id": "usher-siddur",
+   "name": "PureFlip Siddur",
+   "maker": "UsherK62",
+   "section": "Siddur and Tehillim",
+   "about": "A siddur made for keypad flip phones, in nusach Ashkenaz, Sefard, Edot HaMizrach and Ari. Opens at the tefillah for the time of day, with Tehillim, zmanim and brochos. Doesn't use the internet.",
+   "other": "סידור",
+   "keypad": true,
+   "package": "com.pureflip.siddur",
+   "cert": "",
+   "url": "https://github.com/UsherK62/Siddur-For-TCL/releases/download/0.2.3/Siddur.apk",
+   "repo": "UsherK62/Siddur-For-TCL",
+   "file": "Siddur\\.apk"
+  },
+  {
+   "id": "hegyon-libi",
+   "name": "Hegyon Libi",
+   "maker": "Yair Daniel",
+   "section": "Siddur and Tehillim",
+   "about": "A quick siddur made for keypad phones, also old ones. Opens at the tefillah for the time of day, with zmanim and Tehillim. In Hebrew, works offline.",
+   "other": "הגיון ליבי",
+   "keypad": true,
+   "package": "il.hegyonlibi",
+   "cert": "",
+   "url": "https://github.com/YairDaniel11/Hegyon-Libi/releases/download/v1.4/hegyon-libi.apk",
+   "repo": "YairDaniel11/Hegyon-Libi",
+   "file": "hegyon-libi\\.apk"
+  },
+  {
+   "id": "minyanim-krovim",
+   "name": "Minyanim Krovim",
+   "maker": "Yair Daniel",
+   "section": "Siddur and Tehillim",
+   "about": "Shows which minyan starts next, with zmanim and reminders, from a list of minyanim that you load into it. In Hebrew.",
+   "other": "מניינים קרובים",
+   "keypad": true,
+   "package": "com.meir.minyanimkrovim",
+   "cert": "",
+   "url": "https://github.com/YairDaniel11/minyanim-krovim/releases/download/build-59/minyanim-krovim-1.28-release.apk",
+   "repo": "YairDaniel11/minyanim-krovim",
+   "file": "minyanim-krovim-[\\d.]+-release\\.apk"
+  },
+  {
    "id": "siddur-one",
    "name": "Siddur One",
    "maker": "Beezyworks",
@@ -268,8 +310,12 @@
    "maker": "Zemaneh Yosef",
    "section": "Zmanim and Luach",
    "about": "Zmanim and dates according to Rav Ovadiah Yosef zt\"l.",
+   "other": "זמני יוסף",
    "package": "com.EJ.ROvadiahYosefCalendar",
-   "play": true
+   "cert": "",
+   "url": "https://github.com/Zemaneh-Yosef/RabbiOvadiahYosefCalendarAndroidApp/releases/download/28.9/app-release.apk",
+   "repo": "Zemaneh-Yosef/RabbiOvadiahYosefCalendarAndroidApp",
+   "file": "app-release\\.apk"
   },
   {
    "id": "focused",
@@ -328,6 +374,46 @@
    "url": "https://github.com/MaozEpstein/Shabbat-Alarm/releases/latest/download/ShabbatAlarm.apk"
   },
   {
+   "id": "yiddish-calendar",
+   "name": "Yiddish Calendar",
+   "maker": "UsherK62",
+   "section": "Zmanim and Luach",
+   "about": "A Jewish calendar in Yiddish, made for keypad flip phones: Hebrew months, parsha, Yomim Tovim and your own events. Doesn't use the internet.",
+   "other": "אידישער קאלענדאר",
+   "keypad": true,
+   "package": "com.yiddishcalendar.app",
+   "cert": "",
+   "url": "https://github.com/UsherK62/Yiddish-Calendar-for-TCL-/releases/download/0.2.8/YiddishCalendar.apk",
+   "repo": "UsherK62/Yiddish-Calendar-for-TCL-",
+   "file": "YiddishCalendar\\.apk"
+  },
+  {
+   "id": "zmanim-aac",
+   "name": "Zmanim",
+   "maker": "aac137",
+   "section": "Zmanim and Luach",
+   "about": "Zmanim and a Jewish calendar.",
+   "other": "זמנים",
+   "package": "app.zmanim.luach",
+   "cert": "",
+   "url": "https://github.com/aac137/zmanim-releases/releases/download/v2.8/Zmanim-40.apk",
+   "repo": "aac137/zmanim-releases",
+   "file": "Zmanim-\\d+\\.apk"
+  },
+  {
+   "id": "luach-mordechai",
+   "name": "Luach",
+   "maker": "Mordechai",
+   "section": "Zmanim and Luach",
+   "about": "A Hebrew calendar, which can also show the events in your phone's calendar. An early version.",
+   "other": "לוח עברי",
+   "package": "il.mordechai.luach",
+   "cert": "",
+   "url": "https://github.com/mcdl1818-star/hebrew-calendar-apk/releases/download/v0.5.6-preview/luach-0.5.6-preview.apk",
+   "repo": "mcdl1818-star/hebrew-calendar-apk",
+   "file": "luach-.+\\.apk"
+  },
+  {
    "id": "calj",
    "name": "CalJ Jewish Calendar",
    "maker": "Gabriel Zerbib",
@@ -343,7 +429,37 @@
    "section": "Zmanim and Luach",
    "about": "Zmanim for where you are, by day, week, month or year.",
    "package": "net.sf.times",
-   "play": true
+   "cert": "f15c2e905bfc984c5886306a553dcea3dd2d000526ba0665bd0fce5ac253bcbb",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/free-apps/net.sf.times_1501.apk",
+   "repo": "Vibe-coder-12/kosher-apps",
+   "file": "net\\.sf\\.times_\\d+\\.apk"
+  },
+  {
+   "id": "ozer-clock",
+   "name": "Ozer Clock",
+   "maker": "Yair Daniel",
+   "section": "Zmanim and Luach",
+   "about": "An alarm clock and timers for keypad phones. Can ring by the zmanim, and stay quiet on Shabbos and Yom Tov. In Hebrew.",
+   "other": "שעון",
+   "keypad": true,
+   "package": "il.ozerishi.clock",
+   "cert": "",
+   "url": "https://github.com/YairDaniel11/ozer-clock-android/releases/download/v1.8/ozer-clock.apk",
+   "repo": "YairDaniel11/ozer-clock-android",
+   "file": "ozer-clock\\.apk"
+  },
+  {
+   "id": "zmanim-hayom",
+   "name": "Zmanei Hayom",
+   "maker": "yoszi14",
+   "section": "Zmanim and Luach",
+   "about": "Zmanim for where you are. In Hebrew.",
+   "other": "זמני היום",
+   "package": "com.zmanim.app",
+   "cert": "",
+   "url": "https://github.com/yoszi14-boop/zmanim-hayom/releases/download/1.0.1/default.apk",
+   "repo": "yoszi14-boop/zmanim-hayom",
+   "file": "default\\.apk"
   },
   {
    "id": "halacha-clock",
@@ -489,7 +605,89 @@
    ],
    "package": "com.saigui.torahreader",
    "cert": "28f468e0c64e9808ffb4c7bdc49114df0b94b4b4ae14606157a718a727857adf",
-   "url": "https://github.com/dtubugk-gif/torah-reader-download/releases/latest/download/TorahReader.apk"
+   "url": "https://github.com/dtubugk-gif/torah-reader-download/releases/latest/download/TorahReader.apk",
+   "repo": "dtubugk-gif/torah-reader-download",
+   "file": "TorahReader\\.apk"
+  },
+  {
+   "id": "otzaria",
+   "name": "Otzaria",
+   "maker": "Otzaria",
+   "section": "Torah and Shiurim",
+   "about": "A large library of seforim with search, to read on the phone. In Hebrew. The seforim are a further download.",
+   "other": "אוצריא",
+   "package": "org.otzaria.otzaria",
+   "cert": "",
+   "url": "https://github.com/Otzaria/otzaria/releases/download/0.9.98.3%2B809/app-release.apk",
+   "repo": "Otzaria/otzaria",
+   "file": "app-release\\.apk"
+  },
+  {
+   "id": "ner-leragli",
+   "name": "Ner Leragli",
+   "maker": "Yair Daniel",
+   "section": "Torah and Shiurim",
+   "about": "Reads the seforim of the Otzaria library, made for keypad phones: search, bookmarks and meforshim beside the text. In Hebrew. The seforim are a further download.",
+   "other": "נר לרגלי",
+   "keypad": true,
+   "package": "il.ozerishi.seforim",
+   "cert": "",
+   "url": "https://github.com/YairDaniel11/ner-leragli/releases/download/v1.0/ner-leragli.apk",
+   "repo": "YairDaniel11/ner-leragli",
+   "file": "ner-leragli\\.apk"
+  },
+  {
+   "id": "mishna-berura-qa",
+   "name": "Mishna Berura Questions",
+   "maker": "hillelzj",
+   "section": "Torah and Shiurim",
+   "about": "Questions and answers for learning Mishna Berura, siman by siman, each with its source. In Hebrew, works offline.",
+   "other": "שו״ת משנה ברורה",
+   "package": "com.hillel.mbqa",
+   "cert": "",
+   "url": "https://github.com/hillelzj-pixel/mishna-berura-qa/releases/download/v1.6/MishnaBeruraQA-1.6.apk",
+   "repo": "hillelzj-pixel/mishna-berura-qa",
+   "file": "MishnaBeruraQA-[\\d.]+\\.apk"
+  },
+  {
+   "id": "shamor-zachor",
+   "name": "Shamor Vezachor",
+   "maker": "NHLOCAL",
+   "section": "Torah and Shiurim",
+   "about": "Keeps track of what you have learnt and of three chazaros, daf by daf. In Hebrew.",
+   "other": "שמור וזכור",
+   "package": "top.zekal.shamor_vezachor",
+   "cert": "",
+   "url": "https://github.com/NHLOCAL/Shamor-Zachor/releases/download/0.11.0/shamor-vezachor-0.11.0.apk",
+   "repo": "NHLOCAL/Shamor-Zachor",
+   "file": "shamor-vezachor-[\\d.]+\\.apk"
+  },
+  {
+   "id": "shmirat-sedarim",
+   "name": "Shmiras Sedarim",
+   "maker": "Yair Daniel",
+   "section": "Torah and Shiurim",
+   "about": "Writes down when you came to seder and when you left, and adds up the month for the kollel. In Hebrew, works offline.",
+   "other": "שמירת סדרים",
+   "keypad": true,
+   "package": "il.ozerishi.sedarim",
+   "cert": "",
+   "url": "https://github.com/YairDaniel11/shmirat-sedarim-android/releases/download/v1.3/shmirat-sedarim.apk",
+   "repo": "YairDaniel11/shmirat-sedarim-android",
+   "file": "shmirat-sedarim\\.apk"
+  },
+  {
+   "id": "rav-tzadok",
+   "name": "Kisvei Rav Tzadok",
+   "maker": "Akiva Publishing",
+   "section": "Torah and Shiurim",
+   "about": "The seforim of Rav Tzadok HaKohen, to read on the phone. Needs the internet.",
+   "other": "כתבי רב צדוק",
+   "package": "org.akivapublishing.reader",
+   "cert": "",
+   "url": "https://github.com/akivagutnicki-crypto/akiva-publishing-kisvei-rav-tzadok/releases/download/android-v1.0.5/Akiva-Publishing-1.0.5-GitHub-Pages-SIGNED.apk",
+   "repo": "akivagutnicki-crypto/akiva-publishing-kisvei-rav-tzadok",
+   "file": "Akiva-Publishing-.+SIGNED\\.apk"
   },
   {
    "id": "all-mishnah",
@@ -621,6 +819,22 @@
    "url": "https://github.com/Vibe-coder-12/kosher-music/releases/download/apk-latest/KosherMusic.apk"
   },
   {
+   "id": "niggun",
+   "name": "Niggun",
+   "maker": "sh774",
+   "section": "News, Radio and Music",
+   "about": "Streams chosen Jewish music. No adverts.",
+   "other": "ניגון",
+   "package": "uk.sh774.niggun",
+   "cert": "",
+   "url": "https://github.com/adminsh774/niggun-android/releases/download/v2026.12.28.2/Niggun-2026.12.28.2.apk",
+   "repo": "adminsh774/niggun-android",
+   "file": "Niggun-[\\d.]+\\.apk",
+   "notes": [
+    "Turn on its Kol Isha filter in the settings"
+   ]
+  },
+  {
    "id": "yiddish24",
    "name": "Yiddish24",
    "maker": "Yiddish 24",
@@ -701,6 +915,75 @@
    "package": "org.kosherapps",
    "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1",
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/apk-latest/KosherApps.apk"
+  },
+  {
+   "id": "mahasrot",
+   "name": "Maaser",
+   "maker": "jacobel640",
+   "section": "Tools",
+   "about": "Keeps track of income and maaser, with Hebrew dates. In Hebrew.",
+   "other": "מעשרות",
+   "package": "com.jel.mahasrot",
+   "cert": "",
+   "url": "https://github.com/jacobel640/Mahasrot/releases/download/v2.2.1/Mahasrot-v2.2.1.apk",
+   "repo": "jacobel640/Mahasrot",
+   "file": "Mahasrot-v[\\d.]+\\.apk"
+  },
+  {
+   "id": "ozer-ishi",
+   "name": "Ozer Ishi",
+   "maker": "Yair Daniel",
+   "section": "Tools",
+   "about": "An assistant that you talk or type to, without the internet: the time, Hebrew date, zmanim, parsha, alarms and calls. In Hebrew. Also for old keypad phones.",
+   "other": "עוזר אישי",
+   "keypad": true,
+   "package": "il.ozerishi",
+   "cert": "",
+   "url": "https://github.com/YairDaniel11/ozer-ishi-android/releases/download/v1.5/ozer-ishi.apk",
+   "repo": "YairDaniel11/ozer-ishi-android",
+   "file": "ozer-ishi\\.apk"
+  },
+  {
+   "id": "ozer-notes",
+   "name": "Ozer Notes",
+   "maker": "Yair Daniel",
+   "section": "Tools",
+   "about": "Notes, lists and reminders with the Hebrew date, made for keypad phones. In Hebrew, works offline.",
+   "other": "פנקס",
+   "keypad": true,
+   "package": "il.ozerishi.notes",
+   "cert": "",
+   "url": "https://github.com/YairDaniel11/ozer-notes-android/releases/download/v1.4/ozer-notes.apk",
+   "repo": "YairDaniel11/ozer-notes-android",
+   "file": "ozer-notes\\.apk"
+  },
+  {
+   "id": "ozer-recorder",
+   "name": "Ozer Recorder",
+   "maker": "Yair Daniel",
+   "section": "Tools",
+   "about": "A voice recorder for keypad phones, good for recording shiurim. Goes on with the screen off. In Hebrew.",
+   "other": "מקליט קול",
+   "keypad": true,
+   "package": "il.ozerishi.recorder",
+   "cert": "",
+   "url": "https://github.com/YairDaniel11/ozer-recorder-android/releases/download/v1.6/ozer-recorder.apk",
+   "repo": "YairDaniel11/ozer-recorder-android",
+   "file": "ozer-recorder\\.apk"
+  },
+  {
+   "id": "tefillin-mirror",
+   "name": "Tefillin Mirror",
+   "maker": "Yair Daniel",
+   "section": "Tools",
+   "about": "Shows lines on the screen to help you set your tefillin straight, over black or over the camera.",
+   "other": "מראה לתפילין",
+   "keypad": true,
+   "package": "com.tefillinmirror.app",
+   "cert": "",
+   "url": "https://github.com/YairDaniel11/tefillin-mirror/releases/download/build-7/app-debug.apk",
+   "repo": "YairDaniel11/tefillin-mirror",
+   "file": "app-debug\\.apk"
   }
  ]
 }

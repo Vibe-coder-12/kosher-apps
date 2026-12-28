@@ -82,3 +82,16 @@ ygtotlrl-lab/shiurim
 yonimeir/limud-yomi
 yossef110peretz-arch/LOMED-YACHAD
 yoszi14-boop/zmanim-hayom
+efrul/minyanim-releases
+tp-yp/Imrei-Pi
+unisocsu
+DanielCohen002/licht
+jglabman/app-release.apk
+moovitdos
+AshiVered/MyMishna
+AshiVered/QinPad
+AshiVered/TitanPad
+elchanan1816
+Lotzi-tosafix
+soferbooks
+hillelzj-pixel
