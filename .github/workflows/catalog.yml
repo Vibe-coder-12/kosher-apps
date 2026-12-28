@@ -1,10 +1,10 @@
-# Every day (and when the list of apps is changed): asks the makers' pages for newer versions, checks each
+# Every six hours (and when the list of apps is changed): asks the makers' pages for newer versions, checks each
 # file's package name and signature, and saves the new list, which the store on the phones then downloads.
 name: Update the list of apps
 
 on:
   schedule:
-    - cron: '17 3 * * *'
+    - cron: '17 */6 * * *'
   push:
     branches: [main]
     paths: ['tools/**']

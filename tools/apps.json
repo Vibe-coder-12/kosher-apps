@@ -4,7 +4,8 @@
   "Zmanim and Luach",
   "Torah and Shiurim",
   "Kashrus",
-  "News, Radio and Music",
+  "News and Radio",
+  "Music",
   "Phone and Keyboard",
   "Maps and Travel",
   "Tools"
@@ -1023,7 +1024,7 @@
    "id": "kosher-news",
    "name": "Kosher Jewish News",
    "maker": "Vibe-coder-12",
-   "section": "News, Radio and Music",
+   "section": "News and Radio",
    "about": "Headlines and whole articles from frum news sites in English and Hebrew, as plain text with a strict word filter. No pictures or links.",
    "more": [
     "Yeshiva World News, Matzav, VIN News, Kikar HaShabbat and HaMechadesh",
@@ -1040,7 +1041,7 @@
    "id": "kosher-world-news",
    "name": "Kosher World News",
    "maker": "Vibe-coder-12",
-   "section": "News, Radio and Music",
+   "section": "News and Radio",
    "about": "As Kosher Jewish News, with general news sites added. Plain text with a strict word filter.",
    "more": [
     "Also BBC, Fox, NBC and CBS",
@@ -1056,7 +1057,7 @@
    "id": "kosher-radio",
    "name": "Kosher Radio",
    "maker": "Vibe-coder-12",
-   "section": "News, Radio and Music",
+   "section": "News and Radio",
    "about": "British and American news and talk stations, and news podcasts. Sound only.",
    "more": [
     "BBC, LBC, GB News, Times Radio, Talk, NPR, Fox News Radio, Bloomberg and more",
@@ -1073,7 +1074,7 @@
    "id": "kosher-music",
    "name": "Kosher Music",
    "maker": "Vibe-coder-12",
-   "section": "News, Radio and Music",
+   "section": "Music",
    "about": "Live Jewish music stations. Sound only.",
    "more": [
     "Kol Chai Music, Nachum Segal, Kol Barama, Radio Breslev and more",
@@ -1090,7 +1091,7 @@
    "name": "Niggun",
    "other": "ניגון",
    "maker": "sh774",
-   "section": "News, Radio and Music",
+   "section": "Music",
    "about": "Streams chosen Jewish music. No adverts.",
    "more": [
     "Over 2,000 singers",
@@ -1111,7 +1112,7 @@
    "id": "yiddish24",
    "name": "Yiddish24",
    "maker": "Yiddish 24",
-   "section": "News, Radio and Music",
+   "section": "News and Radio",
    "about": "News and podcasts in Yiddish.",
    "play": true,
    "package": "com.yiddish24"
@@ -1120,7 +1121,7 @@
    "id": "naki",
    "name": "Naki Audio",
    "maker": "Naki Radio",
-   "section": "News, Radio and Music",
+   "section": "News and Radio",
    "about": "Jewish audio programmes.",
    "play": true,
    "package": "com.nakiradio.mobile"
@@ -1129,7 +1130,7 @@
    "id": "24six",
    "name": "24Six",
    "maker": "24Six",
-   "section": "News, Radio and Music",
+   "section": "Music",
    "about": "Jewish music.",
    "play": true,
    "package": "app.tfs.prod"
@@ -1417,7 +1418,7 @@
    "name": "Zemer",
    "other": "זמר",
    "maker": "Zemer Team",
-   "section": "News, Radio and Music",
+   "section": "Music",
    "about": "Jewish music to stream: over 80,000 songs by more than 1,600 singers, with albums, playlists and your own library.",
    "more": [
     "The makers call it a kosher YouTube Music app: the songs come from YouTube, but only from its own list of Jewish singers",
@@ -1440,7 +1441,7 @@
    "name": "Music Radio",
    "other": "מיוזיק רדיו",
    "maker": "abaye123",
-   "section": "News, Radio and Music",
+   "section": "Music",
    "about": "Jewish radio from the internet: 16 stations, some with many channels of their own.",
    "more": [
     "Favourite stations, search and categories",
@@ -1459,7 +1460,7 @@
    "id": "shir-player",
    "name": "Shir Player",
    "maker": "RSKosher",
-   "section": "News, Radio and Music",
+   "section": "Music",
    "about": "Plays the music already on your phone. No account, no adverts, and it sends nothing to the internet.",
    "more": [
     "Songs, albums, singers, folders and playlists, also from an SD card",
@@ -1478,7 +1479,7 @@
    "name": "Song Sorter",
    "other": "מסדר שירים",
    "maker": "shmuel-sinay",
-   "section": "News, Radio and Music",
+   "section": "Music",
    "about": "Sorts the music files on your phone into folders by singer, without the internet. In Hebrew.",
    "more": [
     "Finds the singer from the file name, its tags, the folder and the files around it",
@@ -1496,7 +1497,7 @@
    "id": "frumfeed",
    "name": "FrumFeed",
    "maker": "Nochlab",
-   "section": "News, Radio and Music",
+   "section": "News and Radio",
    "about": "Headlines and whole articles from Yeshiva World News, Anash.org, COLlive and CrownHeights.info, with zmanim.",
    "more": [
     "Articles open inside the app; it does not follow links out",
@@ -2314,19 +2315,20 @@
    "other": "חיפוש פלוס",
    "maker": "Shneor Wilhelm",
    "section": "Torah and Shiurim",
-   "about": "Searches inside the PDF seforim on your phone, by words or by meaning. In Hebrew.",
+   "about": "Searches inside the PDF seforim on your phone, by words or by what you mean. In Hebrew.",
    "more": [
-    "Exact words, words near each other, or a question in your own words",
-    "Results divided by your folders",
-    "Free, for the good of the public"
+    "Opens the sefer at the right page and marks the words",
+    "Also finds words with ו, ל, ש and the like in front",
+    "Puts what it found in groups by your folders",
+    "Works without the internet. Free, for the good of the public"
    ],
    "notes": [
     "Needs to read all the files on the phone"
    ],
    "package": "com.chdv.searchplus",
    "cert": "082a93b7f442df223dc9fbcc9632e1a64c947bd948222aefae86d22a06a066b3",
-   "url": "https://github.com/chdv770-ctrl/Search-Plus/releases/download/v1.0.4/SearchPlus.apk",
-   "repo": "chdv770-ctrl/Search-Plus",
+   "url": "https://github.com/sw0555041250-code/Search-Plus-/releases/download/v1.0.262/SearchPlus.apk",
+   "repo": "sw0555041250-code/Search-Plus-",
    "file": "SearchPlus\\.apk"
   },
   {
@@ -2860,7 +2862,7 @@
    "id": "zing",
    "name": "Zing",
    "maker": "Zing Music Inc.",
-   "section": "News, Radio and Music",
+   "section": "Music",
    "about": "Jewish music to stream, with stories, podcasts and shiurim, in Yiddish, Hebrew and English.",
    "more": [
     "Parents can set limits",
@@ -2877,7 +2879,7 @@
    "id": "jstream",
    "name": "JStream",
    "maker": "Yossie's Apps",
-   "section": "News, Radio and Music",
+   "section": "Music",
    "about": "Jewish music and radio stations to listen to.",
    "notes": [
     "Has adverts"
@@ -2889,7 +2891,7 @@
    "id": "jewish-music-stream",
    "name": "Jewish Music Stream",
    "maker": "Levtec",
-   "section": "News, Radio and Music",
+   "section": "Music",
    "about": "Live Jewish music stations.",
    "more": [
     "Last changed in 2018"
@@ -2904,7 +2906,7 @@
    "id": "ywn",
    "name": "Yeshiva World News",
    "maker": "YWN",
-   "section": "News, Radio and Music",
+   "section": "News and Radio",
    "about": "News of the frum world from the Yeshiva World website.",
    "notes": [
     "Has adverts"
@@ -3377,7 +3379,7 @@
    "id": "lehallel",
    "name": "Lehallel",
    "maker": "Kolbo Products",
-   "section": "News, Radio and Music",
+   "section": "Music",
    "about": "Jewish music, radio, shiurim, seforim, Tehillim and zmanim in one app.",
    "more": [
     "Free, without adverts",
@@ -3433,6 +3435,481 @@
    ],
    "play": true,
    "package": "com.realclearmishnah.mobile"
+  },
+  {
+   "id": "jtech-forums",
+   "name": "JTech Forums",
+   "maker": "ars18 (alltechdev)",
+   "section": "Phone and Keyboard",
+   "about": "The JTech Forums, where people write about kosher phones and apps, in a small app that works with keys.",
+   "more": [
+    "Tells you of new answers",
+    "Works on old phones too, from Android 6",
+    "Uses the two soft keys of a flip phone"
+   ],
+   "credit": "Soft keys by theOnionsAreWatching (Yapchik)",
+   "notes": [
+    "An open forum: anyone can write there, and nobody checks it first. It has pictures and links"
+   ],
+   "keypad": true,
+   "package": "com.android.cts.jtech",
+   "cert": "ee254653eb107a61d068a804a4a48c215ff63feacba66d25ae891637060c2f91",
+   "url": "https://github.com/alltechdev/jtech-dpad-apk/releases/download/v2.7/jtech-v2.7.apk",
+   "repo": "alltechdev/jtech-dpad-apk",
+   "file": "jtech-v[\\d.]+\\.apk"
+  },
+  {
+   "id": "movitop",
+   "name": "Movitop",
+   "other": "מובי טופ תחבורה ציבורית",
+   "maker": "a-true-man",
+   "section": "Maps and Travel",
+   "about": "Plans a journey in Eretz Yisroel by bus, train or on foot, all without the internet. In Hebrew and English.",
+   "more": [
+    "Offline maps, stops and timetables",
+    "Compares the time and the price",
+    "Tells you each step on the way",
+    "Made for small and older phones too"
+   ],
+   "credit": "Routes by MOTIS, maps by Mapsforge",
+   "notes": [
+    "Its maps and timetables are a separate file from the maker, put on the phone by hand"
+   ],
+   "keypad": true,
+   "package": "iam699030.gmail.movitop",
+   "cert": "72d1a28d83828d9b50155b3a00ba4b32d8fa6f0ffb03430afbff525a29e2ba34",
+   "url": "https://github.com/a-true-man/MovitTop/releases/download/app-latest/app-release.apk",
+   "repo": "a-true-man/MovitTop",
+   "file": "app-release\\.apk"
+  },
+  {
+   "id": "shomer-calendar",
+   "name": "Shomer Calendar",
+   "other": "אידישער לוח",
+   "maker": "Shomer-TCL",
+   "section": "Zmanim and Luach",
+   "about": "A Jewish calendar in Yiddish for keypad flip phones, first made for the TCL Flip 2. Doesn't use the internet.",
+   "more": [
+    "Hebrew dates, parsha and Yomim Tovim",
+    "Zmanim",
+    "Your own events, also in the phone's calendar"
+   ],
+   "credit": "Built on Yiddish Calendar by UsherK62",
+   "keypad": true,
+   "package": "com.shomer.calendar",
+   "cert": "10e9ff9c5eab7e2a12b56eb0a92a012848c3e1953c7ae1a9941cdde2809e3eda",
+   "url": "https://github.com/Shomer-TCL/Yiddish-Calendar-for-TCL/releases/download/v0.1.5/shomer-calendar-0.1.5.apk",
+   "repo": "Shomer-TCL/Yiddish-Calendar-for-TCL",
+   "file": "shomer-calendar-[\\d.]+\\.apk"
+  },
+  {
+   "id": "nagan",
+   "name": "Nagan",
+   "other": "נגן מוזיקה",
+   "maker": "yedidyabc1000",
+   "section": "Music",
+   "about": "Plays the music already on your phone. Small and simple, in Hebrew, made for keypad phones. Doesn't use the internet.",
+   "more": [
+    "Finds the songs by itself",
+    "Works with the arrows and OK, and with music keys",
+    "Runs on phones from Android 4.4"
+   ],
+   "keypad": true,
+   "package": "com.yedidyabc1000.nagan44",
+   "cert": "9bc3533aaad5c425bb2693ea9ff39d09c899257808cd983f4c34cc6f75414159",
+   "url": "https://github.com/yedidyabc1000-stack/MusicPlayer/releases/download/v2.10.3/NaganMusic44-Android44.apk",
+   "repo": "yedidyabc1000-stack/MusicPlayer",
+   "file": "NaganMusic44-Android44\\.apk"
+  },
+  {
+   "id": "siddur-karlin",
+   "name": "Siddur Beis Aharon V'Yisrael",
+   "other": "סידור וחומש בית אהרן וישראל",
+   "maker": "Shlomo Wagshal",
+   "section": "Siddur and Tehillim",
+   "about": "A siddur in the nusach of Karlin-Stolin, which shows the davening of the day, with Chumash, Tehillim and Chok L'Yisrael.",
+   "more": [
+    "Seforim on the tefillos open where you are",
+    "Shnayim mikra with Rashi",
+    "Luach, zmanim, yahrzeits of tzaddikim and reminders",
+    "A library of seforim to download",
+    "Free"
+   ],
+   "credit": "Built on the siddur Tfilon by Uri Hollander, with permission",
+   "package": "com.bscale.sidur",
+   "cert": "a33ac4e70f1f452e7eeddff9be54398eb13bea2dc05bd158d2e3c6120d88349d",
+   "url": "https://github.com/bukchair/sidur/releases/download/v2.49/Sidur.apk",
+   "repo": "bukchair/sidur",
+   "file": "Sidur\\.apk"
+  },
+  {
+   "id": "file-manager-x",
+   "name": "File Manager X",
+   "other": "מנהל הקבצים X",
+   "maker": "Xnet2",
+   "section": "Tools",
+   "about": "Finds, moves, copies and opens the files on your phone. Small and quick, in Hebrew. Doesn't use the internet.",
+   "more": [
+    "Memory card, recycle bin and ZIP files",
+    "Shows what takes up the most room",
+    "Opens pictures, music, videos and text by itself"
+   ],
+   "notes": [
+    "Needs to read all the files on the phone"
+   ],
+   "package": "com.custom.files",
+   "cert": "dd45c1af7675e9eea236c2b660103208c163398f3ac9e9e8235bf6c31ebbcc2a",
+   "url": "https://github.com/Xnet2/file-manager-x/releases/download/v2.6/FileManagerX-2.6.apk",
+   "repo": "Xnet2/file-manager-x",
+   "file": "FileManagerX-[\\d.]+\\.apk"
+  },
+  {
+   "id": "file-manager-x-lite",
+   "name": "File Manager X without video",
+   "other": "מנהל הקבצים X ללא וידאו",
+   "maker": "Xnet2",
+   "section": "Tools",
+   "about": "The same as File Manager X, but it can't play videos or install apps.",
+   "more": [
+    "Memory card, recycle bin and ZIP files",
+    "Shows what takes up the most room",
+    "In Hebrew, without the internet"
+   ],
+   "notes": [
+    "Needs to read all the files on the phone"
+   ],
+   "package": "com.custom.files.lite",
+   "cert": "dd45c1af7675e9eea236c2b660103208c163398f3ac9e9e8235bf6c31ebbcc2a",
+   "url": "https://github.com/Xnet2/file-manager-x/releases/download/v2.6/FileManagerX-Lite-2.6.apk",
+   "repo": "Xnet2/file-manager-x",
+   "file": "FileManagerX-Lite-[\\d.]+\\.apk"
+  },
+  {
+   "id": "soundpulse",
+   "name": "SoundPulse",
+   "other": "נגן שיעורים",
+   "maker": "uriuri323232",
+   "section": "Torah and Shiurim",
+   "about": "Plays the shiurim and recordings that are on your phone, and remembers where you stopped in each. In Hebrew.",
+   "more": [
+    "Marks and notes in the middle of a shiur",
+    "From 0.75 to 3 times the speed, and can skip silences",
+    "Stops by itself after 15, 30 or 60 minutes",
+    "Works without the internet"
+   ],
+   "package": "com.focusaudio",
+   "cert": "a0cdba5e8c680e792f3b8de2c9176733b3fe7671af6e5e5c7fdecad6e58b7f1e",
+   "url": "https://github.com/uriuri323232/SoundPulse/releases/download/v1.0/app-debug.apk",
+   "repo": "uriuri323232/SoundPulse",
+   "file": "app-debug\\.apk"
+  },
+  {
+   "id": "maasroti",
+   "name": "Maasroti",
+   "other": "מעשרותי",
+   "maker": "Itzko (luach-sport)",
+   "section": "Tools",
+   "about": "Keeps count of maaser: write down what comes in and what you give, and it shows how much is left to give. In Hebrew.",
+   "more": [
+    "Maaser, chomesh or your own part",
+    "Reminders, and a salary that comes every month",
+    "Months with Hebrew dates, and a list for the year",
+    "Works without the internet. Free, without adverts"
+   ],
+   "package": "com.luachsport.maasroti",
+   "cert": "28be7dcb1fe43e049f093fe89a4f0b506f8ad453e7825b2fea7ebd3d7acf0b97",
+   "url": "https://github.com/luach-sport/maasroti/releases/download/v1.0-build1/maasroti.apk",
+   "repo": "luach-sport/maasroti",
+   "file": "maasroti\\.apk"
+  },
+  {
+   "id": "music-volume",
+   "name": "Music Volume",
+   "other": "מיוזיק ווליום",
+   "maker": "Radio Kol Chai",
+   "section": "Music",
+   "about": "The Jewish music channels of Kol Chai Music: old and new songs, by style, singer and mood, also for children.",
+   "more": [
+    "Playlists put together by the people of the station",
+    "Free"
+   ],
+   "play": true,
+   "package": "kcm.fm.volume"
+  },
+  {
+   "id": "ams",
+   "name": "Ams (MS)",
+   "other": "אמס קול חי ומיוזיק",
+   "maker": "Radio Kol Chai",
+   "section": "News and Radio",
+   "about": "Radio Kol Chai and Kol Chai Music live, with news, podcasts, shiurim and music channels. In Hebrew.",
+   "notes": [
+    "Has adverts",
+    "Shows videos"
+   ],
+   "play": true,
+   "package": "com.kcm.fm"
+  },
+  {
+   "id": "kol-play",
+   "name": "Kol Play",
+   "other": "קול פליי",
+   "maker": "Wizzo",
+   "section": "Music",
+   "about": "Charedi music live all day, with playlists. In Hebrew.",
+   "notes": [
+    "Has adverts"
+   ],
+   "play": true,
+   "package": "com.kolplay.app"
+  },
+  {
+   "id": "jusic",
+   "name": "Jusic",
+   "other": "ג'וזיק",
+   "maker": "Lomdaat",
+   "section": "Music",
+   "about": "Jewish music to stream, chosen by mood, style and singer, with shiurim. In Hebrew.",
+   "notes": [
+    "Has adverts",
+    "Some of it has to be paid for",
+    "Shows music videos, and pictures and videos from the singers"
+   ],
+   "play": true,
+   "package": "com.lomdaat.apps.music"
+  },
+  {
+   "id": "kikar-hashabbat",
+   "name": "Kikar HaShabbat",
+   "other": "כיכר השבת",
+   "maker": "Kikar HaShabbat",
+   "section": "News and Radio",
+   "about": "The Charedi news site Kikar HaShabbat. In Hebrew.",
+   "more": [
+    "Headlines on the home screen"
+   ],
+   "notes": [
+    "Has adverts",
+    "Shows videos and pictures"
+   ],
+   "play": true,
+   "package": "kikar.hashabat"
+  },
+  {
+   "id": "bechadrei",
+   "name": "Bechadrei Charedim",
+   "other": "בחדרי חרדים",
+   "maker": "Bechadrei Charedim",
+   "section": "News and Radio",
+   "about": "The Charedi news site Bechadrei Charedim. In Hebrew.",
+   "more": [
+    "Pictures of Rabbonim and Rebbes"
+   ],
+   "notes": [
+    "Has adverts",
+    "Shows videos and pictures",
+    "Readers can write comments"
+   ],
+   "play": true,
+   "package": "co.bhol.app"
+  },
+  {
+   "id": "jdn",
+   "name": "JDN",
+   "other": "חדשות היהדות החרדית",
+   "maker": "JDN News",
+   "section": "News and Radio",
+   "about": "News of the Charedi and Chassidic world. In Hebrew.",
+   "more": [
+    "Pictures from the courts of the Rebbes"
+   ],
+   "notes": [
+    "Has adverts",
+    "Shows videos and pictures"
+   ],
+   "play": true,
+   "package": "co.il.jdn.new_app"
+  },
+  {
+   "id": "hamechadesh",
+   "name": "HaMechadesh",
+   "other": "המחדש",
+   "maker": "Lomdaat",
+   "section": "News and Radio",
+   "about": "The Charedi news site HaMechadesh. In Hebrew.",
+   "more": [
+    "Headlines on the home screen"
+   ],
+   "notes": [
+    "Has adverts",
+    "Shows videos and pictures"
+   ],
+   "play": true,
+   "package": "com.hm_news"
+  },
+  {
+   "id": "hidabroot",
+   "name": "Hidabroot Al HaDerech",
+   "other": "הידברות על הדרך",
+   "maker": "Hidabroot",
+   "section": "Siddur and Tehillim",
+   "about": "A siddur, Tehillim, a daily halacha, questions and answers, and a podcast. In Hebrew.",
+   "play": true,
+   "package": "com.hidabroot.hidabroot"
+  },
+  {
+   "id": "siduron",
+   "name": "Siduron",
+   "other": "סידורון",
+   "maker": "Siduron Apps",
+   "section": "Siddur and Tehillim",
+   "about": "A siddur and Chumash which shows the davening by the Hebrew date. In Hebrew.",
+   "more": [
+    "Shnayim mikra and the leining of each day",
+    "Sefiras HaOmer reminders",
+    "Makes the phone silent during davening",
+    "Zmanim, and a compass to Yerushalayim"
+   ],
+   "notes": [
+    "In summer 2026 some people wrote that parts did not always open"
+   ],
+   "play": true,
+   "package": "com.sidduron.siduronandroid"
+  },
+  {
+   "id": "oz-vehadar-sefard",
+   "name": "Siddur Oz VeHadar Sefard",
+   "other": "סידור עוז והדר ספרד",
+   "maker": "Oz VeHadar",
+   "section": "Siddur and Tehillim",
+   "about": "The pages of the printed Oz VeHadar siddur, nusach Sefard, in large print.",
+   "more": [
+    "Opens at the tefillah of that time and day",
+    "Zmanim where you are"
+   ],
+   "play": true,
+   "package": "com.ozvehadar.sfard"
+  },
+  {
+   "id": "klilat-yofi-sefard",
+   "name": "Klilat Yofi Sefard",
+   "other": "כלילת יופי ספרד",
+   "maker": "Siddurim.com",
+   "section": "Siddur and Tehillim",
+   "about": "The siddur Klilat Yofi, nusach Sefard, which looks like a printed one and shows the davening of the day.",
+   "more": [
+    "Luach, zmanim and Tehillim",
+    "A compass that shows which way to daven"
+   ],
+   "notes": [
+    "Some of it has to be paid for"
+   ],
+   "play": true,
+   "package": "com.siddurim.klilat_yofi.sfard"
+  },
+  {
+   "id": "tehillat-hashem",
+   "name": "Siddur Tehillat Hashem",
+   "other": "סידור תהלת ה'",
+   "maker": "Abraham Makovetsky",
+   "section": "Siddur and Tehillim",
+   "about": "A siddur in nusach Chabad for the weekdays, which shows the davening of that day and time.",
+   "more": [
+    "Zmanim, and which way to daven"
+   ],
+   "play": true,
+   "package": "il.avimak.TehillatHashem"
+  },
+  {
+   "id": "chofetz-chaim",
+   "name": "Chofetz Chaim",
+   "other": "חפץ חיים הלכה יומית",
+   "maker": "Avraham Broide",
+   "section": "Torah and Shiurim",
+   "about": "A halacha each day from the Chofetz Chaim on guarding the tongue, in seven languages, also Yiddish and Hebrew.",
+   "more": [
+    "A reminder each day",
+    "Goes back to days you missed",
+    "Works without the internet"
+   ],
+   "play": true,
+   "package": "com.hafetzchaim.halachot"
+  },
+  {
+   "id": "mishna-berura",
+   "name": "Mishna Berura",
+   "other": "משנה ברורה",
+   "maker": "Yenuka",
+   "section": "Torah and Shiurim",
+   "about": "Shulchan Aruch with Mishna Berura and Biur Halacha, joined to one another. In Hebrew.",
+   "more": [
+    "Opens where you stopped",
+    "Search inside a siman"
+   ],
+   "play": true,
+   "package": "il.yahadut.mishnaberura"
+  },
+  {
+   "id": "beit-knesset",
+   "name": "Beit Knesset",
+   "other": "בית כנסת מניינים וזמני תפילה",
+   "maker": "Elhanan Klugger",
+   "section": "Siddur and Tehillim",
+   "about": "Finds shuls and minyanim near you or in another place, with the times of davening. In Hebrew.",
+   "more": [
+    "Zmanim, and which way to daven",
+    "People add and correct the shuls themselves"
+   ],
+   "play": true,
+   "package": "com.minyan"
+  },
+  {
+   "id": "mdy-hebrew",
+   "name": "MDY Shiurim in Hebrew",
+   "other": "הרב אלי סטפנסקי שיעורי דף יומי",
+   "maker": "Hi Five Web",
+   "section": "Torah and Shiurim",
+   "about": "The Daf Yomi shiurim of Rabbi Eli Stefansky, in Hebrew.",
+   "more": [
+    "Sound or video, also to download",
+    "The page and charts",
+    "Keeps count of what you have learned"
+   ],
+   "notes": [
+    "Shows videos"
+   ],
+   "play": true,
+   "package": "mdy.shiurim.heb.com"
+  },
+  {
+   "id": "kosher-gps",
+   "name": "Kosher GPS",
+   "maker": "Kosher GPS",
+   "section": "Maps and Travel",
+   "about": "Finds kosher restaurants, minyanim and mikvaos near you, in the USA, Canada and other countries.",
+   "more": [
+    "Search by place, ZIP code or name"
+   ],
+   "notes": [
+    "Has adverts",
+    "Check each hechsher yourself"
+   ],
+   "play": true,
+   "package": "com.kosherapp.two"
+  },
+  {
+   "id": "kashrus-world",
+   "name": "Kashrus World",
+   "other": "כשרות וורלד",
+   "maker": "Sh.Sherotim",
+   "section": "Kashrus",
+   "about": "Looks up products by name or barcode, with news about kashrus. In Hebrew.",
+   "notes": [
+    "Has adverts",
+    "Ask a Rav how far to rely on it"
+   ],
+   "play": true,
+   "package": "world.kusher.app"
   }
  ]
 }
