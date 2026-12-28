@@ -62,9 +62,8 @@
    ],
    "released": "2026-12-27",
    "news": [
-    "Changes",
     "The jump bar's middle setting now lists each tefillah by name, such as Baruch She'amar, Ashrei, Yotzer Or, Shema and Tachanun, in every siddur.",
-    "In Sefard, the Shabbat Kaddish has the right words. Three at Musaf and one on Friday night left out \"min kol birchasa veshirasa\", and others showed the...",
+    "In Sefard, the Shabbat Kaddish has the right words. Three at Musaf and one on Friday night left out \"min kol birchasa veshirasa\", and others showed the words for the Ten Days...",
     "In Ashkenaz, Baruch She'amar on Shabbat was missing \"venamlichecha\", and the Shabbat Mourner's Kaddish had the words for the Ten Days out of order.",
     "In Sefard, the English of Nishmat and of several Shabbat songs was next to the wrong lines."
    ]
@@ -97,10 +96,7 @@
    "icon": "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",
    "cert": "787fb8e6f6b2dabb3f252156f9b4f7c1bce7157548b73f70e2f444649761cabd",
    "other": "סידור תפילה לימות החול",
-   "released": "2026-12-13",
-   "news": [
-    "Weekday prayers with today's additions marked for you. Android APK."
-   ]
+   "released": "2026-12-13"
   },
   {
    "id": "mag-tehillim",
@@ -131,10 +127,7 @@
    "icon": "UklGRrwFAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSDECAAABF6SgbRvpkr0cjj/X0yGIiDz8ieCxeelA0527pKwSS7ZYQFQFgKYIQUJR20aMbk/+jHuvAxDR/wlgIZh5UWZG9NOqIpEbIGnbdmy5s23btu32WlvwrB004q9s169X3//dP0cR4cBtJEVKdrtnlpnuXlCLJCmKNYXeQM0k6qZkYTgoVLViKUlZstbFfEGQBAtqgy3bS5quYdZU88pylAPAq5+SfhE+HXdeCdMOqqVI78suyElH6P16eXraew82SUa7QhEGi2pho98Oh3GStn9LWSXsdnXAyrFUWVsB+80bXW8w6xjI6QVJoDCpOEdbFusV2aAxu9lktt6kNBCZnmnA0z+o/LvQUvoFMj/qdAyBzlXV5Q3wDtTw0TQNpVUgtBeq4hgltQtQFIpBabsiZ1ZyUlUg58EUTlInxexFDkgthWQuK0WQUhYrmVKbQkuOdKUuS2YlpURMmaA1X6x4wa0X9IZBjuSVqDCINyya+DdE/utGbBPCoh7rhzC4cMQ8IWCEfyyNAiHhM6EwmFTME+KB54ofXr7FQdy0/Dulb+CfrLzK1+1nVj7lMR9ZeZBHfmHlFpL7v5z8nih+k3Fx4oLCUyZMV6aDBvNVmawl/FljHGq7+OiGhvpSNsrr9Nsxm4v0akDfpFC1ZYYnItEZnQkzzr5pbjdnMPWa5AL4egNzHa67Etu5dzlhxZ/d7aoGW7nw7PzAsrmLxQX5GXb8L+L58eb4NYS/mdXkhZgXxy1iMwEAVlA4IGQDAACQFACdASpgAGAAPlEgjUQjoiEhM5LoAHAKCUEOAZADLGFU9kyAePP3r1W+WL0LvMB5zvo+3mn0AP2A63mszfTNY4Fz+/zn23ez76F9gj9Quq76AH6gAzqvdBN/LJm1DbpBjg/N5HGxxknv467krzcONVeSG/R+BjuLE/gpW1s4hv4KTCo2cgoENbuaIncvreDthTfAixZmVQiPB1NrfjDWPWCW5L/+lvIqkjItgAD+/tdmS4tygHA0ZMT7ALiNKXZFWtMDg4B7s1fpG1eeqOog62D9KP4XawDsa2f0cj4SMqy3lQKfWziLll5Syak9a7T6gyTOqm/QTnOLMUw6Uoj8pOjq6Yq5OunZzsibJzebx5Ttp4kh/5G5x/gvUBUDNhilFjkPpUvqA+xZJvfpumJZc0U9w2lyEatywZurpFALQHMxqqbFh0GDCjzp1m8cow0p9+t7ZK35XW82/wjIIc3HHxpsIl9xj+ZjnT0o9bPbWbXS2PA4aEW/NSV7q6MPCWfrE21pfTZqlzqJCl4yLsdDNGCrMX2ihE3kkcyY1cGRC/kt8Gfy+5YK1LKjHrvHrNtU2c42ilu8HYE3BDF7bL63afSic1kQ/mdSWG6hNnLhHbFUDpqxZ3kVyvzg0PnZQA79XHGm03//FfKnmmaXllvMdc37wbX6m5dAPthdvO9Uk2zKUJzwZ/WpUAN1LpbUX42biJMejSgikqi//11Zf+7B/HqAt7C5/yAsQl4RMvj+jPHi0H7nAV+z9V4qGltme5AFV01PWi35wXGk3SleJeTxh6/26kyxmwZ4GpEbF7Xwei5pIP2dz802pDEWhH3y0utLfgxkNkEMT0YJOvr6cslPSupKALgAKlzjG3ve5J5bATFJG/HsvLdLjXPMeLAdng0/Et0p+61df3yP4jhSMDGVnFfLSuIH9NkcEk5d7ZDaqEvc2G+Ee6mQaoWbF/xzxA9RLvrc0bGfTHdCXueIsF9TeC3es/4Q734ZhDUU9QEBBaIUPyYtfxumIWrw8VcT/rNuDVBn8Q6zrDFn4P6QPp7XeBFcBsdLUiXry+lUyhXeIgrdvftCqLLKenFq6zTzOeiuiTIxv4fuVSZPBwy21Wf2XAeiGPh7/X/jhOTCHzv9L4sr8QfoFsSDQQhMq8o3j6i6NeAA",
    "cert": "a2f0310d567350dc83bcdecdf85c541da60aa5b55d54ad2419ed87b94059b74a",
    "other": "תהילים",
-   "released": "2026-12-06",
-   "news": [
-    "The Book of Psalms, every day. Android APK."
-   ]
+   "released": "2026-12-06"
   },
   {
    "id": "mag-chainlearn",
@@ -162,10 +155,7 @@
    "icon": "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",
    "cert": "22a93bfc771153615a5e0978b587c919ee98c2279069937600a364f110c8c2e5",
    "other": "שרשרת תהילים ולימוד",
-   "released": "2026-11-22",
-   "news": [
-    "Share the reading among friends and complete it together Android APK."
-   ]
+   "released": "2026-11-22"
   },
   {
    "id": "mag-brachot",
@@ -193,10 +183,7 @@
    "icon": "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",
    "cert": "313c9a19c166cb5be53334e80af5216cd04b3b46ed9a9a9b7d0e18e4b0be6643",
    "other": "איזו ברכה",
-   "released": "2026-12-13",
-   "news": [
-    "Which blessing to say, before and after. Android APK."
-   ]
+   "released": "2026-12-13"
   },
   {
    "id": "mag-omer",
@@ -227,10 +214,7 @@
    "icon": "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",
    "cert": "53c7176185e8493304d74d0dfb8ad6bcc4e6907064d735d6dec8ace6596c4358",
    "other": "ספירת העומר",
-   "released": "2026-12-13",
-   "news": [
-    "Count the Omer each night, from Pesach to Shavuot. Android APK."
-   ]
+   "released": "2026-12-13"
   },
   {
    "id": "shulert",
@@ -319,8 +303,7 @@
    "keypad": true,
    "released": "2026-12-06",
    "news": [
-    "What's new",
-    "There's a Help key on the left soft key wherever that key is free, and Help shows up in the menu where it isn't. Home, then Menu, then Help opens a full...",
+    "There's a Help key on the left soft key wherever that key is free, and Help shows up in the menu where it isn't. Home, then Menu, then Help opens a full help page for the whole...",
     "Rows that open a submenu now have an arrow, the Theme setting shows its colors, and popup headings have a thin line under them.",
     "Scrolling lists and popups show an arrow when there's more, and it never covers the text.",
     "The \"Continue where you left off\" popup is redesigned. It shows where you stopped and has just Continue and From the start."
@@ -366,13 +349,11 @@
    "released": "2026-12-27",
    "news": [
     "סידור תפילה לאנדרואיד 4.4 ומעלה, גם למסכים קטנים ולטלפונים עם מקשים. עובד בלי אינטרנט, חוץ מבדיקת עדכון שלוחצים עליה. האפליקציה חינמית, ללא מטרות רווח.",
-    "זו הגרסה הראשונה בשם \"הגיון ליבי\" . עד עכשיו השם היה \"אמרי פי\".",
-    "למי שיש \"אמרי פי\"",
+    "זו הגרסה הראשונה בשם \"הגיון ליבי\". עד עכשיו השם היה \"אמרי פי\".",
     "\"הגיון ליבי\" היא אפליקציה נפרדת. היא מותקנת לצד \"אמרי פי\" ולא במקומה.",
-    "ההגדרות, \"התפילות שלי\" ושמות החולים לא עוברים לבד . צריך להעתיק אותם ביד.",
+    "ההגדרות, \"התפילות שלי\" ושמות החולים לא עוברים לבד. צריך להעתיק אותם ביד.",
     "אחרי שהכול הועתק אפשר להסיר את \"אמרי פי\". לא כדאי להסיר לפני כן, כי ההסרה מוחקת את מה שנכתב בה.",
-    "גם את הווידג'טים והתזכורות מגדירים מחדש, ומכבים את התזכורות ב\"אמרי פי\" כדי שלא יגיעו פעמיים.",
-    "מה חדש מאז אמרי פי 1.2"
+    "גם את הווידג'טים והתזכורות מגדירים מחדש, ומכבים את התזכורות ב\"אמרי פי\" כדי שלא יגיעו פעמיים."
    ]
   },
   {
@@ -413,12 +394,7 @@
     "Zmanim with alerts"
    ],
    "keypad": true,
-   "released": "2026-12-28",
-   "news": [
-    "APK חתום (חתימה קבועה - מתעדכן מעל הגרסה הקודמת בלי הסרה).",
-    "גרסה: versionCode 60.",
-    "נתוני המניינים המוטמעים: 2026-12-28."
-   ]
+   "released": "2026-12-28"
   },
   {
    "id": "imrei-pi",
@@ -465,14 +441,9 @@
    "keypad": true,
    "released": "2026-12-27",
    "news": [
-    "תפילות וטקסטים חדשים",
-    "פרשת המן, שנים מקרא ואחד תרגום (שמות טז, ד–לו).",
-    "תפילת השל\"ה לערב ראש חודש סיון.",
-    "נשמת כל חי, בנוסח אשכנז ובנוסח עדות המזרח.",
-    "פרק שירה, עם הבקשה שאחריו.",
-    "שיר השירים, עם טעמי המקרא.",
-    "סדר ברכת האילנות.",
-    "אגרת הרמב\"ן."
+    "פרשת המן, שנים מקרא ואחד תרגום (שמות טז, ד–לו). תפילת השל\"ה לערב ראש חודש סיון. נשמת כל חי, בנוסח אשכנז ובנוסח עדות המזרח. פרק שירה, עם הבקשה שאחריו. שיר השירים, עם טעמי המקרא....",
+    "שורה במסך הראשי, לפי התפילה של השעה הנוכחית. היא מציינת יעלה ויבוא, על הניסים, הלל שלם או חצי הלל, אין תחנון, עננו, המלך הקדוש ועד מתי אפשר לקדש לבנה. \"משיב הרוח\" ו\"ותן טל...",
+    "פרשת המן: ביום ג' בשבוע פרשת בשלח. תפילת השל\"ה: בערב ראש חודש סיון. כשכ\"ט אייר חל בשבת, התזכורת מגיעה ביום חמישי שלפניו. קידוש לבנה: בשני הלילות האחרונים לפני סוף הזמן. מוצאי..."
    ]
   },
   {
@@ -588,7 +559,6 @@
    "keypad": true,
    "released": "2026-12-27",
    "news": [
-    "מה חדש בלוח שנה עברי 1.8",
     "זמני היום: לחיצה על זמן מפעילה טיימר של הזמן שנשאר עד אליו. לפני ההפעלה מוצגת שאלה עם השעה וכמה נשאר.",
     "הטיימר פועל באפליקציית \"שעון\" של עוזר אישי. אם היא לא מותקנת, נפתח השעון של המכשיר, אם יש בו טיימר.",
     "במקשים: הזמן הקרוב מסומן בכניסה, והחצים עוברים בין הזמנים."
@@ -630,7 +600,6 @@
    ],
    "released": "2026-12-27",
    "news": [
-    "What's new in 2.0.1",
     "Icons: back to their 1.0.0 size, so buttons look lighter.",
     "Dark mode: switching the phone between light and dark no longer closes an open form.",
     "סמלים: חזרו לגודל שלהם בגרסה 1.0.0, והכפתורים נראים קלים יותר.",
@@ -780,8 +749,7 @@
    ],
    "released": "2026-06-11",
    "news": [
-    "Fixed a crash when opening the Admin tab (introduced with swipe-between-tabs).",
-    "See the release page for the APKs."
+    "Fixed a crash when opening the Admin tab (introduced with swipe-between-tabs)."
    ]
   },
   {
@@ -813,10 +781,7 @@
    "icon": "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",
    "cert": "23a905c05fbfa3f89165e3856dfa3b46014b069b33b8eb27df1f53a331243ccb",
    "other": "לוח שנה עברי",
-   "released": "2026-10-24",
-   "news": [
-    "Offline Hebrew calendar: today's Hebrew date and parasha, countdowns to holidays and fasts (Israel and diaspora), halachic times for 89 cities, Shabbat..."
-   ]
+   "released": "2026-10-24"
   },
   {
    "id": "mag-hebrewdates",
@@ -847,10 +812,7 @@
    "icon": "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",
    "cert": "759d98c82817d7db62b100d44be4634086b8b67c3aefd198da44fdc82f6a460d",
    "other": "תאריכים עבריים",
-   "released": "2026-11-05",
-   "news": [
-    "Birthdays, memorial days and anniversaries by Hebrew date. Android APK."
-   ]
+   "released": "2026-11-05"
   },
   {
    "id": "mag-yahrzeit",
@@ -881,10 +843,7 @@
    "icon": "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",
    "cert": "d1f1854391063f5eb1dc88b1895cd327ced0027ecd358ce339fedeea43edab4f",
    "other": "יארצייט",
-   "released": "2026-12-06",
-   "news": [
-    "Remembering the ones we love, by the Hebrew date. Android APK."
-   ]
+   "released": "2026-12-06"
   },
   {
    "id": "myzmanim",
@@ -958,10 +917,7 @@
     "An explanation of each zman inside the app",
     "Widgets and alerts"
    ],
-   "released": "2023-07-12",
-   "news": [
-    "Fully functional version of the app. This version is on the Google Play store."
-   ]
+   "released": "2023-07-12"
   },
   {
    "id": "focused",
@@ -1007,7 +963,7 @@
    "released": "2026-10-09",
    "news": [
     "Pick a spot on a map, with a satellite view for finding your building.",
-    "The search button and the keyboard's search key look up the typed address on the server, which finds some addresses the suggestions miss. Tapping a...",
+    "The search button and the keyboard's search key look up the typed address on the server, which finds some addresses the suggestions miss. Tapping a suggestion works as before.",
     "Height buttons are now 0, standing and one floor (3 m or 10 ft) up or down.",
     "Small screens narrower than 360 dp get the whole app scaled down to fit.",
     "Button rows no longer get cut off."
@@ -1142,8 +1098,6 @@
    "keypad": true,
    "released": "2026-11-18",
    "news": [
-    "Yiddish Calendar 0.2.8",
-    "What's new",
     "Holding left or right on the D-pad now scrolls smoothly, with no jumping.",
     "Holiday names no longer run into the date. Long names get smaller or shortened to fit.",
     "Removed the extra lines that explained what keys do."
@@ -1182,13 +1136,12 @@
    "other": "זמנים",
    "released": "2026-12-28",
    "news": [
-    "La fiche d'un horaire refaite : l'heure, ce qu'il y a à faire, et les réponses du posek que vous suivez.",
-    "La fiche suit le jour : fêtes, veilles de fête, jeûnes, Ḥanouka et Pourim ont leurs propres consignes.",
-    "« Comprendre » : deux onglets par horaire, « Questions » pour tous les avis et « Pourquoi » pour la leçon et le calcul. Chaque question se comprend seule.",
-    "Vendredi : jusqu'à quand les melakhot sont permises, d'après chaque posek.",
-    "Les poskim de l'app : pour chacun, ses livres et toutes ses réponses.",
-    "Prières et Tikoun ḥatsot : seul le mot qui se lit est écrit.",
-    "Hébreu et leçons relus et corrigés."
+    "La fiche d'un horaire refaite: l'heure, ce qu'il y a à faire, et les réponses du posek que vous suivez.",
+    "La fiche suit le jour: fêtes, veilles de fête, jeûnes, Ḥanouka et Pourim ont leurs propres consignes.",
+    "« Comprendre »: deux onglets par horaire, « Questions » pour tous les avis et « Pourquoi » pour la leçon et le calcul. Chaque question se comprend seule.",
+    "Vendredi: jusqu'à quand les melakhot sont permises, d'après chaque posek.",
+    "Les poskim de l'app: pour chacun, ses livres et toutes ses réponses.",
+    "Prières et Tikoun ḥatsot: seul le mot qui se lit est écrit."
    ]
   },
   {
@@ -1277,10 +1230,7 @@
     "Reminders before a zman",
     "For Eretz Yisroel or outside"
    ],
-   "released": "2026-12-28",
-   "news": [
-    "Apps with a free licence (such as the GPL), exactly as F-Droid (f-droid.org) built and signed them, each with the source code it was built from. They belong..."
-   ]
+   "released": "2026-12-28"
   },
   {
    "id": "ozer-clock",
@@ -1328,7 +1278,6 @@
    "keypad": true,
    "released": "2026-12-27",
    "news": [
-    "מה חדש בשעון 1.8",
     "שעונים שפוספסו: לחיצה על ההתראה פותחת רשימה של כל שעון שפוספס, עם השעה, השם, היום והסיבה. הרשימה נמצאת גם בתפריט."
    ]
   },
@@ -1441,8 +1390,7 @@
    ],
    "released": "2026-11-29",
    "news": [
-    "1.29 (version code 36)",
-    "A settings file shared from WhatsApp or another chat app now lists Hebrew Calendar among the apps, opening the import preview. A file that is not settings..."
+    "A settings file shared from WhatsApp or another chat app now lists Hebrew Calendar among the apps, opening the import preview. A file that is not settings is told so."
    ]
   },
   {
@@ -1546,10 +1494,7 @@
     "Set a date to finish by, and see how much a day it needs",
     "Chazaros are counted as well"
    ],
-   "released": "2026-12-23",
-   "news": [
-    "The first open-source version of Siyum. The app is built from the code in this repository. Free, no ads, works offline."
-   ]
+   "released": "2026-12-23"
   },
   {
    "id": "mag-dafyomi",
@@ -1580,10 +1525,7 @@
    "icon": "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",
    "cert": "86be9cf970236b11306b18f4e1edb1e6cf0b31f6c356388697c07ab227e4bcb0",
    "other": "דף יומי",
-   "released": "2026-11-14",
-   "news": [
-    "Today's daf, the text from Sefaria, and your progress through the cycle. Android APK."
-   ]
+   "released": "2026-11-14"
   },
   {
    "id": "mag-mishnayomit",
@@ -1614,10 +1556,7 @@
    "icon": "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",
    "cert": "293ba1006c697206a203c3eaef763baa44f6aa53fbd127d97bd7a69a470a3b85",
    "other": "משנה יומית",
-   "released": "2026-12-06",
-   "news": [
-    "Two mishnayot a day: today's, the text from Sefaria, and your progress through the cycle. Android APK."
-   ]
+   "released": "2026-12-06"
   },
   {
    "id": "mag-parasha",
@@ -1648,10 +1587,7 @@
    "icon": "UklGRrwFAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSDECAAABF6SgbRvpkr0cjj/X0yGIiDz8ieCxeelA0527pKwSS7ZYQFQFgKYIQUJR20aMbk/+jHuvAxDR/wlgIZh5UWZG9NOqIpEbIGnbdmy5s23btu32WlvwrB004q9s169X3//dP0cR4cBtJEVKdrtnlpnuXlCLJCmKNYXeQM0k6qZkYTgoVLViKUlZstbFfEGQBAtqgy3bS5quYdZU88pylAPAq5+SfhE+HXdeCdMOqqVI78suyElH6P16eXraew82SUa7QhEGi2pho98Oh3GStn9LWSXsdnXAyrFUWVsB+80bXW8w6xjI6QVJoDCpOEdbFusV2aAxu9lktt6kNBCZnmnA0z+o/LvQUvoFMj/qdAyBzlXV5Q3wDtTw0TQNpVUgtBeq4hgltQtQFIpBabsiZ1ZyUlUg58EUTlInxexFDkgthWQuK0WQUhYrmVKbQkuOdKUuS2YlpURMmaA1X6x4wa0X9IZBjuSVqDCINyya+DdE/utGbBPCoh7rhzC4cMQ8IWCEfyyNAiHhM6EwmFTME+KB54ofXr7FQdy0/Dulb+CfrLzK1+1nVj7lMR9ZeZBHfmHlFpL7v5z8nih+k3Fx4oLCUyZMV6aDBvNVmawl/FljHGq7+OiGhvpSNsrr9Nsxm4v0akDfpFC1ZYYnItEZnQkzzr5pbjdnMPWa5AL4egNzHa67Etu5dzlhxZ/d7aoGW7nw7PzAsrmLxQX5GXb8L+L58eb4NYS/mdXkhZgXxy1iMwEAVlA4IGQDAACQFACdASpgAGAAPlEgjUQjoiEhM5LoAHAKCUEOAZADLGFU9kyAePP3r1W+WL0LvMB5zvo+3mn0AP2A63mszfTNY4Fz+/zn23ez76F9gj9Quq76AH6gAzqvdBN/LJm1DbpBjg/N5HGxxknv467krzcONVeSG/R+BjuLE/gpW1s4hv4KTCo2cgoENbuaIncvreDthTfAixZmVQiPB1NrfjDWPWCW5L/+lvIqkjItgAD+/tdmS4tygHA0ZMT7ALiNKXZFWtMDg4B7s1fpG1eeqOog62D9KP4XawDsa2f0cj4SMqy3lQKfWziLll5Syak9a7T6gyTOqm/QTnOLMUw6Uoj8pOjq6Yq5OunZzsibJzebx5Ttp4kh/5G5x/gvUBUDNhilFjkPpUvqA+xZJvfpumJZc0U9w2lyEatywZurpFALQHMxqqbFh0GDCjzp1m8cow0p9+t7ZK35XW82/wjIIc3HHxpsIl9xj+ZjnT0o9bPbWbXS2PA4aEW/NSV7q6MPCWfrE21pfTZqlzqJCl4yLsdDNGCrMX2ihE3kkcyY1cGRC/kt8Gfy+5YK1LKjHrvHrNtU2c42ilu8HYE3BDF7bL63afSic1kQ/mdSWG6hNnLhHbFUDpqxZ3kVyvzg0PnZQA79XHGm03//FfKnmmaXllvMdc37wbX6m5dAPthdvO9Uk2zKUJzwZ/WpUAN1LpbUX42biJMejSgikqi//11Zf+7B/HqAt7C5/yAsQl4RMvj+jPHi0H7nAV+z9V4qGltme5AFV01PWi35wXGk3SleJeTxh6/26kyxmwZ4GpEbF7Xwei5pIP2dz802pDEWhH3y0utLfgxkNkEMT0YJOvr6cslPSupKALgAKlzjG3ve5J5bATFJG/HsvLdLjXPMeLAdng0/Et0p+61df3yP4jhSMDGVnFfLSuIH9NkcEk5d7ZDaqEvc2G+Ee6mQaoWbF/xzxA9RLvrc0bGfTHdCXueIsF9TeC3es/4Q734ZhDUU9QEBBaIUPyYtfxumIWrw8VcT/rNuDVBn8Q6zrDFn4P6QPp7XeBFcBsdLUiXry+lUyhXeIgrdvftCqLLKenFq6zTzOeiuiTIxv4fuVSZPBwy21Wf2XAeiGPh7/X/jhOTCHzv9L4sr8QfoFsSDQQhMq8o3j6i6NeAA",
    "cert": "e4d31f89984a26eb3aafdfee657f7a94059021a0b1b5926923f82b61bd2dbc65",
    "other": "פרשת השבוע",
-   "released": "2026-12-13",
-   "news": [
-    "This week's Torah portion, its text and haftarah, and a little every day. Android APK."
-   ]
+   "released": "2026-12-13"
   },
   {
    "id": "mag-torahreading",
@@ -1685,10 +1621,7 @@
    "icon": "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",
    "cert": "4f331ca27d8307d3d81f57abc1fd24e067c526353739cce50ff570a24aa517c8",
    "other": "קוראים בתורה",
-   "released": "2026-12-13",
-   "news": [
-    "Your Torah reading, verse by verse, all the way to the big day. Android APK."
-   ]
+   "released": "2026-12-13"
   },
   {
    "id": "kol-halashon",
@@ -1775,10 +1708,7 @@
     "Daily learning cycles"
    ],
    "keypad": true,
-   "released": "2026-11-27",
-   "news": [
-    "Unreleased build of main at d1ac05a. Debug-signed."
-   ]
+   "released": "2026-11-27"
   },
   {
    "id": "torah-reader",
@@ -1818,7 +1748,7 @@
    ],
    "released": "2026-11-12",
    "news": [
-    "בדיקת המילים חזקה יותר: מודל הדיבור שומע עברית כאותיות (בלי ניקוד), ועכשיו האפליקציה בודקת כל מילה לפי האותיות שהמודל עצמו שומע אצל הקורא בהקלטה. על 144...",
+    "בדיקת המילים חזקה יותר: מודל הדיבור שומע עברית כאותיות (בלי ניקוד), ועכשיו האפליקציה בודקת כל מילה לפי האותיות שהמודל עצמו שומע אצל הקורא בהקלטה. על 144 טעויות מתוך הקריאות...",
     "פחות תיקונים סתם: אף אחת מהקריאות הנכונות שלך לא תוקנה (היה 1 מ־5), ומחצית מהתיקונים המיותרים ליד טעות נעלמו",
     "כשהמודל שומע מילה ברור, היא כבר לא מסומנת \"חסרה\"",
     "\"איך קראת\" מנגן בדיוק את המילה שאמרת"
@@ -1861,14 +1791,12 @@
    "other": "אוצריא",
    "released": "2026-11-02",
    "news": [
-    "Otzaria 0.9.98.3+809",
-    "מה להוריד?",
-    "אם אתם רק מעדכנים את האפליקציה, ברוב המקרים תרצו את גרסת תוכנה בלבד .",
-    "ווינדוס",
-    "גרסת תוכנה בלבד",
-    "מתקין למחשבי ARM (מעבדי Snapdragon; במחשב רגיל הורידו את המתקין שמעל) - otzaria-0.9.98-windows arm64.exe",
-    "גרסת ספרייה מלאה",
-    "חלק מהחבילה המלאה לווינדוס - otzaria-0.9.98-windows-full.exe.part-000"
+    "חלק מהחבילה המלאה לאנדרואיד - otzaria-android-full-part1.zip",
+    "חלק מהחבילה המלאה לאנדרואיד - otzaria-android-full-part2.zip",
+    "חלק מהחבילה המלאה לאנדרואיד - otzaria-android-full-part3.zip",
+    "חבילת RPM ללינוקס - otzaria-0.9.98+99803-99803.x86 64.rpm",
+    "סקריפט הרכבה - assemble split asset.ps1",
+    "סקריפט הרכבה - assemble split asset.sh"
    ]
   },
   {
@@ -1910,14 +1838,12 @@
    "keypad": true,
    "released": "2026-12-28",
    "news": [
-    "נר לרגלי 1.0",
-    "הגרסה הציבורית הראשונה של אפליקציה לקריאה רציפה בספרי קודש, מתוך הטלפון ובלי אינטרנט. היא בנויה קודם כל למכשירי מקשים (מסך 240 על 320), ויש בה גם מסכים...",
+    "הגרסה הציבורית הראשונה של אפליקציה לקריאה רציפה בספרי קודש, מתוך הטלפון ובלי אינטרנט. היא בנויה קודם כל למכשירי מקשים (מסך 240 על 320), ויש בה גם מסכים למגע. עובדת מאנדרואיד...",
     "דף אחרי דף: הספר מוצג בעמודים שלמים, והחצים מדפדפים. במגע מחליקים.",
     "המשך קריאה: האפליקציה זוכרת איפה עצרתם בכל ספר. אפשר להסתיר את \"להמשיך לקרוא\" במסך הראשון.",
     "תוכן הספר: בוחרים פרק מהרשימה, או מקלידים את המספר שלו.",
     "פירושים ליד הקטע: המקש 3, או נגיעה בקטע, פותחים את הפירושים שיש בטלפון על אותו מקום.",
-    "סימניות, וגלילה לבד במהירות שבוחרים.",
-    "מראה: גופן, גודל, ניקוד וטעמים, יום ולילה, וצבעים."
+    "סימניות, וגלילה לבד במהירות שבוחרים."
    ]
   },
   {
@@ -1955,7 +1881,7 @@
    "news": [
     "גרסה 1.6 – הספר שלם: כל חלק אורח חיים, סימנים א׳–תרצ״ז.",
     "7,895 שאלות ותשובות ב-697 סימנים, עם גרסה קצרה לכל סימן.",
-    "נוספו 3,355 שאלות: סוף הלכות שבת (עירובין ותחומין), ראש חודש, פסח, יום טוב, חול המועד, תשעה באב ושאר תעניות, ראש השנה, יום הכיפורים, סוכה, לולב, והלכות...",
+    "נוספו 3,355 שאלות: סוף הלכות שבת (עירובין ותחומין), ראש חודש, פסח, יום טוב, חול המועד, תשעה באב ושאר תעניות, ראש השנה, יום הכיפורים, סוכה, לולב, והלכות מגילה ופורים.",
     "סדר הרשימה הוא סדר השולחן ערוך: הסימנים שעל הסדר עד תרס״ט, אחריהם הלכות חנוכה (תר״ע–תרפ״ד) ואחריהן הלכות מגילה ופורים (תרפ״ה–תרצ״ז).",
     "אין שינוי בתכונות האפליקציה; זו גרסת תוכן."
    ]
@@ -1992,7 +1918,6 @@
    ],
    "released": "2026-05-19",
    "news": [
-    "גרסה 0.11.0 של שמור וזכור.",
     "אייקון עבור ספרים בתהליך בכרטיסית \"ספרים\"",
     "שיפור הצגת קבוצות תוכן בכרטיסית \"מעקב\""
    ]
@@ -2063,10 +1988,7 @@
     "Searches in all the seforim",
     "Some with English between the lines"
    ],
-   "released": "2026-10-12",
-   "news": [
-    "AAB: for Google Play upload"
-   ]
+   "released": "2026-10-12"
   },
   {
    "id": "my-mishna",
@@ -2358,10 +2280,7 @@
    "notes": [
     "Turn on its Kol Isha filter in the settings"
    ],
-   "released": "2026-12-28",
-   "news": [
-    "Niggun 2026.12.28.2 (versionCode 26122802). Pop-up announcements are readable in light mode again, and the Dark / light row in the profile menu updates..."
-   ]
+   "released": "2026-12-28"
   },
   {
    "id": "yiddish24",
@@ -2502,9 +2421,7 @@
     "Lower bar on phones without a touchscreen, and a Bar height setting",
     "New option to hide the bar when you're not typing and show an icon in the status bar instead",
     "New option to close symbols and emoji after picking one",
-    "In 123, hold your Menu or Next typing mode key to use it",
-    "The menu and copy history always show at least 3 rows",
-    "Importing also works on phones without a file picker"
+    "In 123, hold your Menu or Next typing mode key to use it"
    ]
   },
   {
@@ -2534,15 +2451,17 @@
    "maker": "Vibe-coder-12",
    "section": "Tools",
    "about": "This store. No browser, links or adverts.",
+   "keypad": true,
+   "released": "2026-12-28",
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/apk-latest/KosherApps.apk",
    "package": "org.kosherapps",
-   "code": 204,
-   "version": "1.0.204",
+   "code": 205,
+   "version": "1.0.205",
    "min": 21,
    "target": 34,
    "abis": [],
-   "size": 411233,
-   "sha256": "9f559dd6a17fe993e4880727a1313e7be828e4d363b629fbcabc08c4fa984de7",
+   "size": 345367,
+   "sha256": "2cfc7875751e406fba39ae9d0fa1b3ad55633e07df1b575e2e0ab52be447ad06",
    "permissions": [
     "ACCESS_NETWORK_STATE",
     "FOREGROUND_SERVICE",
@@ -2557,9 +2476,7 @@
    ],
    "features": [],
    "icon": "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",
-   "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1",
-   "keypad": true,
-   "released": "2026-12-28"
+   "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1"
   },
   {
    "id": "mahasrot",
@@ -2668,13 +2585,11 @@
    "released": "2026-12-28",
    "news": [
     "עוזר אישי 1.5 - עדכון גדול לעוזר הקולי בעברית שעובד בלי אינטרנט.",
-    "חדש: הבנה של הרבה יותר ניסוחים, הכתבה שמקשיבה מיד, חיפוש וקריאה בספרים, נגן בתוך העוזר, חיבור ל\"שמירת סדרים\" ולסידור, מאקרו וכללים, ניווט, והגדרות מסודרות...",
-    "מתקינים מעל הגרסה הקיימת, וההגדרות נשמרות.",
-    "קבצים - להתקין אחד מהשניים",
+    "חדש: הבנה של הרבה יותר ניסוחים, הכתבה שמקשיבה מיד, חיפוש וקריאה בספרים, נגן בתוך העוזר, חיבור ל\"שמירת סדרים\" ולסידור, מאקרו וכללים, ניווט, והגדרות מסודרות בתשעה נושאים.",
     "אנדרואיד 4.4 ומעלה, גם במכשירים חדשים של 64 ביט.",
-    "מי שהעדכון מתוך 1.4 נכשל אצלו (אנדרואיד 4.4, או נטפרי באנדרואיד 7 ומעלה) מוריד הפעם מכאן.",
-    "מה חדש מאז 1.4",
-    "הטיות וניסוחים: העוזר מזהה בנפרד מה לעשות ועל מה, בכל סדר מילים. למשל \"תעשה לי צלצול ליוסי\" ו\"תשמיע לי משהו של\" ואז שם הזמר."
+    "הטיות וניסוחים: העוזר מזהה בנפרד מה לעשות ועל מה, בכל סדר מילים. למשל \"תעשה לי צלצול ליוסי\" ו\"תשמיע לי משהו של\" ואז שם הזמר.",
+    "שמות שנשמעו לא מדויק: זמרים, שירים, אנשי קשר ואפליקציות מושווים למה שבאמת יש בטלפון.",
+    "שגיאות הקלדה מתוקנות לבד."
    ]
   },
   {
@@ -2716,11 +2631,7 @@
    "keypad": true,
    "released": "2026-12-25",
    "news": [
-    "מה תוקן בפנקס 1.4",
     "שאר האפליקציה לא השתנתה.",
-    "איך מעדכנים",
-    "באנדרואיד 4.4 מורידים את הקובץ מהעמוד הזה ומתקינים פעם אחת ידנית, מעל הגרסה הקיימת. מהגרסה הבאה העדכון אמור לעבוד מתוך האפליקציה.",
-    "באנדרואיד 8 ומעלה מעדכנים מתוך האפליקציה כרגיל.",
     "הפתקים, התזכורות וההגדרות נשמרים."
    ]
   },
@@ -2768,11 +2679,7 @@
    "keypad": true,
    "released": "2026-12-25",
    "news": [
-    "מה תוקן במקליט קול 1.6",
     "שאר האפליקציה לא השתנתה.",
-    "איך מעדכנים",
-    "באנדרואיד 4.4 מורידים את הקובץ מהעמוד הזה ומתקינים פעם אחת ידנית, מעל הגרסה הקיימת. מהגרסה הבאה העדכון אמור לעבוד מתוך האפליקציה.",
-    "באנדרואיד 8 ומעלה מעדכנים מתוך האפליקציה כרגיל.",
     "ההקלטות, הסימניות וההגדרות נשמרים."
    ]
   },
@@ -2861,12 +2768,9 @@
    "keypad": true,
    "released": "2026-12-26",
    "news": [
-    "מה עודכן? נתונים בלבד",
-    "תיאור השינויים",
-    "עדכון נתונים",
-    "1. גרסה מלאה: האפליקציה כולל כל הנתונים בפנים.",
-    "3. נתונים בלבד (moovidos pack3): קובץ ZIP עם כל קבצי הנתונים ליבוא ידני — לגרסה 2.0.232 ומעלה.",
-    "4. נתונים לגרסאות ישנות (moovidos data): אותם נתונים בפורמט הישן, לגרסאות שלפני 1.0.192. בגרסה 1.0.192 ובגרסאות שבין 2.0.213 ל-2.0.232 יש לעדכן את האפליקציה."
+    "גרסה מלאה: האפליקציה כולל כל הנתונים בפנים.",
+    "נתונים בלבד (moovidos pack3): קובץ ZIP עם כל קבצי הנתונים ליבוא ידני — לגרסה 2.0.232 ומעלה.",
+    "נתונים לגרסאות ישנות (moovidos data): אותם נתונים בפורמט הישן, לגרסאות שלפני 1.0.192. בגרסה 1.0.192 ובגרסאות שבין 2.0.213 ל-2.0.232 יש לעדכן את האפליקציה."
    ]
   },
   {
@@ -2883,7 +2787,6 @@
    "keypad": true,
    "released": "2023-01-08",
    "news": [
-    "Changes",
     "Adding the letter \"ך\" (forgotten in the previous version) in the Hebrew layout",
     "Fixed a certain crash in the numbers layout",
     "Setting Hebrew as the default layout"
@@ -2937,8 +2840,7 @@
    "keypad": true,
    "released": "2026-12-24",
    "news": [
-    "What's new in 1.0.50",
-    "Secure connections on Android 6.0 and 7.0: Added support for the HTTPS root certificates ISRG Root X1 and HARICA RootCA 2015, plus HTTPS redirect handling,..."
+    "Secure connections on Android 6.0 and 7.0: Added support for the HTTPS root certificates ISRG Root X1 and HARICA RootCA 2015, plus HTTPS redirect handling, on Android 6.0 and..."
    ]
   },
   {
@@ -2966,13 +2868,11 @@
    "released": "2026-12-18",
    "news": [
     "גרסה חדשה של וורד לאנדרואיד, עם תיקונים בשמירה ובפתיחת קבצים.",
-    "מה תוקן ומה חדש",
     "כפתורי השמירה עובדים. תוקנה התקלה שבגללה לחיצה על \"שמור\" לא שמרה את המסמך.",
     "בחירת מקום השמירה. בשמירה הראשונה של מסמך חדש, וגם ב\"שמור בשם\", נפתח חלון לבחירת התיקייה.",
     "שם קובץ אוטומטי. השם המוצע לקובץ נלקח מתחילת המסמך.",
     "שמירה חוזרת לאותו קובץ. אחרי שבחרתם מקום, כל לחיצה על \"שמור\" מעדכנת את אותו קובץ.",
-    "פתח באמצעות. אפשר לפתוח קבצי docx, טקסט ו-HTML ממנהל הקבצים, מהוואטסאפ או מהמייל, דרך \"פתח באמצעות\" או \"שתף\".",
-    "סמל חדש: האות W על רקע כחול."
+    "פתח באמצעות. אפשר לפתוח קבצי docx, טקסט ו-HTML ממנהל הקבצים, מהוואטסאפ או מהמייל, דרך \"פתח באמצעות\" או \"שתף\"."
    ]
   },
   {
@@ -3047,8 +2947,7 @@
    "keypad": true,
    "released": "2026-05-13",
    "news": [
-    "Includes 1 by skohn123 (Thanks!!) to enhance QR decoding",
-    "Fixed build warnings and bumped version"
+    "Includes 1 by skohn123 (Thanks!!) to enhance QR decoding"
    ]
   },
   {
@@ -3109,7 +3008,7 @@
     "When the app or your phone is set to Hebrew, the whole app is laid out from right to left. Play controls and the seek bar stay as they were.",
     "Zemer playlists, stations and genres now have Hebrew names, and playlist and station covers are in Hebrew too.",
     "The Hebrew translation has been completed and corrected.",
-    "Holiday and Shabbos playlists: Chanukah, Purim, Pesach, Lag B'omer, Shavuos, Yamim Noraim and Succos playlists appear around each holiday, and a Shabbos...",
+    "Holiday and Shabbos playlists: Chanukah, Purim, Pesach, Lag B'omer, Shavuos, Yamim Noraim and Succos playlists appear around each holiday, and a Shabbos playlist appears every...",
     "Acapella for Sefira: the acapella playlists now also appear during Sefira, not only the Three Weeks."
    ]
   },
@@ -3201,11 +3100,9 @@
    ],
    "released": "2026-12-13",
    "news": [
-    "What's new in 0.6.5",
     "The A to Z scroll bar is now on the right edge in Songs, Albums, Artists and the other lists.",
     "Hold any tab at the top of Library for a pop-up: switch tabs off, hold the grip to move them, or show the tabs as text instead of icons.",
-    "Song menus (three dots): swiping up quickly right after opening one no longer makes it jump up and down. It now opens straight to full height.",
-    "Updates: the app now checks GitHub for a new version once a week instead of every day (Settings  Help and info  Check for updates automatically)."
+    "Song menus (three dots): swiping up quickly right after opening one no longer makes it jump up and down. It now opens straight to full height."
    ]
   },
   {
@@ -3249,14 +3146,11 @@
    ],
    "released": "2026-12-13",
    "news": [
-    "מה חדש ב-1.1.3",
-    "גרסה אחת עם שליחת לקחים לשרת הקהילה (רק באישור המשתמש, אחרי תצוגה מקדימה) והורדת עדכוני זיהוי מהקהילה (תמיד \"לבדיקה\", לא דורס זמר מאומת, אפשר לבטל ולכבות...",
     "נתיבים בעברית מוצגים ישר גם בתצוגה מימין לשמאל.",
     "חזרה לסריקה האחרונה עד שעה אחרי יציאה מהאפליקציה.",
     "עצירה בטוחה באמצע סידור, שירות רקע לסריקות ארוכות ומטמון אקוסטי.",
     "בדיקת מדגם לקבוצות \"לבדיקה\", סימון \"אינם כפולים\" שנשמר בין סריקות, ואיחוד תיקיות זמר שמופיעות בכמה כתיבים.",
-    "סף ודאות (\"מאומת\") ניתן לקביעה בהגדרות.",
-    "R8: ה-APK קטן בהרבה (כ-2.7MB)."
+    "סף ודאות (\"מאומת\") ניתן לקביעה בהגדרות."
    ]
   },
   {
@@ -3303,10 +3197,7 @@
    "notes": [
     "The sites' news is shown as it is, with their pictures, not filtered"
    ],
-   "released": "2026-09-29",
-   "news": [
-    "Project: Discover 'FrumFeed' App"
-   ]
+   "released": "2026-09-29"
   },
   {
    "id": "baksimha-siddur",
@@ -3421,10 +3312,7 @@
     "Bookmarks, and a record of what was said",
     "Widgets for the home screen"
    ],
-   "released": "2026-12-09",
-   "news": [
-    "אותו כפתור זמין גם בהגדרות (אודות  בדיקת עדכונים והורדת גרסה חדשה)"
-   ]
+   "released": "2026-12-09"
   },
   {
    "id": "tehillim-baderech",
@@ -3497,10 +3385,7 @@
    ],
    "released": "2026-10-27",
    "news": [
-    "תפילתי — גרסה 1.0.4",
-    "חדש: שיתוף האפליקציה עם חברים (הגדרות  שיתוף האפליקציה): הודעה קצרה עם קישור לאתר, או האפליקציה עצמה כקובץ בבלוטות', בוואטסאפ או במנהל הקבצים, גם בלי אינטרנט",
-    "בתחתית ההגדרות: פותח על ידי Itzko",
-    "עדכון: מתקינים את הקובץ החדש מעל הקיים. הנתונים נשמרים."
+    "חדש: שיתוף האפליקציה עם חברים (הגדרות < שיתוף האפליקציה): הודעה קצרה עם קישור לאתר, או האפליקציה עצמה כקובץ בבלוטות', בוואטסאפ או במנהל הקבצים, גם בלי אינטרנט"
    ]
   },
   {
@@ -3540,8 +3425,7 @@
    "released": "2026-07-22",
    "news": [
     "מסך פתיחה: מוצגת תמונת splash.png המלאה בזמן טעינת המיקום",
-    "אייקון: הוקטן כדי שלא ייחתך ב-Adaptive Icon",
-    "versionCode: 9"
+    "אייקון: הוקטן כדי שלא ייחתך ב-Adaptive Icon"
    ]
   },
   {
@@ -3766,14 +3650,9 @@
    "credit": "Zmanim worked out with KosherJava",
    "released": "2026-12-18",
    "news": [
-    "Changes",
-    "Release automatically when versionName changes",
-    "feat(build): enable minification, shrink resources, and update to v7.0",
-    "Run the Robolectric test on a plain Application",
-    "feat(locations): add custom tab ordering and GPS management features",
-    "feat(widget): add responsive sizing to compact widget and update UI",
-    "feat: bump version to 3.0 and add celestial cycle ticks",
-    "feat: bump version to 2.0 and improve UI components"
+    "Add custom tab ordering and GPS management features",
+    "Add responsive sizing to compact widget and update UI",
+    "Initialize Chabad Zmanim Android application structure"
    ]
   },
   {
@@ -3823,11 +3702,10 @@
    "released": "2026-12-06",
    "news": [
     "Learn the day's portion right in the app: tap a daily learning row to read its text, even offline",
-    "Commentaries beside the text: Rashi, Tosafot and Steinsaltz on the Gemara, the Rambam's classic commentaries, Bartenura on the Mishnah, Rashi and the...",
+    "Commentaries beside the text: Rashi, Tosafot and Steinsaltz on the Gemara, the Rambam's classic commentaries, Bartenura on the Mishnah, Rashi and the Metzudot on Tanakh, and...",
     "More commentaries in a simple pack or a full pack, or one at a time",
     "Tzurat hadaf: see the Daf Yomi as in a real Gemara, or open it on Portal HaDaf HaYomi",
     "Select and copy the learning texts, the commentaries and the text of the daf",
-    "Improved",
     "The Chanukah row is gone, since the date already says which day it is"
    ]
   },
@@ -3920,10 +3798,7 @@
     "Search, also without exact spelling",
     "Dark at night"
    ],
-   "released": "2026-09-14",
-   "news": [
-    "וידג׳ט התאריך: ספרות בגובה השעון, והיום בשבוע עם התאריך העברי בשורה אחת מתחתן"
-   ]
+   "released": "2026-09-14"
   },
   {
    "id": "rabbeinu-tam",
@@ -4000,10 +3875,7 @@
    "notes": [
     "Made and tested on a Samsung Galaxy"
    ],
-   "released": "2026-11-22",
-   "news": [
-    "Built from a47efac"
-   ]
+   "released": "2026-11-22"
   },
   {
    "id": "nevo-shabbat-alarm",
@@ -4126,10 +3998,8 @@
    ],
    "released": "2026-11-21",
    "news": [
-    "What's new",
     "School alerts can show an emoji on the reminder bar in the morning or afternoon.",
-    "Each school alert can be turned on or off without deleting it. Disabled alerts are grayed out.",
-    "Added a README with the feature list."
+    "Each school alert can be turned on or off without deleting it. Disabled alerts are grayed out."
    ]
   },
   {
@@ -4279,10 +4149,7 @@
    "released": "2026-12-07",
    "news": [
     "SoferBooks Library for Android, version 1.0.2 (build e650e36).",
-    "copy and keep them.",
-    "New in this build",
-    "Shiurim: area (beis se'ah, beis kor ...), about 40 more Torah measures and every modern unit both ways, a",
-    "note with sources on each measure, and saved and recent conversions.",
+    "Shiurim: area (beis se'ah, beis kor...), about 40 more Torah measures and every modern unit both ways, a note with sources on each measure, and saved and recent conversions.",
     "The words a commentary quotes from the text in bold, as on the website.",
     "Today's fonts: Vilna Sofer's dagesh, spacing and letter tops; vowels under ר / ד / ו clear of ק."
    ]
@@ -4323,14 +4190,11 @@
    "credit": "Texts from Sefaria",
    "released": "2026-12-14",
    "news": [
-    "קורא ספריא 0.5.0",
-    "קורא קומפקטי: כותרת עם התקדמות וקפיצה לפסוק, יותר מקום לטקסט, ומעקב קריאה בשולי הפסוק. סימן  מציין קריאה ראשונה, מספר מציין קריאות חוזרות, ורפרוף אינו נספר.",
+    "קורא קומפקטי: כותרת עם התקדמות וקפיצה לפסוק, יותר מקום לטקסט, ומעקב קריאה בשולי הפסוק. סימן מציין קריאה ראשונה, מספר מציין קריאות חוזרות, ורפרוף אינו נספר.",
     "מפרשים ותרגומים באותה חלונית: התרגום נפתח מתחת לטקסט ועוקב אחרי הפסוק הנוכחי. בקורא הקומפקטי אפשר לשנות את גובה החלונית, לנעול אותה לפסוק ולחזור למעקב בלחיצה.",
     "פירוש בתוך הפסוק: מסך לימוד שמציג את פסוקי התורה והפירוש הנבחר ברצף.",
     "שניים מקרא ואחד תרגום: מעקב לפי עליות בפרשת השבוע, עם שתי קריאות מקרא ואונקלוס לכל פסוק ואפשרות להוסיף רש״י.",
-    "פתיחה בדפדפן · הורדת APK ל־Android",
-    "סרטון ההיכרות בעברית (1:12)",
-    "What’s new"
+    "סרטון ההיכרות בעברית (1:12)"
    ]
   },
   {
@@ -4347,7 +4211,6 @@
    "credit": "Texts from Sefaria",
    "released": "2024-01-26",
    "news": [
-    "Fix bugs",
     "Crash when trying to read Mishna Beitza",
     "Issue with wrong commentary on initial load when returning to a previously-read text"
    ],
@@ -4420,11 +4283,9 @@
    ],
    "released": "2026-12-23",
    "news": [
-    "גרסת ניסיון לבודקים. פרדס המותקן לא מציע אותה כעדכון, והיא לא מסומנת כגרסה האחרונה. מתקינים אותה ידנית מהקבצים שלמטה.",
-    "נבדקה באמולטור של אנדרואיד 13, בטלפון, עם ספרייה קטנה: 15 מקורות שנשלחו במילים נפתחו במקום שלהם, גם כשפרדס היה סגור (\"רמב״ם הלכות שבת פרק שני הלכה ג\",...",
-    "פרדס הוא יישום לאנדרואיד ללימוד התורה, המבוסס על זית מאת אליהו גמבש ואינו מטעמו: הוא לא יצר אותו, אינו אחראי לו ואינו נותן לו תמיכה, ולכן אין לפנות אליו או...",
-    "מה חדש בגרסה 0.10.5",
-    "גרסת ניסיון: כל מה שב־0.10.4, ובנוסף"
+    "נבדקה באמולטור של אנדרואיד 13, בטלפון, עם ספרייה קטנה: 15 מקורות שנשלחו במילים נפתחו במקום שלהם, גם כשפרדס היה סגור (\"רמב״ם הלכות שבת פרק שני הלכה ג\", \"שולחן ערוך אורח חיים...",
+    "פתיחת מקור מאפליקציה אחרת: אפליקציה אחרת, כמו העוזר עוזר שלי, יכולה לפתוח בפרדס כל ספר שבספרייה לפי השם שלו, במקום שאומרים, בלשונית חדשה: \"בראשית כג\", \"שבת לא עמוד ב\", \"רמב״ם...",
+    "השם לא חייב להיות כמו בספרייה: גם \"שו״ע\", \"פרקי אבות\", \"השל״ה\", \"הזוהר הקדוש\" ו\"חומש שמות\" נפתחים, בכל כתיב, ומספר אפשר לומר גם במילים (\"סימן שלוש מאות עשרים ושמונה\"). מקום..."
    ]
   },
   {
@@ -4506,11 +4367,9 @@
    ],
    "released": "2026-10-07",
    "news": [
-    "ChassidusHub 3.0.0",
-    "What's new",
     "The catalog, the texts and updates come from ChassidusHub",
     "Every farbrengen, sefer and page has \"Suggest a fix\" and \"Report a problem\", which open ChassidusHub's site",
-    "שיחות קודש היא עכשיו ChassidusHub: שם, סמל וצבע חדשים, ואותן התוועדויות, ספרים והקלטות. היא מותקנת כאפליקציה חדשה; אחרי שהיא מוכנה אפשר להסיר את אפליקציית...",
+    "שיחות קודש היא עכשיו ChassidusHub: שם, סמל וצבע חדשים, ואותן התוועדויות, ספרים והקלטות. היא מותקנת כאפליקציה חדשה; אחרי שהיא מוכנה אפשר להסיר את אפליקציית שיחות קודש הישנה",
     "הקטלוג, הטקסטים והעדכונים מגיעים מ-ChassidusHub",
     "לכל התוועדות, ספר ודף יש \"הצעת תיקון\" ו\"דיווח על בעיה\", שנפתחים באתר ChassidusHub"
    ]
@@ -4704,9 +4563,7 @@
     "עדכון מדריך השימוש באפליקציה, שיפור חיתוך תמונת התצוגה המקדימה וצילומי מסך מעודכנים",
     "תמיכה במחזורי דף היומי מרובים, ספירת דפים ייחודית בש״ס וחגיגת סיום הש״ס",
     "המשך קריאה אוטומטי מעמוד ב׳ כשיש התקדמות חלקית בדף",
-    "שיפורי ביצועים בלוח השנה, בכרטיסי ש״ס ובמטמון ההתקדמות",
-    "תיקוני באגים והקשחה בקורא, בגיבויים, בהתראות, באופליין ובטופס התמיכה",
-    "שיפורי ניגודיות, נגישות ועדכון מדריך השימוש ומדיניות הפרטיות"
+    "שיפורי ביצועים בלוח השנה, בכרטיסי ש״ס ובמטמון ההתקדמות"
    ]
   },
   {
@@ -4751,7 +4608,7 @@
    "credit": "Texts from Sefaria",
    "released": "2026-12-24",
    "news": [
-    "Enter any positive number of days in Printable schedule or use a preset. Compact PDF rows and smaller margins fit more learning and chazarah tasks on each..."
+    "Enter any positive number of days in Printable schedule or use a preset. Compact PDF rows and smaller margins fit more learning and chazarah tasks on each page. Long references..."
    ]
   },
   {
@@ -4789,10 +4646,7 @@
    ],
    "released": "2026-10-27",
    "news": [
-    "חובותיי — גרסה 1.0.2",
-    "חדש: שיתוף האפליקציה עם חברים (הגדרות  שיתוף האפליקציה): הודעה קצרה עם קישור לאתר, או האפליקציה עצמה כקובץ בבלוטות', בוואטסאפ או במנהל הקבצים, גם בלי אינטרנט",
-    "בתחתית ההגדרות: פותח על ידי Itzko",
-    "עדכון: מתקינים את הקובץ החדש מעל הקיים. הנתונים והספרים נשמרים."
+    "חדש: שיתוף האפליקציה עם חברים (הגדרות < שיתוף האפליקציה): הודעה קצרה עם קישור לאתר, או האפליקציה עצמה כקובץ בבלוטות', בוואטסאפ או במנהל הקבצים, גם בלי אינטרנט"
    ]
   },
   {
@@ -4829,13 +4683,7 @@
     "So many pages a day of any sefer, or a list of your own",
     "Made for e-ink readers such as the BOOX, and for phones"
    ],
-   "released": "2026-11-15",
-   "news": [
-    "סדרים – סדר הלימוד היומי, כמו הסדרים בישיבה, תזכורות ומעקב התקדמות. מותאם למסכי E-ink.",
-    "Rename the app to \"סדרים\"",
-    "Like the sedarim in yeshiva. Same package and signing key: updates over",
-    "Co-Authored-By: Claude Opus 5.5"
-   ]
+   "released": "2026-11-15"
   },
   {
    "id": "spekim",
@@ -4939,10 +4787,7 @@
     "Works without the internet",
     "Tiny: about 150 KB"
    ],
-   "released": "2026-12-08",
-   "news": [
-    "pirkei-avot-playstore.aab — חבילת Android App Bundle (targetSdk 35) מוכנה להעלאה ל־Google Play Console."
-   ]
+   "released": "2026-12-08"
   },
   {
    "id": "masechta-megillah",
@@ -4969,10 +4814,7 @@
     "Works without the internet",
     "Tiny: about 150 KB"
    ],
-   "released": "2026-12-12",
-   "news": [
-    "masechet-megillah-playstore.aab — חבילת Android App Bundle (targetSdk 35) מוכנה להעלאה ל־Google Play Console."
-   ]
+   "released": "2026-12-12"
   },
   {
    "id": "milon",
@@ -5045,10 +4887,7 @@
     "All 23,204 pesukim are inside the app",
     "Works without the internet"
    ],
-   "released": "2026-07-10",
-   "news": [
-    "בנייה אוטומטית חתומה. מתעדכן בכל build."
-   ]
+   "released": "2026-07-10"
   },
   {
    "id": "search-plus",
@@ -5089,11 +4928,7 @@
    "notes": [
     "Needs to read all the files on the phone"
    ],
-   "released": "2026-11-14",
-   "news": [
-    "Home screen welcome card with library stats and quick actions",
-    "Co-Authored-By: Claude Opus 5.5"
-   ]
+   "released": "2026-11-14"
   },
   {
    "id": "heimish-messages",
@@ -5156,7 +4991,7 @@
    ],
    "released": "2026-10-23",
    "news": [
-    "Tap-to-jump on the pinned bar (and the same jump from reply quotes, search hits, starred messages and reminders) could leave a message near the top of a..."
+    "Tap-to-jump on the pinned bar (and the same jump from reply quotes, search hits, starred messages and reminders) could leave a message near the top of a short conversation..."
    ]
   },
   {
@@ -5337,14 +5172,12 @@
    "keypad": true,
    "released": "2026-12-07",
    "news": [
-    "Feather Launcher v1.9 (SDK 28)",
-    "Latest version from davidyosefdayan/feather-launcher (v1.9) with minSdk lowered from 30 to 28, so it runs on API 28+ devices.",
-    "What\\'s new compared to original davidyosefdayan/feather-launcher v1.9",
-    "SDK 28 compatibility (the key change)",
-    "minSdk 30  28 in app and keyboard modules",
-    "WindowHelper.kt — new compatibility layer with API 29/30 helpers",
-    "setDecorFitsSystemWindows() — guarded for API 28",
-    "setLightSystemBars() — guarded for API 28"
+    "Removed enforceStatusBarContrast / enforceNavigationBarContrast from values/themes.xml",
+    "Widget resize crash fixed — coerceIn empty-range guards on narrow screens",
+    "Feather Keyboard suggests the next word as you type (T9: press Right to see, OK to choose)",
+    "Keyboard fixes more typos when you press Space: \"dont\", \"wierd\", \"i\"",
+    "Keyboard suggests contacts\\' last names, app names and email addresses",
+    "New Appearance page in Settings: background/accent color, match to wallpaper, transparency"
    ]
   },
   {
@@ -5390,7 +5223,7 @@
     "Smoother and faster page switching.",
     "Pages now slide smoothly when you swipe or move with the direction keys, instead of jumping.",
     "Swiping between pages follows your finger and the new page keeps sliding in from where you lifted it.",
-    "Faster page switches: the home screen no longer reads and re-parses every setting for every icon on each switch, and switching pages no longer resets window...",
+    "Faster page switches: the home screen no longer reads and re-parses every setting for every icon on each switch, and switching pages no longer resets window flags.",
     "Fresher look on Home: the page dots show the current page as a small pill, and icons use the Qin corner shape."
    ]
   },
@@ -5408,7 +5241,6 @@
    "keypad": true,
    "released": "2023-07-19",
    "news": [
-    "RTL patches",
     "Can to open recent tasks from task manager"
    ],
    "url": "https://github.com/AshiVered/monolaunch/releases/download/1.0.4/app-debug.apk",
@@ -5448,8 +5280,6 @@
    "keypad": true,
    "released": "2024-07-11",
    "news": [
-    "What's new?",
-    "Add Vietnamese (thanks to @mybabysexy )",
     "Change dial key action - now you can change input modes (dictionary, text, numbers) by one click!"
    ],
    "url": "https://github.com/AshiVered/QinBoard-T9/releases/download/V7/QinBoard.T9.V7.apk",
@@ -5612,11 +5442,7 @@
    "notes": [
     "Only useful with a second, kosher phone"
    ],
-   "released": "2026-12-02",
-   "news": [
-    "דיבורית Q8 – גרסה 1.0.2",
-    "Q8Handsfree-Magisk.zip – מודול Magisk/KernelSU לנגן עם רוט (דיבור מלא דרך הנגן)"
-   ]
+   "released": "2026-12-02"
   },
   {
    "id": "baby-sitter",
@@ -5661,11 +5487,7 @@
     "Can answer by itself, so you can listen in",
     "Works without the internet"
    ],
-   "released": "2026-10-06",
-   "news": [
-    "גרסה: versionCode 9.",
-    "לא APK חתום ל-release רשמי (release חתום דורש keystore נפרד)."
-   ]
+   "released": "2026-10-06"
   },
   {
    "id": "kulmus",
@@ -5711,7 +5533,6 @@
    "news": [
     "זיהוי דיבור בעברית לכל הטלפון, בלי רשת: המקלדת, החייגן, מפות, Translate, הנגן, וכל אפליקציה שמשתמשת בזיהוי הדיבור של אנדרואיד.",
     "המודל (73MB) הוא קובץ נפרד, ב-Release \"מודל עברית 1.0\", והוא לא השתנה. קולמוס יודע גם להוריד אותו לבד.",
-    "מה חדש ב-2.2.1",
     "הקרדיט ליאיר דניאל במסך המידע: נוסף הרעיון השלישי שבא ממנו, ההמתנה הארוכה באמצע מספר טלפון, ונוסף שהרעיונות כאן ברשותו, ובתנאי שאחרים לא ייקחו מהם דבר.",
     "הזיהוי לא השתנה. בטלפון שמותקנת בו 2.2.0, העדכון מופיע ב\"בדיקת עדכון\" שבאפליקציה."
    ]
@@ -5796,7 +5617,6 @@
    ],
    "released": "2026-11-17",
    "news": [
-    "גרסה ראשונה.",
     "תקציב לשבוע, לחודש או לפי זמנים",
     "מעשר / חומש אוטומטי",
     "חובות עם החזר חלקי ותאריך החזרה",
@@ -5846,14 +5666,12 @@
    ],
    "released": "2026-12-22",
    "news": [
-    "סופר ומונה 0.7.6 — גרסת קדם הפצה",
-    "יומן הכתיבה מציג שעות",
     "ליד כל רשומה מופיע משעה עד שעה, ולכל יום שעת כניסה, שעת יציאה והפסקות. כך גם בהדפסה וב־Excel.",
     "השעות מופיעות גם על ימים קודמים, אם הכתיבה נמדדה בטיימר והשעות נשמרו. רשומה שהוזן בה רק משך זמן מוצגת בלי שעות.",
     "בהזנה מתוך היומן אפשר לבחור „משעה עד שעה”.",
     "בטבלה הריקה להדפסה יש עמודות „משעה” ו„עד שעה”, ומקום נוח לכתיבה ביד.",
-    "אפשר לכבות את השעות: הגדרות  יומן כתיבה.",
-    "ערכת נושא חדשה: „קוד הסופר”"
+    "אפשר לכבות את השעות: הגדרות < יומן כתיבה.",
+    "רקע קרטון, טבעת אור שמתמלאת עם ההתקדמות, וכפתורים גדולים שנלחצים פנימה."
    ]
   },
   {
@@ -5983,8 +5801,7 @@
     "קליטת הודעות מתפריט השיתוף וזיהוי מועדים בעברית.",
     "חישוב ימי עסקים לפי ימי השבוע, חגים וחריגים מותאמים.",
     "מעקב אחר מועדים, תזכורות מקומיות, חיפוש וגיבוי ושחזור.",
-    "ממשק בעברית, מצב כהה, ללא אינטרנט, חשבון או פרסומות.",
-    "46 בדיקות אוטומטיות עברו; מסירת התראות במכשיר פיזי עדיין לא אומתה. רישיון GPL-3.0."
+    "ממשק בעברית, מצב כהה, ללא אינטרנט, חשבון או פרסומות."
    ]
   },
   {
@@ -6077,13 +5894,11 @@
    ],
    "released": "2026-12-19",
    "news": [
-    "מה חדש ב-2.0.18",
-    "סניפי בנקים מעודכנים (תודה למשתמש שדיווח)",
-    "כשכמה בנקים שוכנים באותו בניין או באותה כיכר, הופיע בחיפוש ובמפה רק אחד מהם. עכשיו מוצגים כל הסניפים שברשימת בנק ישראל (data.gov.il). בביתר עילית, למשל,...",
+    "כשכמה בנקים שוכנים באותו בניין או באותה כיכר, הופיע בחיפוש ובמפה רק אחד מהם. עכשיו מוצגים כל הסניפים שברשימת בנק ישראל (data.gov.il). בביתר עילית, למשל, מוצגים 6 סניפים במקום...",
     "לכל סניף מוצגים עכשיו גם הכתובת, הטלפון, מספר הסניף, יום הסגירה והנגישות.",
     "סניפים דיגיטליים, שאין בהם קבלת קהל, כבר לא מופיעים במפה.",
     "התיקון ייכנס בעדכון הבא של נתוני החיפוש (כרטיסיית \"נתונים\").",
-    "עדכון הנתונים השבועי מוריד עכשיו רק את מה שהשתנה מאז העדכון הקודם, ולא את הקובץ כולו. לדוגמה: נתוני החיפוש כ-6 מ\"ב במקום 27, הניווט כ-10 מ\"ב במקום 40,..."
+    "גם המפה מתעדכנת כך: בעדכון שבועי רגיל כ-32 מ\"ב במקום 188. אם עברו כמה שבועות מאז העדכון הקודם, ייתכן שהיא תרד במלואה."
    ]
   },
   {
@@ -6123,9 +5938,7 @@
     "עיר גדולה מזוהה גם בתחילת החיפוש, וכן קיצורים כמו ת\"א, ב\"ש, ר\"ג וכ\"ס.",
     "עסק ששמו מכיל את מה שהוקלד נמצא תמיד, ושגיאות כתיב בשמות ענפים מתוקנות.",
     "חיפושים רחבים מהירים בהרבה.",
-    "תוקן: לחיצה על חיפוש קודם לא פתחה אותו.",
-    "תעודה שפג תוקפה מוצגת במפורש, עם פרטי הכשרות שהייתה ותאריך הסיום.",
-    "עדכון נתונים. 226,391 מקומות ב־1,120 יישובים."
+    "תוקן: לחיצה על חיפוש קודם לא פתחה אותו."
    ]
   },
   {
@@ -6173,8 +5986,6 @@
    ],
    "released": "2026-12-01",
    "news": [
-    "מה חדש בגרסה 0.3.0",
-    "ניווט חדש, בהשראת Waze",
     "החץ זז עם הרכב ומסתובב לפי כיוון הנסיעה, נמצא בחלק התחתון של המסך, ושם הרחוב מופיע מתחתיו.",
     "המצלמה והחץ זזים באופן רציף בין עדכוני המיקום, בלי קפיצות.",
     "הקטע שכבר נסעת מסומן באפור.",
@@ -6240,14 +6051,7 @@
    ],
    "released": "2026-12-20",
    "news": [
-    "Nightly build.",
-    "What's changed in 0.5.3424",
-    "Translations: update Slovenian",
-    "Translations: update Polish",
-    "Translations: update Romanian",
-    "Translations: update Dutch",
-    "Kosher Vela with Yapchik",
-    "Kosher ( app.vela.kosher ): locked content policy and Yapchik hardware softkeys."
+    "Kosher ( app.vela.kosher): locked content policy and Yapchik hardware softkeys."
    ]
   },
   {
@@ -6316,12 +6120,10 @@
    "keypad": true,
    "released": "2026-12-02",
    "news": [
-    "Vela Maps (Nova build) 0.5.2958-nova.8",
-    "Modified build of Vela Maps 0.5.2958 (by PimpinPumpkin and contributors), GPLv3, no warranty.",
-    "Photos, Google reviews, Street View and the in-app self-updater are removed. Made for D-pad flip phones.",
-    "This release is for the Kyocera DuraXE Epic (E4830) and DuraXV Extreme+ (E4811) : 32-bit ARM (armv7), Android 10.",
-    "New since 0.5.2958-nova.3",
-    "D-pad-only navigation. The keypad map layout is on from the first launch (2/4/6/8 pan, 1/3 zoom, 7/9 rotate, 5 selects). zooms out and zooms in. The left..."
+    "This release is for the Kyocera DuraXE Epic (E4830) and DuraXV Extreme+ (E4811): 32-bit ARM (armv7), Android 10.",
+    "D-pad-only navigation. The keypad map layout is on from the first launch (2/4/6/8 pan, 1/3 zoom, 7/9 rotate, 5 selects). zooms out and zooms in. The left soft key opens search...",
+    "Welcome and settings wording now describes only what this Nova build still offers (no reviews, photos, or in-app updates).",
+    "Place details and search lists. The Resume card takes D-pad focus. Search result lists no longer show filter chips for coordinates, ZIP codes, towns and roads. \"Hours not..."
    ]
   },
   {
@@ -6362,11 +6164,7 @@
     "The list of cars is downloaded once after installing"
    ],
    "keypad": true,
-   "released": "2026-11-15",
-   "news": [
-    "אפליקציית מידע רכב - גרסה v1.0.",
-    "בהפעלה הראשונה האפליקציה מורידה את מאגר הנתונים מהגרסה האחרונה שתויגה data- ,"
-   ]
+   "released": "2026-11-15"
   },
   {
    "id": "az-kavanu",
@@ -6869,6 +6667,125 @@
    ],
    "play": true,
    "package": "com.kehillafinder.app"
+  },
+  {
+   "id": "torahapp",
+   "name": "TorahApp",
+   "maker": "Herztech",
+   "section": "Torah and Shiurim",
+   "about": "Over 6,000 seforim with English translations, and over 900,000 shiurim from YUTorah, Chabad and others.",
+   "more": [
+    "Texts can be kept to read without the internet",
+    "Daf Yomi and Nach Yomi calendars, and Sefiras HaOmer",
+    "Free"
+   ],
+   "notes": [
+    "Shows videos"
+   ],
+   "play": true,
+   "package": "org.thetorahapp.thetorahapp"
+  },
+  {
+   "id": "daf-23",
+   "name": "23 Minutes a Daf",
+   "maker": "Daf Yomi Shiur 23",
+   "section": "Torah and Shiurim",
+   "about": "A Daf Yomi shiur of about 23 minutes a day.",
+   "more": [
+    "See the daf while you listen",
+    "Goes on after a phone call",
+    "Slower or faster, from half speed to double"
+   ],
+   "play": true,
+   "package": "com.dafyomi23.android.daf"
+  },
+  {
+   "id": "daf-mishnayos",
+   "name": "Daf Mishnayos",
+   "other": "משניות דף היומי",
+   "maker": "Ace Web Optimization",
+   "section": "Torah and Shiurim",
+   "about": "Mishnayos to learn day by day, with reminders and marks for what is done.",
+   "more": [
+    "Goes on from where you left off",
+    "Tells of siyumim around the world"
+   ],
+   "play": true,
+   "package": "dafhayomi.mishnayos.ace"
+  },
+  {
+   "id": "taiglich",
+   "name": "Taiglich",
+   "other": "טעגליך",
+   "maker": "Datavelt Technologies",
+   "section": "Tools",
+   "about": "The simchas of heimish communities, with new shidduchim every day.",
+   "more": [
+    "Put a simcha in your calendar"
+   ],
+   "play": true,
+   "package": "com.karmickdroid.app.taiglich"
+  },
+  {
+   "id": "lehallel",
+   "name": "Lehallel",
+   "maker": "Kolbo Products",
+   "section": "News, Radio and Music",
+   "about": "Jewish music, radio, shiurim, seforim, Tehillim and zmanim in one app.",
+   "more": [
+    "Free, without adverts",
+    "Some seforim can be read without the internet"
+   ],
+   "notes": [
+    "Shows videos"
+   ],
+   "play": true,
+   "package": "com.filteredtube.app"
+  },
+  {
+   "id": "playtime613",
+   "name": "Playtime613",
+   "maker": "Yossi Freundlich",
+   "section": "Tools",
+   "about": "Jewish games for children from 4 to 15, such as Noach's Teivah and a chess academy.",
+   "more": [
+    "No adverts",
+    "Parents set times and choose the games, behind a PIN",
+    "Works without the internet once paid for"
+   ],
+   "notes": [
+    "Some of it has to be paid for"
+   ],
+   "play": true,
+   "package": "com.playtime613.app"
+  },
+  {
+   "id": "siddur-hayom",
+   "name": "Siddur Hayom",
+   "other": "סידור היום",
+   "maker": "Itamar Zerem",
+   "section": "Siddur and Tehillim",
+   "about": "A siddur in Ashkenaz, Sefard, Edot HaMizrach and Chabad nusach, with a library of over 700 seforim.",
+   "more": [
+    "Works without the internet",
+    "A compass that shows which way to daven",
+    "Free, without adverts"
+   ],
+   "play": true,
+   "package": "com.siddurhayom.app"
+  },
+  {
+   "id": "real-clear-mishnah",
+   "name": "Real Clear Mishnah",
+   "maker": "Real Clear Daf",
+   "section": "Torah and Shiurim",
+   "about": "Shiurim in English that follow the Mishnah Yomi.",
+   "more": [
+    "The words light up in the text as they are said",
+    "Keeps count of what you have learned"
+   ],
+   "play": true,
+   "package": "com.realclearmishnah.mobile"
   }
  ],
  "made": "2026-12-28"
