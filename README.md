@@ -6,10 +6,10 @@ siddurim, zmanim, shiurim, kashrus, music, news, maps, keyboards and tools.</p>
 Free · Android 5 or newer · smartphones and keypad phones · less than 1 MB</p>
 
 <p align="center">
-<img src="docs/home.png" width="200" alt="The first page, with a coloured tile for each section">
-<img src="docs/list.png" width="200" alt="The list of zmanim apps, each with an Install button">
-<img src="docs/app.png" width="200" alt="The page of one app, with its details and safety scan">
-<img src="docs/search.png" width="200" alt="A search for siddur">
+<img src="docs/home.png" width="24%" alt="The first page, with a coloured tile for each section">
+<img src="docs/list.png" width="24%" alt="The list of zmanim apps, each with an Install button">
+<img src="docs/app.png" width="24%" alt="The page of one app, with its details and safety scan">
+<img src="docs/search.png" width="24%" alt="A search for siddur">
 </p>
 
 The store has more than 170 apps that you can install, made by heimish developers or adapted for a frum
@@ -36,9 +36,9 @@ After that, the store updates itself like any other app in it.
 ## On a keypad phone
 
 <p>
-<img src="docs/keypad-home.png" width="220" alt="The first page on a small keypad phone">
-<img src="docs/keypad-list.png" width="220" alt="A list of apps on a small keypad phone">
-<img src="docs/keypad-app.png" width="220" alt="An app's page on a small keypad phone">
+<img src="docs/keypad-home.png" width="32%" alt="The first page on a small keypad phone">
+<img src="docs/keypad-list.png" width="32%" alt="A list of apps on a small keypad phone">
+<img src="docs/keypad-app.png" width="32%" alt="An app's page on a small keypad phone">
 </p>
 
 | Key | What it does |
