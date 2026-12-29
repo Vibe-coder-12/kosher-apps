@@ -8838,8 +8838,7 @@
     "Date converter, Yomim Tovim, Sefiras Haomer and Daf Yomi"
    ],
    "play": true,
-   "package": "com.freshidea.newtorahcalc",
-   "added": "2026-12-29"
+   "package": "com.freshidea.newtorahcalc"
   },
   {
    "id": "gematria-grayt",
@@ -8856,8 +8855,7 @@
     "It shows adverts."
    ],
    "play": true,
-   "package": "com.gematriyacalculator",
-   "added": "2026-12-29"
+   "package": "com.gematriyacalculator"
   },
   {
    "id": "gematria-plus",
@@ -8877,8 +8875,7 @@
     "It shows adverts, but not on Shabbos or Yom Tov."
    ],
    "play": true,
-   "package": "www.sagital.net",
-   "added": "2026-12-29"
+   "package": "www.sagital.net"
   },
   {
    "id": "ez-maaser",
@@ -8897,8 +8894,7 @@
     "Some features need a paid subscription."
    ],
    "play": true,
-   "package": "com.talicom.ez_maaser",
-   "added": "2026-12-29"
+   "package": "com.talicom.ez_maaser"
   },
   {
    "id": "chabad-omer",
@@ -8911,8 +8907,7 @@
    "about": "Reminds you to count Sefiras Haomer, with the brocha and a thought for each day.",
    "more": [],
    "play": true,
-   "package": "org.chabad.OmerCounter",
-   "added": "2026-12-29"
+   "package": "org.chabad.OmerCounter"
   },
   {
    "id": "eluna",
@@ -8925,8 +8920,7 @@
    "about": "Finds kosher restaurants in Israel by name or place.",
    "more": [],
    "play": true,
-   "package": "com.elunaKosher",
-   "added": "2026-12-29"
+   "package": "com.elunaKosher"
   },
   {
    "id": "shabbos-countdown",
@@ -8939,8 +8933,7 @@
    "about": "Counts down to candle lighting in large numbers.",
    "more": [],
    "play": true,
-   "package": "com.shabbos.countdown",
-   "added": "2026-12-29"
+   "package": "com.shabbos.countdown"
   },
   {
    "id": "reading-practice",
@@ -8968,7 +8961,6 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "2dba944cd2748b9eae0c8703cd154376f81386baded6b3edf4b985570baf52b3",
-   "added": "2026-12-29",
    "other": "קוראים בכיף",
    "kinds": [
     "For children"
@@ -9012,7 +9004,6 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "bc413341e0b6aa39a3da29a767138fe0b2fb71ab0179c2da86939744dafedadc",
-   "added": "2026-12-29",
    "other": "שעון מילים עברי",
    "kinds": [
     "Hebrew calendars"
@@ -9051,7 +9042,6 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "892fbc1080625bb1ec26e5ec3fcb96441f190a596c1a7f27f96746c5e8639a42",
-   "added": "2026-12-29",
    "other": "אני פרווה",
    "kinds": [
     "Kosher timers"
@@ -9102,7 +9092,6 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
-   "added": "2026-12-29",
    "kinds": [
     "Calculators"
    ],
@@ -9164,7 +9153,6 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
-   "added": "2026-12-29",
    "kinds": [
     "Calendars and clocks"
    ],
@@ -9227,7 +9215,6 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
-   "added": "2026-12-29",
    "kinds": [
     "Calendars and clocks"
    ],
@@ -9286,7 +9273,6 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
-   "added": "2026-12-29",
    "kinds": [
     "Phoning"
    ],
@@ -9355,7 +9341,6 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
-   "added": "2026-12-29",
    "kinds": [
     "Messages and mail"
    ],
@@ -9414,7 +9399,6 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
-   "added": "2026-12-29",
    "kinds": [
     "Notes and documents"
    ],
@@ -9491,7 +9475,6 @@
    ],
    "scanned": "2026-12-29",
    "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
-   "added": "2026-12-29",
    "kinds": [
     "Phoning"
    ],
@@ -9538,7 +9521,6 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "daf1b11540a4b5d41003884cdcdf650fab1ced428bfa1de155735e08dec9b547",
-   "added": "2026-12-29",
    "kinds": [
     "Calculators"
    ],
@@ -9581,7 +9563,6 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "45206e01f7e8b3f8c9e63337caf21365cb9d86b36d5576c69c55a6baa276fd41",
-   "added": "2026-12-29",
    "kinds": [
     "Calendars and clocks"
    ],
@@ -9627,7 +9608,6 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "45206e01f7e8b3f8c9e63337caf21365cb9d86b36d5576c69c55a6baa276fd41",
-   "added": "2026-12-29",
    "kinds": [
     "Phoning"
    ],
@@ -9672,7 +9652,6 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "31b6f575a968b2d6921102bf6a7ff03abc9ba09fb85fec0f3a8a21fb320821f9",
-   "added": "2026-12-29",
    "kinds": [
     "Messages and mail"
    ],
@@ -9713,7 +9692,6 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "6c8682d87ad161a416852e2d91c1c69f7d96c6bad90e82908b8c9196b4cc7c47",
-   "added": "2026-12-29",
    "kinds": [
     "Weather"
    ],
@@ -9763,7 +9741,6 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "6c8682d87ad161a416852e2d91c1c69f7d96c6bad90e82908b8c9196b4cc7c47",
-   "added": "2026-12-29",
    "kinds": [
     "Calendars and clocks"
    ],
@@ -9834,7 +9811,6 @@
    ],
    "scanned": "2026-12-29",
    "cert": "393c3c681e09c02df78a3e069cfe4ae9b288cb903bd27f41f9a5d9831ea35f81",
-   "added": "2026-12-29",
    "kinds": [
     "Messages and mail"
    ],
@@ -9884,7 +9860,6 @@
    ],
    "scanned": "2026-12-29",
    "cert": "0b16a1beef7d5df1d46c731293908e28ff2e86367b324726585e9aec9672332e",
-   "added": "2026-12-29",
    "kinds": [
     "Home screens"
    ],
@@ -9929,7 +9904,6 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "0b16a1beef7d5df1d46c731293908e28ff2e86367b324726585e9aec9672332e",
-   "added": "2026-12-29",
    "kinds": [
     "Maps and journeys"
    ],
@@ -9976,7 +9950,6 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "0b16a1beef7d5df1d46c731293908e28ff2e86367b324726585e9aec9672332e",
-   "added": "2026-12-29",
    "kinds": [
     "Weather"
    ],
@@ -10018,7 +9991,6 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "10c5a8bc471c4d7edf466d811edc063db403f48ffdba0086ecc9259dab1c85e8",
-   "added": "2026-12-29",
    "kinds": [
     "Flashlights"
    ],
@@ -10083,7 +10055,6 @@
    ],
    "scanned": "2026-12-29",
    "cert": "9d183d4386584059f53376987ce0a5de4960cd7a9bf4495e2cf0e120f0580f44",
-   "added": "2026-12-29",
    "other": "קו",
    "kinds": [
     "Maps and journeys"

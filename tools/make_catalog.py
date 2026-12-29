@@ -31,6 +31,7 @@ OUT = HERE.parent / 'app/src/main/assets/catalog.json'
 ICON = 96           # the smallest icon size wanted, in pixels
 MOST_ICON = 30_000  # bytes
 MOST_NEWS = 600     # letters
+NEW_DAYS = 30       # how long an app stays in the store's New list
 
 
 def fetch(url, to=None):
@@ -372,11 +373,14 @@ def main():
     for _, problem in made:
         if problem:
             print(problem)
-    for a, _ in made:       # the day it came into the store; those from the beginning have none
+    long_ago = (datetime.date.today() - datetime.timedelta(NEW_DAYS)).isoformat()
+    for a, _ in made:       # the day it came into the store; without it, it is not in the store's New list
         if a and a['id'] not in old:
             a['added'] = datetime.date.today().isoformat()
-        elif a and 'added' in old[a['id']]:
-            a['added'] = old[a['id']]['added']
+        elif a:
+            a.pop('added', None)
+            if old[a['id']].get('added', '') > long_ago:
+                a['added'] = old[a['id']]['added']
     listed = {(a['package'], a.get('code')) for a, _ in made if a}
     bad = {(b['package'], b['code']): b for b in saved.get('harmful', []) + BAD if (b['package'], b['code']) not in listed}
     new = {'format': 1, 'sections': apps['sections'], 'apps': [a for a, _ in made if a]}
