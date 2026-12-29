@@ -197,8 +197,9 @@ def try_gplay_downloader(python, script, package, output, work):
     # Try the download command.  The exact flags depend on the branch/version.
     for args in [
         [str(python), str(script), "download", package,
-         "--arch", "arm64-v8a", "-o", str(work)],
-        [str(python), str(script), "download", package, "-o", str(work)],
+         "--merge", "--arch", "arm64", "-o", str(work)],
+        [str(python), str(script), "download", package,
+         "--merge", "-o", str(work)],
     ]:
         try:
             r = subprocess.run(args, capture_output=True, text=True, timeout=600,
