@@ -13,7 +13,7 @@ Free · Android 5 or newer · smartphones and keypad phones · less than 1 MB</p
 </p>
 
 The store has more than 250 apps that you can install, made by heimish developers or adapted for a frum
-home. Most apps from Google Play can now be installed directly, even on phones without Google Play.
+home. Most apps from Google Play can be installed directly, even on phones without Google Play.
 The store itself has no adverts, no links and no browser, and it does not need Google Play or an account.
 
 ## How to install
