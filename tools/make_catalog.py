@@ -302,7 +302,7 @@ BAD = []        # harmful, and in the list until now
 
 
 def make(app, old, tools, ready):
-    base = {k: app[k] for k in ('id', 'name', 'other', 'maker', 'section', 'kinds', 'about', 'more', 'credit', 'notes', 'keypad', 'phones') if k in app}
+    base = {k: app[k] for k in ('id', 'name', 'other', 'maker', 'section', 'kinds', 'about', 'more', 'credit', 'notes', 'keypad', 'phones', 'merged') if k in app}
     if app.get('play') and not app.get('direct'):
         return dict(base, play=True, package=app['package']), None
     before = old.get(app['id'])
