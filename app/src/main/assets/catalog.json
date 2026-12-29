@@ -795,13 +795,24 @@
   {
    "id": "kiddush-levana",
    "name": "Luach HaZmanim",
+   "other": "קידוש לבנה",
    "maker": "261Hz",
    "section": "Zmanim and Luach",
+   "kinds": [
+    "Zmanim",
+    "Hebrew calendars"
+   ],
    "about": "Zmanim, the moon and the Hebrew calendar. Shows the times for Kiddush Levana and when the moon should be visible.",
+   "more": [
+    "The chance of seeing the moon each night, based on several weather forecasts",
+    "The molad, and the earliest and latest times",
+    "Shows how each number was calculated"
+   ],
+   "released": "2026-12-17",
    "url": "https://github.com/261Hz/Kiddush-Levana/releases/download/latest-build/kiddush-levana.apk",
    "package": "com.kiddushlevana.predictor",
-   "code": 276,
-   "version": "1.0.276",
+   "code": 288,
+   "version": "1.0.288",
    "min": 26,
    "target": 37,
    "abis": [
@@ -810,8 +821,8 @@
     "x86",
     "x86_64"
    ],
-   "size": 13164624,
-   "sha256": "e4033e83fea2e65e87cdfb389180c1ab91e6911fa093423d5ad75f04bfc490e5",
+   "size": 13341733,
+   "sha256": "37a6312681cc5170a7c96142cea95970fad5a130ce1519026451838f1557babb",
    "permissions": [
     "ACCESS_BACKGROUND_LOCATION",
     "ACCESS_COARSE_LOCATION",
@@ -838,19 +849,8 @@
    "features": [],
    "icon": "UklGRvQDAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSFABAAABkGPbtmlbc+O90AhtuwwvdmXwbf+QlbFZARsX6cGan4/zWxGhsG3bxkq62wMaX4DPcQGomjt1vUzjlmJ8dvnoXBUQHVbHAwMHH1CGByvtgF9VEVV7EtKy3LZelmdGllcqEFZRwNhtMjXKYCl5dQxxlVwsMOEnpAaFqS8iYo7MKMdnET57baiQCSaZszAEDxeq7lMyyYz3q4KL2MeUoqTch+h6k8xUZVnS63DoU6/bHULVE5qujE+qZphTmJwz55gpK+O5G+rNjTJNWcYy5TH9lOe///oDXD8+/+rPadrj5+fV6zIXT6rXlQ7NqU+mq56ZCac9q8F27brkClxzOTfZPi/Uu4gl5brwEqILlXdUI+PVSu/gMVxgrpmFdngAHlMFWV+B/8K4MCXpi3g3hQB8HpK+jotdqxtH9Hwpr1cqEKR9NU2r+GoUfUEHp1f1BQFWUDggfgIAAHAOAJ0BKmAAYAA+USaQRaOiIZOc/Lg4BQS0gGnewHOLfcq7ffX0FfBXXHWyaZv+tXnf+nfYE/WPfQCPo/T0LSo7TwZH1P2jQ7eN5tCzMbP8qvXfjN9jW845a8AIwm4Wf+qIk+TlBafjn+StjOuoBWBzuJytmn1/C0yIQgAA/v86fsilfj8FZwrJxcXVz7MIAVjxogzwxzl3AQxXueb3ljeQP0hafiG0/EU4SGu6NCPYjAt8Ovc33EOiV2wufQdpoCLUkB5jzxD2/XgZo9C5GRHyLLdOPYWDqGFJgdH9JiMTfuDLzj4D9Z82ZtBsAuTGFjap0fZkrEs7LIpheUSrrNI0pp/2w7G10iyHBJR/mxhD6oht77ew1+Adsbvx+D4WpyCFKiUgUiArxjem5RW+uhFMxpA46EsPT99Edc+Vtx2GcL8ay+t9Sf8zLcytrZsPtBM2ot6W+FYd2vGXVvvl3ZhDc2VCYYP/Kv0Ieeq0HYtbqNcTIrrHlCsOiYQ5Vg9AnJVo/+LVGt5meBGCqRNcqQ2/rcvS2HelYaFMs7qi9K7cXe97yrD1oBQIPjWVxvQCn1vDFl3FL94fm4OLJgNFP7UArkoZUHSE3SYbANtx2CIjb7LF/4uGKyxlLogHpDBIsjRUQlmEgkZeypwowchX44r3z8cm5YVnQJzDFTeh3ABtAP2YI6o07PBDVzszXsPLV+lHUwgTOL8XP5Tbf0e+Kbvg4aY7CPEqYMmBy/2Cye4pzm2HK4n2aHKkNm5pQ9/ircfxYbNuCCa3p62q/b9vOpf4Aa/6Q2AUo58ehP8kxWY+sbJk3/EgWyeye9QAj+fPl8+YYLdhvXyrEJZcj8gA",
    "services": [],
-   "scanned": "2026-12-28",
-   "cert": "29cc0a6ad63c0e279f391d9b4747bc0474b8a3a3a7995d8e9946b9cba35cdda7",
-   "other": "קידוש לבנה",
-   "kinds": [
-    "Zmanim",
-    "Hebrew calendars"
-   ],
-   "more": [
-    "The chance of seeing the moon each night, based on several weather forecasts",
-    "The molad, and the earliest and latest times",
-    "Shows how each number was calculated"
-   ],
-   "released": "2026-12-17"
+   "scanned": "2026-12-29",
+   "cert": "29cc0a6ad63c0e279f391d9b4747bc0474b8a3a3a7995d8e9946b9cba35cdda7"
   },
   {
    "id": "shul-widget",
@@ -2679,18 +2679,32 @@
   {
    "id": "niggun",
    "name": "Niggun",
+   "other": "ניגון",
    "maker": "sh774",
    "section": "Music",
+   "kinds": [
+    "Music to stream"
+   ],
    "about": "Streams a selection of Jewish music. No adverts.",
-   "url": "https://github.com/adminsh774/niggun-android/releases/download/v2026.12.28.3/Niggun-2026.12.28.3.apk",
+   "more": [
+    "Over 2,000 singers",
+    "A Kol Isha filter, which you have to turn on in the settings",
+    "Shuffle, repeat and a sleep timer",
+    "An account is only needed to keep songs on several devices"
+   ],
+   "notes": [
+    "Turn on its Kol Isha filter in the settings"
+   ],
+   "released": "2026-12-29",
+   "url": "https://github.com/adminsh774/niggun-android/releases/download/v2026.12.29/Niggun-2026.12.29.apk",
    "package": "uk.sh774.niggun",
-   "code": 26122803,
-   "version": "2026.12.28.3",
+   "code": 26122901,
+   "version": "2026.12.29",
    "min": 24,
    "target": 34,
    "abis": [],
-   "size": 2123236,
-   "sha256": "32d83dfd738cfd14357cad2701c3baff4fbf6d09bb3d80ed89d79f66516dd267",
+   "size": 2123560,
+   "sha256": "f007c27d2588825c36105c91787573ff3b6bb00b624c9377e125ca47e65313aa",
    "permissions": [
     "ACCESS_COARSE_LOCATION",
     "ACCESS_FINE_LOCATION",
@@ -2706,25 +2720,8 @@
    "features": [],
    "icon": "UklGRiwDAABXRUJQVlA4ICADAABQEQCdASpgAGAAPlEmkEUjoiGWOkwwOAUEsROAMEFWqKGe+UhaNGY29HmO/WnJWvQA6VfycmZcG2fla+eCkPJg3oW1yuGSloO8ADHbsahT51g1qcjk2wyMOYeEvIg0OotRQ55o/RfzTVZ9TXHPZgCC3+sFIoauSmcFcmUeE868ejFixafIKEk3uH4plKB9XZlXvAAA/u2v24Nsf+5wP/cHH/uDj54gv71SVZSiRvFjX+WPKvrDZpxBVaU1ZjEPcyPNyl77XBkMO2KIe6EDpPl5g5+UhlnK1Ab9sCHqs+SvvNqUn2TL9sTCvhNNSGGwlAiUANDaTHao4uCzVwL/F35tP1f9BrQEEF/mnyO2SrRHkwfodvE7JxT++r8IWNO1TmhguZZkUAkfrnMOycZQliw0M9qwexZY3ooZ+XubiJ9wwfF5YHSXEZ8tgYsMPOqLjkH8htbQCjMJAyJfhoeUL76LP2Jtn/A8YjjzZ/Yow6DnbDWPWo97hvVPX11DMJuAXN4E/lPseS33I/49b9/8m6XXVrl3y1aetZLTL4awbuUa9COVemi1gDQf4edC5z/siMYo7NIHm+wGXgIjUPPV7WGg+OecbzvLGJ+ggpU6o0zWkqg17kRhO3UyxFpZbXEXQchYGTmDrmURt5dppnsa8Nb0WEKAiU6OXnziMopSG9GiqaTEBLQHHAAVGJpN2HN/n/9wt/HsXoADvbsgSO4J17v22AQTYCU4ehrS1jE7X1jrnSf3UykUR+rC9Db9CnTy2V2bdl4cynRWaXol32gn9IrVza/uCr9reoL+9Nfg7TYZX+xtZeY45vdEbDrG5P2K7iazQQQQOV/H+I4MJOo+IbfXc9oZPdF7nERZ+N9otjZqb+W+FmYoewSVMuSkFiNGbQBdjXa9B8RS7Vk1f0kPaj8db8/7hBl0M1VOqY38yEE3ht2CRT8kP1ed5i39xs/255/05KkDiBJuPMsG47/kk0Zam1NomG2te9IrJtKwvqCOrAsLSdI+sEyU2xTbWQBcIF9vDlWH8tt95RSERvXB0pZSEUVE6AiYR0SCO8I1sAAAAA==",
    "services": [],
-   "scanned": "2026-12-28",
-   "cert": "814af59346c515a705820d097cfc1061d0008a0e5f3b9784621ac984e6ceb0f9",
-   "other": "ניגון",
-   "kinds": [
-    "Music to stream"
-   ],
-   "more": [
-    "Over 2,000 singers",
-    "A Kol Isha filter, which you have to turn on in the settings",
-    "Shuffle, repeat and a sleep timer",
-    "An account is only needed to keep songs on several devices"
-   ],
-   "notes": [
-    "Turn on its Kol Isha filter in the settings"
-   ],
-   "released": "2026-12-28",
-   "news": [
-    "Release 2026.12.28.3: For you, Simcha sets, Family playlists, Smooth transitions, Your year in Niggun, Parsha and Yom Tov shelf, new release alerts, podcast Mark as played,..."
-   ]
+   "scanned": "2026-12-29",
+   "cert": "814af59346c515a705820d097cfc1061d0008a0e5f3b9784621ac984e6ceb0f9"
   },
   {
    "id": "yiddish24",
@@ -2922,8 +2919,6 @@
    "maker": "Vibe-coder-12",
    "section": "Tools",
    "about": "This store. No browser, links or adverts.",
-   "keypad": true,
-   "released": "2026-12-29",
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/apk-latest/KosherApps.apk",
    "package": "org.kosherapps",
    "code": 216,
@@ -2949,7 +2944,9 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1"
+   "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1",
+   "keypad": true,
+   "released": "2026-12-29"
   },
   {
    "id": "mahasrot",
