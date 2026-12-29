@@ -31,7 +31,7 @@ OUT = HERE.parent / 'app/src/main/assets/catalog.json'
 ICON = 96           # the smallest icon size wanted, in pixels
 MOST_ICON = 30_000  # bytes
 MOST_NEWS = 600     # letters
-NEW_DAYS = 30       # how long an app stays in the store's New list
+NEW_DAYS = 14       # how long an app stays in the store's New list
 
 
 def fetch(url, to=None):
