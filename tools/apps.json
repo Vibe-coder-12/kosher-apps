@@ -114,7 +114,10 @@
    ],
    "about": "A siddur in several nuschaos, a minyan finder for shuls worldwide, zmanim and a compass towards Yerushalayim.",
    "play": true,
-   "package": "com.shulert"
+   "package": "com.shulert",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/shulert.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "smart-siddur",
@@ -126,7 +129,10 @@
    ],
    "about": "A siddur that shows the tefillah for the day.",
    "play": true,
-   "package": "com.karriapps.smartsiddurlite"
+   "package": "com.karriapps.smartsiddurlite",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/smart-siddur.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "godaven",
@@ -138,7 +144,10 @@
    ],
    "about": "Finds minyanim near you.",
    "play": true,
-   "package": "com.godaven.app"
+   "package": "com.godaven.app",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/godaven.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "nexgen-siddur",
@@ -312,7 +321,10 @@
     "Shows adverts"
    ],
    "play": true,
-   "package": "com.mattaniahbeezy.icecreamsiddur"
+   "package": "com.mattaniahbeezy.icecreamsiddur",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/siddur-one.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "tfilon",
@@ -539,7 +551,10 @@
    ],
    "about": "A Jewish calendar.",
    "play": true,
-   "package": "com.kosherdev.simpleluach"
+   "package": "com.kosherdev.simpleluach",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/simple-luach.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "ovadiah-yosef",
@@ -572,7 +587,10 @@
    ],
    "about": "Puts the phone on vibrate when you come into shul, and turns the sound back on when you leave.",
    "play": true,
-   "package": "com.joshgrosinger.focused"
+   "package": "com.joshgrosinger.focused",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/focused.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "visible-zmanim",
@@ -841,7 +859,10 @@
    ],
    "about": "Candle lighting times for Shabbos and Yom Tov.",
    "play": true,
-   "package": "org.chabad.shabbattimes"
+   "package": "org.chabad.shabbattimes",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/chabad-shabbos.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "kosher-audio",
@@ -950,7 +971,10 @@
    ],
    "about": "The Kol Halashon library of shiurim.",
    "play": true,
-   "package": "com.khl.www2"
+   "package": "com.khl.www2",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/kol-halashon.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "all-daf",
@@ -965,7 +989,10 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "org.ou.all.daf"
+   "package": "org.ou.all.daf",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/all-daf.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "torahanytime",
@@ -980,7 +1007,10 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "com.torahanytime.betaapp"
+   "package": "com.torahanytime.betaapp",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/torahanytime.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "artscroll",
@@ -1010,7 +1040,10 @@
    ],
    "about": "Shiurim from the OU.",
    "play": true,
-   "package": "org.ou.torah"
+   "package": "org.ou.torah",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/ou-torah.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "chovos-hayom",
@@ -1221,7 +1254,10 @@
    ],
    "about": "Shiurim on Mishnayos.",
    "play": true,
-   "package": "org.ou.allmishna"
+   "package": "org.ou.allmishna",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/all-mishnah.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "all-parsha",
@@ -1234,7 +1270,10 @@
    ],
    "about": "Shiurim on the parsha.",
    "play": true,
-   "package": "org.ou.allparsha"
+   "package": "org.ou.allparsha",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/all-parsha.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "portal-daf",
@@ -1262,7 +1301,10 @@
    ],
    "about": "Daf Yomi shiurim.",
    "play": true,
-   "package": "com.realcleardaf.mobile"
+   "package": "com.realcleardaf.mobile",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/real-clear-daf.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "crc",
@@ -1289,7 +1331,10 @@
    ],
    "about": "Looks up products with an OU hechsher.",
    "play": true,
-   "package": "org.ou.kosherproducts"
+   "package": "org.ou.kosherproducts",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/ou-kosher.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "klbd",
@@ -1301,7 +1346,10 @@
    ],
    "about": "Searches the London Beth Din (KLBD) list of kosher products. Works offline on most phones.",
    "play": true,
-   "package": "uk.isitkosher.isitkosheruk"
+   "package": "uk.isitkosher.isitkosheruk",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/klbd.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "koshergator",
@@ -1316,7 +1364,10 @@
     "Shows adverts"
    ],
    "play": true,
-   "package": "com.kosherdev.koshergator"
+   "package": "com.kosherdev.koshergator",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/koshergator.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "star-k",
@@ -1328,7 +1379,10 @@
    ],
    "about": "Kashrus information from the STAR-K.",
    "play": true,
-   "package": "com.star_k"
+   "package": "com.star_k",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/star-k.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "kosher-news",
@@ -1466,7 +1520,10 @@
    ],
    "about": "News and podcasts in Yiddish.",
    "play": true,
-   "package": "com.yiddish24"
+   "package": "com.yiddish24",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/yiddish24.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "naki",
@@ -1478,7 +1535,10 @@
    ],
    "about": "Jewish audio programmes.",
    "play": true,
-   "package": "com.nakiradio.mobile"
+   "package": "com.nakiradio.mobile",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/naki.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "24six",
@@ -1490,7 +1550,10 @@
    ],
    "about": "Jewish music.",
    "play": true,
-   "package": "app.tfs.prod"
+   "package": "app.tfs.prod",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/24six.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "kosher-weather",
@@ -3555,7 +3618,10 @@
     "Some features have to be paid for"
    ],
    "play": true,
-   "package": "fm.jewishmusic.application"
+   "package": "fm.jewishmusic.application",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/zing.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "jstream",
@@ -3627,7 +3693,10 @@
     "Contains texts and translations of all kinds, not only heimish ones"
    ],
    "play": true,
-   "package": "org.sefaria.sefaria"
+   "package": "org.sefaria.sefaria",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/sefaria.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "yutorah",
@@ -3639,7 +3708,10 @@
    ],
    "about": "Over 450,000 shiurim to listen to, by speaker and subject.",
    "play": true,
-   "package": "org.yutorah.app"
+   "package": "org.yutorah.app",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/yutorah.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "dirshu",
@@ -3653,7 +3725,10 @@
    ],
    "about": "The day's learning and shiurim for Dirshu's daily Mishna Berura.",
    "play": true,
-   "package": "com.dirshu"
+   "package": "com.dirshu",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/dirshu.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "lakewood-daf",
@@ -3680,7 +3755,10 @@
    ],
    "about": "Shiurim on all of Shas, to stream or to save for listening offline.",
    "play": true,
-   "package": "com.app.shasilluminated"
+   "package": "com.app.shasilluminated",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/shas-illuminated.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "daf-hachaim",
@@ -3695,7 +3773,10 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "org.dafhachaim"
+   "package": "org.dafhachaim",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/daf-hachaim.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "itorah",
@@ -3714,7 +3795,10 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "com.itorah.app"
+   "package": "com.itorah.app",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/itorah.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "all-halacha",
@@ -3733,7 +3817,10 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "org.ou.allhalacha"
+   "package": "org.ou.allhalacha",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/all-halacha.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "tat-daily-dose",
@@ -3748,7 +3835,10 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "com.torahanytime.dailydose"
+   "package": "com.torahanytime.dailydose",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/tat-daily-dose.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "meaningful-minute",
@@ -3763,7 +3853,10 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "co.appventure.meaningfulminute.dev"
+   "package": "co.appventure.meaningfulminute.dev",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/meaningful-minute.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "eight-min-daf",
@@ -3790,7 +3883,10 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "mdy.shiurim.com"
+   "package": "mdy.shiurim.com",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/mdy.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "peninei-halacha",
@@ -3841,7 +3937,10 @@
     "Some shiurim are videos"
    ],
    "play": true,
-   "package": "org.chabad.android.DailyStudy"
+   "package": "org.chabad.android.DailyStudy",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/chabad-daily-study.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "chabad-org",
@@ -3856,7 +3955,10 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "org.chabad.mobile"
+   "package": "org.chabad.mobile",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/chabad-org.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "shazak-parsha",
@@ -3944,7 +4046,10 @@
    ],
    "about": "Finds minyanim and shuls near you.",
    "play": true,
-   "package": "com.dandodev.TfilaFinder"
+   "package": "com.dandodev.TfilaFinder",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/tfilafinder.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "tefilor",
@@ -3956,7 +4061,10 @@
    ],
    "about": "A siddur that shows what is said by the date, the time and the place, with zmanim, a luach and Tehillim.",
    "play": true,
-   "package": "com.siddurim.kavanathalev"
+   "package": "com.siddurim.kavanathalev",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/tefilor.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "klilat-yofi",
@@ -3969,7 +4077,10 @@
    ],
    "about": "Siddur, nusach Ashkenaz.",
    "play": true,
-   "package": "com.siddurim.klilat_yofi.ashkenaz"
+   "package": "com.siddurim.klilat_yofi.ashkenaz",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/klilat-yofi.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "toldot-siddur",
@@ -3985,7 +4096,10 @@
     "Krias Shema and bentching also in Russian letters"
    ],
    "play": true,
-   "package": "com.kosherdev.toldotsidur"
+   "package": "com.kosherdev.toldotsidur",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/toldot-siddur.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "qin-yid",
@@ -3997,7 +4111,10 @@
    ],
    "about": "Zmanim for your location, plain and quick, for Qin phones.",
    "play": true,
-   "package": "com.kosherqinphone.zmanim"
+   "package": "com.kosherqinphone.zmanim",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/qin-yid.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "hebdate",
@@ -4018,7 +4135,10 @@
     "Some features have to be paid for"
    ],
    "play": true,
-   "package": "com.lionscribe.hebdate"
+   "package": "com.lionscribe.hebdate",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/hebdate.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "smartlist",
@@ -4037,7 +4157,10 @@
     "Shows adverts"
    ],
    "play": true,
-   "package": "com.lionscribe.elist"
+   "package": "com.lionscribe.elist",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/smartlist.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "nedarim-plus",
@@ -4105,7 +4228,10 @@
     "Check each hechsher yourself"
    ],
    "play": true,
-   "package": "com.gokosher.app"
+   "package": "com.gokosher.app",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/gokosher.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "kehillafinder",
@@ -4121,7 +4247,10 @@
     "Check each hechsher yourself"
    ],
    "play": true,
-   "package": "com.kehillafinder.app"
+   "package": "com.kehillafinder.app",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/kehillafinder.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "torahapp",
@@ -4142,7 +4271,10 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "org.thetorahapp.thetorahapp"
+   "package": "org.thetorahapp.thetorahapp",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/torahapp.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "daf-23",
@@ -4159,7 +4291,10 @@
     "Slower or faster, from half speed to double"
    ],
    "play": true,
-   "package": "com.dafyomi23.android.daf"
+   "package": "com.dafyomi23.android.daf",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/daf-23.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "daf-mishnayos",
@@ -4176,7 +4311,10 @@
     "Shows siyumim around the world"
    ],
    "play": true,
-   "package": "dafhayomi.mishnayos.ace"
+   "package": "dafhayomi.mishnayos.ace",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/daf-mishnayos.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "taiglich",
@@ -4212,7 +4350,10 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "com.filteredtube.app"
+   "package": "com.filteredtube.app",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/lehallel.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "playtime613",
@@ -4229,7 +4370,10 @@
     "Some features have to be paid for"
    ],
    "play": true,
-   "package": "com.playtime613.app"
+   "package": "com.playtime613.app",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/playtime613.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "siddur-hayom",
@@ -4247,7 +4391,10 @@
     "Free, without adverts"
    ],
    "play": true,
-   "package": "com.siddurhayom.app"
+   "package": "com.siddurhayom.app",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/siddur-hayom.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "real-clear-mishnah",
@@ -4263,7 +4410,10 @@
     "Keeps count of what you have learned"
    ],
    "play": true,
-   "package": "com.realclearmishnah.mobile"
+   "package": "com.realclearmishnah.mobile",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/real-clear-mishnah.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "jtech-forums",
@@ -4558,7 +4708,10 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "com.kcm.fm"
+   "package": "com.kcm.fm",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/ams.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "kol-play",
@@ -4575,7 +4728,10 @@
     "Shows adverts"
    ],
    "play": true,
-   "package": "com.kolplay.app"
+   "package": "com.kolplay.app",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/kol-play.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "kikar-hashabbat",
@@ -4595,7 +4751,10 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "kikar.hashabat"
+   "package": "kikar.hashabat",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/kikar-hashabbat.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "bechadrei",
@@ -4616,7 +4775,10 @@
     "Readers can write comments"
    ],
    "play": true,
-   "package": "co.bhol.app"
+   "package": "co.bhol.app",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/bechadrei.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "jdn",
@@ -4636,7 +4798,10 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "co.il.jdn.new_app"
+   "package": "co.il.jdn.new_app",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/jdn.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "hamechadesh",
@@ -4656,7 +4821,10 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "com.hm_news"
+   "package": "com.hm_news",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/hamechadesh.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "hidabroot",
@@ -4670,7 +4838,10 @@
    ],
    "about": "A siddur, Tehillim, a daily halacha, questions and answers, and a podcast. In Hebrew.",
    "play": true,
-   "package": "com.hidabroot.hidabroot"
+   "package": "com.hidabroot.hidabroot",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/hidabroot.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "siduron",
@@ -4692,7 +4863,10 @@
     "In summer 2026 some users reported that parts of it did not always open"
    ],
    "play": true,
-   "package": "com.sidduron.siduronandroid"
+   "package": "com.sidduron.siduronandroid",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/siduron.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "oz-vehadar-sefard",
@@ -4729,7 +4903,10 @@
     "Some features have to be paid for"
    ],
    "play": true,
-   "package": "com.siddurim.klilat_yofi.sfard"
+   "package": "com.siddurim.klilat_yofi.sfard",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/klilat-yofi-sefard.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "tehillat-hashem",
@@ -4766,7 +4943,10 @@
     "Works offline"
    ],
    "play": true,
-   "package": "com.hafetzchaim.halachot"
+   "package": "com.hafetzchaim.halachot",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/chofetz-chaim.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "mishna-berura",
@@ -4784,7 +4964,10 @@
     "Search inside a siman"
    ],
    "play": true,
-   "package": "il.yahadut.mishnaberura"
+   "package": "il.yahadut.mishnaberura",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/mishna-berura.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "beit-knesset",
@@ -4801,7 +4984,10 @@
     "People add and correct the shuls themselves"
    ],
    "play": true,
-   "package": "com.minyan"
+   "package": "com.minyan",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/beit-knesset.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "mdy-hebrew",
@@ -4822,7 +5008,10 @@
     "Shows videos"
    ],
    "play": true,
-   "package": "mdy.shiurim.heb.com"
+   "package": "mdy.shiurim.heb.com",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/mdy-hebrew.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "kosher-gps",
@@ -4859,7 +5048,10 @@
     "Ask a Rav how far to rely on it"
    ],
    "play": true,
-   "package": "world.kusher.app"
+   "package": "world.kusher.app",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/kashrus-world.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "torahcalc",
@@ -4894,7 +5086,10 @@
     "It shows adverts."
    ],
    "play": true,
-   "package": "com.gematriyacalculator"
+   "package": "com.gematriyacalculator",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/gematria-grayt.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "gematria-plus",
@@ -4936,7 +5131,10 @@
     "Some features need a paid subscription."
    ],
    "play": true,
-   "package": "com.talicom.ez_maaser"
+   "package": "com.talicom.ez_maaser",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/ez-maaser.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "chabad-omer",
@@ -4949,7 +5147,10 @@
    "about": "Reminds you to count Sefiras Haomer, with the brocha and a thought for each day.",
    "more": [],
    "play": true,
-   "package": "org.chabad.OmerCounter"
+   "package": "org.chabad.OmerCounter",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/chabad-omer.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "eluna",
@@ -4962,7 +5163,10 @@
    "about": "Finds kosher restaurants in Israel by name or place.",
    "more": [],
    "play": true,
-   "package": "com.elunaKosher"
+   "package": "com.elunaKosher",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/eluna.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "shabbos-countdown",
@@ -4975,7 +5179,10 @@
    "about": "Counts down to candle lighting in large numbers.",
    "more": [],
    "play": true,
-   "package": "com.shabbos.countdown"
+   "package": "com.shabbos.countdown",
+   "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/shabbos-countdown.apk",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "direct": true
   },
   {
    "id": "reading-practice",
