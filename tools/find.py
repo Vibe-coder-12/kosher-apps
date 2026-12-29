@@ -6,14 +6,13 @@ like (WORDS), for those whose maker gave them the topic "kosher-apps", and for e
 already in the list. Those with an APK on their release page are written to new.txt in the folder, each only once:
 seen.txt there has the ones of earlier days. Nothing is added to the store by itself: a person looks at each app.
 """
-import datetime, json, re, sys, time, urllib.parse
+import datetime, json, os, re, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from make_catalog import fetch      # noqa: E402
-from look import API, with_apk      # noqa: E402
 
 DAYS = 21       # how far back; long enough for a repository that got its first APK some time after it was begun
 PLAIN = '''zmanim siddur sidur tehillim tehilim halacha halachic mishnah mishna mishnayos mishnayot gemara talmud daf-yomi
@@ -22,10 +21,45 @@ PLAIN = '''zmanim siddur sidur tehillim tehilim halacha halachic mishnah mishna 
     זמנים סידור תהילים תהלים הלכה משנה גמרא תורה שבת יארצייט מניין מנין "לוח שנה" שיעורים חרדי כשר נטפרי "מתמחים טופ" אידיש'''
 WITH = 'jewish hebrew kosher shiurim shiur omer rabbi dumbphone "flip phone" keypad dpad'      # too wide without "android"
 
+API = 'https://api.github.com/'
+APK = re.compile(r'\.(apk|xapk|apkm|apks)$', re.I)       # an app, or a bundle of its parts
+
 # What a page has to speak of to be worth a look; the searches also bring much that only has the same letters
 FRUM = re.compile(r'''zmanim|siddur|tehill?im|mishna|halach|gemara|talmud|daf.yomi|shabb[aoe]|kosher|frum\b|heimish|yiddish|torah|jewish|judaism
     |hebrew.calendar|minyan|luach|kashr|jtech|mitmachim|netfree|shiurim|chabad|סידור|תהילים|תהלים|זמני|הלכ|משנה|גמרא|תורה|שבת|חרד|כשר|נטפרי|שיעורי.תורה|לוח.שנה
     |אידיש|מתמחים.טופ|מניין''', re.I | re.X)
+
+
+def with_apk(repos):
+    """Names the APK files in the newest releases of many repositories (nothing is downloaded): a list of the
+    repository and the text about it, without those that have none."""
+    all = []
+    ask = """%s: repository(owner: "%s", name: "%s") { nameWithOwner description stargazerCount licenseInfo { spdxId }
+      about: object(expression: "HEAD:README.md") { ... on Blob { text } }
+      releases(first: 4, orderBy: {field: CREATED_AT, direction: DESC}) { nodes { tagName isDraft isPrerelease publishedAt
+        releaseAssets(first: 30) { nodes { name size downloadUrl downloadCount } } } } }"""
+    for i in range(0, len(repos), 40):
+        parts = [ask % ('r%d' % n, *re.sub(r'[^\w./-]', '', r).split('/')) for n, r in enumerate(repos[i:i + 40])]
+        req = urllib.request.Request(API + 'graphql', json.dumps({'query': '{' + ' '.join(parts) + '}'}).encode(),
+                                     {'Authorization': 'Bearer ' + os.environ['GH_TOKEN'], 'User-Agent': 'kosher-apps-catalog'})
+        try:
+            with urllib.request.urlopen(req, timeout=90) as r:
+                data = json.load(r).get('data') or {}
+        except Exception as e:
+            print('problem:', repos[i], e)
+            continue
+        for repo in filter(None, data.values()):
+            for rel in repo['releases']['nodes']:
+                files = [a for a in rel['releaseAssets']['nodes'] if APK.search(a['name'])]
+                if files and not rel['isDraft']:
+                    lines = [' '.join(['==', repo['nameWithOwner'], '|', str(repo['stargazerCount']), '|', str((repo['licenseInfo'] or {}).get('spdxId')), '|',
+                                       (repo['description'] or '').replace('\n', ' ')[:200], '|', rel['tagName'], (rel['publishedAt'] or '')[:10],
+                                       'prerelease' if rel['isPrerelease'] else ''])]
+                    lines += [f"{a['downloadUrl']} {a['size']} {a['downloadCount']}" for a in files[:8]]
+                    lines.append('   ' + re.sub(r'<[^>]+>|https?://\S+|\s+', ' ', (repo['about'] or {}).get('text') or '')[:1500])
+                    all.append((repo['nameWithOwner'], '\n'.join(lines)))
+                    break
+    return all
 
 
 def words(s):

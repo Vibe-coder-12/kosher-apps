@@ -1,20 +1,31 @@
 name: Suggest an app
-description: For the developer of a heimish app, or someone who knows of one
+description: Your own app, or one that you know of
 title: "App: "
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. The store takes apps made for the frum community, and simple tools that suit a frum home or a keypad phone.
+        It does not take browsers, open chats or other app stores. Everybody can read what you write here.
   - type: input
     id: page
     attributes:
-      label: The app's page on GitHub
-      description: The page of the developer, with the APK under "Releases".
+      label: Where is the app?
+      description: The developer's own page, with the APK file. On GitHub, the file should be under "Releases".
+      placeholder: https://github.com/name/app
     validations:
       required: true
   - type: textarea
     id: about
     attributes:
-      label: What it does
+      label: What does the app do?
   - type: textarea
     id: know
     attributes:
-      label: What to know before installing
-      description: Such as adverts, payment, pictures or video, or whether it works with keys.
+      label: What should people know before installing?
+      description: For example adverts, payment, pictures or video, and whether it works with a keypad.
+  - type: dropdown
+    id: whose
+    attributes:
+      label: Did you make this app?
+      options: ["Yes", "No"]

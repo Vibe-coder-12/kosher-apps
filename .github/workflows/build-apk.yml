@@ -6,7 +6,7 @@ name: Build APK
 on:
   push:
     branches: ['**']
-    paths-ignore: ['**.md', 'LICENSE', 'tools/**', '.github/workflows/catalog.yml', '.github/workflows/look.yml', '.github/workflows/find.yml', '.github/ISSUE_TEMPLATE/**']
+    paths-ignore: ['**.md', 'LICENSE', 'tools/**', 'docs/**', '.github/workflows/catalog.yml', '.github/workflows/find.yml', '.github/ISSUE_TEMPLATE/**']
   workflow_dispatch:
 
 permissions:
@@ -69,8 +69,10 @@ jobs:
         run: |
           gh release delete apk-latest -y --cleanup-tag || true
           gh release create apk-latest out/KosherApps.apk LICENSE THIRD-PARTY.md \
-            --title "Latest APK" --target "${{ github.sha }}" --prerelease \
-            --notes "Built from ${{ github.ref_name }} at ${{ github.sha }} (run ${{ github.run_number }})."
+            --title "Kosher Apps 1.0.$((GITHUB_RUN_NUMBER + 200))" --target "${{ github.sha }}" --latest \
+            --notes "**Download \`KosherApps.apk\` below**, on your phone, and open it to install. For Android 5 or newer. It installs over an older version, and nothing is lost.
+
+          What the store does, pictures and questions: https://github.com/$GITHUB_REPOSITORY"
 
       - name: Save the log of a failed build
         if: failure() && hashFiles('build.log') != ''

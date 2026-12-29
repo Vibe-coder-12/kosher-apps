@@ -1,58 +1,107 @@
-# Kosher Apps
+<p align="center"><img src="icon.png" width="96" alt="The Kosher Apps icon"></p>
+<h1 align="center">Kosher Apps</h1>
+<p align="center">An app store for Android with apps for the frum community:<br>
+siddurim, zmanim, shiurim, kashrus, music, news, maps, keyboards and tools.</p>
+<p align="center"><b><a href="https://github.com/Vibe-coder-12/kosher-apps/releases/download/apk-latest/KosherApps.apk">⬇ Download Kosher Apps</a></b><br>
+Free · Android 5 or newer · smartphones and keypad phones · less than 1 MB</p>
 
-An Android store of heimish apps, and apps made to suit a frum home: siddurim, zmanim, shiurim, kashrus,
-news, music, keyboards, maps and tools. No adverts, no links and no browser.
+<p align="center">
+<img src="docs/home.png" width="200" alt="The first page, with a coloured tile for each section">
+<img src="docs/list.png" width="200" alt="The list of zmanim apps, each with an Install button">
+<img src="docs/app.png" width="200" alt="The page of one app, with its details and safety scan">
+<img src="docs/search.png" width="200" alt="A search for siddur">
+</p>
 
-## Download
+The store has more than 170 apps that you can install, made by heimish developers or adapted for a frum
+home, and lists about 100 more that are only in Google Play. The store itself has no adverts, no links
+and no browser, and it does not need Google Play or an account.
 
-[KosherApps.apk](https://github.com/Vibe-coder-12/kosher-apps/releases/download/apk-latest/KosherApps.apk) (Android 5 or newer)
+## How to install
 
-To install, open the download link on the phone and open the file. Android may ask to allow installing
-from the browser, and later to allow Kosher Apps to install apps.
+1. On your phone, open the [download link](https://github.com/Vibe-coder-12/kosher-apps/releases/download/apk-latest/KosherApps.apk).
+2. Open the downloaded file, `KosherApps.apk`. If Android asks, allow your browser to install apps.
+3. Open Kosher Apps, choose an app and press **Install**. The first time, Android asks you to allow Kosher Apps to install apps.
+
+After that, the store updates itself like any other app in it.
 
 ## What it does
 
-- **Sections and search**, in English and Hebrew, also with other spellings.
-- **Choose apps:** show only apps that were made for your phone, work with a keypad, fit your phone, don't use the internet, are small, or are only in Google Play.
-- **Details of each app:** version, size, what it can ask to use, and whether it fits your phone. "More details"
-  has what the app does, what is new in it and where it comes from.
-- **New:** a list of the apps that came into the store lately.
-- **Safety scan:** every app's file is scanned before it comes into the list, and again every week: for viruses (ClamAV),
-  spying apps (Echap's list) and addresses of bad websites. The app's page shows the day, and also whether there is code for adverts or for
-  counting its use in it. An app in which something harmful is found is taken out, and the store tells whoever has it.
-- **Similar apps:** a siddur's page leads to the other siddurim, a zmanim app's to the other zmanim apps, and so on.
-- **Who made it** is on every app, with whose work it is built on, and there is a list of all the developers.
-- **Install, open and remove.** The file comes straight from the page or website where the app's maker publishes it,
-  or, for a few apps with a free licence, from the [free-apps](https://github.com/Vibe-coder-12/kosher-apps/releases/tag/free-apps)
-  release here. It is installed only if it has the signature written in the list.
-- **Updates:** one tap for all, a notification, or by itself on Android 12 and newer where Android allows
-  it. Nothing is done by itself on Shabbos or Yom Tov.
-- **New apps** on GitHub are looked for every day, and added after somebody has looked at them. Developers: give your
-  repository the topic `kosher-apps`, or fill in the "Suggest an app" form under Issues.
-- **Google Play:** apps that only Google Play has are opened there. On a phone without Google Play they have a section of their own.
-- **Keypad phones:** 2/8 move, 4/6 change tab (4 goes back from an app's page), OK or 5 opens, 1/3 jump, 0 looks for newer versions,
-  # searches, Menu opens the settings.
+- **Sections and search**, in English and Hebrew. The search also understands other spellings.
+- **Shows what works on your phone.** Every app's page says whether it fits your phone, its size and what it can use.
+- **Choose which apps to show:** made for your phone, works with a keypad, no internet, small, and more.
+- **Updates** with one press. You can also get a notification, or on Android 12 and newer let the store install updates by itself where Android allows it.
+- **Similar apps, all developers, and new apps**, each in a list of its own.
+- **Shabbos and Yom Tov:** the store does not check for updates by itself.
 
-Nobody has checked every zman, halacha or text in the apps.
+## On a keypad phone
 
-**Makers:** to have your app added, changed or taken out, please open an issue on this repository.
+<p>
+<img src="docs/keypad-home.png" width="220" alt="The first page on a small keypad phone">
+<img src="docs/keypad-list.png" width="220" alt="A list of apps on a small keypad phone">
+<img src="docs/keypad-app.png" width="220" alt="An app's page on a small keypad phone">
+</p>
 
-## What is in this repository
+| Key | What it does |
+|---|---|
+| 2 and 8 | Up and down |
+| 4 and 6 | Change tab. On an app's page, 4 goes back |
+| 5 or OK | Open or choose |
+| 1 and 3 | Jump up or down |
+| 0 | Check for updates |
+| # | Search |
+| * | Choose which apps to show |
+| Menu | Settings |
+
+## Questions
+
+**Where do the apps come from?**
+Each app is downloaded from the page where its own developer publishes it. A few apps with a free licence come from
+[this repository](https://github.com/Vibe-coder-12/kosher-apps/releases/tag/free-apps), with their source code.
+Before installing, the store checks that the file has its developer's signature.
+
+**Are the apps checked?**
+Every app that the store installs is scanned for viruses and spyware before it is added, and again every week.
+Nobody has checked every zman, halacha or text in the apps. For halacha, ask your Rav.
+
+**Are all the apps free, and without adverts?**
+Not all. The store has no adverts, but some of the apps have adverts or ask for payment. Where this is known, the app's page says so.
+
+**Why can't I install some of the apps?**
+Some developers publish their app only in Google Play. The store lists those apps, and they open in Google Play if your phone has it.
+
+**The store does not install on my phone.**
+Some phones, such as several LG flip phones, only allow apps chosen by the maker of the phone or the network. The store cannot change that.
+
+**How often is the list updated?**
+The store looks for new versions of the apps every six hours. New apps are added after somebody has looked at them.
+
+## Suggest an app, or report a problem
+
+Open the [forms page](https://github.com/Vibe-coder-12/kosher-apps/issues/new/choose) (this needs a free GitHub account):
+
+- **Suggest an app:** your own, or one that you know of.
+- **Report a problem:** something that does not work, or a wrong detail about an app.
+- **Developers:** use the same page to have your app changed or taken out. If your app is on GitHub, you can also give its
+  repository the topic `kosher-apps`, and it will be found.
+
+## For programmers
 
 | File or folder | What it is |
 |---|---|
+| `app/src/main/java/org/kosherapps/` | The store's code (Java, no libraries) |
+| `app/src/main/assets/catalog.json` | The list that the store shows. Phones download it from here |
 | `tools/apps.json` | The list of apps, written by hand |
-| `tools/make_catalog.py` | Looks up the newest versions, checks them and makes `catalog.json` |
-| `tools/share_free.py`, `tools/free.txt` | Passes on apps whose free licence allows it, with their source code |
+| `tools/make_catalog.py` | Finds the newest versions, checks them and makes `catalog.json` |
 | `tools/scan.py` | The safety scan |
-| `tools/look.py`, `tools/look.txt` | Looks at makers' pages for apps that could be added |
-| `app/src/main/assets/catalog.json` | The list the store shows; the phones download it from here |
-| `app/src/main/java/org/kosherapps/` | The store's code (Java) |
-| `.github/workflows/` | How GitHub builds the APK, and updates the list every six hours |
+| `tools/find.py` | Finds new apps on GitHub, for somebody to look at |
+| `tools/share_free.py`, `tools/free.txt` | Puts the apps with a free licence on the `free-apps` release |
+| `.github/workflows/` | How GitHub builds the store and updates the list |
+| `docs/` | The pictures on this page |
 | `CLAUDE.md` | Technical notes |
-| `LICENSE`, `THIRD-PARTY.md` | The licence, and what belongs to others |
 
 ## Copyright
 
-Copyright (C) 2026 Vibe-coder-12. All rights reserved. You may download the finished store and run it for
-personal use. The full terms are in [LICENSE](LICENSE). The apps in the list belong to their makers.
+Copyright (C) 2026 Vibe-coder-12. All rights reserved. You may download the finished store and use it for free for
+personal use. The full terms are in [LICENSE](LICENSE), and what belongs to others is in [THIRD-PARTY.md](THIRD-PARTY.md).
+
+Each app belongs to its developer. The developers have not approved or sponsored this store.

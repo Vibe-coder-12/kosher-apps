@@ -1,0 +1,21 @@
+name: Report a problem
+description: Something does not work, a detail is wrong, or your app should be changed or taken out
+title: "Problem: "
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+      description: If it is about one app, write its name. Everybody can read what you write here.
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Which phone do you have?
+      description: The model and Android version, if the problem is on your phone.
+  - type: input
+    id: version
+    attributes:
+      label: Which version of Kosher Apps?
+      description: It is at the top of the About page, in Settings.
