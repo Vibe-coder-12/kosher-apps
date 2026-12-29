@@ -2922,8 +2922,6 @@
    "maker": "Vibe-coder-12",
    "section": "Tools",
    "about": "This store. No browser, links or adverts.",
-   "keypad": true,
-   "released": "2026-12-29",
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/apk-latest/KosherApps.apk",
    "package": "org.kosherapps",
    "code": 215,
@@ -2949,7 +2947,9 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1"
+   "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1",
+   "keypad": true,
+   "released": "2026-12-29"
   },
   {
    "id": "mahasrot",
@@ -8747,6 +8747,1221 @@
    ],
    "play": true,
    "package": "world.kusher.app"
+  },
+  {
+   "id": "torahcalc",
+   "name": "TorahCalc",
+   "maker": "Fresh Idea",
+   "section": "Torah and Shiurim",
+   "kinds": [
+    "Words and gematria",
+    "Zmanim"
+   ],
+   "about": "Calculators for learning and everyday use: gematria, halachic measures, zmanim, molad and the Hebrew date.",
+   "more": [
+    "Gematria in 25 ways, and a search by gematria",
+    "Changes measures from Tanach and the Gemara into modern ones",
+    "Date converter, Yomim Tovim, Sefiras Haomer and Daf Yomi"
+   ],
+   "play": true,
+   "package": "com.freshidea.newtorahcalc",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "gematria-grayt",
+   "name": "Gematria Calculator",
+   "other": "מחשבון גימטריא",
+   "maker": "Grayt Apps",
+   "section": "Torah and Shiurim",
+   "kinds": [
+    "Words and gematria"
+   ],
+   "about": "Works out the gematria of a word or phrase in 20 ways, and finds words and pesukim in the Torah with the same gematria.",
+   "more": [],
+   "notes": [
+    "It shows adverts."
+   ],
+   "play": true,
+   "package": "com.gematriyacalculator",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "gematria-plus",
+   "name": "Gematria+",
+   "maker": "Sagital",
+   "section": "Torah and Shiurim",
+   "kinds": [
+    "Words and gematria"
+   ],
+   "about": "Works out the gematria in 10 ways while you type, and compares two phrases. In Hebrew and English.",
+   "more": [
+    "Shows the value of each letter",
+    "Finds words with the same gematria",
+    "Has a Hebrew keyboard, favourites and a history"
+   ],
+   "notes": [
+    "It shows adverts, but not on Shabbos or Yom Tov."
+   ],
+   "play": true,
+   "package": "www.sagital.net",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "ez-maaser",
+   "name": "EZ-Maaser",
+   "maker": "Talicom",
+   "section": "Tools",
+   "kinds": [
+    "Money and maaser"
+   ],
+   "about": "Keeps track of your income and tzedakah, and works out how much maaser or chomesh is left to give.",
+   "more": [
+    "Business expenses can be taken off",
+    "Your information stays on your phone"
+   ],
+   "notes": [
+    "Some features need a paid subscription."
+   ],
+   "play": true,
+   "package": "com.talicom.ez_maaser",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "chabad-omer",
+   "name": "Omer Counter by Chabad.org",
+   "maker": "Chabad.org",
+   "section": "Siddur and Tehillim",
+   "kinds": [
+    "Brochos and the Omer"
+   ],
+   "about": "Reminds you to count Sefiras Haomer, with the brocha and a thought for each day.",
+   "more": [],
+   "play": true,
+   "package": "org.chabad.OmerCounter",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "eluna",
+   "name": "eLuna Kosher Restaurants",
+   "maker": "eLuna",
+   "section": "Kashrus",
+   "kinds": [
+    "Kosher places"
+   ],
+   "about": "Finds kosher restaurants in Israel by name or place.",
+   "more": [],
+   "play": true,
+   "package": "com.elunaKosher",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "shabbos-countdown",
+   "name": "Shabbos Countdown",
+   "maker": "Tiferes",
+   "section": "Zmanim and Luach",
+   "kinds": [
+    "Zmanim"
+   ],
+   "about": "Counts down to candle lighting in large numbers.",
+   "more": [],
+   "play": true,
+   "package": "com.shabbos.countdown",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "reading-practice",
+   "name": "Korim BeKef: Reading Practice",
+   "other": "קוראים בכיף",
+   "maker": "Yarom1",
+   "section": "Tools",
+   "kinds": [
+    "For children"
+   ],
+   "about": "Helps children learn to read Hebrew: the phone reads each line aloud, then the child reads it. In Hebrew.",
+   "more": [
+    "41 short pieces in five levels, with or without nekudos",
+    "Reading games and medals",
+    "Parents can add texts of their own, for several children",
+    "Does not use the internet"
+   ],
+   "notes": [
+    "Reading aloud needs a Hebrew voice on the phone."
+   ],
+   "released": "2026-11-06",
+   "url": "https://github.com/Yarom1/Reading-Practice/releases/download/v1.0.21/korim-bekef-1.0.21.apk",
+   "package": "com.korimbekef.reading",
+   "code": 121,
+   "version": "1.0.21",
+   "min": 26,
+   "target": 36,
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+   ],
+   "size": 2063165,
+   "sha256": "1efc00ae9e7b2650e534a2e665f140c554c3d1013fb88699275c5a95386c65ee",
+   "permissions": [],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-29",
+   "cert": "2dba944cd2748b9eae0c8703cd154376f81386baded6b3edf4b985570baf52b3",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "hebrew-word-clock",
+   "name": "Hebrew Word Clock",
+   "other": "שעון מילים עברי",
+   "maker": "bnayahu",
+   "section": "Tools",
+   "kinds": [
+    "Hebrew calendars"
+   ],
+   "about": "A clock for the home screen that writes the time in Hebrew words, with nekudos.",
+   "more": [
+    "Choose whether it also says morning, afternoon or night",
+    "The size and colours fit your home screen by themselves"
+   ],
+   "released": "2026-02-22",
+   "url": "https://github.com/bnayahu/hebrew-word-clock/releases/download/1.0.2/hebrew-word-clock.apk",
+   "package": "com.jbworks.wordclock",
+   "code": 1,
+   "version": "1.0",
+   "min": 31,
+   "target": 34,
+   "abis": [],
+   "size": 10271279,
+   "sha256": "7578506add09bbba564f4c3b39b860b8d4f5f98828218703671deba7b1cde194",
+   "permissions": [
+    "ACCESS_NETWORK_STATE",
+    "FOREGROUND_SERVICE",
+    "RECEIVE_BOOT_COMPLETED",
+    "SCHEDULE_EXACT_ALARM",
+    "USE_EXACT_ALARM",
+    "WAKE_LOCK"
+   ],
+   "features": [],
+   "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAI7ElEQVR42u1dW2xUxxn+/n/OObveXV/CNVyCbdQ2iKIoUkRJ81BIIY2KlD4E4YCaSm2aioii5qXXJ3AfqkStKqgoaZOqTyVRbNGoqRqEWiVW1FYUlapVQiUaYm5RIMYGg+317jln/r8Pu2tutjHYPrvG80n7YJ3VnPH3zfy3mdkhTAQdatBGtvJn6+6BherT48r0RRbbrEoLibEIQBNmB/pVcI5IP4HxTqnI2zykh7q/V98zFmdjgcZ9qlp6TqQAsPxXhSfF8FZExbVsgvnkB1AbA2KhYgGV2UE/MYgNwAZkPGgUQuJiD3lBF6l9vfu57O9H4+/2BNjcYdDZZgGg5eXBx0m8H7EfrAUTNCxA40gBCAgEBYGIMJugqiAoFAqAyQuIghQgConDLrXxC6e25w7dyOXEBNj5jof2R+Nlv7jUyp6/hz3/CTI+pDgolRfOOsInIkh5QHIqx2ojqLVvsgzv+PDbc8+OZZJoLHu/bF//Q8bUdXIqaJX8QIl4IuOYnpAYFgQymXq2xfADa4e3ntnedHQ0EWg08pv39m00Qf1+EDVpmI9B7DlW70QHiTnIelDpt+HAV0/vmPvWjSLwVbOjjDayS3f3rWIv8xqAJg3z1pE/CV9N7Gk4ZAE0GT/76n17Bz6LNrLYqXz9DCh760/9dmCeLfK7FKRXaHHIlly9w+SnglhKZY2Ehf96KVl34pn63kp0VFJiFwhEGhX0Fc5kV2g4FDvypzRsNVrMxyaTXRkV5BUQKXaVBj9VbNLyfYNfRir9lhaGLQiO/GmZCbCUrjMoFjZ2b88dRIcagio99PJRrzf6zN+8dGa1FIcExOzYmhZTJJzOclzIHzk9v/4RbIYwiLTX3r/ZZLKrrSN/uk0R28KQmLrM51r6BjeN+AACthCxEsZOmR2mSAOQEhmF4mkAoOa9g/cyyTHy/DlqIwVchjvd2QEZn9TGfSK0ipntRgrSc9TG4shPJjtQGwv5qbkMu5EB2gD2K7UMh4TqRmR8gHgdq9JSSAwQ3OhP0hHYGAq0sEIXQC2gToAE8wGCWih0ATNooVoLV15O1A2QWgsGLfQAbazWShbVzICsSlIGQBu9aox8ohL5sQDVdv1EgMclERLvCxF51fiHYwuEorgnTfC4uvMgsopLBUXKo5IQCYvgVYP8+oDw/c+nsL7FoDGorgD9RcWfT1r89HARgxHgm2RFSFQAVUCh2PNYGutbamOdJxcQvvEA474GwjN/KiQ+AxIrvBkC8pHikaUe1rd4sAqIlm1vFT+igFVgQ4uHNUsM8pHC0F06A6wCi7MELUdAXANhENHVgbA4S7B36wyoQGoo/LwxJK5Gv1ztv8pwAjgBnAAOTgAngEOVULPbDqeyOFYp/jkBbjcuJzcDEoeU7eK/ewS/ez9CMIniGBEQWuDpVT4eXMAjbTsBxjM95TrFiYuCvf8MkQlKpYI7cnAE5EPg4cUGDy7gkbadABNANgCWNzHq/MkJMByV2nImaIKoVCIfa/Fw5OtTs0c47dF1bTsBxol8RjrGpVr9dLRNToCxI5+Z2PZdI0AhBiKZvg1KCsBnQtpzAlwfemrJYf74r0V0Ho/QGEz9wogh4HKo2LzCx0/Wpkbe6QS4Bj1Dgg8vCe5JT48AlwqKnnxtneavCQEqGe+GVg/1KULGpzsOPcfNCSLFmiXmunc6Aa5xkFtW+tiy0p/xDn/mhqE69jZBKxPfQkgADI/9rJZqTLUVho5TtbxbD83W9Cn4SukmEuCPH0QIpVRM03FGvgAIGHji0z58vtqGE2ASKMaKH3aF6C8ofC6RPOosKYvVlCZ8qdWDH9R+PdutiLkZcGukPMIL64LbMkEpj5wAUxUq+gw8eb8/qTacAJOEVdxWHGpmyHLmjBHA0AwYzs4JOwFmNGbF7uhaPo8fV6FvifkAUSAwwLFeGal0xlJ9sy4APCr15b0LgpSZ+kpsTcwABVDnEd6/YPHLoyG4fDzUVPnjc6kG9dK/Qhzvs0h7yZ4bTjQKEgXqfMKLh0OcvCxYvciAq7htUAGIAIc/tjhwPEbaT3b0AwC17htI3PIRgCuhgmj8zDaJflTOhzUEVJV+eNUaeU0pQi34Y7o20ZtNiZh1v07k8gAngIMTwAngBHBwAjgBHJwATgAHJ4ATwMEJ4ARwSFYART/I6ZA4iAFFPyvhPBnjfr4+SagqGQMlnGcoLoAMUBvrI7Nk9ENBBqR6nhXoJuOhfEmnQyIzAErGgwCnGSpdGofOISfsezUOAdUuVt8ckqjYB8+n2t42dfc4AHg+aVS8qL45xGe25c4R0T84SCsU4giadvMjHKRVgb+f2ZY7VzI7Kq9BLSnU3aKRgPmHWlKS/eU8QOlkT8Or8XD+iElnGSpuFkwb+yImlaV4OH/k9LzGTqgSoxOMdhJDvEvL/sExNU2DH6xKIEO8C21k0QnmygXD3dtzB21h8A+czRmoxo6vKYaIcDZnZHjoje7tuYOVC7RvutA5LnIXB+mV7kLnKTU9lQudj8V+/IWPnm28VErIKhc6ly8YPvHNhgtWtA1x3E9BnYGKdexNAflBnYGNLlvRpz76VtPFygXa1ydf7SToUHN2R/0xKQ4+pdA+TuUMxIkwCbNjOZUzUL0ohWLb2R31x9ChBu0kV6sSN6J8w/aS3RcfCNLp/ZyqWyX5AQuAQK5sOsFcSwAoZ+qNFgrvSTT8tVPfmfOfCrfXfnX0uL/8xXv3fDy/Lmj4DaezX9HYQqO8lGtG7G7eu4l0BSAgEPkZJs9ACkNvDodXnj3//OILo5E/tgDXiAAAzS8VtzLr8+yn1oAADYtQGwIKW/rtFy0fIp0toqiWc6rS6QKCIROAghSggA0LRwD9+annMq+XuOwwaGsb1ZTTLd4z4iyAndz66x9sAniTxuE68oKFHKSgVgCxUImB2eIu2IDYA4wBMUPCIjQOPyE/6ILKgZPbXjwAtMvNHN6uABXsVA/tNJIbLPrZlXlBhjaAzcMstllVl4HQTKC5s2T894L0NIHOCMwZwB5O5fUv//tuQ+9Vzt7x0P7oLfOp/wMnJftDwTVKNgAAAABJRU5ErkJggg==",
+   "services": [],
+   "scanned": "2026-12-29",
+   "cert": "bc413341e0b6aa39a3da29a767138fe0b2fb71ab0179c2da86939744dafedadc",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "ani-parve",
+   "name": "Ani Pareve",
+   "other": "אני פרווה",
+   "maker": "s0586002009-create",
+   "section": "Tools",
+   "kinds": [
+    "Kosher timers"
+   ],
+   "about": "Counts down the time between fleishig and milchig, and between milchig and fleishig, for each person. In Hebrew.",
+   "more": [
+    "Several people at once, each with their own waiting time",
+    "Can be started late, for a meal that has already ended",
+    "A widget for the home screen",
+    "Does not use the internet"
+   ],
+   "notes": [
+    "Ask your Rav how long to wait."
+   ],
+   "released": "2026-10-14",
+   "news": [
+    "כרטיסי בשרי וחלבי: זמן ההמתנה מוצג בשורות נפרדות (כותרת, שעות ודקות) כדי למנוע חיתוך אנכי.",
+    "שני כרטיסי האוכל שומרים על רוחב שווה וגובה מינימלי אחיד; הגובה יכול לגדול בהתאם לגודל הגופן ולתוכן.",
+    "שופרו הריווח והתאמת הגופן בבוררי \"מראה האפליקציה\" ו\"מראה הווידג'ט\", כולל \"לפי המכשיר\".",
+    "תוקן מסלול החזרה: עזרה < הגדרות < מסך ראשי; חזרה מהמסך הראשי יוצאת מהאפליקציה.",
+    "לא שונו מפתחות אחסון או לוגיקת הטיימרים, העצירה, ההתראות, הווידג'ט והאנשים."
+   ],
+   "url": "https://github.com/s0586002009-create/par/releases/download/build-207/ani-parve.apk",
+   "package": "il.co.aniparve",
+   "code": 14,
+   "version": "2.63",
+   "min": 21,
+   "target": 35,
+   "abis": [],
+   "size": 828489,
+   "sha256": "d4798ba1852dc7934c5b2aa6a7b1461c4b3f6e51c361bc46d17c9300b59cc97c",
+   "permissions": [
+    "POST_NOTIFICATIONS",
+    "RECEIVE_BOOT_COMPLETED",
+    "REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+    "SCHEDULE_EXACT_ALARM",
+    "USE_EXACT_ALARM",
+    "VIBRATE"
+   ],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-29",
+   "cert": "892fbc1080625bb1ec26e5ec3fcb96441f190a596c1a7f27f96746c5e8639a42",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "dumberkit-calculator",
+   "name": "DumberKit Calculator",
+   "maker": "lbockaj",
+   "section": "Tools",
+   "kinds": [
+    "Calculators"
+   ],
+   "about": "A calculator for keypad phones: type the sum with the number keys. Also changes units and currencies.",
+   "more": [
+    "Keeps a history",
+    "Works on phones such as the Qin F21",
+    "The touch screen is switched off in the app, so nothing is pressed by accident"
+   ],
+   "credit": "Built on Fossify Calculator.",
+   "keypad": true,
+   "released": "2026-12-05",
+   "news": [
+    "Small fixes for DumberKit: Calculator, a calculator, unit and currency converter for keypad phones.",
+    "A dialog opened right at the start shows the focused button right away, framed in the app's color",
+    "Faster start: no app icon over the whole screen, and one screen less on the way"
+   ],
+   "url": "https://github.com/lbockaj/DumberKit-Calculator/releases/download/v1.1.1/dumberkit-calculator.apk",
+   "package": "com.dumberkit.calculator",
+   "code": 4,
+   "version": "1.1.1",
+   "min": 26,
+   "target": 36,
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+   ],
+   "size": 3180668,
+   "sha256": "e30514e59539c5a7736d5fdc699909f6dd7a679cd4b2dc7ca285fe6f83ac7c44",
+   "permissions": [
+    "INTERNET"
+   ],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-29",
+   "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "dumberkit-calendar",
+   "name": "DumberKit Calendar",
+   "maker": "lbockaj",
+   "section": "Tools",
+   "kinds": [
+    "Calendars and clocks"
+   ],
+   "about": "A calendar for keypad phones that shows the calendars already on the phone, and adds events to them.",
+   "more": [
+    "The events of each day in a list, or a whole month",
+    "Reminders",
+    "The touch screen is switched off in the app, so nothing is pressed by accident"
+   ],
+   "credit": "Built on Fossify Calendar.",
+   "keypad": true,
+   "released": "2026-12-06",
+   "news": [
+    "Shows all the calendars of the phone (Google, DAVx5, other accounts), also ones added later",
+    "New events are saved into them, so other apps see them too",
+    "A phone without any calendar gets one of its own, \"Phone\"",
+    "Split by days (Today, Tomorrow, the dates), each with a dot in its calendar's color, the time and the place",
+    "+ in the top bar adds an event, holding OK edits, duplicates, shares or deletes one",
+    "Goes to a date, back to today, search through titles, places and descriptions"
+   ],
+   "url": "https://github.com/lbockaj/DumberKit-Calendar/releases/download/v1.0.0/dumberkit-calendar.apk",
+   "package": "com.dumberkit.calendar",
+   "code": 1,
+   "version": "1.0.0",
+   "min": 26,
+   "target": 36,
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+   ],
+   "size": 6539285,
+   "sha256": "262cc44e668b50e6f61e3fd3ccf8bd3752c9a53c9df69de29d67543cfdb9f4c2",
+   "permissions": [
+    "FOREGROUND_SERVICE",
+    "POST_NOTIFICATIONS",
+    "READ_CALENDAR",
+    "READ_CONTACTS",
+    "READ_EXTERNAL_STORAGE",
+    "RECEIVE_BOOT_COMPLETED",
+    "SCHEDULE_EXACT_ALARM",
+    "USE_EXACT_ALARM",
+    "VIBRATE",
+    "WAKE_LOCK",
+    "WRITE_CALENDAR",
+    "WRITE_EXTERNAL_STORAGE"
+   ],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-29",
+   "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "dumberkit-clock",
+   "name": "DumberKit Clock",
+   "maker": "lbockaj",
+   "section": "Tools",
+   "kinds": [
+    "Calendars and clocks"
+   ],
+   "about": "A clock, alarm, stopwatch and timer for keypad phones.",
+   "more": [
+    "Shows the time in other places",
+    "Several timers at once",
+    "The touch screen is switched off in the app, so nothing is pressed by accident"
+   ],
+   "credit": "Built on Fossify Clock.",
+   "keypad": true,
+   "released": "2026-12-05",
+   "news": [
+    "Small fixes for DumberKit: Clock, a clock, alarm, stopwatch and timer for keypad phones.",
+    "A dialog opened right at the start (e.g. a permission request) shows the focused button right away, framed in the app's color",
+    "No app icon over the whole screen while the app starts"
+   ],
+   "url": "https://github.com/lbockaj/DumberKit-Clock/releases/download/v1.0.2/dumberkit-clock.apk",
+   "package": "com.dumberkit.clock",
+   "code": 4,
+   "version": "1.0.2",
+   "min": 26,
+   "target": 36,
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+   ],
+   "size": 5033778,
+   "sha256": "2c2702143b8bd1e0457a39f842e883d28c37726ae0fbaa366d134ba1c38e950c",
+   "permissions": [
+    "FOREGROUND_SERVICE",
+    "FOREGROUND_SERVICE_SPECIAL_USE",
+    "POST_NOTIFICATIONS",
+    "RECEIVE_BOOT_COMPLETED",
+    "SCHEDULE_EXACT_ALARM",
+    "SYSTEM_ALERT_WINDOW",
+    "USE_EXACT_ALARM",
+    "USE_FULL_SCREEN_INTENT",
+    "VIBRATE",
+    "WAKE_LOCK"
+   ],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-29",
+   "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "dumberkit-contacts",
+   "name": "DumberKit Contacts",
+   "maker": "lbockaj",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Phoning"
+   ],
+   "about": "Contacts for keypad phones: everything can be done with the keys.",
+   "more": [
+    "Favourites and groups",
+    "The green key calls the contact that is selected",
+    "The touch screen is switched off in the app, so nothing is pressed by accident"
+   ],
+   "credit": "Built on Fossify Contacts.",
+   "keypad": true,
+   "released": "2026-12-05",
+   "news": [
+    "A cleaner, faster DumberKit: Contacts, a contacts app for keypad phones.",
+    "A number key in the list opens the search. Settings > \"Search when a number key is pressed\" lets you pick Text (the keyboard types the key's letter, as usual with T9) or...",
+    "The contact list is split by first letters",
+    "The app opens with the list from the last start right away; the fresh one replaces it a moment later",
+    "Compact rows without photos, so more contacts fit on the screen",
+    "Phone numbers under the names are off by default; turn them on in Settings > \"Show phone numbers\""
+   ],
+   "url": "https://github.com/lbockaj/DumberKit-Contacts/releases/download/v1.1.0/dumberkit-contacts.apk",
+   "package": "com.dumberkit.contacts",
+   "code": 20,
+   "version": "1.1.0",
+   "min": 26,
+   "target": 36,
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+   ],
+   "size": 4451519,
+   "sha256": "7f90a22e2b91a0662244ae75753687f977f88317a6860caf6275029c3313b1a4",
+   "permissions": [
+    "CALL_PHONE",
+    "GET_ACCOUNTS",
+    "READ_CONTACTS",
+    "READ_EXTERNAL_STORAGE",
+    "READ_SYNC_SETTINGS",
+    "RECEIVE_BOOT_COMPLETED",
+    "WAKE_LOCK",
+    "WRITE_CONTACTS",
+    "WRITE_EXTERNAL_STORAGE"
+   ],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-29",
+   "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "dumberkit-messages",
+   "name": "DumberKit Messages",
+   "maker": "lbockaj",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Messages and mail"
+   ],
+   "about": "Text messages for keypad phones. The list of messages has no photos.",
+   "more": [
+    "Finds a contact by number or name as you type",
+    "The green key calls the sender",
+    "The touch screen is switched off in the app, so nothing is pressed by accident"
+   ],
+   "credit": "Built on Fossify Messages.",
+   "keypad": true,
+   "released": "2026-12-05",
+   "news": [
+    "Compact rows without photos, split by days (Today, Yesterday, a date) with pinned conversations on top",
+    "Jump to a letter (Ab or), search, and the conversation's actions on a held OK",
+    "A digit starts a new message, the green key calls",
+    "/ go through the messages, long ones scroll in steps; the selected message gets a frame around its bubble",
+    "Holding OK on a message: copy, share, delete, forward, select text, details",
+    "Write with the phone's own keyboard (e.g. Traditional T9), > goes to Send and the menu"
+   ],
+   "url": "https://github.com/lbockaj/DumberKit-Messages/releases/download/v1.0.0/dumberkit-messages.apk",
+   "package": "com.dumberkit.messages",
+   "code": 2,
+   "version": "1.0.0",
+   "min": 26,
+   "target": 36,
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+   ],
+   "size": 5587845,
+   "sha256": "72cc0c4b99d19d3ca9f27edbd4f7074093186306cb8c04f07ad0a5a29b866592",
+   "permissions": [
+    "CALL_PHONE",
+    "POST_NOTIFICATIONS",
+    "READ_CONTACTS",
+    "READ_PHONE_STATE",
+    "READ_SMS",
+    "READ_SYNC_SETTINGS",
+    "RECEIVE_BOOT_COMPLETED",
+    "RECEIVE_MMS",
+    "RECEIVE_SMS",
+    "SCHEDULE_EXACT_ALARM",
+    "SEND_SMS",
+    "USE_FINGERPRINT",
+    "WAKE_LOCK",
+    "WRITE_SMS"
+   ],
+   "features": [
+    "android.hardware.telephony"
+   ],
+   "icon": "UklGRqwEAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSJIBAAABkKNtkyI3f3WtLiAz2zHDHUShmelEuoGZmWJBZGamWDxyPFX1i7FCQ0RMAKZXACtOnOv6VHERV5+6zh5fDkAxaxFgz80Bpth/fQ8gMgsFWrtJhnksrnALkl2tgM6ogU0PSLdgimFO3l8HnYFi9y+6MVFzftsNnUbRUbFmsjWrDugUBVt+05iucXQzCgCRZZ9pTNj4cZkIUHCPNVOueQ8FinYakza2Q6XpGT0r51MVHKEzbecB4EFYXhYPsHKYkVdwaOUZOhN3nrlCy8x4oZeembP3CyOz4JeKyVeRXfC///98XWVXfWZkFvzcS8/M2XWOlpnx3ClGZsFTq4YYeQWHV+FxWF4WD4Fj9LychyDlKT0rj6cqinZaUmFsh6LgHuucjHdQAJFlH2kZGT80iwAo2FzR8jGObkbBZEXLEC0b43ALFFMrtr2neSZufLcdiukVy+6TbpFDmJP3l0ExUwUOPyFJM4/FFG5Gkk8PAoqZC1D2X+tjin3X9hdAMOsGgKWHOu++HFpMgy/udB5aCqCB6QFWUDgg9AIAALARAJ0BKmAAYAA+USSQRKOiIhY+RFw4BQSgDRdIX5F+RXDHy1ETf5DpAbY/zAfot1EPQA/on9d6wD0APLB/cD4KfyO/s3s+XezXBWs1+/UCVA9uj5QREHljbQbozDVtcdQzk+yG30gIKeOUjIWBgPF9sxGb5eLZM/PMfYVbewuDmhTe5gPFKzpwSIIErTpdAXysqy7wAAD+7VJlJfJaDg7YwUj8UlR1ZLMTCm5tSyDn2lSMPf/z/dsyphJtsJojfH9Gb6M3xV9qnZvZ0Fe47soQs5q8zMhqSeukslvK+0csS6ZPMpHwxoiMAUvi4wdNlc5/M++pzRWN4vHzJcM+XZ4aMiZe6grDekF2tBOvmWv4KqPcHo+xGfGsMBgehBrdSrfrRKIW2e3RKyt/OMqPuNVn950PmhhYQH+muxYJuWKJn6Om7ru3zu537f7XJYOjlBITeMnYSVRcTlcZCyIPazDgoH8ATEXf2X7RGc2dbeWI8BCNFkJPJshPFdO8utWtR2C9/bSvfJPm2XzUTdbD3B5qc31Sy+Qg0uKf8T07rfw4Eo3wv16onJ8op3+IhvfnD9H6rl2N1zbZgmtZ4hKobtXBpKs2Xcy3R8kMByrMR5X2hxLnd3ZDa5d+PObuJms7GJVS13SdBREbcGKhGaRh5cGbn5MD7eQlGkvSxQHwlNDLhVsIxxqTikmd04792X5qvQXvivKwyA4Q9MxcQ0rqum/Cn64K/8eyli5IBpGCNYNVLeF6VMo6yi2WjPe26T7k0g/yvt6zkS3k8btqni92Qm+o9OM3M56+i3LuTWAUiEdYIMjB0cz4HEFc1p4K+wgGLNiKbmr6MSFEKKRXrnZEtyZlfSu4XRVmv3D5jCXOVshUvQ0RczrRjGBX9YrZ/21en462yUDonuDk7zf01OcNXQhehQegStxN6oAw3cUQqmn6kaE1RNpXHIGlCvG50k0Y0O3G38qsseW/iTy6OYKpmOOh2EO+cEYbJrBxPtggh+idulqIAA==",
+   "services": [],
+   "scanned": "2026-12-29",
+   "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "dumberkit-notes",
+   "name": "DumberKit Notes",
+   "maker": "lbockaj",
+   "section": "Tools",
+   "kinds": [
+    "Notes and documents"
+   ],
+   "about": "Notes and checklists for keypad phones.",
+   "more": [
+    "Notes can be locked",
+    "Can put a note on the home screen",
+    "The touch screen is switched off in the app, so nothing is pressed by accident"
+   ],
+   "credit": "Built on Fossify Notes.",
+   "keypad": true,
+   "released": "2026-12-06",
+   "news": [
+    "Compact rows with the beginning of the text and a small icon telling text notes and checklists apart",
+    "\"+ New note\" first: pick a text note or a checklist and start typing, it's named after its first line",
+    "Jump to a letter (Ab or), search through titles and text, the note's actions on a held OK",
+    "Open for reading first, the arrows scroll; OK starts typing at the end",
+    "While typing, a bar at the bottom: save, bullets, numbering, date and time, undo and the note's actions",
+    "Holding Back stops typing and saves (in Traditional T9 a short Back deletes)"
+   ],
+   "url": "https://github.com/lbockaj/DumberKit-Notes/releases/download/v1.0.0/dumberkit-notes.apk",
+   "package": "com.dumberkit.notes",
+   "code": 2,
+   "version": "1.0.0",
+   "min": 26,
+   "target": 36,
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+   ],
+   "size": 5634656,
+   "sha256": "49727de1836804243b174e5f0a8c8dec2d3d965bb599c272a854d218e9560be2",
+   "permissions": [
+    "READ_EXTERNAL_STORAGE",
+    "RECEIVE_BOOT_COMPLETED",
+    "SCHEDULE_EXACT_ALARM",
+    "USE_FINGERPRINT",
+    "WAKE_LOCK",
+    "WRITE_EXTERNAL_STORAGE"
+   ],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-29",
+   "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "dumberkit-phone",
+   "name": "DumberKit Phone",
+   "maker": "lbockaj",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Phoning"
+   ],
+   "about": "Makes and answers calls on keypad phones, with the call history and contacts.",
+   "more": [
+    "Start typing a number to dial",
+    "Large buttons during a call, chosen with the arrow keys",
+    "The touch screen is switched off in the app, so nothing is pressed by accident"
+   ],
+   "credit": "Built on Fossify Phone.",
+   "keypad": true,
+   "released": "2026-12-05",
+   "news": [
+    "A cleaner, faster DumberKit: Phone, a phone app for keypad phones.",
+    "Contacts and Favorites tabs: a number key opens the search. Settings > \"Search when a number key is pressed\" lets you pick Text (the keyboard types the key's letter) or Numbers...",
+    "The contact list is split by first letters",
+    "Settings > \"Show phone numbers\" under the names in the contact lists (off by default)",
+    "New app icon: a plain handset",
+    "Compact rows without photos in the call history and the contact lists"
+   ],
+   "url": "https://github.com/lbockaj/DumberKit-Phone/releases/download/v1.1.0/dumberkit-phone.apk",
+   "package": "com.dumberkit.phone",
+   "code": 3,
+   "version": "1.1.0",
+   "min": 26,
+   "target": 36,
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+   ],
+   "size": 6735413,
+   "sha256": "5e3dc12c136c3bdc446cd7b4b105c445892e2858fdc22113f152269def2ef1d4",
+   "permissions": [
+    "ANSWER_PHONE_CALLS",
+    "CALL_PHONE",
+    "CALL_PRIVILEGED",
+    "EXPAND_STATUS_BAR",
+    "FOREGROUND_SERVICE",
+    "MANAGE_OWN_CALLS",
+    "MODIFY_AUDIO_SETTINGS",
+    "POST_NOTIFICATIONS",
+    "READ_CALL_LOG",
+    "READ_CONTACTS",
+    "READ_PHONE_STATE",
+    "READ_SYNC_SETTINGS",
+    "RECORD_AUDIO",
+    "SYSTEM_ALERT_WINDOW",
+    "USE_FULL_SCREEN_INTENT",
+    "VIBRATE",
+    "WAKE_LOCK",
+    "WRITE_CALL_LOG",
+    "WRITE_CONTACTS"
+   ],
+   "features": [
+    "android.hardware.microphone",
+    "android.hardware.telephony"
+   ],
+   "icon": "UklGRi4FAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSJIBAAABkKNtkyI3f3WtLiAz2zHDHUShmelEuoGZmWJBZGamWDxyPFX1i7FCQ0RMAKZXACtOnOv6VHERV5+6zh5fDkAxaxFgz80Bpth/fQ8gMgsFWrtJhnksrnALkl2tgM6ogU0PSLdgimFO3l8HnYFi9y+6MVFzftsNnUbRUbFmsjWrDugUBVt+05iucXQzCgCRZZ9pTNj4cZkIUHCPNVOueQ8FinYakza2Q6XpGT0r51MVHKEzbecB4EFYXhYPsHKYkVdwaOUZOhN3nrlCy8x4oZeembP3CyOz4JeKyVeRXfC///98XWVXfWZkFvzcS8/M2XWOlpnx3ClGZsFTq4YYeQWHV+FxWF4WD4Fj9LychyDlKT0rj6cqinZaUmFsh6LgHuucjHdQAJFlH2kZGT80iwAo2FzR8jGObkbBZEXLEC0b43ALFFMrtr2neSZufLcdiukVy+6TbpFDmJP3l0ExUwUOPyFJM4/FFG5Gkk8PAoqZC1D2X+tjin3X9hdAMOsGgKWHOu++HFpMgy/udB5aCqCB6QFWUDggdgMAADATAJ0BKmAAYAA+USSORaOiIRVYrIA4BQSgDUxe89P/M8Lpvk8UeM2xvmA/W79lexh6AH6gdaB6AHSpful6JGaRdjv+JkTqwI5n5gaQKYl+wHnB/LP8N7BO6tfs6K5/7j1AYlV+bdf9eNGipOcSnR26rNTA4NKLruNCl6tZPV8Wzw9QAkEJrrP0eTNJ2S9yUfTiMXt23VrGKdlJ7p4WlvisAAD+2MViZZ/g/ETp59IvYqPLRRMX9pP7pqgQUa6gFPYzcz+aa7/kLYkGDpIzee/+MVuAQ2NAMakI3esff5KWSTYCRtp3OY/chcuEo89p0oYpNgUJfAc/Mnelhg96069kasZzo8hRaP+NIyqf72Mm+e/3s+izvx6Uv67EZ2iaoTi7rv8B1lmAnm2z/q2dDqplcySOqEGHbI+C3u2OTPiTD8XrOBV4ESemW0iazmVTvPZOek0dmc0f7E2TjIihO2/spaKaI3vwf0ouogH95k5wwelYMG7ClZf+P0TVE1l2ktNjsmSL2p9Ep4vmYXeIzYtt6iqLnZICshZ5Zwx++FpRAfp6RpseLYvVdpqcolJJrc/WMxur8Y+i1tPUFcO9pju+7ZR3kP25kTm9+Fi6O35C8IP3FY9X5ASE48n/bV2KrTehavtD+DIGD8y/QAF0ysNjwYBMEc9RcVfSNZACU3Clxiycp5L5fCeKFAlh8O6ApAXs+9eDv2jnUxdSX60lBwK8aLjIteM9JMxwP2R45e9knvuPC+1/kk/3C2s2mO7OLM00i1PyPfN7B3YaLv+6Stym4Dd6hCwNQszE2DBIlcRrH7zJSZALgotpK66BK2Y/UH9YINnNbTZW7TG1eir/2f8r/+qNado+NM7vedxj+pE18bma68e0dTjIKl0+fEBUiX9Pk3GGODAhXFusIDdvh0u67t/lKuqWzct4OTb4+pmI9NgioL7Nzom26Kcd1BaU3LmeSVmCZFGtOtms0XgDXpfjq8Oz3ABAq/BJJ4FEuI+bnz4unjWSyKvB2fN5rBllz9aPZLv8nfaryDudMq2ZLNRrjAteoVZOy7NhLcKhvWtGrfHMvgtfx/aAYLLNLvS7QyyK/B+iT19wAXJiGH3XPIVrnGPZeYivYAyeglg7mlkNk+j7BRTmqHEJvaUsT+T0GF80WePgB0VkMp1J6dTbJzDzTTBAAAA=",
+   "services": [
+    "device-admin"
+   ],
+   "scanned": "2026-12-29",
+   "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "qin-calculator",
+   "name": "Calculator for Qin",
+   "maker": "stesweo",
+   "section": "Tools",
+   "kinds": [
+    "Calculators"
+   ],
+   "about": "A calculator with a unit converter, made for the Qin F21 Pro.",
+   "more": [
+    "Works with the keys or by touch",
+    "Keeps a history",
+    "Does not use the internet"
+   ],
+   "keypad": true,
+   "released": "2026-12-28",
+   "url": "https://github.com/stesweo/calculator/releases/download/v1.0.12/Calculator-v1.0.12.apk",
+   "package": "app.qincalc",
+   "code": 12,
+   "version": "1.0.12",
+   "min": 30,
+   "target": 30,
+   "abis": [],
+   "size": 3226158,
+   "sha256": "d89727fd8714083f8dc54c994023dac566de6088057669b0a35fefad488abf10",
+   "permissions": [],
+   "features": [],
+   "icon": "UklGRiAEAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSJIBAAABkKNtkyI3f3WtLiAz2zHDHUShmelEuoGZmWJBZGamWDxyPFX1i7FCQ0RMAKZXACtOnOv6VHERV5+6zh5fDkAxaxFgz80Bpth/fQ8gMgsFWrtJhnksrnALkl2tgM6ogU0PSLdgimFO3l8HnYFi9y+6MVFzftsNnUbRUbFmsjWrDugUBVt+05iucXQzCgCRZZ9pTNj4cZkIUHCPNVOueQ8FinYakza2Q6XpGT0r51MVHKEzbecB4EFYXhYPsHKYkVdwaOUZOhN3nrlCy8x4oZeembP3CyOz4JeKyVeRXfC///98XWVXfWZkFvzcS8/M2XWOlpnx3ClGZsFTq4YYeQWHV+FxWF4WD4Fj9LychyDlKT0rj6cqinZaUmFsh6LgHuucjHdQAJFlH2kZGT80iwAo2FzR8jGObkbBZEXLEC0b43ALFFMrtr2neSZufLcdiukVy+6TbpFDmJP3l0ExUwUOPyFJM4/FFG5Gkk8PAoqZC1D2X+tjin3X9hdAMOsGgKWHOu++HFpMgy/udB5aCqCB6QFWUDggaAIAAJAQAJ0BKmAAYAA+USKQRKOiIZQLjcQ4BQS0gAtp7pHJ2yaT3z8ZPyM0qW+V4B3Jf8r3Gf4gc4nUAP5J+rvQT+mfYM/j/9OMamX0sovj+GEIP0tI+I1kDuchwsUg7OioQb1eObQKIsAkC5K3Juz/LlEpI+ykQKvDMQlzaMbqsioaN+YAz+tp9HH5UyETQAD+/bU7YG+Z+Ep1/Hsxi3y0Awxmdj/1uij1fvOTOO6nOGdq3//HZmwzliBtDHpYn1igb63R81Lf+gi4xF+aQt/V/biObjq83nTbFVZWXPv4M2f/41KBcIUubAZ7QaEQpeRUlDUjhSmH2x9LS8mOXj+LfHSH/iT7lXPipOafTvV/qKY9lciKqtflZt7+CCzmTwCWjycdcV7570XjIxyrQqh/7HnmPECh2CiT++i85ox/H6RBK0FUEjs9d5xgX87izX7oNszLTInt1rRG1K1qV++XX/QoHAYnmqVYNj/q9Prkfimmk6ZZPLkBLQn/63J5keof2XZF0iXic45ELemNR//2dp6D9zdYn/ssQxjdfP+hFZSfx1qBTikH5k6I9sK/N1JuM1Iqx2x0NAZrdXeH9xgFtXeFzGy8bj6H4Y+CUSyvHfkyhwsJ1eEHVaeevQ/+aG5yvQZsf7RO+SGI6UOPGHLr9t45MoHJSwj87qZ8yvOm/nWETsYvblirEkRu9FJXuVRo7KLOcXna2WSWe2ysAw6r60Ujmpe/Z/kQNfvDnGeXFltltd6MVhjlJxsSJd83rgSKB2+vB4WD/R/NBob5moeaQoUeb9l3wI3DdVyHVN/HT4BjOQSAnoAAAAA=",
+   "services": [],
+   "scanned": "2026-12-29",
+   "cert": "daf1b11540a4b5d41003884cdcdf650fab1ced428bfa1de155735e08dec9b547",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "qin-clock",
+   "name": "Clock for Qin",
+   "maker": "stesweo",
+   "section": "Tools",
+   "kinds": [
+    "Calendars and clocks"
+   ],
+   "about": "Alarms, a timer, a stopwatch and the time in other places, made for the Qin F21 Pro.",
+   "more": [
+    "Worked with the arrow keys",
+    "Does not use the internet"
+   ],
+   "keypad": true,
+   "released": "2026-12-28",
+   "url": "https://github.com/stesweo/clock/releases/download/v1.0.29/Clock-v1.0.29.apk",
+   "package": "app.qinclock",
+   "code": 29,
+   "version": "1.0.29",
+   "min": 30,
+   "target": 30,
+   "abis": [],
+   "size": 5402583,
+   "sha256": "b5e978e7f3288ef87c549ea6cf1f9dbbebd0e76c4785a20a113361244e4718cb",
+   "permissions": [
+    "FOREGROUND_SERVICE",
+    "POST_NOTIFICATIONS",
+    "RECEIVE_BOOT_COMPLETED",
+    "USE_FULL_SCREEN_INTENT",
+    "VIBRATE",
+    "WAKE_LOCK"
+   ],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-29",
+   "cert": "45206e01f7e8b3f8c9e63337caf21365cb9d86b36d5576c69c55a6baa276fd41",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "qin-dialer",
+   "name": "Phone for Qin",
+   "maker": "stesweo",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Phoning"
+   ],
+   "about": "Makes and answers calls with the keys, made for the Qin F21 Pro.",
+   "more": [
+    "Finds a contact by number or name as you type",
+    "Back silences the ringing",
+    "Does not use the internet"
+   ],
+   "keypad": true,
+   "released": "2026-12-28",
+   "url": "https://github.com/stesweo/dialer/releases/download/v1.0.25/Dialer-v1.0.25.apk",
+   "package": "app.qindialer",
+   "code": 25,
+   "version": "1.0.25",
+   "min": 30,
+   "target": 30,
+   "abis": [],
+   "size": 3271666,
+   "sha256": "551a7537526fb72fad1e0b929395488938edf50847ff1d60d42301488ac2bfcf",
+   "permissions": [
+    "ACCESS_NOTIFICATION_POLICY",
+    "CALL_PHONE",
+    "READ_CALL_LOG",
+    "READ_CONTACTS",
+    "READ_PHONE_STATE",
+    "USE_FULL_SCREEN_INTENT",
+    "VIBRATE",
+    "WAKE_LOCK",
+    "WRITE_CONTACTS",
+    "WRITE_SETTINGS"
+   ],
+   "features": [],
+   "icon": "UklGRngDAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSJIBAAABkKNtkyI3f3WtLiAz2zHDHUShmelEuoGZmWJBZGamWDxyPFX1i7FCQ0RMAKZXACtOnOv6VHERV5+6zh5fDkAxaxFgz80Bpth/fQ8gMgsFWrtJhnksrnALkl2tgM6ogU0PSLdgimFO3l8HnYFi9y+6MVFzftsNnUbRUbFmsjWrDugUBVt+05iucXQzCgCRZZ9pTNj4cZkIUHCPNVOueQ8FinYakza2Q6XpGT0r51MVHKEzbecB4EFYXhYPsHKYkVdwaOUZOhN3nrlCy8x4oZeembP3CyOz4JeKyVeRXfC///98XWVXfWZkFvzcS8/M2XWOlpnx3ClGZsFTq4YYeQWHV+FxWF4WD4Fj9LychyDlKT0rj6cqinZaUmFsh6LgHuucjHdQAJFlH2kZGT80iwAo2FzR8jGObkbBZEXLEC0b43ALFFMrtr2neSZufLcdiukVy+6TbpFDmJP3l0ExUwUOPyFJM4/FFG5Gkk8PAoqZC1D2X+tjin3X9hdAMOsGgKWHOu++HFpMgy/udB5aCqCB6QFWUDggwAEAAPALAJ0BKmAAYAA+USaRRaOiIZK5XMw4BQS0gAZ1uaDwA0l+Lvz1s5+bFvoxEHZEPDdPN3ooD+MFbYwc5IMuTgo8m4NkO+FXhZ9TFIG3FObvLfXKa45v4gm3lWDp9JCUKUrNLnQespAAAP79bkiBUOAdTAZ32H2n7LSjjmHU673gffW78kRJkp+bCzsMbfrfARIl7f5fAs438pmbqA7ePBxqgA6rtO9CBy3pVpwcVrezjTkjS8H+7IcfZ8WgRp3zBnxcJuY+OcS4S5jiGmf0LUvYAL6k8A0Q1XHhUiW1wDMbdwcr7H/Day1AvKgmaf10pFvmKTATsCWUsdZXhyacU/UFMwTtcUN63GJR+F9MZ9fgZXCBgY/xcxil3VEqVwpmH8dbGO3am+H3dzUd/o9EP88Di8hwM4QyjptATKkkCnZKbVauMkO3ifafR/Wg29/VFnc8OVaQdHmJ6zK0RV38LdMl0PJAfMOV5knzMwjuVVlu/wopD1XDg0xMGzSpr8QvYcyxRhMMULTDpE3Xt4KqaJR7ABP6gnfWR0C1JuM8KNa3YvNVslodsp0nznosNDf2oEkCB2pbkUPUWdZyEhAAAAA=",
+   "services": [],
+   "scanned": "2026-12-29",
+   "cert": "45206e01f7e8b3f8c9e63337caf21365cb9d86b36d5576c69c55a6baa276fd41",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "qin-messages",
+   "name": "Messages for Qin",
+   "maker": "stesweo",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Messages and mail"
+   ],
+   "about": "Text, picture and group messages with the keys, made for the Qin F21 Pro.",
+   "more": [
+    "Search, archive and block",
+    "Does not use the internet, but picture messages need mobile data"
+   ],
+   "keypad": true,
+   "released": "2026-12-28",
+   "url": "https://github.com/stesweo/messages/releases/download/v1.0.13/Messages-v1.0.13.apk",
+   "package": "app.qinmessages",
+   "code": 13,
+   "version": "1.0.13",
+   "min": 30,
+   "target": 30,
+   "abis": [],
+   "size": 3293326,
+   "sha256": "b89b04b35dfad096a3ce5f2fe9eec915d0dd83447337e5aa7226f9993c12934b",
+   "permissions": [
+    "CALL_PHONE",
+    "READ_CONTACTS",
+    "READ_PHONE_STATE",
+    "READ_SMS",
+    "RECEIVE_MMS",
+    "RECEIVE_SMS",
+    "RECEIVE_WAP_PUSH",
+    "SEND_SMS"
+   ],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-29",
+   "cert": "31b6f575a968b2d6921102bf6a7ff03abc9ba09fb85fec0f3a8a21fb320821f9",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "flip-weather",
+   "name": "FlipWeather",
+   "maker": "SimFone",
+   "section": "Tools",
+   "kinds": [
+    "Weather"
+   ],
+   "about": "Weather for places in America, made for Kyocera flip phones: now, by the hour and by the day, with a rain map.",
+   "more": [
+    "Shows the last forecast immediately, then updates it",
+    "The rain map also works on older flip phones"
+   ],
+   "keypad": true,
+   "released": "2026-10-09",
+   "url": "https://github.com/SimFone/FlipWeather/releases/download/v1.0/FlipWeather_v1.0-release.apk",
+   "package": "com.flipweather.app",
+   "code": 1,
+   "version": "1.0",
+   "min": 24,
+   "target": 28,
+   "abis": [],
+   "size": 2586648,
+   "sha256": "ef843b98d67388b17a73a13b4e332b21ec91f614fdf4aad438f6f91970f45f6a",
+   "permissions": [
+    "ACCESS_COARSE_LOCATION",
+    "ACCESS_FINE_LOCATION",
+    "ACCESS_NETWORK_STATE",
+    "INTERNET",
+    "REQUEST_INSTALL_PACKAGES"
+   ],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-29",
+   "cert": "6c8682d87ad161a416852e2d91c1c69f7d96c6bad90e82908b8c9196b4cc7c47",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "turbocal",
+   "name": "TurboCal",
+   "maker": "SimFone",
+   "section": "Tools",
+   "kinds": [
+    "Calendars and clocks"
+   ],
+   "about": "A calendar for flip phones, by month, week or day. It can also show an online calendar, such as one shared by your family.",
+   "more": [
+    "Add your own events with the keypad",
+    "Keeps working without the internet"
+   ],
+   "notes": [
+    "This is an early version."
+   ],
+   "keypad": true,
+   "released": "2026-12-05",
+   "news": [
+    "QR code calendar links"
+   ],
+   "url": "https://github.com/SimFone/TurboCal/releases/download/v0.1.2/TurboCal-0.1.2.apk",
+   "package": "com.turbocal.app",
+   "code": 2,
+   "version": "0.1.2",
+   "min": 24,
+   "target": 34,
+   "abis": [],
+   "size": 4606480,
+   "sha256": "efad1c7baee75e4188a205ed1e42c513feedf5a5cd8da36b7c23b0a56eeb77e5",
+   "permissions": [
+    "ACCESS_NETWORK_STATE",
+    "CAMERA",
+    "FOREGROUND_SERVICE",
+    "INTERNET",
+    "POST_NOTIFICATIONS",
+    "READ_EXTERNAL_STORAGE",
+    "RECEIVE_BOOT_COMPLETED",
+    "REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+    "REQUEST_INSTALL_PACKAGES",
+    "SCHEDULE_EXACT_ALARM",
+    "USE_EXACT_ALARM",
+    "VIBRATE",
+    "WAKE_LOCK",
+    "WRITE_EXTERNAL_STORAGE"
+   ],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-29",
+   "cert": "6c8682d87ad161a416852e2d91c1c69f7d96c6bad90e82908b8c9196b4cc7c47",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "turbotext",
+   "name": "TurboText",
+   "maker": "Ben-Showalter",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Messages and mail"
+   ],
+   "about": "Text messages for the Kyocera E4810 flip phone, with groups, pictures and sending at a later time.",
+   "more": [
+    "Send the same message to many people, each one separately",
+    "Search in a conversation"
+   ],
+   "notes": [
+    "Not fully tested on phones other than the Kyocera E4810.",
+    "Typing by voice needs an account with a paid service. Everything else works without it."
+   ],
+   "keypad": true,
+   "released": "2026-12-15",
+   "news": [
+    "Changed STT service"
+   ],
+   "url": "https://github.com/Ben-Showalter/TurboText/releases/download/v1.1.1/TurboText_v1.1.1-release.apk",
+   "package": "com.turbotext.app",
+   "code": 9,
+   "version": "1.1.1",
+   "min": 24,
+   "target": 33,
+   "abis": [],
+   "size": 11586327,
+   "sha256": "149cad89aed019fc73758635c71f95e17f8b5e936464943a5a965bb7c45e63e8",
+   "permissions": [
+    "ACCESS_NETWORK_STATE",
+    "ACCESS_WIFI_STATE",
+    "CALL_PHONE",
+    "CAMERA",
+    "CHANGE_NETWORK_STATE",
+    "FOREGROUND_SERVICE",
+    "INTERNET",
+    "MANAGE_EXTERNAL_STORAGE",
+    "READ_CONTACTS",
+    "READ_EXTERNAL_STORAGE",
+    "READ_MEDIA_IMAGES",
+    "READ_MEDIA_VIDEO",
+    "READ_PHONE_STATE",
+    "READ_SMS",
+    "RECEIVE_BOOT_COMPLETED",
+    "RECEIVE_MMS",
+    "RECEIVE_SMS",
+    "RECEIVE_WAP_PUSH",
+    "RECORD_AUDIO",
+    "REQUEST_INSTALL_PACKAGES",
+    "SEND_SMS",
+    "VIBRATE",
+    "WAKE_LOCK",
+    "WRITE_EXTERNAL_STORAGE"
+   ],
+   "features": [
+    "android.hardware.microphone",
+    "android.hardware.telephony"
+   ],
+   "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAFQklEQVR42u2cT2hcVRTGv3PvfZO0icFgKlaxUusfCkXERamrIig2jTvtyq0gYrVk5bIWV4Iiloqlrly4cOsmGimSjYjSilpIoaSphZhgq6kxsZN5957j4s0kQ/Jm8mby5k+S84NZDO/NeW++75777jnv8QBFURRFURRFURRFURRFUdoCrf3+6PDJj40xB8HshWBUohxEFjCMccw8eX3s3CkAUtnmqowQQEB46zlb2HVIfAkgUvXyQATkCpDi0gOJ9rSiuUvZfZHjUpDgGdAMyAkmgQGwuHZDigFkQLCAEIjUgHwygEAwwHo9VeAOowaoAWqAogaoAYoaoAYoaoAaoKgBaoCiBqgBSptweQYjAijLTRwBWKTx0WKy3SBibiI20fr7g2mnLoImTr31BhAA7xkl7+v+D0FiUm8haig+i6B4t5Rp30IhSgRtgP+WSxCRDc+94BycNZBuMoCI4EPA0OA92PfgHkidEUgExD7g6vQMQuANM4YICCzo6+3B008+go2HqeDa73NYKi7DGtpwtIoIrDV45uB+RM7W3Z8M4eYft3D7zr9w1kJySIVcDDCGsLS4jFdeOIL3R18Fs6ROFyICIsKt+QU8/9p7WPRFuA1EIiKU4hiHHnsYX34wCmvM6l3VtZkFIDDj5dEPcXlyGrt7C3VFqpi7O4rw2buvY8/gwMo5pk1rxhDe+egLfP7VBAYH+hCCdM8UVC2YMenXAirfi846l6cZTUSpOUANXidqxiakZlmt/9R1BggAFiBNB5HEhGYzlyu/r5MB3GRskSRG5RzTjm1a8JBI/hlQ9UGdkbqZ2LXiUA7xWxVb6wAtxBQ1YLtXwpWLYeWTtg01tnVzbGywrXtaEeWPqbVULC8vTJPLuUrcusvQzcau8ft6x+4aA1gEPnC5aKm1DCXEPjSxTBTEPiTVbd1CTJqqUGMf4AOXC7G0/lJSK7DkmwfVKy8BhA4Mv/2Dce6w+JizPhuatCIYgwN92Dt0L7heT4UI3gdMz/wJZsn0ALaIoLengH17hzI0IoCbs7dRXC5lKpxEEmH3P3Q/nLM1ixQpZ8Hs7TuYX1hK+kFZzRBhcpFh73+cGjt7BKDKeJFcMkBEYA1hfmERt/7+J5NhhchlfvqdiFBcLuHKtZvZmnGRy1y1JoWh4Or0TCZBnbNJOySnTMh1CnLWILI283TVaItjV0+hJbEBZO7OCrq0Hb1azrdirdC8sN0QW+sALcQUNUANUNQANUBRA9QARQ1QAxQ1QA1Q1AA1QElpRwtDEADifHrLeb11RQRCvDVlrmgpnMEA9JuoYIVg83hhk4hAgt90EDKGyDm7JfUXseQK4BD31zKgPNIJgpPfhdLduTxeWUagIIL7iHB4EycfyEWWg/+L4tJPW/E1aiRgcHACTFY9TiCJRi3mwItvPkvWfF91UGpUfGGek1hemho/e0kvwlk5fdoAICGxTY98G1kRnhPvR6bGz14qx1QDGpFxU+KD5yT2I1PffHIZR486nDnDakDrL1iBrFsv/sSExzbEdJ34LrIC2RHi11qGdlZ8DrMolkamLp7/ebuL3z0GVInvYx6+cfH8LztB/O6YgtaKP35ux4jfeQN2uPidNUDF76ABKn4HL8KrFe5MCPHxG+Of/rpTxe+AARLIRU4kzHAoDk9/feG3nSx+e6cgYSazKv71MRW/fQYIs3E9RljFb/sUZGA9OWdYwgzHpWPXv71wRcVvowFkpX9l2lHx2woBwOPHTx184tgbTwEATpywKkun2IY3U7ZOJqj4iqIoiqIoiqIoiqIo3cD/2aexIHeHMBMAAAAASUVORK5CYII=",
+   "services": [
+    "accessibility"
+   ],
+   "scanned": "2026-12-29",
+   "cert": "393c3c681e09c02df78a3e069cfe4ae9b288cb903bd27f41f9a5d9831ea35f81",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "fiero-launcher",
+   "name": "Fiero Launcher",
+   "maker": "SuperFieroStatus",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Home screens"
+   ],
+   "about": "A simple home screen for flip phones, made for the TCL Flip 2: a large clock, and your missed calls and messages.",
+   "more": [
+    "Each arrow key opens an app that you choose",
+    "Finds an app when you type its name",
+    "Under 100 KB"
+   ],
+   "keypad": true,
+   "released": "2026-11-05",
+   "news": [
+    "Front button plays / pauses music, even with the flip closed. If nothing is loaded, it resumes the last music app.",
+    "Now Playing on the outer screen: the song and artist along the bottom of the small 128×128 front screen, under the phone's own clock."
+   ],
+   "url": "https://github.com/SuperFieroStatus/fiero-launcher/releases/download/v0.4.0/fiero-launcher-0.4.0.apk",
+   "package": "dev.mike.fierolauncher",
+   "code": 4,
+   "version": "0.4.0",
+   "min": 30,
+   "target": 30,
+   "abis": [],
+   "size": 76898,
+   "sha256": "de71b645b31c974fab33a0b19c7f07cfb49b039466251ea99aa426d5d396464c",
+   "permissions": [
+    "ACCESS_NOTIFICATION_POLICY",
+    "EXPAND_STATUS_BAR",
+    "READ_EXTERNAL_STORAGE",
+    "SET_WALLPAPER",
+    "SYSTEM_ALERT_WINDOW"
+   ],
+   "features": [],
+   "icon": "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",
+   "services": [
+    "notification-listener"
+   ],
+   "scanned": "2026-12-29",
+   "cert": "0b16a1beef7d5df1d46c731293908e28ff2e86367b324726585e9aec9672332e",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "fiero-nav",
+   "name": "Fiero Nav",
+   "maker": "SuperFieroStatus",
+   "section": "Maps and Travel",
+   "kinds": [
+    "Maps and journeys"
+   ],
+   "about": "Spoken driving directions for flip phones, made for the TCL Flip 2. Goes on with the phone closed.",
+   "more": [
+    "Saves home, work and other places",
+    "Finds a new way if you miss a turn",
+    "Works without Google"
+   ],
+   "keypad": true,
+   "released": "2026-11-05",
+   "news": [
+    "Changes the input mode: Abc > abc > ABC > 123, shown in an orange badge next to what you type.",
+    "Hold any number key to type its digit, in any mode: hold 1, 2, 3 for \"123\", then keep typing the street name.",
+    "In 123 mode, keys type digits straight away."
+   ],
+   "url": "https://github.com/SuperFieroStatus/fiero-nav/releases/download/v0.5.0/fiero-nav-0.5.0.apk",
+   "package": "dev.mike.fieronav",
+   "code": 5,
+   "version": "0.5.0",
+   "min": 30,
+   "target": 30,
+   "abis": [],
+   "size": 138838,
+   "sha256": "5345606bf7b5e365fe06c0de0551812e0b0c8e4117e42f96980ccf57a2a5feea",
+   "permissions": [
+    "ACCESS_COARSE_LOCATION",
+    "ACCESS_FINE_LOCATION",
+    "FOREGROUND_SERVICE",
+    "INTERNET"
+   ],
+   "features": [],
+   "icon": "UklGRmoFAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSJIBAAABkKNtkyI3f3WtLiAz2zHDHUShmelEuoGZmWJBZGamWDxyPFX1i7FCQ0RMAKZXACtOnOv6VHERV5+6zh5fDkAxaxFgz80Bpth/fQ8gMgsFWrtJhnksrnALkl2tgM6ogU0PSLdgimFO3l8HnYFi9y+6MVFzftsNnUbRUbFmsjWrDugUBVt+05iucXQzCgCRZZ9pTNj4cZkIUHCPNVOueQ8FinYakza2Q6XpGT0r51MVHKEzbecB4EFYXhYPsHKYkVdwaOUZOhN3nrlCy8x4oZeembP3CyOz4JeKyVeRXfC///98XWVXfWZkFvzcS8/M2XWOlpnx3ClGZsFTq4YYeQWHV+FxWF4WD4Fj9LychyDlKT0rj6cqinZaUmFsh6LgHuucjHdQAJFlH2kZGT80iwAo2FzR8jGObkbBZEXLEC0b43ALFFMrtr2neSZufLcdiukVy+6TbpFDmJP3l0ExUwUOPyFJM4/FFG5Gkk8PAoqZC1D2X+tjin3X9hdAMOsGgKWHOu++HFpMgy/udB5aCqCB6QFWUDggsgMAAJAUAJ0BKmAAYAA+USKORaOiIRXJPIQ4BQSyAGqe9h2f9A/ETlUdy+6f49ZjZxj/jfta9wHqA8wD9Ev1A/ADuAeYD9gOoB/hPUA/U7rAPQA8q/9uPg7/ar9snNgnI8ANKgzd+yZROP3xDwKMom/0oiTeifdfIR40Jg4loADBkRXdC0vJJ8N0N3vZkYiVkL3ab9SZT513+S3/+5QjF74cRIVCuhyC6s0pXCd3KfWUAP7/ZFJYTFBd9rCFwGt6+I99N4t3Om38X/PL/0tAfjVTUWk3woT/t9CBSv2Nd93Lk/1m2jli7GbaifT1D6MwEt5Dv8uYYRm5SLTsPGkEn/ngAInGboXvzeqzgv0ZBiX/KomyohpnO8bbOjAkJT6C/n0fBGXFbydwVDB5P1CrWQohA9eQz07sqmylb9B7fi1kq7/uDQK7Eoby2pQRgL5kqlkvWUXQCRF1lBa6EqP63V5rv0c1dqmFkwgsxzapm/9sTsBHdUNdfeA9gsCX/+IcixojyGRmnXe13ZD/h0CWqu7kIIE5Mb7IdTwHChnZmn5kdh1v4wNEaawzOiy6jkZi+xPKWXKDe/CDDXY5s1GKX2lf7qF8hAsB+9Quo0Zwv7MEw/pF25qFpznt8kIDtZgi7ygHGtEgbbf6VW5JNuI/ZB7ri7HoUv3dddeZfItBu+xvQ8KKfSpXEvbI0whB9GfeIeYU9We/PfVsUkxQjj0FPpjf3yCmpEYEbAJHbPqxSSgHzeTrtyfwM1fZZbm+T4BEXkohGvglKhrCecc+lLDEOeisLvSi55kfvGJfcur0vaZisxvLxLtfaFKTyec1upIAQ9dP+CT6j84D7w1BMc3c8NBG49CxPvLBunku4SG2xeIAJD/febXmyqAGFZICRWui0gJt/diGFT5suXVHB1DrwYjtwSARAf46Gw0Po38Y5uoE4KY+6UQpkfwSawXZ2xEk6ATQUmFZW2UwSzJiGMzcvaDaBZVXii+z48qZvO+xRyNdCzTvJbDALoBNNaX/VRyHtXolWrez0UhhOoE3XlBrATM4hW/K4N1mo5RZ9YUiL3MU0KOq30egm92nVntxBCnjPuAWjr5phE0uv+sbF//8dfFnoqedgKb2n398Tzvdjokx4qoDkE/U7tqHI37rFGXt+Aff8ohScxENLIQefnojNVZZFagPq3LX5ip9IB90UzbjAoG1nNqKEqZRY0TMgc+DzrgqNtDhaVy3bh4QZgfP1KMVYAGfDYXTL2n+fRrowv6T4d8AAAA=",
+   "services": [],
+   "scanned": "2026-12-29",
+   "cert": "0b16a1beef7d5df1d46c731293908e28ff2e86367b324726585e9aec9672332e",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "fiero-weather",
+   "name": "Fiero Weather",
+   "maker": "SuperFieroStatus",
+   "section": "Tools",
+   "kinds": [
+    "Weather"
+   ],
+   "about": "A small weather app for flip phones, made for the TCL Flip 2: now, the next 24 hours and 7 days.",
+   "more": [
+    "For where you are, or a town that you add",
+    "In Fahrenheit and miles per hour",
+    "Under 100 KB"
+   ],
+   "keypad": true,
+   "released": "2026-11-06",
+   "news": [
+    "Now / Hourly / 7 days pages: or 1 2 3 to switch, to scroll.",
+    "Current location or any town: Places (left soft key), multi-tap search with for Abc / abc / ABC / 123.",
+    "Opens instantly with the last forecast; works without signal (shows when it's from).",
+    "With Fiero Launcher: refreshes every 30 minutes and shows the current conditions under the home-screen clock and on the outer screen."
+   ],
+   "url": "https://github.com/SuperFieroStatus/fiero-weather/releases/download/v0.1.0/fiero-weather-0.1.0.apk",
+   "package": "dev.mike.fieroweather",
+   "code": 1,
+   "version": "0.1.0",
+   "min": 30,
+   "target": 30,
+   "abis": [],
+   "size": 87338,
+   "sha256": "840f99eb898599e929b4a29633a3ce15a03c52bbe6bef147e4d7ab1c19ffd02b",
+   "permissions": [
+    "ACCESS_BACKGROUND_LOCATION",
+    "ACCESS_COARSE_LOCATION",
+    "ACCESS_FINE_LOCATION",
+    "INTERNET",
+    "RECEIVE_BOOT_COMPLETED"
+   ],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-29",
+   "cert": "0b16a1beef7d5df1d46c731293908e28ff2e86367b324726585e9aec9672332e",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "flip-flashlight",
+   "name": "Flashlight for flip phones",
+   "maker": "jameswagar",
+   "section": "Tools",
+   "kinds": [
+    "Flashlights"
+   ],
+   "about": "Turns the whole screen into a light, made for the TCL Flip 2.",
+   "more": [
+    "The arrow keys change how bright it is, and white, amber or red",
+    "Under 20 KB"
+   ],
+   "keypad": true,
+   "released": "2026-10-09",
+   "news": [
+    "Standalone, keypad-first screen flashlight for the TCL Flip 2.",
+    "White, amber, and red screen-light modes",
+    "D-pad brightness adjustment from 10% to 100%",
+    "Restores the last color and brightness",
+    "Avoids a white launch-preview flash",
+    "Keeps the screen on only while Flashlight is in the foreground"
+   ],
+   "url": "https://github.com/jameswagar/TCL-Flip-2-Flashlight/releases/download/v0.3.2/Flashlight-v0.3.2.apk",
+   "package": "com.dumbphone.flashlight",
+   "code": 15,
+   "version": "0.3.2",
+   "min": 24,
+   "target": 30,
+   "abis": [],
+   "size": 16863,
+   "sha256": "72c2aaa2c3677540183c678150c3d9391c6f1d4358220d2e52936d849290f59c",
+   "permissions": [],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-29",
+   "cert": "10c5a8bc471c4d7edf466d811edc063db403f48ffdba0086ecc9259dab1c85e8",
+   "added": "2026-12-29"
+  },
+  {
+   "id": "kav",
+   "name": "Kav",
+   "other": "קו",
+   "maker": "ImNoammm",
+   "section": "Maps and Travel",
+   "kinds": [
+    "Maps and journeys"
+   ],
+   "about": "Buses, trains and light rail in Israel, with live times. In Hebrew and English.",
+   "more": [
+    "Plans a journey, with the price of each way",
+    "Shows the buses on a map as they travel",
+    "The map and timetable also work offline",
+    "No adverts and no account"
+   ],
+   "notes": [
+    "Extra parts made by other people can be added to it. Nobody has checked those."
+   ],
+   "released": "2026-12-16",
+   "news": [
+    "5.5 can show where a bus probably is between its reports (experimental, off until you turn it on in Settings › Map), and a saved trip can remind you before it leaves. A trip is...",
+    "Experimental: see where a bus probably is right now. between its reports, a faint bus moves along the road at the pace its line usually keeps there. turn it on in settings › map",
+    "A saved trip can remind you before it leaves: tap its bell on home, once or every sunday to thursday",
+    "On a walk, the card counts down how far is left along the way, instead of the distance you started with"
+   ],
+   "url": "https://github.com/ImNoammm/Kav/releases/download/v5.5/kav-5.5.apk",
+   "package": "uk.noammm.kav",
+   "code": 57,
+   "version": "5.5",
+   "min": 26,
+   "target": 35,
+   "abis": [
+    "arm64-v8a",
+    "x86_64"
+   ],
+   "size": 58869366,
+   "sha256": "893b0d4a6a8b28f70ea37c75cd2d3ed4cac8472f87d349f8f02750609cff3c2c",
+   "permissions": [
+    "ACCESS_COARSE_LOCATION",
+    "ACCESS_FINE_LOCATION",
+    "ACCESS_NETWORK_STATE",
+    "ACCESS_WIFI_STATE",
+    "CAMERA",
+    "FOREGROUND_SERVICE",
+    "FOREGROUND_SERVICE_LOCATION",
+    "FOREGROUND_SERVICE_SPECIAL_USE",
+    "INTERNET",
+    "POST_NOTIFICATIONS",
+    "POST_PROMOTED_NOTIFICATIONS",
+    "RECEIVE_BOOT_COMPLETED",
+    "REQUEST_INSTALL_PACKAGES",
+    "SCHEDULE_EXACT_ALARM",
+    "SYSTEM_ALERT_WINDOW",
+    "UPDATE_PACKAGES_WITHOUT_USER_ACTION"
+   ],
+   "features": [],
+   "icon": "UklGRioEAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSJIBAAABkKNtkyI3f3WtLiAz2zHDHUShmelEuoGZmWJBZGamWDxyPFX1i7FCQ0RMAKZXACtOnOv6VHERV5+6zh5fDkAxaxFgz80Bpth/fQ8gMgsFWrtJhnksrnALkl2tgM6ogU0PSLdgimFO3l8HnYFi9y+6MVFzftsNnUbRUbFmsjWrDugUBVt+05iucXQzCgCRZZ9pTNj4cZkIUHCPNVOueQ8FinYakza2Q6XpGT0r51MVHKEzbecB4EFYXhYPsHKYkVdwaOUZOhN3nrlCy8x4oZeembP3CyOz4JeKyVeRXfC///98XWVXfWZkFvzcS8/M2XWOlpnx3ClGZsFTq4YYeQWHV+FxWF4WD4Fj9LychyDlKT0rj6cqinZaUmFsh6LgHuucjHdQAJFlH2kZGT80iwAo2FzR8jGObkbBZEXLEC0b43ALFFMrtr2neSZufLcdiukVy+6TbpFDmJP3l0ExUwUOPyFJM4/FFG5Gkk8PAoqZC1D2X+tjin3X9hdAMOsGgKWHOu++HFpMgy/udB5aCqCB6QFWUDggcgIAAFAOAJ0BKmAAYAA+USaPRaOiIRTpdHw4BQS0gXDMB0MyxQYKYZ4uPpr9fvgG/VTrP+jcKxf1J+bgTDxNWary/MUgT+j32s4d0Ha3zWt3QRODP8ytF2PA5w2rQMZYBptMu/LvkJgMUrbINljqxX75uD7VQedY9TAV91yHaAD+/krQQMKn6rDpoWbsqoYb0tT5Z0WZ1guz1wQEOHkL4PrLpTjglzs1blGsH2BwuC+XLDQ9uDiiKWNeZmIf2Bwbop/Qhuf9MkNtvT96qa+oV7wZnsEIJMt/8uN/5TNkVMGXvXHLpkGUbx/7lASfOFetQRu4HKUEmrcTd91Dw+bNNsF/qyHyRykQ4MZPsUbDxCxSgi0DOjvI74AmkKtApz1JU9sMKjqOt3n7FzrctTQmisxpQBkNxNC/2pLtf8r/ma2iFB7mlxOxyLv+3iXRXsQesV1LlNYmpLakvqNeofDPscZ15CeyV79lAmlBmnVTKid+C62Iknb2t1pustOJhOuu6MLwt8qBICkiW86sI2PCOgcbXQMbK4N3U2H/YMQCUqDZvVvpNVSgQO6muam3CZiuhb4DGK4x8+eSh4cuoIk++iwWOqRo08aPtbT7zsfvP+/PWvdAlRv6k7EGCABRWlYdRXuKM1n5lBk9leFimnH5f+X2Qf9Dz6vW173pG/W/O/T37/xJ7eZA5HNPvcKJRVwEWJHCA0zdmYo7ua7B+STrQgYPieBwaI1vxXdThIrNg7Sxpw8GsdO/gFN5KtaqUt+X8meuGek0dt+GVMoPks4+LNWb2F/17PIkS00nUjMn3w5A7kH/KxE2bye2Pj3urwfI6DXQAAAA",
+   "services": [
+    "accessibility"
+   ],
+   "scanned": "2026-12-29",
+   "cert": "9d183d4386584059f53376987ce0a5de4960cd7a9bf4495e2cf0e120f0580f44",
+   "added": "2026-12-29"
   }
  ],
  "made": "2026-12-29"
