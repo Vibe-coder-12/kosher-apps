@@ -20,6 +20,8 @@ final class App {
     boolean play;
     /** The app comes from Google Play, whether or not the store can install it directly. */
     boolean fromPlay;
+    /** The file was re-packaged from an App Bundle; it may not work on every phone. */
+    boolean merged;
     /** Known to work with the keys of a phone without a touch screen. */
     boolean keypad;
     /** Whose work the app is built on, if the maker says so. */
@@ -72,6 +74,7 @@ final class App {
         a.pkg = o.getString("package");
         a.fromPlay = o.optBoolean("play");
         a.play = a.fromPlay && !o.optBoolean("direct");     // both: stores before 211 can't download it
+        a.merged = o.optBoolean("merged");
         a.site = o.optString("site");
         a.keypad = o.optBoolean("keypad");
         a.credit = o.optString("credit");

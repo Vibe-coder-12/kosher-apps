@@ -143,7 +143,8 @@ def process(app, gplay_python, gplay_py, apksigner, work, skip_upload):
 
         # Download from Google Play
         print(f"  Downloading...")
-        if not download(gplay_python, gplay_py, pkg, apk, work):
+        success, merged = download(gplay_python, gplay_py, pkg, apk, work)
+        if not success:
             return "fail"
 
         # Extract signing certificate
@@ -154,9 +155,13 @@ def process(app, gplay_python, gplay_py, apksigner, work, skip_upload):
 
         # Upload
         if skip_upload:
-            print(f"  cert {cert[:16]}... (not uploaded)")
+            print(f"  cert {cert[:16]}... {'(merged) ' if merged else ''}(not uploaded)")
             app["cert"] = cert
             app["direct"] = True
+            if merged:
+                app["merged"] = True
+            elif "merged" in app:
+                del app["merged"]
             return "ok"
 
         url = upload(str(apk), f"{app_id}.apk")
@@ -166,7 +171,11 @@ def process(app, gplay_python, gplay_py, apksigner, work, skip_upload):
         app["url"] = url
         app["cert"] = cert
         app["direct"] = True
-        print(f"  OK  cert {cert[:16]}...")
+        if merged:
+            app["merged"] = True
+        elif "merged" in app:
+            del app["merged"]
+        print(f"  OK  cert {cert[:16]}...{' (merged)' if merged else ''}")
         return "ok"
 
     except Exception as e:
@@ -182,19 +191,20 @@ def process(app, gplay_python, gplay_py, apksigner, work, skip_upload):
 # ---------------------------------------------------------------------------
 
 def download(python, script, package, output, work):
-    """Try gplay-apk-downloader, then fall back to gpapi."""
-    if try_gplay_downloader(python, script, package, output, work):
-        return True
+    """Try gplay-apk-downloader, then fall back to gpapi.
+    Returns (True, merged) on success, (False, False) on failure."""
+    merged = try_gplay_downloader(python, script, package, output, work)
+    if merged is not None:
+        return True, merged
     if try_gpapi(package, output):
-        return True
+        return True, False
     print(f"  Could not download {package}")
-    return False
+    return False, False
 
 
 def try_gplay_downloader(python, script, package, output, work):
-    """Download using gplay-apk-downloader CLI."""
-    # The tool writes to <package>.apk in the working directory or a named output.
-    # Try the download command.  The exact flags depend on the branch/version.
+    """Download using gplay-apk-downloader CLI.
+    Returns True if merged, False if single APK, None if failed."""
     for args in [
         [str(python), str(script), "download", package,
          "--merge", "--arch", "arm64", "-o", str(work)],
@@ -204,32 +214,40 @@ def try_gplay_downloader(python, script, package, output, work):
         try:
             r = subprocess.run(args, capture_output=True, text=True, timeout=600,
                                cwd=str(script.parent))
-            # The tool may write <package>.apk or a merged file
-            candidates = [
-                work / f"{package}.apk",
+            merged_candidates = [
                 work / f"{package}_merged.apk",
                 work / f"{package}-merged.apk",
             ]
-            # Also check for any new APK
+            plain_candidates = [
+                work / f"{package}.apk",
+            ]
             for f in sorted(work.glob("*.apk"), key=lambda p: p.stat().st_mtime, reverse=True):
                 if package.replace(".", "") in f.name.replace(".", "") or f.stem == package:
-                    candidates.insert(0, f)
+                    if "merge" in f.name.lower():
+                        merged_candidates.insert(0, f)
+                    else:
+                        plain_candidates.insert(0, f)
 
-            for c in candidates:
+            for c in merged_candidates:
                 if c.exists() and c.stat().st_size > 1000:
                     if c != output:
                         c.rename(output)
-                    return True
+                    return True  # merged
+
+            for c in plain_candidates:
+                if c.exists() and c.stat().st_size > 1000:
+                    if c != output:
+                        c.rename(output)
+                    return False  # single APK, not merged
 
             if r.returncode != 0 and r.stderr:
-                # Show first line of error
                 err = r.stderr.strip().splitlines()[0][:120]
                 print(f"  gplay: {err}")
         except subprocess.TimeoutExpired:
             print(f"  gplay: timed out")
         except FileNotFoundError:
             break  # python or script not found
-    return False
+    return None  # failed
 
 
 def try_gpapi(package, output):

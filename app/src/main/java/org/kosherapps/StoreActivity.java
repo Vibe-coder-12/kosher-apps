@@ -1214,6 +1214,12 @@ public class StoreActivity extends Activity {
         } else if (free) {
             if (why == null && s == Phone.OLD) add(button("Update", v -> install(a)));
             if (why == null && s == Phone.NONE) add(button(j != null && j.step == Installer.FAILED ? "Try again" : "Install", v -> install(a)));
+            if (why == null && (s == Phone.NONE || s == Phone.OLD) && a.fromPlay && a.merged)
+                note("This app was re-packaged from Google Play and may not work on every phone. If it does not, try getting it from Google Play.");
+            if (a.fromPlay && a.merged && own == null && why == null) {
+                if (Phone.store(this) != null) add(button("Get it from Google Play", v -> openPlay(a)));
+                else note("This phone does not have Google Play.");
+            }
             if (own != null && !a.pkg.equals(getPackageName())) {
                 add(button("Open", v -> openApp(a)));
                 add(button("Remove", v -> remove(a)));
