@@ -78,7 +78,7 @@ public class StoreActivity extends Activity {
             MAKER = 9, KIND = 10, FRESH = 11, FILTER = 12;
     private static final String[] TABS = {"Apps", "My apps", "Settings"};
     private static final int[] TAB_ICONS = {R.drawable.ic_apps, R.drawable.ic_mine, R.drawable.ic_options};
-    private static final String ALL = "All apps, A to Z", KEYPAD = "Works with a keypad", PLAY = "Google Play only",
+    private static final String ALL = "All apps, A to Z", KEYPAD = "Works with a keypad", PLAY = "Needs Google Play",
             MAKER_LIST = "Developers", NEW = "New", FILTERS = "Choose apps";
     private static final long STALE = 6 * 3600_000L;
     private static final int MOST_NEW = 40;
@@ -100,7 +100,7 @@ public class StoreActivity extends Activity {
     /** What was chosen on the page "Which apps to show": all of it has to be true of an app. It holds for every list until it is taken off, or the store is closed. */
     private final Set<String> filter = new LinkedHashSet<>();
     private static final String KEYS = "Works with a keypad", MADE = "Made for this phone", FITS = "Works on this phone", ABSENT = "Not installed yet", OFFLINE = "Does not use the internet",
-            SMALL = "Smaller than 10 MB", HERE = "Installs from this store", ONLY_PLAY = "Only in Google Play";
+            SMALL = "Smaller than 10 MB", HERE = "Installs from this store", ONLY_PLAY = "Needs Google Play";
     private boolean looking;
     private String news = "";
     /** Chosen to install before Android allowed the store to: goes on when the person comes back. */
@@ -883,8 +883,8 @@ public class StoreActivity extends Activity {
             drawApps(passed(inSection(section)), NONE);
             return;
         }
-        note(Phone.store(this) == null ? "These apps are only available from Google Play. This phone does not have Google Play, so they cannot be installed on it."
-                : "These apps are only available from Google Play. Choose one to open it there.");
+        note(Phone.store(this) == null ? "These apps need Google Play to download. This phone does not have Google Play, so they cannot be installed on it."
+                : "These apps need Google Play to download. Choose one to open it there.");
         String now = "";
         for (String s : catalog.sections) {
             for (App a : passed(apart())) {
@@ -1228,11 +1228,11 @@ public class StoreActivity extends Activity {
         // Whether it fits
         List<String> say = new ArrayList<>();
         if (why != null) say.add(why);
-        else if (a.play) say.add("Google Play will tell you whether it works on this phone.");
+        else if (a.play) say.add("This app needs Google Play. Google Play will tell you whether it works on this phone.");
         if (s == Phone.OTHER) say.add("The copy on your phone came from another source, such as Google Play. Update it there.");
         say.addAll(Phone.warnings(this, a));
         if (a.keypad && why == null) say.add("It can be used with a keypad, without a touch screen.");
-        info("fit", why != null ? "Does not work on this phone" : a.play ? "Available from Google Play" : "Works on this phone", why == null ? GREEN : WARM, say);
+        info("fit", why != null ? "Does not work on this phone" : a.play ? "Needs Google Play" : "Works on this phone", why == null ? GREEN : WARM, say);
 
         if (own != null) important("Important to know", a.notes);
 
@@ -1273,7 +1273,7 @@ public class StoreActivity extends Activity {
 
         say = new ArrayList<>();
         boolean clean = !a.play && !a.scanned.isEmpty();
-        if (a.play) say.add("This store only scans the apps that it installs itself. Google Play does its own checks.");
+        if (a.play) say.add("This store only scans the apps that it installs itself. Apps that need Google Play are checked there.");
         else if (!clean) say.add("This app is waiting for its scan.");
         else {
             say.add("Checked on " + date(a.scanned) + " for viruses and spyware.");
@@ -1343,7 +1343,7 @@ public class StoreActivity extends Activity {
         c.setTag("from");
         named(c, "Developer", a.maker);
         if (!a.credit.isEmpty()) named(c, "Credits", a.credit);
-        named(c, "Downloaded from", a.play ? "Google Play" : a.site.isEmpty() ? "The developer's page on GitHub: " + a.page() : "The developer's website: " + a.site);
+        named(c, "Downloaded from", a.fromPlay ? "Google Play" : a.site.isEmpty() ? "The developer's page on GitHub: " + a.page() : "The developer's website: " + a.site);
         named(c, "Package name (Android's name for the app)", a.pkg);
         add(c);
     }
@@ -1495,7 +1495,7 @@ public class StoreActivity extends Activity {
         add(c);
         setting("Check for updates using", "wifi", true, "Wi-Fi only", "Wi-Fi or mobile data", "The store does not check by itself on Shabbos or Yom Tov.");
         setting("Apps that do not work on this phone", "unfit", true, "Shown", "Hidden", "");
-        setting("Apps from Google Play", "play", Phone.store(this) != null, "Shown with the other apps", "In a separate list", Phone.store(this) != null ? "" : "This phone does not have Google Play, so these apps cannot be installed on it.");
+        setting("Apps that need Google Play", "play", Phone.store(this) != null, "Shown with the other apps", "In a separate list", Phone.store(this) != null ? "" : "This phone does not have Google Play, so these apps cannot be installed on it.");
         if (!Phone.mayInstall(this)) {
             c = action("Allow installing apps", "Android has not given this store permission to install apps yet.", v -> {
                 try {
@@ -1543,7 +1543,7 @@ public class StoreActivity extends Activity {
         info("about:what", "What is this store?", LIGHT, Arrays.asList("An app store for the frum community, with apps made by heimish developers and apps adapted for a frum home.",
                 "The store itself has no adverts, no links and no browser."));
         info("about:from", "Where do the apps come from?", LIGHT, Arrays.asList("Each app is downloaded directly from the page where its developer publishes it.",
-                "Before installing, the store checks that the file really is from that developer.", "Apps that are only in Google Play open there."));
+                "Before installing, the store checks that the file really is from that developer.", "Apps that need Google Play to download open there."));
         info("about:safe", "Are the apps checked?", LIGHT, Arrays.asList("Every app that this store installs is scanned for viruses and spyware before it is added and again every week.",
                 "Each app's page shows its result and what the app can use."));
         info("about:more", "Further information", LIGHT, Arrays.asList("Nobody has checked every zman, halacha or text in the apps. For halacha, ask your Rav.",

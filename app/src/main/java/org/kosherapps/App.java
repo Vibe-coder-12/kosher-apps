@@ -18,6 +18,8 @@ final class App {
     String id, name, other, maker, section, about, pkg;
     /** Google Play has it; there is no file for the store to download. */
     boolean play;
+    /** The app comes from Google Play, whether or not the store can install it directly. */
+    boolean fromPlay;
     /** Known to work with the keys of a phone without a touch screen. */
     boolean keypad;
     /** Whose work the app is built on, if the maker says so. */
@@ -68,7 +70,8 @@ final class App {
         a.section = o.getString("section");
         a.about = o.getString("about");
         a.pkg = o.getString("package");
-        a.play = o.optBoolean("play") && !o.optBoolean("direct");     // both: stores before 211 can't download it
+        a.fromPlay = o.optBoolean("play");
+        a.play = a.fromPlay && !o.optBoolean("direct");     // both: stores before 211 can't download it
         a.site = o.optString("site");
         a.keypad = o.optBoolean("keypad");
         a.credit = o.optString("credit");
