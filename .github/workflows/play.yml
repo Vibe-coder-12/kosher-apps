@@ -50,26 +50,16 @@ jobs:
 
       - name: Set up gplay-apk-downloader
         run: |
-          # Add Android SDK build-tools to PATH so apksigner is found
-          BT=$(ls -d "$ANDROID_HOME"/build-tools/3* 2>/dev/null | sort -V | tail -1)
-          echo "$BT" >> "$GITHUB_PATH"
-          echo "$ANDROID_HOME/cmdline-tools/latest/bin" >> "$GITHUB_PATH"
-
           git clone -b extension --depth 1 \
             https://github.com/alltechdev/gplay-apk-downloader.git /tmp/gplay
-          cd /tmp/gplay
-          python3 -m venv .venv
-          .venv/bin/pip install -r requirements.txt
-          # Download APKEditor if not bundled
-          if [ ! -f APKEditor.jar ]; then
-            curl -sL "https://github.com/nicbarker/apkeditor/releases/latest/download/APKEditor.jar" -o APKEditor.jar || true
-          fi
+          cd /tmp/gplay && bash setup.sh
 
       - name: Write auth tokens
         env:
           AAS_TOKEN: ${{ secrets.GPLAY_AAS_TOKEN }}
           GSF_ID: ${{ secrets.GPLAY_GSF_ID }}
         run: |
+          mkdir -p ~/.config
           cat > ~/.gplay-auth.json <<AUTHEOF
           {
             "gsfId": "$GSF_ID",
