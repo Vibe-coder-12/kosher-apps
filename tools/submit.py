@@ -18,7 +18,7 @@ from make_catalog import ask, fetch, look_at            # noqa: E402
 
 MOST = 400_000_000      # bytes
 APK = re.compile(r'\.(apk|xapk|apkm|apks)$', re.I)
-PAGE = re.compile(r'https?://(?:www\.)?github\.com/([\w-]{1,39})/([\w.-]{1,100}?)(?:\.git)?(?:[/?#]\S*)?')
+PAGE = re.compile(r'https?://(?:www\.)?github\.com/([\w-]{1,39})/([\w.-]{1,100})')
 SAID = {'INTERNET': 'the internet', 'ACCESS_FINE_LOCATION': 'the exact location', 'ACCESS_COARSE_LOCATION': 'the rough location', 'CAMERA': 'the camera',
         'RECORD_AUDIO': 'the microphone', 'READ_CONTACTS': 'the contacts', 'SEND_SMS': 'sending messages', 'READ_SMS': 'reading messages',
         'RECEIVE_SMS': 'receiving messages', 'READ_CALL_LOG': 'the list of calls', 'CALL_PHONE': 'making calls', 'MANAGE_EXTERNAL_STORAGE': 'all files',
@@ -51,7 +51,7 @@ def check(tools, body, author):
         return 'look', ['The checks can only read pages on github.com, so this one was not checked yet. Somebody will look at it. '
                         'If you are the developer, the quickest way is to put the APK file on GitHub, under "Releases", and to write that page into the form (press the three dots, then Edit).']
     try:
-        repo = ask(f'{m[1]}/{m[2]}')
+        repo = ask(f"{m[1]}/{m[2].removesuffix('.git').rstrip('.')}")
     except urllib.error.HTTPError as e:
         if e.code != 404:
             raise
@@ -102,7 +102,7 @@ def check(tools, body, author):
     return 'passed', lines
 
 
-ANSWER = {'passed': ('The checks passed', 'Somebody will now look whether the app suits the store, usually within a few days, and will write here. '
+ANSWER = {'passed': ('The checks passed', 'Now somebody looks whether the app suits the store. This is done once a week, and the answer comes here. '
                      'You do not need to do anything. When it is in, later versions come into the store by themselves.'),
           'look': ('Somebody has to look at this', ''),
           'change': ('Something has to be changed first', 'When it is done, press the three dots at the top of the form, then Edit, and save it again. The checks then start anew.'),

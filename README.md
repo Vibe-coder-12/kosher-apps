@@ -83,7 +83,7 @@ The store looks for new versions of the apps every six hours. New apps are added
 2. Fill in the [Suggest an app](https://github.com/Vibe-coder-12/kosher-apps/issues/new?template=app.yml) form (this needs a free GitHub account).
 
 Within about ten minutes the file is checked by itself, also for viruses and spyware, and the answer comes under the form.
-If it passes, somebody looks whether the app suits a frum home, and then it goes into the store on everybody's phone.
+Once a week, somebody looks at the apps that passed. If the app suits a frum home, it goes into the store on everybody's phone.
 Later versions come in by themselves: just put them on your page.
 
 **Something is wrong**, or your app should be changed or taken out? Use the
