@@ -807,20 +807,9 @@
   {
    "id": "kiddush-levana",
    "name": "Luach HaZmanim",
-   "other": "קידוש לבנה",
    "maker": "261Hz",
    "section": "Zmanim and Luach",
-   "kinds": [
-    "Zmanim",
-    "Hebrew calendars"
-   ],
    "about": "Zmanim, the moon and the Hebrew calendar. Shows the times for Kiddush Levana and when the moon should be visible.",
-   "more": [
-    "The chance of seeing the moon each night, based on several weather forecasts",
-    "The molad, and the earliest and latest times",
-    "Shows how each number was calculated"
-   ],
-   "released": "2026-12-17",
    "url": "https://github.com/261Hz/Kiddush-Levana/releases/download/latest-build/kiddush-levana.apk",
    "package": "com.kiddushlevana.predictor",
    "code": 291,
@@ -862,7 +851,18 @@
    "icon": "UklGRvQDAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSFABAAABkGPbtmlbc+O90AhtuwwvdmXwbf+QlbFZARsX6cGan4/zWxGhsG3bxkq62wMaX4DPcQGomjt1vUzjlmJ8dvnoXBUQHVbHAwMHH1CGByvtgF9VEVV7EtKy3LZelmdGllcqEFZRwNhtMjXKYCl5dQxxlVwsMOEnpAaFqS8iYo7MKMdnET57baiQCSaZszAEDxeq7lMyyYz3q4KL2MeUoqTch+h6k8xUZVnS63DoU6/bHULVE5qujE+qZphTmJwz55gpK+O5G+rNjTJNWcYy5TH9lOe///oDXD8+/+rPadrj5+fV6zIXT6rXlQ7NqU+mq56ZCac9q8F27brkClxzOTfZPi/Uu4gl5brwEqILlXdUI+PVSu/gMVxgrpmFdngAHlMFWV+B/8K4MCXpi3g3hQB8HpK+jotdqxtH9Hwpr1cqEKR9NU2r+GoUfUEHp1f1BQFWUDggfgIAAHAOAJ0BKmAAYAA+USaQRaOiIZOc/Lg4BQS0gGnewHOLfcq7ffX0FfBXXHWyaZv+tXnf+nfYE/WPfQCPo/T0LSo7TwZH1P2jQ7eN5tCzMbP8qvXfjN9jW845a8AIwm4Wf+qIk+TlBafjn+StjOuoBWBzuJytmn1/C0yIQgAA/v86fsilfj8FZwrJxcXVz7MIAVjxogzwxzl3AQxXueb3ljeQP0hafiG0/EU4SGu6NCPYjAt8Ovc33EOiV2wufQdpoCLUkB5jzxD2/XgZo9C5GRHyLLdOPYWDqGFJgdH9JiMTfuDLzj4D9Z82ZtBsAuTGFjap0fZkrEs7LIpheUSrrNI0pp/2w7G10iyHBJR/mxhD6oht77ew1+Adsbvx+D4WpyCFKiUgUiArxjem5RW+uhFMxpA46EsPT99Edc+Vtx2GcL8ay+t9Sf8zLcytrZsPtBM2ot6W+FYd2vGXVvvl3ZhDc2VCYYP/Kv0Ieeq0HYtbqNcTIrrHlCsOiYQ5Vg9AnJVo/+LVGt5meBGCqRNcqQ2/rcvS2HelYaFMs7qi9K7cXe97yrD1oBQIPjWVxvQCn1vDFl3FL94fm4OLJgNFP7UArkoZUHSE3SYbANtx2CIjb7LF/4uGKyxlLogHpDBIsjRUQlmEgkZeypwowchX44r3z8cm5YVnQJzDFTeh3ABtAP2YI6o07PBDVzszXsPLV+lHUwgTOL8XP5Tbf0e+Kbvg4aY7CPEqYMmBy/2Cye4pzm2HK4n2aHKkNm5pQ9/ircfxYbNuCCa3p62q/b9vOpf4Aa/6Q2AUo58ehP8kxWY+sbJk3/EgWyeye9QAj+fPl8+YYLdhvXyrEJZcj8gA",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "29cc0a6ad63c0e279f391d9b4747bc0474b8a3a3a7995d8e9946b9cba35cdda7"
+   "cert": "29cc0a6ad63c0e279f391d9b4747bc0474b8a3a3a7995d8e9946b9cba35cdda7",
+   "other": "קידוש לבנה",
+   "kinds": [
+    "Zmanim",
+    "Hebrew calendars"
+   ],
+   "more": [
+    "The chance of seeing the moon each night, based on several weather forecasts",
+    "The molad, and the earliest and latest times",
+    "Shows how each number was calculated"
+   ],
+   "released": "2026-12-17"
   },
   {
    "id": "shul-widget",
@@ -1174,26 +1174,7 @@
    "name": "Levana",
    "maker": "Daniel Brodie",
    "section": "Zmanim and Luach",
-   "kinds": [
-    "Zmanim",
-    "Hebrew calendars",
-    "Yahrzeits and birthdays"
-   ],
    "about": "A Hebrew calendar with zmanim, Yomim Tovim, yahrzeits and Hebrew birthdays. No adverts.",
-   "more": [
-    "For Eretz Yisroel or chutz laaretz",
-    "Reminders for candle lighting, Yomim Tovim, fasts and the Omer",
-    "Shows the phone's own calendar beside the Jewish dates",
-    "Widgets, and the Hebrew date in the quick settings at the top of the phone"
-   ],
-   "released": "2026-12-29",
-   "news": [
-    "Create a custom zmanim method by copying a preset and editing how each time is calculated",
-    "See candle lighting and havdalah together on Friday and Shabbat, plus all the times for consecutive days of Yom Tov",
-    "Compare candle-lighting customs by city",
-    "Spot today more easily in the month view",
-    "Levana now asks only for approximate location"
-   ],
    "url": "https://github.com/dbrodie/levana/releases/download/v0.4.9/levana-v0.4.9.apk",
    "package": "ninja.doskey.app.levana",
    "code": 409,
@@ -1225,7 +1206,26 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "ab02841e88825c51c8f0b0f013ff4e312bca47ea1bfbffa894b51890ad5a5117"
+   "cert": "ab02841e88825c51c8f0b0f013ff4e312bca47ea1bfbffa894b51890ad5a5117",
+   "kinds": [
+    "Zmanim",
+    "Hebrew calendars",
+    "Yahrzeits and birthdays"
+   ],
+   "more": [
+    "For Eretz Yisroel or chutz laaretz",
+    "Reminders for candle lighting, Yomim Tovim, fasts and the Omer",
+    "Shows the phone's own calendar beside the Jewish dates",
+    "Widgets, and the Hebrew date in the quick settings at the top of the phone"
+   ],
+   "released": "2026-12-29",
+   "news": [
+    "Create a custom zmanim method by copying a preset and editing how each time is calculated",
+    "See candle lighting and havdalah together on Friday and Shabbat, plus all the times for consecutive days of Yom Tov",
+    "Compare candle-lighting customs by city",
+    "Spot today more easily in the month view",
+    "Levana now asks only for approximate location"
+   ]
   },
   {
    "id": "shabbos-alarm",
@@ -1327,7 +1327,7 @@
    "maker": "aac137",
    "section": "Zmanim and Luach",
    "about": "Zmanim and a Jewish calendar.",
-   "url": "https://github.com/aac137/zmanim-releases/releases/download/v2.9/Zmanim-40.apk",
+   "url": "https://github.com/aac137/zmanim-releases/releases/download/v2.10/Zmanim-40.apk",
    "package": "app.zmanim.luach",
    "code": 40,
    "version": "2.7.2",
@@ -1357,14 +1357,14 @@
    "kinds": [
     "Zmanim"
    ],
-   "released": "2026-12-28",
+   "released": "2026-12-29",
    "news": [
-    "La fiche d'un horaire refaite: l'heure, ce qu'il y a à faire, et les réponses du posek que vous suivez.",
-    "La fiche suit le jour: fêtes, veilles de fête, jeûnes, Ḥanouka et Pourim ont leurs propres consignes.",
-    "« Comprendre »: deux onglets par horaire, « Questions » pour tous les avis et « Pourquoi » pour la leçon et le calcul. Chaque question se comprend seule.",
-    "Vendredi: jusqu'à quand les melakhot sont permises, d'après chaque posek.",
-    "Les poskim de l'app: pour chacun, ses livres et toutes ses réponses.",
-    "Prières et Tikoun ḥatsot: seul le mot qui se lit est écrit."
+    "Que répondre pendant la prière: un onglet dans la marge du siddour, avec l'avis de votre posek (réglage: Aa, Indications).",
+    "ʿOmer: un rappel une heure avant les bougies de Chabbat et des fêtes.",
+    "Corrigé: bougies du second soir de fête, ʿArvit à Chavouot, Ḥanouka, jeûnes.",
+    "« Comprendre »: la leçon « Que répondre pendant la prière ? », partie par partie; les autres avis se déplient sous chaque réponse.",
+    "Siddour: Adon ʿolam et les versets de l'entrée à la synagogue (ʿEdot haMizraḥ), le Psaume 49 chez l'endeuillé (Ḥabad).",
+    "Traductions du siddour, des kinot, des seliḥot et des Hochanot relues et corrigées."
    ]
   },
   {
@@ -2273,29 +2273,9 @@
   {
    "id": "shmirat-sedarim",
    "name": "Shmiras Sedarim",
-   "other": "שמירת סדרים",
    "maker": "Yair Daniel",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Keeping track of learning"
-   ],
    "about": "Records when you came to seder and when you left, and adds up the hours of the month for the kollel. In Hebrew, works offline.",
-   "more": [
-    "One button to mark when you arrive and leave",
-    "Correct any day, or fill in several days together",
-    "Hours, lateness and missed sedarim, sent as a message or an Excel file",
-    "Calculates what the kollel should pay"
-   ],
-   "keypad": true,
-   "released": "2026-12-28",
-   "news": [
-    "סדר גמיש: לסדר ג', ללימוד של שישי ושבת, ולכל סדר שלומדים בו מתי שרוצים. נספר זמן הלימוד עצמו, ואין בו איחורים.",
-    "רישום: \"התחלתי\" ו\"סיימתי\", גם כמה פעמים ביום, או רק כמה זמן למדת. כך רושמים אחרי צאת השבת את מה שלמדת בשבת.",
-    "יעד, למי שרוצה: ליום או לשבוע. בשבוע שיש בו חג היעד קטן בהתאם.",
-    "תזכורת: ב-21:30, אם עוד לא נרשם לימוד. אפשר לשנות את השעה או לכבות. אין תזכורות בשבת ובחג.",
-    "סיכום וצפי תשלום: מציגים גם זמן שחסר ליעד.",
-    "עוזר אישי 1.5 רושם גם זמן לימוד בלי שעות, למשל \"למדתי שעתיים סדר ג'\"."
-   ],
    "url": "https://github.com/YairDaniel11/shmirat-sedarim-android/releases/download/v1.3/shmirat-sedarim.apk",
    "package": "il.ozerishi.sedarim",
    "code": 36,
@@ -2320,7 +2300,27 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a"
+   "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a",
+   "other": "שמירת סדרים",
+   "kinds": [
+    "Keeping track of learning"
+   ],
+   "more": [
+    "One button to mark when you arrive and leave",
+    "Correct any day, or fill in several days together",
+    "Hours, lateness and missed sedarim, sent as a message or an Excel file",
+    "Calculates what the kollel should pay"
+   ],
+   "keypad": true,
+   "released": "2026-12-28",
+   "news": [
+    "סדר גמיש: לסדר ג', ללימוד של שישי ושבת, ולכל סדר שלומדים בו מתי שרוצים. נספר זמן הלימוד עצמו, ואין בו איחורים.",
+    "רישום: \"התחלתי\" ו\"סיימתי\", גם כמה פעמים ביום, או רק כמה זמן למדת. כך רושמים אחרי צאת השבת את מה שלמדת בשבת.",
+    "יעד, למי שרוצה: ליום או לשבוע. בשבוע שיש בו חג היעד קטן בהתאם.",
+    "תזכורת: ב-21:30, אם עוד לא נרשם לימוד. אפשר לשנות את השעה או לכבות. אין תזכורות בשבת ובחג.",
+    "סיכום וצפי תשלום: מציגים גם זמן שחסר ליעד.",
+    "עוזר אישי 1.5 רושם גם זמן לימוד בלי שעות, למשל \"למדתי שעתיים סדר ג'\"."
+   ]
   },
   {
    "id": "rav-tzadok",
@@ -2706,26 +2706,9 @@
   {
    "id": "niggun",
    "name": "Niggun",
-   "other": "ניגון",
    "maker": "sh774",
    "section": "Music",
-   "kinds": [
-    "Music to stream"
-   ],
    "about": "Streams a selection of Jewish music. No adverts.",
-   "more": [
-    "Over 2,000 singers",
-    "A Kol Isha filter, which you have to turn on in the settings",
-    "Shuffle, repeat and a sleep timer",
-    "An account is only needed to keep songs on several devices"
-   ],
-   "notes": [
-    "Turn on its Kol Isha filter in the settings"
-   ],
-   "released": "2026-12-29",
-   "news": [
-    "Links to play.sh774.uk (shared links and the email sign-in link) now open in the app."
-   ],
    "url": "https://github.com/adminsh774/niggun-android/releases/download/v2026.12.29.3/Niggun-2026.12.29.3.apk",
    "package": "uk.sh774.niggun",
    "code": 26122903,
@@ -2751,7 +2734,24 @@
    "icon": "UklGRiwDAABXRUJQVlA4ICADAABQEQCdASpgAGAAPlEmkEUjoiGWOkwwOAUEsROAMEFWqKGe+UhaNGY29HmO/WnJWvQA6VfycmZcG2fla+eCkPJg3oW1yuGSloO8ADHbsahT51g1qcjk2wyMOYeEvIg0OotRQ55o/RfzTVZ9TXHPZgCC3+sFIoauSmcFcmUeE868ejFixafIKEk3uH4plKB9XZlXvAAA/u2v24Nsf+5wP/cHH/uDj54gv71SVZSiRvFjX+WPKvrDZpxBVaU1ZjEPcyPNyl77XBkMO2KIe6EDpPl5g5+UhlnK1Ab9sCHqs+SvvNqUn2TL9sTCvhNNSGGwlAiUANDaTHao4uCzVwL/F35tP1f9BrQEEF/mnyO2SrRHkwfodvE7JxT++r8IWNO1TmhguZZkUAkfrnMOycZQliw0M9qwexZY3ooZ+XubiJ9wwfF5YHSXEZ8tgYsMPOqLjkH8htbQCjMJAyJfhoeUL76LP2Jtn/A8YjjzZ/Yow6DnbDWPWo97hvVPX11DMJuAXN4E/lPseS33I/49b9/8m6XXVrl3y1aetZLTL4awbuUa9COVemi1gDQf4edC5z/siMYo7NIHm+wGXgIjUPPV7WGg+OecbzvLGJ+ggpU6o0zWkqg17kRhO3UyxFpZbXEXQchYGTmDrmURt5dppnsa8Nb0WEKAiU6OXnziMopSG9GiqaTEBLQHHAAVGJpN2HN/n/9wt/HsXoADvbsgSO4J17v22AQTYCU4ehrS1jE7X1jrnSf3UykUR+rC9Db9CnTy2V2bdl4cynRWaXol32gn9IrVza/uCr9reoL+9Nfg7TYZX+xtZeY45vdEbDrG5P2K7iazQQQQOV/H+I4MJOo+IbfXc9oZPdF7nERZ+N9otjZqb+W+FmYoewSVMuSkFiNGbQBdjXa9B8RS7Vk1f0kPaj8db8/7hBl0M1VOqY38yEE3ht2CRT8kP1ed5i39xs/255/05KkDiBJuPMsG47/kk0Zam1NomG2te9IrJtKwvqCOrAsLSdI+sEyU2xTbWQBcIF9vDlWH8tt95RSERvXB0pZSEUVE6AiYR0SCO8I1sAAAAA==",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "814af59346c515a705820d097cfc1061d0008a0e5f3b9784621ac984e6ceb0f9"
+   "cert": "814af59346c515a705820d097cfc1061d0008a0e5f3b9784621ac984e6ceb0f9",
+   "other": "ניגון",
+   "kinds": [
+    "Music to stream"
+   ],
+   "more": [
+    "Over 2,000 singers",
+    "A Kol Isha filter, which you have to turn on in the settings",
+    "Shuffle, repeat and a sleep timer",
+    "An account is only needed to keep songs on several devices"
+   ],
+   "notes": [
+    "Turn on its Kol Isha filter in the settings"
+   ],
+   "released": "2026-12-29",
+   "news": [
+    "Links to play.sh774.uk (shared links and the email sign-in link) now open in the app."
+   ]
   },
   {
    "id": "yiddish24",
@@ -7178,22 +7178,9 @@
   {
    "id": "az-kavanu",
    "name": "Az Kavanu",
-   "other": "אז קבענו",
    "maker": "joka-7",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Keeping track of learning"
-   ],
    "about": "Learning schedules: about 20 known cycles, or your own pace in any masechta. In English, Hebrew and French.",
-   "more": [
-    "Daf Yomi, Mishna Yomi, Rambam, Nach Yomi, Tehillim, Tanya and more",
-    "A Hebrew or English month with a tick for each day",
-    "Keeps its records in your own Google Drive if you want"
-   ],
-   "notes": [
-    "Its learning links open in a browser, if the phone has one"
-   ],
-   "released": "2026-12-29",
    "url": "https://github.com/joka-7/AzKavanu/releases/download/android-1.0.127/AzKavanu.apk",
    "package": "app.kavanu",
    "code": 127,
@@ -7224,7 +7211,20 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "beb6520490f4999834f9f3920c2a7f82efed7d3f7a6c4aa68d3feb89bf7afcac"
+   "cert": "beb6520490f4999834f9f3920c2a7f82efed7d3f7a6c4aa68d3feb89bf7afcac",
+   "other": "אז קבענו",
+   "kinds": [
+    "Keeping track of learning"
+   ],
+   "more": [
+    "Daf Yomi, Mishna Yomi, Rambam, Nach Yomi, Tehillim, Tanya and more",
+    "A Hebrew or English month with a tick for each day",
+    "Keeps its records in your own Google Drive if you want"
+   ],
+   "notes": [
+    "Its learning links open in a browser, if the phone has one"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "zing",
