@@ -1653,9 +1653,23 @@ public class StoreActivity extends Activity {
 
     /** A setting: its name, what is chosen, and what that means. Only two colours: white, and grey for what it means. */
     private LinearLayout choice(String name, String chosen, String under, View.OnClickListener click) {
-        LinearLayout c = action(name, "", click);
-        c.addView(text(chosen, 15, TEXT, false));
-        if (!under.isEmpty()) c.addView(text(under, 13, DIM, false));
+        LinearLayout c = card(), line = row(), t = column();
+        c.setPadding(dp(12), dp(6), dp(12), dp(9));
+        t.addView(text(name, 16, TEXT, true));
+        t.addView(text(chosen, 15, TEXT, false));
+        line.setGravity(Gravity.CENTER_VERTICAL);
+        line.addView(t, new LinearLayout.LayoutParams(0, -2, 1));
+        // Looks like a button, so that it is clear that the row can be pressed
+        TextView b = text("Change", 13, WHITE, true);
+        b.setGravity(Gravity.CENTER);
+        b.setPadding(dp(11), dp(6), dp(11), dp(6));
+        b.setBackground(round(0xFF3F57D6, 14));
+        LinearLayout.LayoutParams at = new LinearLayout.LayoutParams(-2, -2);
+        at.leftMargin = dp(8);
+        line.addView(b, at);
+        c.addView(line);
+        if (!under.isEmpty()) c.addView(text(under, 12, DIM, false));
+        c.setOnClickListener(click);
         return c;
     }
 
