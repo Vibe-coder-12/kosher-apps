@@ -6,13 +6,10 @@
 # regular catalog workflow then picks up on its next run.
 #
 # Secrets needed:
-#   GPLAY_AAS_TOKEN   An aas_et token from a Google account (see setup below)
-#   GPLAY_GSF_ID      The GSF ID registered with that token
-#
-# To get a token:
-#   1. Clone gplay-apk-downloader (extension branch)
-#   2. Run: ./gplay auth-account --browser
-#   3. Copy aas_et and gsfId from ~/.gplay-auth.json into the repo secrets
+#   GPLAY_AUTH   The entire content of ~/.gplay-auth.json (from the initial
+#                auth-account setup).  Contains authToken, gsfId, device info,
+#                etc.  To create it, run auth-account locally, then copy the
+#                file content into this secret.
 name: Download Play apps
 
 on:
@@ -50,22 +47,28 @@ jobs:
 
       - name: Set up gplay-apk-downloader
         run: |
+          # Add Android SDK build-tools to PATH so apksigner is found
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/3* 2>/dev/null | sort -V | tail -1)
+          echo "$BT" >> "$GITHUB_PATH"
+          echo "$ANDROID_HOME/cmdline-tools/latest/bin" >> "$GITHUB_PATH"
+
           git clone -b extension --depth 1 \
             https://github.com/alltechdev/gplay-apk-downloader.git /tmp/gplay
-          cd /tmp/gplay && bash setup.sh
+          cd /tmp/gplay
+          python3 -m venv .venv
+          .venv/bin/pip install -r requirements.txt
+          # Ensure gpapi is available (used as fallback download method)
+          .venv/bin/pip install gpapi 2>/dev/null || true
+          # Download APKEditor if not bundled
+          if [ ! -f APKEditor.jar ]; then
+            curl -sL "https://github.com/nicbarker/apkeditor/releases/latest/download/APKEditor.jar" -o APKEditor.jar || true
+          fi
 
-      - name: Write auth tokens
+      - name: Write auth file
         env:
-          AAS_TOKEN: ${{ secrets.GPLAY_AAS_TOKEN }}
-          GSF_ID: ${{ secrets.GPLAY_GSF_ID }}
+          GPLAY_AUTH: ${{ secrets.GPLAY_AUTH }}
         run: |
-          mkdir -p ~/.config
-          cat > ~/.gplay-auth.json <<AUTHEOF
-          {
-            "gsfId": "$GSF_ID",
-            "authSubToken": "$AAS_TOKEN"
-          }
-          AUTHEOF
+          echo "$GPLAY_AUTH" > ~/.gplay-auth.json
           chmod 600 ~/.gplay-auth.json
 
       - name: Download Play APKs
