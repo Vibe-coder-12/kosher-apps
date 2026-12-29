@@ -356,15 +356,15 @@
     "Choose what appears on the first page"
    ],
    "keypad": true,
+   "phones": [
+    "TCL Flip 2"
+   ],
    "released": "2026-12-06",
    "news": [
     "There's a Help key on the left soft key wherever that key is free, and Help shows up in the menu where it isn't. Home, then Menu, then Help opens a full help page for the whole...",
     "Rows that open a submenu now have an arrow, the Theme setting shows its colors, and popup headings have a thin line under them.",
     "Scrolling lists and popups show an arrow when there's more, and it never covers the text.",
     "The \"Continue where you left off\" popup is redesigned. It shows where you stopped and has just Continue and From the start."
-   ],
-   "phones": [
-    "TCL Flip 2"
    ]
   },
   {
@@ -404,10 +404,10 @@
    ],
    "credit": "Built on PureFlip Siddur by UsherK62",
    "keypad": true,
-   "released": "2026-12-22",
    "phones": [
     "TCL Flip 2"
-   ]
+   ],
+   "released": "2026-12-22"
   },
   {
    "id": "hegyon-libi",
@@ -451,6 +451,9 @@
     "Numbers 1 to 9 open the tefillos"
    ],
    "keypad": true,
+   "phones": [
+    "Qin 1s"
+   ],
    "released": "2026-12-27",
    "news": [
     "סידור תפילה לאנדרואיד 4.4 ומעלה, גם למסכים קטנים ולטלפונים עם מקשים. עובד בלי אינטרנט, חוץ מבדיקת עדכון שלוחצים עליה. האפליקציה חינמית, ללא מטרות רווח.",
@@ -459,9 +462,6 @@
     "ההגדרות, \"התפילות שלי\" ושמות החולים לא עוברים לבד. צריך להעתיק אותם ביד.",
     "אחרי שהכול הועתק אפשר להסיר את \"אמרי פי\". לא כדאי להסיר לפני כן, כי ההסרה מוחקת את מה שנכתב בה.",
     "גם את הווידג'טים והתזכורות מגדירים מחדש, ומכבים את התזכורות ב\"אמרי פי\" כדי שלא יגיעו פעמיים."
-   ],
-   "phones": [
-    "Qin 1s"
    ]
   },
   {
@@ -695,14 +695,14 @@
     "Asks how you count Adar in a leap year, and the 30th of a short month"
    ],
    "keypad": true,
+   "phones": [
+    "Qin 1s"
+   ],
    "released": "2026-12-27",
    "news": [
     "זמני היום: לחיצה על זמן מפעילה טיימר של הזמן שנשאר עד אליו. לפני ההפעלה מוצגת שאלה עם השעה וכמה נשאר.",
     "הטיימר פועל באפליקציית \"שעון\" של עוזר אישי. אם היא לא מותקנת, נפתח השעון של המכשיר, אם יש בו טיימר.",
     "במקשים: הזמן הקרוב מסומן בכניסה, והחצים עוברים בין הזמנים."
-   ],
-   "phones": [
-    "Qin 1s"
    ]
   },
   {
@@ -807,20 +807,9 @@
   {
    "id": "kiddush-levana",
    "name": "Luach HaZmanim",
-   "other": "קידוש לבנה",
    "maker": "261Hz",
    "section": "Zmanim and Luach",
-   "kinds": [
-    "Zmanim",
-    "Hebrew calendars"
-   ],
    "about": "Zmanim, the moon and the Hebrew calendar. Shows the times for Kiddush Levana and when the moon should be visible.",
-   "more": [
-    "The chance of seeing the moon each night, based on several weather forecasts",
-    "The molad, and the earliest and latest times",
-    "Shows how each number was calculated"
-   ],
-   "released": "2026-12-17",
    "url": "https://github.com/261Hz/Kiddush-Levana/releases/download/latest-build/kiddush-levana.apk",
    "package": "com.kiddushlevana.predictor",
    "code": 288,
@@ -862,7 +851,18 @@
    "icon": "UklGRvQDAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSFABAAABkGPbtmlbc+O90AhtuwwvdmXwbf+QlbFZARsX6cGan4/zWxGhsG3bxkq62wMaX4DPcQGomjt1vUzjlmJ8dvnoXBUQHVbHAwMHH1CGByvtgF9VEVV7EtKy3LZelmdGllcqEFZRwNhtMjXKYCl5dQxxlVwsMOEnpAaFqS8iYo7MKMdnET57baiQCSaZszAEDxeq7lMyyYz3q4KL2MeUoqTch+h6k8xUZVnS63DoU6/bHULVE5qujE+qZphTmJwz55gpK+O5G+rNjTJNWcYy5TH9lOe///oDXD8+/+rPadrj5+fV6zIXT6rXlQ7NqU+mq56ZCac9q8F27brkClxzOTfZPi/Uu4gl5brwEqILlXdUI+PVSu/gMVxgrpmFdngAHlMFWV+B/8K4MCXpi3g3hQB8HpK+jotdqxtH9Hwpr1cqEKR9NU2r+GoUfUEHp1f1BQFWUDggfgIAAHAOAJ0BKmAAYAA+USaQRaOiIZOc/Lg4BQS0gGnewHOLfcq7ffX0FfBXXHWyaZv+tXnf+nfYE/WPfQCPo/T0LSo7TwZH1P2jQ7eN5tCzMbP8qvXfjN9jW845a8AIwm4Wf+qIk+TlBafjn+StjOuoBWBzuJytmn1/C0yIQgAA/v86fsilfj8FZwrJxcXVz7MIAVjxogzwxzl3AQxXueb3ljeQP0hafiG0/EU4SGu6NCPYjAt8Ovc33EOiV2wufQdpoCLUkB5jzxD2/XgZo9C5GRHyLLdOPYWDqGFJgdH9JiMTfuDLzj4D9Z82ZtBsAuTGFjap0fZkrEs7LIpheUSrrNI0pp/2w7G10iyHBJR/mxhD6oht77ew1+Adsbvx+D4WpyCFKiUgUiArxjem5RW+uhFMxpA46EsPT99Edc+Vtx2GcL8ay+t9Sf8zLcytrZsPtBM2ot6W+FYd2vGXVvvl3ZhDc2VCYYP/Kv0Ieeq0HYtbqNcTIrrHlCsOiYQ5Vg9AnJVo/+LVGt5meBGCqRNcqQ2/rcvS2HelYaFMs7qi9K7cXe97yrD1oBQIPjWVxvQCn1vDFl3FL94fm4OLJgNFP7UArkoZUHSE3SYbANtx2CIjb7LF/4uGKyxlLogHpDBIsjRUQlmEgkZeypwowchX44r3z8cm5YVnQJzDFTeh3ABtAP2YI6o07PBDVzszXsPLV+lHUwgTOL8XP5Tbf0e+Kbvg4aY7CPEqYMmBy/2Cye4pzm2HK4n2aHKkNm5pQ9/ircfxYbNuCCa3p62q/b9vOpf4Aa/6Q2AUo58ehP8kxWY+sbJk3/EgWyeye9QAj+fPl8+YYLdhvXyrEJZcj8gA",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "29cc0a6ad63c0e279f391d9b4747bc0474b8a3a3a7995d8e9946b9cba35cdda7"
+   "cert": "29cc0a6ad63c0e279f391d9b4747bc0474b8a3a3a7995d8e9946b9cba35cdda7",
+   "other": "קידוש לבנה",
+   "kinds": [
+    "Zmanim",
+    "Hebrew calendars"
+   ],
+   "more": [
+    "The chance of seeing the moon each night, based on several weather forecasts",
+    "The molad, and the earliest and latest times",
+    "Shows how each number was calculated"
+   ],
+   "released": "2026-12-17"
   },
   {
    "id": "shul-widget",
@@ -1313,14 +1313,14 @@
     "For Eretz Yisroel or chutz laaretz"
    ],
    "keypad": true,
+   "phones": [
+    "TCL Flip 2"
+   ],
    "released": "2026-11-18",
    "news": [
     "Holding left or right on the D-pad now scrolls smoothly, with no jumping.",
     "Holiday names no longer run into the date. Long names get smaller or shortened to fit.",
     "Removed the extra lines that explained what keys do."
-   ],
-   "phones": [
-    "TCL Flip 2"
    ]
   },
   {
@@ -2026,10 +2026,10 @@
     "Daily learning cycles"
    ],
    "keypad": true,
-   "released": "2026-11-27",
    "phones": [
     "Sonim XP5s"
-   ]
+   ],
+   "released": "2026-11-27"
   },
   {
    "id": "torah-reader",
@@ -2173,6 +2173,9 @@
    ],
    "credit": "Seforim from Otzaria",
    "keypad": true,
+   "phones": [
+    "Qin 1s"
+   ],
    "released": "2026-12-28",
    "news": [
     "דף אחרי דף: הספר מוצג בעמודים שלמים, והחצים מדפדפים. במגע מחליקים.",
@@ -2181,9 +2184,6 @@
     "פירושים ליד הקטע: המקש 3, או נגיעה בקטע, פותחים את הפירושים שיש בטלפון על אותו מקום.",
     "סימניות, וגלילה לבד במהירות שבוחרים.",
     "מראה: גופן, גודל, ניקוד וטעמים, יום ולילה, וצבעים."
-   ],
-   "phones": [
-    "Qin 1s"
    ]
   },
   {
@@ -2700,23 +2700,9 @@
   {
    "id": "niggun",
    "name": "Niggun",
-   "other": "ניגון",
    "maker": "sh774",
    "section": "Music",
-   "kinds": [
-    "Music to stream"
-   ],
    "about": "Streams a selection of Jewish music. No adverts.",
-   "more": [
-    "Over 2,000 singers",
-    "A Kol Isha filter, which you have to turn on in the settings",
-    "Shuffle, repeat and a sleep timer",
-    "An account is only needed to keep songs on several devices"
-   ],
-   "notes": [
-    "Turn on its Kol Isha filter in the settings"
-   ],
-   "released": "2026-12-29",
    "url": "https://github.com/adminsh774/niggun-android/releases/download/v2026.12.29/Niggun-2026.12.29.apk",
    "package": "uk.sh774.niggun",
    "code": 26122901,
@@ -2742,7 +2728,21 @@
    "icon": "UklGRiwDAABXRUJQVlA4ICADAABQEQCdASpgAGAAPlEmkEUjoiGWOkwwOAUEsROAMEFWqKGe+UhaNGY29HmO/WnJWvQA6VfycmZcG2fla+eCkPJg3oW1yuGSloO8ADHbsahT51g1qcjk2wyMOYeEvIg0OotRQ55o/RfzTVZ9TXHPZgCC3+sFIoauSmcFcmUeE868ejFixafIKEk3uH4plKB9XZlXvAAA/u2v24Nsf+5wP/cHH/uDj54gv71SVZSiRvFjX+WPKvrDZpxBVaU1ZjEPcyPNyl77XBkMO2KIe6EDpPl5g5+UhlnK1Ab9sCHqs+SvvNqUn2TL9sTCvhNNSGGwlAiUANDaTHao4uCzVwL/F35tP1f9BrQEEF/mnyO2SrRHkwfodvE7JxT++r8IWNO1TmhguZZkUAkfrnMOycZQliw0M9qwexZY3ooZ+XubiJ9wwfF5YHSXEZ8tgYsMPOqLjkH8htbQCjMJAyJfhoeUL76LP2Jtn/A8YjjzZ/Yow6DnbDWPWo97hvVPX11DMJuAXN4E/lPseS33I/49b9/8m6XXVrl3y1aetZLTL4awbuUa9COVemi1gDQf4edC5z/siMYo7NIHm+wGXgIjUPPV7WGg+OecbzvLGJ+ggpU6o0zWkqg17kRhO3UyxFpZbXEXQchYGTmDrmURt5dppnsa8Nb0WEKAiU6OXnziMopSG9GiqaTEBLQHHAAVGJpN2HN/n/9wt/HsXoADvbsgSO4J17v22AQTYCU4ehrS1jE7X1jrnSf3UykUR+rC9Db9CnTy2V2bdl4cynRWaXol32gn9IrVza/uCr9reoL+9Nfg7TYZX+xtZeY45vdEbDrG5P2K7iazQQQQOV/H+I4MJOo+IbfXc9oZPdF7nERZ+N9otjZqb+W+FmYoewSVMuSkFiNGbQBdjXa9B8RS7Vk1f0kPaj8db8/7hBl0M1VOqY38yEE3ht2CRT8kP1ed5i39xs/255/05KkDiBJuPMsG47/kk0Zam1NomG2te9IrJtKwvqCOrAsLSdI+sEyU2xTbWQBcIF9vDlWH8tt95RSERvXB0pZSEUVE6AiYR0SCO8I1sAAAAA==",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "814af59346c515a705820d097cfc1061d0008a0e5f3b9784621ac984e6ceb0f9"
+   "cert": "814af59346c515a705820d097cfc1061d0008a0e5f3b9784621ac984e6ceb0f9",
+   "other": "ניגון",
+   "kinds": [
+    "Music to stream"
+   ],
+   "more": [
+    "Over 2,000 singers",
+    "A Kol Isha filter, which you have to turn on in the settings",
+    "Shuffle, repeat and a sleep timer",
+    "An account is only needed to keep songs on several devices"
+   ],
+   "notes": [
+    "Turn on its Kol Isha filter in the settings"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "yiddish24",
@@ -2940,15 +2940,17 @@
    "maker": "Vibe-coder-12",
    "section": "Tools",
    "about": "This store. No browser, links or adverts.",
+   "keypad": true,
+   "released": "2026-12-29",
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/apk-latest/KosherApps.apk",
    "package": "org.kosherapps",
-   "code": 216,
-   "version": "1.0.216",
+   "code": 217,
+   "version": "1.0.217",
    "min": 21,
    "target": 34,
    "abis": [],
-   "size": 504744,
-   "sha256": "76a8aecfb2d5282a2e01f13c720c0f14f0cb91f54391abd933e1440f5df2f158",
+   "size": 551033,
+   "sha256": "100ac7c09e5ca69bf9401f5245a2865df93fb26bbbf7b6082b3351532e43b77b",
    "permissions": [
     "ACCESS_NETWORK_STATE",
     "FOREGROUND_SERVICE",
@@ -2965,9 +2967,7 @@
    "icon": "UklGRjYIAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSFYBAAABgGTbthrl/Z8U7u7uDMZ1AO4yFndoV4tMBXd3d0j+f0gM8qrJIiLQtm0bOUnbrbtyAQRaGIH8BK5y+MV48H1u+k1ITLTHiQmBryjcBQpA+YC2tHvseXaXtP4yAMVFl86/IZm8zZY6lgJN94i6IYT0PEIYOuJ9o0MpMIioSzpD6oi9tqVALRoCSUUYWGtTnOXcy68mVvIum3HrOYE6kouO45aDQ96LlPSQ8iUPTIcKnWggwRjYDqp5LEiaSM08gK2joIjADWa6QdQRSpocRgL7JumCJhLPE80knv/7z59PkuiSZCbykKo3OYz44jvLVFm0ajc/Va/kN4s3FVqperFmqxfLper1coBbnsM0veQQKFavmnFN0atepzEOYDkqUAhiLbDCQTz3EvXatlV3Q8vLX9e6EP+F05T2CmYKXS0uQFm/trRHdi8CgCu09jqo76UQ36sJsABWUDggugYAALAgAJ0BKmAAYAA+USCNRCOiIRK3uDgFBLYAYIr0v47qVNPeA/JT+Ae9TVf719+Ob7LR2paCf6Z/ef4B+wHys8wD9MvOO/wHsA/YD1J/sj/sf8d7un+J/Zb3M+gB/Uf9P1oXoAfrp6Wf/S/1vwc/uD/y/9r7T/UAf//hQOrTkL3D/3ThTle+270U7Xnjkonv+R6g2ejNq6xoTEmUq/qalmLaDyx9DC13+632aCyBN415O2HdvxfeNkW66Ejb6rP/n+k0tnkz8VGRWzBhYoHCQnkv3mkMk4Pr+5rL2G2kZKng6nO2k4nJjU9qaCHR6IpIG0rbBuColNzNlsd9sbFW0tywXjuPXvRSp+5qU5mmAAD+usrDmyzaOGjpvBdVZDhne51MlpK8HQRKVxFYOy2h1yR7zR/i7uCgQ2zMJVPb+76oZNGB6yl+du/n6dCiqq5RmE6Ds2vjscjbENGHhwW3zquouYd0D8/+OTaqV6k4oO/SEAdrQTBbME9XHo5QPcGjW9Zj/QZvQI/RuJ1+Rz/3Nko69vb7n99Bae8/xVnMYcQO8htu/mqhMmNbolMXBhOI3AxQSBhhF0cHYXJ4tQNxt+IE/FGALsydxIsXEy/m/gqVMoaOHo125a7TkkC5AgdYuG02wwyVcoLyC/hA5CzU8D/w2Idkl3uHXqSDOe3ZteuUxRAcV6OlekYewA/lbPL7j5P6vb8H5tu8WSmG+OPKHns1VLh1Sq1g6PIO4sWMofdt+7wgoN52aWB9QjqsFUoBm3Kx6u01rDRbFTTsCbDMwefI0QN+iPaO1wMGpifobgJgg9zle4u+a3b22udxdrd2hGNNMcMbgetWaSXx77Fghd/TZzZ7jC7lSsJgR7Gx+1hCuuB/CwI/HmAQ5oaZyZvIAoNw0SMyU3x4Y/8JJtRWPS58HShC+p6EvPzmr4qcC6wulX92nNEi9dZQlXQlvzG4DsvSsXLizoArIAi1gJfGKr8F0/Xt5iZSvLcoKkZcS8noCZCWsbi9pQ3qjZ/3SCn9bsYpKmjx1JvEUz9Qz0m6kkWwVWgoYnGAz1CZBTAQLweq0Vjtd4XUKb5M8B1DzK1Aw2v8sH9e/b7xb5vh5EH/VzmCQ4X69bryM8+zrQb2zYfPA8o0UrchJoBw2N/kqEdsAQzx0GZqB2jcttLT7FWMDdORGbGxORSip31E/g18xcxCn/ot/7GiqMhTUeDujy7QFbou7T6xE4qZCNAGKVMaPKBgbNCBBuO8O/Br6B/y8PCc39Oi3/TtfvvnkckB8r2ZpXk3vDhlG/crZf5coLEYd/3lIud7fEsb4Q/871VyA9C6Lw6L333PPiQja/auyRXyXYIP45JjoLU1y+6eWOCMYgJlOLyV1I9dA0wLN7tG9ujFs81CKS2+UrxS8mZiKtkSbgtvyhZNUB7M8olrrp3EPd/Z6n7tpPy4wE7QsAKqRkqi0SYVNZpBi/rIRAAHYG/Px35SNPEyMiz+lnDwc+epYjqrfAspvOhpQHh7YXee0xsGDibU7XP/FidrwhJ/Pdv/Fh/wcx+S+1LmNxMX7Gr/8j5zpil2G/EeRLe3FnkjgkddGQEQjVu4SP5OScg4hblgkiFs+xXgvXwo2DQhXYJCgdFzEx7OiB2K2AdH9DD/IL7iAhDEkDGyIQ2siEI98GLfjYNCDKycmtaDuGV7/mb7OGstQ+WDZW3LR1+BQ89ZOO3zgR54t9/csRks6vTlnfezZ+pdXO6fxcXujUZp2ujvzmNTmCfZKg1N/C/0cUNorMkvXu0SXW1Dw3ccBSOui2/Uhq+FKZhOnVpywteVTCipR0aHe0gVV589WnlvtOXOMCpkMxQWkydQWDmLXJvjpUcjSG2kok1VypD5QyyrMchptpKRqCefT2lQKbT3G705+zVmVfAcWFEzPGoRZtJUJ91YE3rUDM5z36AZXDDH8lJWSSiCzK0+UWBbAaJ2ieZVsS5FQQmMG4Gt4I5FdEpJF1TcCPEkMNyErpBhzYSoWtpiMd/rVvbYqVeYoun03H+O4+2J47OQZFufrbqBEJUq/uol0GUp5LNiICVwrIF6ikfXSIgBCC01oR4J5+yqsvOvIN7T61H/ymm6hN6xmANmz3L4L3Ygy9pUQh6kcz6mb7xfXZ2g3e1p/tivTRPe76MjKCcK4wo2osE2nZ08+g6ASC5V8fw+Av8AxWvUg3pGU6dN3VP+a0A0YZoIZ+5uHVj2yHdfUu6YAusHyn4C1toY3L+IgHZ6jPYkBCUtsLF2rk1KzDR7fnwLiW8eRdLfOJWMOg1HZLEPM+cMvRAAAA==",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1",
-   "keypad": true,
-   "released": "2026-12-29"
+   "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1"
   },
   {
    "id": "mahasrot",
@@ -3086,6 +3086,9 @@
     "Everything stays on the phone"
    ],
    "keypad": true,
+   "phones": [
+    "Qin 1s"
+   ],
    "released": "2026-12-28",
    "news": [
     "עוזר אישי 1.5 - עדכון גדול לעוזר הקולי בעברית שעובד בלי אינטרנט.",
@@ -3094,9 +3097,6 @@
     "הטיות וניסוחים: העוזר מזהה בנפרד מה לעשות ועל מה, בכל סדר מילים. למשל \"תעשה לי צלצול ליוסי\" ו\"תשמיע לי משהו של\" ואז שם הזמר.",
     "שמות שנשמעו לא מדויק: זמרים, שירים, אנשי קשר ואפליקציות מושווים למה שבאמת יש בטלפון.",
     "שגיאות הקלדה מתוקנות לבד."
-   ],
-   "phones": [
-    "Qin 1s"
    ]
   },
   {
@@ -3141,12 +3141,12 @@
     "Reads a note aloud"
    ],
    "keypad": true,
+   "phones": [
+    "Qin 1s"
+   ],
    "released": "2026-12-25",
    "news": [
     "הפתקים, התזכורות וההגדרות נשמרים."
-   ],
-   "phones": [
-    "Qin 1s"
    ]
   },
   {
@@ -3196,12 +3196,12 @@
     "Small files, or higher quality for typing up later"
    ],
    "keypad": true,
+   "phones": [
+    "Qin"
+   ],
    "released": "2026-12-25",
    "news": [
     "ההקלטות, הסימניות וההגדרות נשמרים."
-   ],
-   "phones": [
-    "Qin"
    ]
   },
   {
@@ -3319,6 +3319,9 @@
     "Android 4.4 and up"
    ],
    "keypad": true,
+   "phones": [
+    "Qin 1s"
+   ],
    "released": "2023-01-08",
    "news": [
     "Adding the letter \"ך\" (forgotten in the previous version) in the Hebrew layout",
@@ -3339,10 +3342,7 @@
    "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAC2klEQVR4nO2dPY7qMBSFr51kBTQkWQMrQDRI9KyBMsvIbpAQoqShYgkIGhZAwxKAvGLE07yZ/NjGfoeg80lISElurPPFceAiocSRqqoq12M/EaWUcjrOZmeGboaNDKMdGbwbJiJ01w4M3x2T7FoFMPzX6cqwUQDD90dblrUCGL5/mjL9JYDhh6MuW921A/HLz4x10wYSju9Zdz6GkrBoEV79CJ6ZB5kBRVFIkiSitTZ6ZVkmh8Ohsd71epXRaCRRFBnVi6JIZrOZ3G632nqHw0GyLDMeX5IkUhRFiKi+qDwTRVGllLJ6lWXZWG+9XlvXU0pVp9Optl5Zlta14jj2HdPXDHi+8cnj8fB6jEu9tuNc6t3vd6cxtFFVVcVFGAwFgKEAMBQAhgLAUAAYCgBDAWAoAEwQAWmaej1mOByK7c9ukiSRwWBgfa62MYQgDlF0u93KZrMx/sifpqksFovG7ePxWJbLpRyPR+MxTCaTxtCe57pcLka1tNYyn8+Nz22DCvFdEDGHawAYCgBDAWCCdcTiODbuOOV5btQRM62nte7siOV5blwrjuNwHTHvbZ6KHTEbgswAdsTM4RoAhgLAUAAYCgBDAWAoAAwFgKEAMBQAhh0xQ9gRY0eMhIBrABgKAEMBYNgRY0eMHTHvsCNmDtcAMBQAhgLAUAAYCgBDAWAoAAwFgKEAMOyIGcKOGDtiJARcA8BQABgKANMLAb47Yu9ELwTs93urJyARkd1uJ+fzOdCI/NELAb47Yu9ELwR8MhQAhgLAUAAYCgBDAWAoAAwFgKEAML0Q4Lsj9k70piGzWq2sO2LT6TTgiPzQGwGfSi9uQZ+Mdv0naPI6SinFGQCGAsBoEfc/pCfuPDPnDADzVwBnwf/je9a6aQMJw8+Mf92CKCEcddnWrgGU4J+mTBsXYUrwR1uWrU9BlPA6XRl2PoZSgjsm2VmFy29OzbC5aJ2vbsr4F9c7xR8o6z4UxnviEgAAAABJRU5ErkJggg==",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "ef651a86f82ef026acfb08d012d93a607d6894b9855db84328b16cee2868e773",
-   "phones": [
-    "Qin 1s"
-   ]
+   "cert": "ef651a86f82ef026acfb08d012d93a607d6894b9855db84328b16cee2868e773"
   },
   {
    "id": "chinook",
@@ -3382,12 +3382,12 @@
     "Can show the temperature at the top of the phone"
    ],
    "keypad": true,
+   "phones": [
+    "Kyocera DuraXE Epic"
+   ],
    "released": "2026-12-24",
    "news": [
     "Secure connections on Android 6.0 and 7.0: Added support for the HTTPS root certificates ISRG Root X1 and HARICA RootCA 2015, plus HTTPS redirect handling, on Android 6.0 and..."
-   ],
-   "phones": [
-    "Kyocera DuraXE Epic"
    ]
   },
   {
@@ -4246,12 +4246,12 @@
     "Counts the Omer in its season"
    ],
    "keypad": true,
+   "phones": [
+    "TCL Flip 2"
+   ],
    "released": "2026-12-27",
    "news": [
     "New: resizable Next Zman home screen widget showing the zman, time and location. Candle lighting now appears only on Friday and Erev Yom Tov."
-   ],
-   "phones": [
-    "TCL Flip 2"
    ]
   },
   {
@@ -4405,10 +4405,10 @@
     "Candle lighting, fasts and the chametz times on their days",
     "Turns pages instead of scrolling"
    ],
-   "released": "2026-10-08",
    "phones": [
     "Mudita Kompakt"
-   ]
+   ],
+   "released": "2026-10-08"
   },
   {
    "id": "ohav-calendar",
@@ -5147,10 +5147,10 @@
     "Keys: arrows, search on the left soft key, menu on the right"
    ],
    "keypad": true,
-   "released": "2026-12-24",
    "phones": [
     "TCL Flip"
-   ]
+   ],
+   "released": "2026-12-24"
   },
   {
    "id": "mishna-yomit",
@@ -5509,11 +5509,11 @@
    ],
    "credit": "From the HaSpekim add-on for Otzaria",
    "keypad": true,
-   "released": "2026-12-04",
    "phones": [
     "Qin F21",
     "Qin F22"
-   ]
+   ],
+   "released": "2026-12-04"
   },
   {
    "id": "parsha-recorder",
@@ -6032,6 +6032,10 @@
     "Can block apps, or make you wait before they open"
    ],
    "keypad": true,
+   "phones": [
+    "Qin F22",
+    "TIQ M5"
+   ],
    "released": "2026-12-07",
    "news": [
     "Widget resize crash fixed — coerceIn empty-range guards on narrow screens",
@@ -6040,10 +6044,6 @@
     "Keyboard suggests contacts\\' last names, app names and email addresses",
     "New Appearance page in Settings: background/accent color, match to wallpaper, transparency",
     "Dock background on/off (Settings > Home screen)"
-   ],
-   "phones": [
-    "Qin F22",
-    "TIQ M5"
    ]
   },
   {
@@ -6092,6 +6092,9 @@
     "No adverts and no account"
    ],
    "keypad": true,
+   "phones": [
+    "Qin"
+   ],
    "released": "2026-12-13",
    "news": [
     "Smoother and faster page switching.",
@@ -6099,9 +6102,6 @@
     "Swiping between pages follows your finger and the new page keeps sliding in from where you lifted it.",
     "Faster page switches: the home screen no longer reads and re-parses every setting for every icon on each switch, and switching pages no longer resets window flags.",
     "Fresher look on Home: the page dots show the current page as a small pill, and icons use the Qin corner shape."
-   ],
-   "phones": [
-    "Qin"
    ]
   },
   {
@@ -6119,6 +6119,9 @@
    ],
    "credit": "Based on monolaunch by monobogdan",
    "keypad": true,
+   "phones": [
+    "Qin 1s"
+   ],
    "released": "2023-07-19",
    "news": [
     "Can to open recent tasks from task manager"
@@ -6147,10 +6150,7 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "37ed78a9402e4ad837418318b4b056ab13d53cb136c872bfea02238a3529cc5f",
-   "phones": [
-    "Qin 1s"
-   ]
+   "cert": "37ed78a9402e4ad837418318b4b056ab13d53cb136c872bfea02238a3529cc5f"
   },
   {
    "id": "qinboard-t9",
@@ -6166,6 +6166,9 @@
     "By the developer of QinPad"
    ],
    "keypad": true,
+   "phones": [
+    "Qin"
+   ],
    "released": "2024-07-11",
    "news": [
     "Change dial key action - now you can change input modes (dictionary, text, numbers) by one click!"
@@ -6187,10 +6190,7 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "158b716ad69565a2c3008f59774c9bdfdd3b6c17dc246999a027420d1acadd98",
-   "phones": [
-    "Qin"
-   ]
+   "cert": "158b716ad69565a2c3008f59774c9bdfdd3b6c17dc246999a027420d1acadd98"
   },
   {
    "id": "puretech-dialer",
@@ -6252,13 +6252,13 @@
     "The developer gives no other details"
    ],
    "keypad": true,
-   "released": "2026-09-22",
-   "news": [
-    "Bug fixes and improved stability."
-   ],
    "phones": [
     "Qin F21",
     "TIQ M5"
+   ],
+   "released": "2026-09-22",
+   "news": [
+    "Bug fixes and improved stability."
    ]
   },
   {
@@ -6302,12 +6302,12 @@
     "Call back with OK or the green key"
    ],
    "keypad": true,
-   "released": "2026-10-11",
    "phones": [
     "Qin 1s",
     "Qin F21",
     "Qin F22"
-   ]
+   ],
+   "released": "2026-10-11"
   },
   {
    "id": "q8-handsfree",
@@ -7110,15 +7110,15 @@
     "It looks up places on Google's pages if you allow it"
    ],
    "keypad": true,
+   "phones": [
+    "Kyocera DuraXE Epic"
+   ],
    "released": "2026-12-02",
    "news": [
     "This release is for the Kyocera DuraXE Epic (E4830) and DuraXV Extreme+ (E4811): 32-bit ARM (armv7), Android 10.",
     "D-pad-only navigation. The keypad map layout is on from the first launch (2/4/6/8 pan, 1/3 zoom, 7/9 rotate, 5 selects). zooms out and zooms in. The left soft key opens search...",
     "Welcome and settings wording now describes only what this Nova build still offers (no reviews, photos, or in-app updates).",
     "Place details and search lists. The Resume card takes D-pad focus. Search result lists no longer show filter chips for coordinates, ZIP codes, towns and roads. \"Hours not..."
-   ],
-   "phones": [
-    "Kyocera DuraXE Epic"
    ]
   },
   {
@@ -8132,15 +8132,15 @@
    ],
    "credit": "Built on Yiddish Calendar by UsherK62",
    "keypad": true,
+   "phones": [
+    "TCL Flip 2"
+   ],
    "released": "2026-12-27",
    "news": [
     "New Theme choice in Settings: Follow system, Shomer Light or Shomer Dark. Follow system changes together with the phone's own light or dark setting.",
     "The light look is now a light bluish white instead of gray and white.",
     "What you type in an event stays when the look changes.",
     "Not tried on a real phone yet."
-   ],
-   "phones": [
-    "TCL Flip 2"
    ]
   },
   {
@@ -9113,16 +9113,16 @@
    ],
    "credit": "Built on Fossify Calculator.",
    "keypad": true,
+   "phones": [
+    "Qin F21",
+    "Dumber Mini",
+    "Doov R77"
+   ],
    "released": "2026-12-05",
    "news": [
     "Small fixes for DumberKit: Calculator, a calculator, unit and currency converter for keypad phones.",
     "A dialog opened right at the start shows the focused button right away, framed in the app's color",
     "Faster start: no app icon over the whole screen, and one screen less on the way"
-   ],
-   "phones": [
-    "Qin F21",
-    "Dumber Mini",
-    "Doov R77"
    ]
   },
   {
@@ -9175,6 +9175,11 @@
    ],
    "credit": "Built on Fossify Calendar.",
    "keypad": true,
+   "phones": [
+    "Qin F21",
+    "Dumber Mini",
+    "Doov R77"
+   ],
    "released": "2026-12-06",
    "news": [
     "Shows all the calendars of the phone (Google, DAVx5, other accounts), also ones added later",
@@ -9183,11 +9188,6 @@
     "Split by days (Today, Tomorrow, the dates), each with a dot in its calendar's color, the time and the place",
     "+ in the top bar adds an event, holding OK edits, duplicates, shares or deletes one",
     "Goes to a date, back to today, search through titles, places and descriptions"
-   ],
-   "phones": [
-    "Qin F21",
-    "Dumber Mini",
-    "Doov R77"
    ]
   },
   {
@@ -9238,16 +9238,16 @@
    ],
    "credit": "Built on Fossify Clock.",
    "keypad": true,
+   "phones": [
+    "Qin F21",
+    "Dumber Mini",
+    "Doov R77"
+   ],
    "released": "2026-12-05",
    "news": [
     "Small fixes for DumberKit: Clock, a clock, alarm, stopwatch and timer for keypad phones.",
     "A dialog opened right at the start (e.g. a permission request) shows the focused button right away, framed in the app's color",
     "No app icon over the whole screen while the app starts"
-   ],
-   "phones": [
-    "Qin F21",
-    "Dumber Mini",
-    "Doov R77"
    ]
   },
   {
@@ -9297,6 +9297,11 @@
    ],
    "credit": "Built on Fossify Contacts.",
    "keypad": true,
+   "phones": [
+    "Qin F21",
+    "Dumber Mini",
+    "Doov R77"
+   ],
    "released": "2026-12-05",
    "news": [
     "A cleaner, faster DumberKit: Contacts, a contacts app for keypad phones.",
@@ -9305,11 +9310,6 @@
     "The app opens with the list from the last start right away; the fresh one replaces it a moment later",
     "Compact rows without photos, so more contacts fit on the screen",
     "Phone numbers under the names are off by default; turn them on in Settings > \"Show phone numbers\""
-   ],
-   "phones": [
-    "Qin F21",
-    "Dumber Mini",
-    "Doov R77"
    ]
   },
   {
@@ -9366,6 +9366,11 @@
    ],
    "credit": "Built on Fossify Messages.",
    "keypad": true,
+   "phones": [
+    "Qin F21",
+    "Dumber Mini",
+    "Doov R77"
+   ],
    "released": "2026-12-05",
    "news": [
     "Compact rows without photos, split by days (Today, Yesterday, a date) with pinned conversations on top",
@@ -9374,11 +9379,6 @@
     "/ go through the messages, long ones scroll in steps; the selected message gets a frame around its bubble",
     "Holding OK on a message: copy, share, delete, forward, select text, details",
     "Write with the phone's own keyboard (e.g. Traditional T9), > goes to Send and the menu"
-   ],
-   "phones": [
-    "Qin F21",
-    "Dumber Mini",
-    "Doov R77"
    ]
   },
   {
@@ -9425,6 +9425,11 @@
    ],
    "credit": "Built on Fossify Notes.",
    "keypad": true,
+   "phones": [
+    "Qin F21",
+    "Dumber Mini",
+    "Doov R77"
+   ],
    "released": "2026-12-06",
    "news": [
     "Compact rows with the beginning of the text and a small icon telling text notes and checklists apart",
@@ -9433,11 +9438,6 @@
     "Open for reading first, the arrows scroll; OK starts typing at the end",
     "While typing, a bar at the bottom: save, bullets, numbering, date and time, undo and the note's actions",
     "Holding Back stops typing and saves (in Traditional T9 a short Back deletes)"
-   ],
-   "phones": [
-    "Qin F21",
-    "Dumber Mini",
-    "Doov R77"
    ]
   },
   {
@@ -9502,6 +9502,11 @@
    ],
    "credit": "Built on Fossify Phone.",
    "keypad": true,
+   "phones": [
+    "Qin F21",
+    "Dumber Mini",
+    "Doov R77"
+   ],
    "released": "2026-12-05",
    "news": [
     "A cleaner, faster DumberKit: Phone, a phone app for keypad phones.",
@@ -9510,11 +9515,6 @@
     "Settings > \"Show phone numbers\" under the names in the contact lists (off by default)",
     "New app icon: a plain handset",
     "Compact rows without photos in the call history and the contact lists"
-   ],
-   "phones": [
-    "Qin F21",
-    "Dumber Mini",
-    "Doov R77"
    ]
   },
   {
@@ -9548,10 +9548,10 @@
     "Does not use the internet"
    ],
    "keypad": true,
-   "released": "2026-12-28",
    "phones": [
     "Qin F21"
-   ]
+   ],
+   "released": "2026-12-28"
   },
   {
    "id": "qin-clock",
@@ -9590,10 +9590,10 @@
     "Does not use the internet"
    ],
    "keypad": true,
-   "released": "2026-12-28",
    "phones": [
     "Qin F21"
-   ]
+   ],
+   "released": "2026-12-28"
   },
   {
    "id": "qin-dialer",
@@ -9637,10 +9637,10 @@
     "Does not use the internet"
    ],
    "keypad": true,
-   "released": "2026-12-28",
    "phones": [
     "Qin F21"
-   ]
+   ],
+   "released": "2026-12-28"
   },
   {
    "id": "qin-messages",
@@ -9681,10 +9681,10 @@
     "Does not use the internet, but picture messages need mobile data"
    ],
    "keypad": true,
-   "released": "2026-12-28",
    "phones": [
     "Qin F21"
-   ]
+   ],
+   "released": "2026-12-28"
   },
   {
    "id": "flip-weather",
@@ -9722,10 +9722,10 @@
     "The rain map also works on older flip phones"
    ],
    "keypad": true,
-   "released": "2026-10-09",
    "phones": [
     "Kyocera DuraXV Extreme"
-   ]
+   ],
+   "released": "2026-10-09"
   },
   {
    "id": "turbocal",
@@ -9775,12 +9775,12 @@
     "This is an early version."
    ],
    "keypad": true,
+   "phones": [
+    "Kyocera DuraXV Extreme"
+   ],
    "released": "2026-12-05",
    "news": [
     "QR code calendar links"
-   ],
-   "phones": [
-    "Kyocera DuraXV Extreme"
    ]
   },
   {
@@ -9847,12 +9847,12 @@
     "Typing by voice needs an account with a paid service. Everything else works without it."
    ],
    "keypad": true,
+   "phones": [
+    "Kyocera DuraXV Extreme"
+   ],
    "released": "2026-12-15",
    "news": [
     "Changed STT service"
-   ],
-   "phones": [
-    "Kyocera DuraXV Extreme"
    ]
   },
   {
@@ -9894,13 +9894,13 @@
     "Under 100 KB"
    ],
    "keypad": true,
+   "phones": [
+    "TCL Flip 2"
+   ],
    "released": "2026-11-05",
    "news": [
     "Front button plays / pauses music, even with the flip closed. If nothing is loaded, it resumes the last music app.",
     "Now Playing on the outer screen: the song and artist along the bottom of the small 128×128 front screen, under the phone's own clock."
-   ],
-   "phones": [
-    "TCL Flip 2"
    ]
   },
   {
@@ -9939,14 +9939,14 @@
     "Works without Google"
    ],
    "keypad": true,
+   "phones": [
+    "TCL Flip 2"
+   ],
    "released": "2026-11-05",
    "news": [
     "Changes the input mode: Abc > abc > ABC > 123, shown in an orange badge next to what you type.",
     "Hold any number key to type its digit, in any mode: hold 1, 2, 3 for \"123\", then keep typing the street name.",
     "In 123 mode, keys type digits straight away."
-   ],
-   "phones": [
-    "TCL Flip 2"
    ]
   },
   {
@@ -9986,15 +9986,15 @@
     "Under 100 KB"
    ],
    "keypad": true,
+   "phones": [
+    "TCL Flip 2"
+   ],
    "released": "2026-11-06",
    "news": [
     "Now / Hourly / 7 days pages: or 1 2 3 to switch, to scroll.",
     "Current location or any town: Places (left soft key), multi-tap search with for Abc / abc / ABC / 123.",
     "Opens instantly with the last forecast; works without signal (shows when it's from).",
     "With Fiero Launcher: refreshes every 30 minutes and shows the current conditions under the home-screen clock and on the outer screen."
-   ],
-   "phones": [
-    "TCL Flip 2"
    ]
   },
   {
@@ -10027,6 +10027,9 @@
     "Under 20 KB"
    ],
    "keypad": true,
+   "phones": [
+    "TCL Flip"
+   ],
    "released": "2026-10-09",
    "news": [
     "Standalone, keypad-first screen flashlight for the TCL Flip 2.",
@@ -10035,9 +10038,6 @@
     "Restores the last color and brightness",
     "Avoids a white launch-preview flash",
     "Keeps the screen on only while Flashlight is in the foreground"
-   ],
-   "phones": [
-    "TCL Flip"
    ]
   },
   {
