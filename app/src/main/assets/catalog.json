@@ -2922,15 +2922,17 @@
    "maker": "Vibe-coder-12",
    "section": "Tools",
    "about": "This store. No browser, links or adverts.",
+   "keypad": true,
+   "released": "2026-12-29",
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/apk-latest/KosherApps.apk",
    "package": "org.kosherapps",
-   "code": 215,
-   "version": "1.0.215",
+   "code": 216,
+   "version": "1.0.216",
    "min": 21,
    "target": 34,
    "abis": [],
-   "size": 502425,
-   "sha256": "a1cc5aefe23c83410ba8a0feeaf460730740a676275b9f5633718fd633bca41e",
+   "size": 504744,
+   "sha256": "76a8aecfb2d5282a2e01f13c720c0f14f0cb91f54391abd933e1440f5df2f158",
    "permissions": [
     "ACCESS_NETWORK_STATE",
     "FOREGROUND_SERVICE",
@@ -2947,9 +2949,7 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1",
-   "keypad": true,
-   "released": "2026-12-29"
+   "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1"
   },
   {
    "id": "mahasrot",
@@ -8871,23 +8871,9 @@
   {
    "id": "reading-practice",
    "name": "Korim BeKef: Reading Practice",
-   "other": "קוראים בכיף",
    "maker": "Yarom1",
    "section": "Tools",
-   "kinds": [
-    "For children"
-   ],
    "about": "Helps children learn to read Hebrew: the phone reads each line aloud, then the child reads it. In Hebrew.",
-   "more": [
-    "41 short pieces in five levels, with or without nekudos",
-    "Reading games and medals",
-    "Parents can add texts of their own, for several children",
-    "Does not use the internet"
-   ],
-   "notes": [
-    "Reading aloud needs a Hebrew voice on the phone."
-   ],
-   "released": "2026-11-06",
    "url": "https://github.com/Yarom1/Reading-Practice/releases/download/v1.0.21/korim-bekef-1.0.21.apk",
    "package": "com.korimbekef.reading",
    "code": 121,
@@ -8908,23 +8894,28 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "2dba944cd2748b9eae0c8703cd154376f81386baded6b3edf4b985570baf52b3",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "other": "קוראים בכיף",
+   "kinds": [
+    "For children"
+   ],
+   "more": [
+    "41 short pieces in five levels, with or without nekudos",
+    "Reading games and medals",
+    "Parents can add texts of their own, for several children",
+    "Does not use the internet"
+   ],
+   "notes": [
+    "Reading aloud needs a Hebrew voice on the phone."
+   ],
+   "released": "2026-11-06"
   },
   {
    "id": "hebrew-word-clock",
    "name": "Hebrew Word Clock",
-   "other": "שעון מילים עברי",
    "maker": "bnayahu",
    "section": "Tools",
-   "kinds": [
-    "Hebrew calendars"
-   ],
    "about": "A clock for the home screen that writes the time in Hebrew words, with nekudos.",
-   "more": [
-    "Choose whether it also says morning, afternoon or night",
-    "The size and colours fit your home screen by themselves"
-   ],
-   "released": "2026-02-22",
    "url": "https://github.com/bnayahu/hebrew-word-clock/releases/download/1.0.2/hebrew-word-clock.apk",
    "package": "com.jbworks.wordclock",
    "code": 1,
@@ -8947,35 +8938,23 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "bc413341e0b6aa39a3da29a767138fe0b2fb71ab0179c2da86939744dafedadc",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "other": "שעון מילים עברי",
+   "kinds": [
+    "Hebrew calendars"
+   ],
+   "more": [
+    "Choose whether it also says morning, afternoon or night",
+    "The size and colours fit your home screen by themselves"
+   ],
+   "released": "2026-02-22"
   },
   {
    "id": "ani-parve",
    "name": "Ani Pareve",
-   "other": "אני פרווה",
    "maker": "s0586002009-create",
    "section": "Tools",
-   "kinds": [
-    "Kosher timers"
-   ],
    "about": "Counts down the time between fleishig and milchig, and between milchig and fleishig, for each person. In Hebrew.",
-   "more": [
-    "Several people at once, each with their own waiting time",
-    "Can be started late, for a meal that has already ended",
-    "A widget for the home screen",
-    "Does not use the internet"
-   ],
-   "notes": [
-    "Ask your Rav how long to wait."
-   ],
-   "released": "2026-10-14",
-   "news": [
-    "כרטיסי בשרי וחלבי: זמן ההמתנה מוצג בשורות נפרדות (כותרת, שעות ודקות) כדי למנוע חיתוך אנכי.",
-    "שני כרטיסי האוכל שומרים על רוחב שווה וגובה מינימלי אחיד; הגובה יכול לגדול בהתאם לגודל הגופן ולתוכן.",
-    "שופרו הריווח והתאמת הגופן בבוררי \"מראה האפליקציה\" ו\"מראה הווידג'ט\", כולל \"לפי המכשיר\".",
-    "תוקן מסלול החזרה: עזרה < הגדרות < מסך ראשי; חזרה מהמסך הראשי יוצאת מהאפליקציה.",
-    "לא שונו מפתחות אחסון או לוגיקת הטיימרים, העצירה, ההתראות, הווידג'ט והאנשים."
-   ],
    "url": "https://github.com/s0586002009-create/par/releases/download/build-207/ani-parve.apk",
    "package": "il.co.aniparve",
    "code": 14,
@@ -8998,30 +8977,35 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "892fbc1080625bb1ec26e5ec3fcb96441f190a596c1a7f27f96746c5e8639a42",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "other": "אני פרווה",
+   "kinds": [
+    "Kosher timers"
+   ],
+   "more": [
+    "Several people at once, each with their own waiting time",
+    "Can be started late, for a meal that has already ended",
+    "A widget for the home screen",
+    "Does not use the internet"
+   ],
+   "notes": [
+    "Ask your Rav how long to wait."
+   ],
+   "released": "2026-10-14",
+   "news": [
+    "כרטיסי בשרי וחלבי: זמן ההמתנה מוצג בשורות נפרדות (כותרת, שעות ודקות) כדי למנוע חיתוך אנכי.",
+    "שני כרטיסי האוכל שומרים על רוחב שווה וגובה מינימלי אחיד; הגובה יכול לגדול בהתאם לגודל הגופן ולתוכן.",
+    "שופרו הריווח והתאמת הגופן בבוררי \"מראה האפליקציה\" ו\"מראה הווידג'ט\", כולל \"לפי המכשיר\".",
+    "תוקן מסלול החזרה: עזרה < הגדרות < מסך ראשי; חזרה מהמסך הראשי יוצאת מהאפליקציה.",
+    "לא שונו מפתחות אחסון או לוגיקת הטיימרים, העצירה, ההתראות, הווידג'ט והאנשים."
+   ]
   },
   {
    "id": "dumberkit-calculator",
    "name": "DumberKit Calculator",
    "maker": "lbockaj",
    "section": "Tools",
-   "kinds": [
-    "Calculators"
-   ],
    "about": "A calculator for keypad phones: type the sum with the number keys. Also changes units and currencies.",
-   "more": [
-    "Keeps a history",
-    "Works on phones such as the Qin F21",
-    "The touch screen is switched off in the app, so nothing is pressed by accident"
-   ],
-   "credit": "Built on Fossify Calculator.",
-   "keypad": true,
-   "released": "2026-12-05",
-   "news": [
-    "Small fixes for DumberKit: Calculator, a calculator, unit and currency converter for keypad phones.",
-    "A dialog opened right at the start shows the focused button right away, framed in the app's color",
-    "Faster start: no app icon over the whole screen, and one screen less on the way"
-   ],
    "url": "https://github.com/lbockaj/DumberKit-Calculator/releases/download/v1.1.1/dumberkit-calculator.apk",
    "package": "com.dumberkit.calculator",
    "code": 4,
@@ -9044,33 +9028,30 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "kinds": [
+    "Calculators"
+   ],
+   "more": [
+    "Keeps a history",
+    "Works on phones such as the Qin F21",
+    "The touch screen is switched off in the app, so nothing is pressed by accident"
+   ],
+   "credit": "Built on Fossify Calculator.",
+   "keypad": true,
+   "released": "2026-12-05",
+   "news": [
+    "Small fixes for DumberKit: Calculator, a calculator, unit and currency converter for keypad phones.",
+    "A dialog opened right at the start shows the focused button right away, framed in the app's color",
+    "Faster start: no app icon over the whole screen, and one screen less on the way"
+   ]
   },
   {
    "id": "dumberkit-calendar",
    "name": "DumberKit Calendar",
    "maker": "lbockaj",
    "section": "Tools",
-   "kinds": [
-    "Calendars and clocks"
-   ],
    "about": "A calendar for keypad phones that shows the calendars already on the phone, and adds events to them.",
-   "more": [
-    "The events of each day in a list, or a whole month",
-    "Reminders",
-    "The touch screen is switched off in the app, so nothing is pressed by accident"
-   ],
-   "credit": "Built on Fossify Calendar.",
-   "keypad": true,
-   "released": "2026-12-06",
-   "news": [
-    "Shows all the calendars of the phone (Google, DAVx5, other accounts), also ones added later",
-    "New events are saved into them, so other apps see them too",
-    "A phone without any calendar gets one of its own, \"Phone\"",
-    "Split by days (Today, Tomorrow, the dates), each with a dot in its calendar's color, the time and the place",
-    "+ in the top bar adds an event, holding OK edits, duplicates, shares or deletes one",
-    "Goes to a date, back to today, search through titles, places and descriptions"
-   ],
    "url": "https://github.com/lbockaj/DumberKit-Calendar/releases/download/v1.0.0/dumberkit-calendar.apk",
    "package": "com.dumberkit.calendar",
    "code": 1,
@@ -9104,30 +9085,33 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "kinds": [
+    "Calendars and clocks"
+   ],
+   "more": [
+    "The events of each day in a list, or a whole month",
+    "Reminders",
+    "The touch screen is switched off in the app, so nothing is pressed by accident"
+   ],
+   "credit": "Built on Fossify Calendar.",
+   "keypad": true,
+   "released": "2026-12-06",
+   "news": [
+    "Shows all the calendars of the phone (Google, DAVx5, other accounts), also ones added later",
+    "New events are saved into them, so other apps see them too",
+    "A phone without any calendar gets one of its own, \"Phone\"",
+    "Split by days (Today, Tomorrow, the dates), each with a dot in its calendar's color, the time and the place",
+    "+ in the top bar adds an event, holding OK edits, duplicates, shares or deletes one",
+    "Goes to a date, back to today, search through titles, places and descriptions"
+   ]
   },
   {
    "id": "dumberkit-clock",
    "name": "DumberKit Clock",
    "maker": "lbockaj",
    "section": "Tools",
-   "kinds": [
-    "Calendars and clocks"
-   ],
    "about": "A clock, alarm, stopwatch and timer for keypad phones.",
-   "more": [
-    "Shows the time in other places",
-    "Several timers at once",
-    "The touch screen is switched off in the app, so nothing is pressed by accident"
-   ],
-   "credit": "Built on Fossify Clock.",
-   "keypad": true,
-   "released": "2026-12-05",
-   "news": [
-    "Small fixes for DumberKit: Clock, a clock, alarm, stopwatch and timer for keypad phones.",
-    "A dialog opened right at the start (e.g. a permission request) shows the focused button right away, framed in the app's color",
-    "No app icon over the whole screen while the app starts"
-   ],
    "url": "https://github.com/lbockaj/DumberKit-Clock/releases/download/v1.0.2/dumberkit-clock.apk",
    "package": "com.dumberkit.clock",
    "code": 4,
@@ -9159,33 +9143,30 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "kinds": [
+    "Calendars and clocks"
+   ],
+   "more": [
+    "Shows the time in other places",
+    "Several timers at once",
+    "The touch screen is switched off in the app, so nothing is pressed by accident"
+   ],
+   "credit": "Built on Fossify Clock.",
+   "keypad": true,
+   "released": "2026-12-05",
+   "news": [
+    "Small fixes for DumberKit: Clock, a clock, alarm, stopwatch and timer for keypad phones.",
+    "A dialog opened right at the start (e.g. a permission request) shows the focused button right away, framed in the app's color",
+    "No app icon over the whole screen while the app starts"
+   ]
   },
   {
    "id": "dumberkit-contacts",
    "name": "DumberKit Contacts",
    "maker": "lbockaj",
    "section": "Phone and Keyboard",
-   "kinds": [
-    "Phoning"
-   ],
    "about": "Contacts for keypad phones: everything can be done with the keys.",
-   "more": [
-    "Favourites and groups",
-    "The green key calls the contact that is selected",
-    "The touch screen is switched off in the app, so nothing is pressed by accident"
-   ],
-   "credit": "Built on Fossify Contacts.",
-   "keypad": true,
-   "released": "2026-12-05",
-   "news": [
-    "A cleaner, faster DumberKit: Contacts, a contacts app for keypad phones.",
-    "A number key in the list opens the search. Settings > \"Search when a number key is pressed\" lets you pick Text (the keyboard types the key's letter, as usual with T9) or...",
-    "The contact list is split by first letters",
-    "The app opens with the list from the last start right away; the fresh one replaces it a moment later",
-    "Compact rows without photos, so more contacts fit on the screen",
-    "Phone numbers under the names are off by default; turn them on in Settings > \"Show phone numbers\""
-   ],
    "url": "https://github.com/lbockaj/DumberKit-Contacts/releases/download/v1.1.0/dumberkit-contacts.apk",
    "package": "com.dumberkit.contacts",
    "code": 20,
@@ -9216,33 +9197,33 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "kinds": [
+    "Phoning"
+   ],
+   "more": [
+    "Favourites and groups",
+    "The green key calls the contact that is selected",
+    "The touch screen is switched off in the app, so nothing is pressed by accident"
+   ],
+   "credit": "Built on Fossify Contacts.",
+   "keypad": true,
+   "released": "2026-12-05",
+   "news": [
+    "A cleaner, faster DumberKit: Contacts, a contacts app for keypad phones.",
+    "A number key in the list opens the search. Settings > \"Search when a number key is pressed\" lets you pick Text (the keyboard types the key's letter, as usual with T9) or...",
+    "The contact list is split by first letters",
+    "The app opens with the list from the last start right away; the fresh one replaces it a moment later",
+    "Compact rows without photos, so more contacts fit on the screen",
+    "Phone numbers under the names are off by default; turn them on in Settings > \"Show phone numbers\""
+   ]
   },
   {
    "id": "dumberkit-messages",
    "name": "DumberKit Messages",
    "maker": "lbockaj",
    "section": "Phone and Keyboard",
-   "kinds": [
-    "Messages and mail"
-   ],
    "about": "Text messages for keypad phones. The list of messages has no photos.",
-   "more": [
-    "Finds a contact by number or name as you type",
-    "The green key calls the sender",
-    "The touch screen is switched off in the app, so nothing is pressed by accident"
-   ],
-   "credit": "Built on Fossify Messages.",
-   "keypad": true,
-   "released": "2026-12-05",
-   "news": [
-    "Compact rows without photos, split by days (Today, Yesterday, a date) with pinned conversations on top",
-    "Jump to a letter (Ab or), search, and the conversation's actions on a held OK",
-    "A digit starts a new message, the green key calls",
-    "/ go through the messages, long ones scroll in steps; the selected message gets a frame around its bubble",
-    "Holding OK on a message: copy, share, delete, forward, select text, details",
-    "Write with the phone's own keyboard (e.g. Traditional T9), > goes to Send and the menu"
-   ],
    "url": "https://github.com/lbockaj/DumberKit-Messages/releases/download/v1.0.0/dumberkit-messages.apk",
    "package": "com.dumberkit.messages",
    "code": 2,
@@ -9280,33 +9261,33 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "kinds": [
+    "Messages and mail"
+   ],
+   "more": [
+    "Finds a contact by number or name as you type",
+    "The green key calls the sender",
+    "The touch screen is switched off in the app, so nothing is pressed by accident"
+   ],
+   "credit": "Built on Fossify Messages.",
+   "keypad": true,
+   "released": "2026-12-05",
+   "news": [
+    "Compact rows without photos, split by days (Today, Yesterday, a date) with pinned conversations on top",
+    "Jump to a letter (Ab or), search, and the conversation's actions on a held OK",
+    "A digit starts a new message, the green key calls",
+    "/ go through the messages, long ones scroll in steps; the selected message gets a frame around its bubble",
+    "Holding OK on a message: copy, share, delete, forward, select text, details",
+    "Write with the phone's own keyboard (e.g. Traditional T9), > goes to Send and the menu"
+   ]
   },
   {
    "id": "dumberkit-notes",
    "name": "DumberKit Notes",
    "maker": "lbockaj",
    "section": "Tools",
-   "kinds": [
-    "Notes and documents"
-   ],
    "about": "Notes and checklists for keypad phones.",
-   "more": [
-    "Notes can be locked",
-    "Can put a note on the home screen",
-    "The touch screen is switched off in the app, so nothing is pressed by accident"
-   ],
-   "credit": "Built on Fossify Notes.",
-   "keypad": true,
-   "released": "2026-12-06",
-   "news": [
-    "Compact rows with the beginning of the text and a small icon telling text notes and checklists apart",
-    "\"+ New note\" first: pick a text note or a checklist and start typing, it's named after its first line",
-    "Jump to a letter (Ab or), search through titles and text, the note's actions on a held OK",
-    "Open for reading first, the arrows scroll; OK starts typing at the end",
-    "While typing, a bar at the bottom: save, bullets, numbering, date and time, undo and the note's actions",
-    "Holding Back stops typing and saves (in Traditional T9 a short Back deletes)"
-   ],
    "url": "https://github.com/lbockaj/DumberKit-Notes/releases/download/v1.0.0/dumberkit-notes.apk",
    "package": "com.dumberkit.notes",
    "code": 2,
@@ -9334,33 +9315,33 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "kinds": [
+    "Notes and documents"
+   ],
+   "more": [
+    "Notes can be locked",
+    "Can put a note on the home screen",
+    "The touch screen is switched off in the app, so nothing is pressed by accident"
+   ],
+   "credit": "Built on Fossify Notes.",
+   "keypad": true,
+   "released": "2026-12-06",
+   "news": [
+    "Compact rows with the beginning of the text and a small icon telling text notes and checklists apart",
+    "\"+ New note\" first: pick a text note or a checklist and start typing, it's named after its first line",
+    "Jump to a letter (Ab or), search through titles and text, the note's actions on a held OK",
+    "Open for reading first, the arrows scroll; OK starts typing at the end",
+    "While typing, a bar at the bottom: save, bullets, numbering, date and time, undo and the note's actions",
+    "Holding Back stops typing and saves (in Traditional T9 a short Back deletes)"
+   ]
   },
   {
    "id": "dumberkit-phone",
    "name": "DumberKit Phone",
    "maker": "lbockaj",
    "section": "Phone and Keyboard",
-   "kinds": [
-    "Phoning"
-   ],
    "about": "Makes and answers calls on keypad phones, with the call history and contacts.",
-   "more": [
-    "Start typing a number to dial",
-    "Large buttons during a call, chosen with the arrow keys",
-    "The touch screen is switched off in the app, so nothing is pressed by accident"
-   ],
-   "credit": "Built on Fossify Phone.",
-   "keypad": true,
-   "released": "2026-12-05",
-   "news": [
-    "A cleaner, faster DumberKit: Phone, a phone app for keypad phones.",
-    "Contacts and Favorites tabs: a number key opens the search. Settings > \"Search when a number key is pressed\" lets you pick Text (the keyboard types the key's letter) or Numbers...",
-    "The contact list is split by first letters",
-    "Settings > \"Show phone numbers\" under the names in the contact lists (off by default)",
-    "New app icon: a plain handset",
-    "Compact rows without photos in the call history and the contact lists"
-   ],
    "url": "https://github.com/lbockaj/DumberKit-Phone/releases/download/v1.1.0/dumberkit-phone.apk",
    "package": "com.dumberkit.phone",
    "code": 3,
@@ -9406,24 +9387,33 @@
    ],
    "scanned": "2026-12-29",
    "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "kinds": [
+    "Phoning"
+   ],
+   "more": [
+    "Start typing a number to dial",
+    "Large buttons during a call, chosen with the arrow keys",
+    "The touch screen is switched off in the app, so nothing is pressed by accident"
+   ],
+   "credit": "Built on Fossify Phone.",
+   "keypad": true,
+   "released": "2026-12-05",
+   "news": [
+    "A cleaner, faster DumberKit: Phone, a phone app for keypad phones.",
+    "Contacts and Favorites tabs: a number key opens the search. Settings > \"Search when a number key is pressed\" lets you pick Text (the keyboard types the key's letter) or Numbers...",
+    "The contact list is split by first letters",
+    "Settings > \"Show phone numbers\" under the names in the contact lists (off by default)",
+    "New app icon: a plain handset",
+    "Compact rows without photos in the call history and the contact lists"
+   ]
   },
   {
    "id": "qin-calculator",
    "name": "Calculator for Qin",
    "maker": "stesweo",
    "section": "Tools",
-   "kinds": [
-    "Calculators"
-   ],
    "about": "A calculator with a unit converter, made for the Qin F21 Pro.",
-   "more": [
-    "Works with the keys or by touch",
-    "Keeps a history",
-    "Does not use the internet"
-   ],
-   "keypad": true,
-   "released": "2026-12-28",
    "url": "https://github.com/stesweo/calculator/releases/download/v1.0.12/Calculator-v1.0.12.apk",
    "package": "app.qincalc",
    "code": 12,
@@ -9439,23 +9429,24 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "daf1b11540a4b5d41003884cdcdf650fab1ced428bfa1de155735e08dec9b547",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "kinds": [
+    "Calculators"
+   ],
+   "more": [
+    "Works with the keys or by touch",
+    "Keeps a history",
+    "Does not use the internet"
+   ],
+   "keypad": true,
+   "released": "2026-12-28"
   },
   {
    "id": "qin-clock",
    "name": "Clock for Qin",
    "maker": "stesweo",
    "section": "Tools",
-   "kinds": [
-    "Calendars and clocks"
-   ],
    "about": "Alarms, a timer, a stopwatch and the time in other places, made for the Qin F21 Pro.",
-   "more": [
-    "Worked with the arrow keys",
-    "Does not use the internet"
-   ],
-   "keypad": true,
-   "released": "2026-12-28",
    "url": "https://github.com/stesweo/clock/releases/download/v1.0.29/Clock-v1.0.29.apk",
    "package": "app.qinclock",
    "code": 29,
@@ -9478,24 +9469,23 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "45206e01f7e8b3f8c9e63337caf21365cb9d86b36d5576c69c55a6baa276fd41",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "kinds": [
+    "Calendars and clocks"
+   ],
+   "more": [
+    "Worked with the arrow keys",
+    "Does not use the internet"
+   ],
+   "keypad": true,
+   "released": "2026-12-28"
   },
   {
    "id": "qin-dialer",
    "name": "Phone for Qin",
    "maker": "stesweo",
    "section": "Phone and Keyboard",
-   "kinds": [
-    "Phoning"
-   ],
    "about": "Makes and answers calls with the keys, made for the Qin F21 Pro.",
-   "more": [
-    "Finds a contact by number or name as you type",
-    "Back silences the ringing",
-    "Does not use the internet"
-   ],
-   "keypad": true,
-   "released": "2026-12-28",
    "url": "https://github.com/stesweo/dialer/releases/download/v1.0.25/Dialer-v1.0.25.apk",
    "package": "app.qindialer",
    "code": 25,
@@ -9522,23 +9512,24 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "45206e01f7e8b3f8c9e63337caf21365cb9d86b36d5576c69c55a6baa276fd41",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "kinds": [
+    "Phoning"
+   ],
+   "more": [
+    "Finds a contact by number or name as you type",
+    "Back silences the ringing",
+    "Does not use the internet"
+   ],
+   "keypad": true,
+   "released": "2026-12-28"
   },
   {
    "id": "qin-messages",
    "name": "Messages for Qin",
    "maker": "stesweo",
    "section": "Phone and Keyboard",
-   "kinds": [
-    "Messages and mail"
-   ],
    "about": "Text, picture and group messages with the keys, made for the Qin F21 Pro.",
-   "more": [
-    "Search, archive and block",
-    "Does not use the internet, but picture messages need mobile data"
-   ],
-   "keypad": true,
-   "released": "2026-12-28",
    "url": "https://github.com/stesweo/messages/releases/download/v1.0.13/Messages-v1.0.13.apk",
    "package": "app.qinmessages",
    "code": 13,
@@ -9563,23 +9554,23 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "31b6f575a968b2d6921102bf6a7ff03abc9ba09fb85fec0f3a8a21fb320821f9",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "kinds": [
+    "Messages and mail"
+   ],
+   "more": [
+    "Search, archive and block",
+    "Does not use the internet, but picture messages need mobile data"
+   ],
+   "keypad": true,
+   "released": "2026-12-28"
   },
   {
    "id": "flip-weather",
    "name": "FlipWeather",
    "maker": "SimFone",
    "section": "Tools",
-   "kinds": [
-    "Weather"
-   ],
    "about": "Weather for places in America, made for Kyocera flip phones: now, by the hour and by the day, with a rain map.",
-   "more": [
-    "Shows the last forecast immediately, then updates it",
-    "The rain map also works on older flip phones"
-   ],
-   "keypad": true,
-   "released": "2026-10-09",
    "url": "https://github.com/SimFone/FlipWeather/releases/download/v1.0/FlipWeather_v1.0-release.apk",
    "package": "com.flipweather.app",
    "code": 1,
@@ -9601,29 +9592,23 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "6c8682d87ad161a416852e2d91c1c69f7d96c6bad90e82908b8c9196b4cc7c47",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "kinds": [
+    "Weather"
+   ],
+   "more": [
+    "Shows the last forecast immediately, then updates it",
+    "The rain map also works on older flip phones"
+   ],
+   "keypad": true,
+   "released": "2026-10-09"
   },
   {
    "id": "turbocal",
    "name": "TurboCal",
    "maker": "SimFone",
    "section": "Tools",
-   "kinds": [
-    "Calendars and clocks"
-   ],
    "about": "A calendar for flip phones, by month, week or day. It can also show an online calendar, such as one shared by your family.",
-   "more": [
-    "Add your own events with the keypad",
-    "Keeps working without the internet"
-   ],
-   "notes": [
-    "This is an early version."
-   ],
-   "keypad": true,
-   "released": "2026-12-05",
-   "news": [
-    "QR code calendar links"
-   ],
    "url": "https://github.com/SimFone/TurboCal/releases/download/v0.1.2/TurboCal-0.1.2.apk",
    "package": "com.turbocal.app",
    "code": 2,
@@ -9654,30 +9639,29 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "6c8682d87ad161a416852e2d91c1c69f7d96c6bad90e82908b8c9196b4cc7c47",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "kinds": [
+    "Calendars and clocks"
+   ],
+   "more": [
+    "Add your own events with the keypad",
+    "Keeps working without the internet"
+   ],
+   "notes": [
+    "This is an early version."
+   ],
+   "keypad": true,
+   "released": "2026-12-05",
+   "news": [
+    "QR code calendar links"
+   ]
   },
   {
    "id": "turbotext",
    "name": "TurboText",
    "maker": "Ben-Showalter",
    "section": "Phone and Keyboard",
-   "kinds": [
-    "Messages and mail"
-   ],
    "about": "Text messages for the Kyocera E4810 flip phone, with groups, pictures and sending at a later time.",
-   "more": [
-    "Send the same message to many people, each one separately",
-    "Search in a conversation"
-   ],
-   "notes": [
-    "Not fully tested on phones other than the Kyocera E4810.",
-    "Typing by voice needs an account with a paid service. Everything else works without it."
-   ],
-   "keypad": true,
-   "released": "2026-12-15",
-   "news": [
-    "Changed STT service"
-   ],
    "url": "https://github.com/Ben-Showalter/TurboText/releases/download/v1.1.1/TurboText_v1.1.1-release.apk",
    "package": "com.turbotext.app",
    "code": 9,
@@ -9723,28 +9707,30 @@
    ],
    "scanned": "2026-12-29",
    "cert": "393c3c681e09c02df78a3e069cfe4ae9b288cb903bd27f41f9a5d9831ea35f81",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "kinds": [
+    "Messages and mail"
+   ],
+   "more": [
+    "Send the same message to many people, each one separately",
+    "Search in a conversation"
+   ],
+   "notes": [
+    "Not fully tested on phones other than the Kyocera E4810.",
+    "Typing by voice needs an account with a paid service. Everything else works without it."
+   ],
+   "keypad": true,
+   "released": "2026-12-15",
+   "news": [
+    "Changed STT service"
+   ]
   },
   {
    "id": "fiero-launcher",
    "name": "Fiero Launcher",
    "maker": "SuperFieroStatus",
    "section": "Phone and Keyboard",
-   "kinds": [
-    "Home screens"
-   ],
    "about": "A simple home screen for flip phones, made for the TCL Flip 2: a large clock, and your missed calls and messages.",
-   "more": [
-    "Each arrow key opens an app that you choose",
-    "Finds an app when you type its name",
-    "Under 100 KB"
-   ],
-   "keypad": true,
-   "released": "2026-11-05",
-   "news": [
-    "Front button plays / pauses music, even with the flip closed. If nothing is loaded, it resumes the last music app.",
-    "Now Playing on the outer screen: the song and artist along the bottom of the small 128×128 front screen, under the phone's own clock."
-   ],
    "url": "https://github.com/SuperFieroStatus/fiero-launcher/releases/download/v0.4.0/fiero-launcher-0.4.0.apk",
    "package": "dev.mike.fierolauncher",
    "code": 4,
@@ -9768,29 +9754,28 @@
    ],
    "scanned": "2026-12-29",
    "cert": "0b16a1beef7d5df1d46c731293908e28ff2e86367b324726585e9aec9672332e",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "kinds": [
+    "Home screens"
+   ],
+   "more": [
+    "Each arrow key opens an app that you choose",
+    "Finds an app when you type its name",
+    "Under 100 KB"
+   ],
+   "keypad": true,
+   "released": "2026-11-05",
+   "news": [
+    "Front button plays / pauses music, even with the flip closed. If nothing is loaded, it resumes the last music app.",
+    "Now Playing on the outer screen: the song and artist along the bottom of the small 128×128 front screen, under the phone's own clock."
+   ]
   },
   {
    "id": "fiero-nav",
    "name": "Fiero Nav",
    "maker": "SuperFieroStatus",
    "section": "Maps and Travel",
-   "kinds": [
-    "Maps and journeys"
-   ],
    "about": "Spoken driving directions for flip phones, made for the TCL Flip 2. Goes on with the phone closed.",
-   "more": [
-    "Saves home, work and other places",
-    "Finds a new way if you miss a turn",
-    "Works without Google"
-   ],
-   "keypad": true,
-   "released": "2026-11-05",
-   "news": [
-    "Changes the input mode: Abc > abc > ABC > 123, shown in an orange badge next to what you type.",
-    "Hold any number key to type its digit, in any mode: hold 1, 2, 3 for \"123\", then keep typing the street name.",
-    "In 123 mode, keys type digits straight away."
-   ],
    "url": "https://github.com/SuperFieroStatus/fiero-nav/releases/download/v0.5.0/fiero-nav-0.5.0.apk",
    "package": "dev.mike.fieronav",
    "code": 5,
@@ -9811,30 +9796,29 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "0b16a1beef7d5df1d46c731293908e28ff2e86367b324726585e9aec9672332e",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "kinds": [
+    "Maps and journeys"
+   ],
+   "more": [
+    "Saves home, work and other places",
+    "Finds a new way if you miss a turn",
+    "Works without Google"
+   ],
+   "keypad": true,
+   "released": "2026-11-05",
+   "news": [
+    "Changes the input mode: Abc > abc > ABC > 123, shown in an orange badge next to what you type.",
+    "Hold any number key to type its digit, in any mode: hold 1, 2, 3 for \"123\", then keep typing the street name.",
+    "In 123 mode, keys type digits straight away."
+   ]
   },
   {
    "id": "fiero-weather",
    "name": "Fiero Weather",
    "maker": "SuperFieroStatus",
    "section": "Tools",
-   "kinds": [
-    "Weather"
-   ],
    "about": "A small weather app for flip phones, made for the TCL Flip 2: now, the next 24 hours and 7 days.",
-   "more": [
-    "For where you are, or a town that you add",
-    "In Fahrenheit and miles per hour",
-    "Under 100 KB"
-   ],
-   "keypad": true,
-   "released": "2026-11-06",
-   "news": [
-    "Now / Hourly / 7 days pages: or 1 2 3 to switch, to scroll.",
-    "Current location or any town: Places (left soft key), multi-tap search with for Abc / abc / ABC / 123.",
-    "Opens instantly with the last forecast; works without signal (shows when it's from).",
-    "With Fiero Launcher: refreshes every 30 minutes and shows the current conditions under the home-screen clock and on the outer screen."
-   ],
    "url": "https://github.com/SuperFieroStatus/fiero-weather/releases/download/v0.1.0/fiero-weather-0.1.0.apk",
    "package": "dev.mike.fieroweather",
    "code": 1,
@@ -9856,31 +9840,30 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "0b16a1beef7d5df1d46c731293908e28ff2e86367b324726585e9aec9672332e",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "kinds": [
+    "Weather"
+   ],
+   "more": [
+    "For where you are, or a town that you add",
+    "In Fahrenheit and miles per hour",
+    "Under 100 KB"
+   ],
+   "keypad": true,
+   "released": "2026-11-06",
+   "news": [
+    "Now / Hourly / 7 days pages: or 1 2 3 to switch, to scroll.",
+    "Current location or any town: Places (left soft key), multi-tap search with for Abc / abc / ABC / 123.",
+    "Opens instantly with the last forecast; works without signal (shows when it's from).",
+    "With Fiero Launcher: refreshes every 30 minutes and shows the current conditions under the home-screen clock and on the outer screen."
+   ]
   },
   {
    "id": "flip-flashlight",
    "name": "Flashlight for flip phones",
    "maker": "jameswagar",
    "section": "Tools",
-   "kinds": [
-    "Flashlights"
-   ],
    "about": "Turns the whole screen into a light, made for the TCL Flip 2.",
-   "more": [
-    "The arrow keys change how bright it is, and white, amber or red",
-    "Under 20 KB"
-   ],
-   "keypad": true,
-   "released": "2026-10-09",
-   "news": [
-    "Standalone, keypad-first screen flashlight for the TCL Flip 2.",
-    "White, amber, and red screen-light modes",
-    "D-pad brightness adjustment from 10% to 100%",
-    "Restores the last color and brightness",
-    "Avoids a white launch-preview flash",
-    "Keeps the screen on only while Flashlight is in the foreground"
-   ],
    "url": "https://github.com/jameswagar/TCL-Flip-2-Flashlight/releases/download/v0.3.2/Flashlight-v0.3.2.apk",
    "package": "com.dumbphone.flashlight",
    "code": 15,
@@ -9896,34 +9879,31 @@
    "services": [],
    "scanned": "2026-12-29",
    "cert": "10c5a8bc471c4d7edf466d811edc063db403f48ffdba0086ecc9259dab1c85e8",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "kinds": [
+    "Flashlights"
+   ],
+   "more": [
+    "The arrow keys change how bright it is, and white, amber or red",
+    "Under 20 KB"
+   ],
+   "keypad": true,
+   "released": "2026-10-09",
+   "news": [
+    "Standalone, keypad-first screen flashlight for the TCL Flip 2.",
+    "White, amber, and red screen-light modes",
+    "D-pad brightness adjustment from 10% to 100%",
+    "Restores the last color and brightness",
+    "Avoids a white launch-preview flash",
+    "Keeps the screen on only while Flashlight is in the foreground"
+   ]
   },
   {
    "id": "kav",
    "name": "Kav",
-   "other": "קו",
    "maker": "ImNoammm",
    "section": "Maps and Travel",
-   "kinds": [
-    "Maps and journeys"
-   ],
    "about": "Buses, trains and light rail in Israel, with live times. In Hebrew and English.",
-   "more": [
-    "Plans a journey, with the price of each way",
-    "Shows the buses on a map as they travel",
-    "The map and timetable also work offline",
-    "No adverts and no account"
-   ],
-   "notes": [
-    "Extra parts made by other people can be added to it. Nobody has checked those."
-   ],
-   "released": "2026-12-16",
-   "news": [
-    "5.5 can show where a bus probably is between its reports (experimental, off until you turn it on in Settings › Map), and a saved trip can remind you before it leaves. A trip is...",
-    "Experimental: see where a bus probably is right now. between its reports, a faint bus moves along the road at the pace its line usually keeps there. turn it on in settings › map",
-    "A saved trip can remind you before it leaves: tap its bell on home, once or every sunday to thursday",
-    "On a walk, the card counts down how far is left along the way, instead of the distance you started with"
-   ],
    "url": "https://github.com/ImNoammm/Kav/releases/download/v5.5/kav-5.5.apk",
    "package": "uk.noammm.kav",
    "code": 57,
@@ -9961,7 +9941,27 @@
    ],
    "scanned": "2026-12-29",
    "cert": "9d183d4386584059f53376987ce0a5de4960cd7a9bf4495e2cf0e120f0580f44",
-   "added": "2026-12-29"
+   "added": "2026-12-29",
+   "other": "קו",
+   "kinds": [
+    "Maps and journeys"
+   ],
+   "more": [
+    "Plans a journey, with the price of each way",
+    "Shows the buses on a map as they travel",
+    "The map and timetable also work offline",
+    "No adverts and no account"
+   ],
+   "notes": [
+    "Extra parts made by other people can be added to it. Nobody has checked those."
+   ],
+   "released": "2026-12-16",
+   "news": [
+    "5.5 can show where a bus probably is between its reports (experimental, off until you turn it on in Settings › Map), and a saved trip can remind you before it leaves. A trip is...",
+    "Experimental: see where a bus probably is right now. between its reports, a faint bus moves along the road at the pace its line usually keeps there. turn it on in settings › map",
+    "A saved trip can remind you before it leaves: tap its bell on home, once or every sunday to thursday",
+    "On a walk, the card counts down how far is left along the way, instead of the distance you started with"
+   ]
   }
  ],
  "made": "2026-12-29"
