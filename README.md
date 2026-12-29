@@ -12,9 +12,9 @@ Free · Android 5 or newer · smartphones and keypad phones · less than 1 MB</p
 <img src="docs/search.png" width="24%" alt="A search for siddur">
 </p>
 
-The store has more than 170 apps that you can install, made by heimish developers or adapted for a frum
-home, and lists about 100 more that are only in Google Play. The store itself has no adverts, no links
-and no browser, and it does not need Google Play or an account.
+The store has more than 250 apps that you can install, made by heimish developers or adapted for a frum
+home. Most apps from Google Play can now be installed directly, even on phones without Google Play.
+The store itself has no adverts, no links and no browser, and it does not need Google Play or an account.
 
 ## How to install
 
@@ -67,7 +67,7 @@ Nobody has checked every zman, halacha or text in the apps. For halacha, ask you
 Not all. The store has no adverts, but some of the apps have adverts or ask for payment. Where this is known, the app's page says so.
 
 **Why can't I install some of the apps?**
-Some developers publish their app only in Google Play. The store lists those apps, and they open in Google Play if your phone has it.
+Most apps from Google Play can now be installed directly from the store. Some of these were re-packaged and may not work on every phone; for those, the store shows an option to get the original from Google Play. A few apps are still only available through Google Play itself.
 
 **The store does not install on my phone.**
 Some phones, such as several LG flip phones, only allow apps chosen by the maker of the phone or the network. The store cannot change that.
@@ -100,6 +100,7 @@ Later versions come in by themselves: just put them on your page.
 | `tools/scan.py` | The safety scan |
 | `tools/submit.py` | Checks the apps that people send in with the form |
 | `tools/find.py` | Finds new apps on GitHub, for somebody to look at |
+| `tools/play_download.py` | Downloads apps from Google Play and uploads them to the store |
 | `tools/share_free.py`, `tools/free.txt` | Puts the apps with a free licence on the `free-apps` release |
 | `.github/workflows/` | How GitHub builds the store and updates the list |
 | `docs/` | The pictures on this page |
