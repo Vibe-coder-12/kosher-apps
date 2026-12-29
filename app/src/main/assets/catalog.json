@@ -301,6 +301,7 @@
     "Siddurim",
     "Minyanim and shuls"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -346,6 +347,7 @@
    "kinds": [
     "Siddurim"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -397,6 +399,7 @@
    "kinds": [
     "Minyanim and shuls"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -771,6 +774,7 @@
    "notes": [
     "Shows adverts"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -1301,6 +1305,7 @@
    "kinds": [
     "Hebrew calendars"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -1401,6 +1406,7 @@
     "Minyanim and shuls",
     "Alarm clocks"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -2014,6 +2020,7 @@
    "kinds": [
     "Zmanim"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -2291,6 +2298,7 @@
    "kinds": [
     "Shiurim"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -2354,6 +2362,7 @@
    "notes": [
     "Shows videos"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -2416,6 +2425,7 @@
    "notes": [
     "Shows videos"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -2533,6 +2543,7 @@
    "kinds": [
     "Shiurim"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -2995,6 +3006,7 @@
     "Mishnayos",
     "Shiurim"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -3056,6 +3068,7 @@
     "Parsha and leining",
     "Shiurim"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -3156,6 +3169,7 @@
    "kinds": [
     "Daf Yomi"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -3266,6 +3280,7 @@
    "kinds": [
     "Kosher products"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -3297,6 +3312,7 @@
    "kinds": [
     "Kosher products"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -3346,6 +3362,7 @@
    "notes": [
     "Shows adverts"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -3388,6 +3405,7 @@
    "kinds": [
     "Kosher products"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -3681,6 +3699,7 @@
     "News",
     "Radio"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -3723,6 +3742,7 @@
    "kinds": [
     "Radio"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -3772,6 +3792,7 @@
    "kinds": [
     "Music to stream"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -3933,8 +3954,6 @@
    "maker": "Vibe-coder-12",
    "section": "Tools",
    "about": "This store. No browser, links or adverts.",
-   "keypad": true,
-   "released": "2026-12-29",
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/apk-latest/KosherApps.apk",
    "package": "org.kosherapps",
    "code": 226,
@@ -3960,7 +3979,9 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1"
+   "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1",
+   "keypad": true,
+   "released": "2026-12-29"
   },
   {
    "id": "mahasrot",
@@ -8162,22 +8183,9 @@
   {
    "id": "az-kavanu",
    "name": "Az Kavanu",
-   "other": "אז קבענו",
    "maker": "joka-7",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Keeping track of learning"
-   ],
    "about": "Learning schedules: about 20 known cycles, or your own pace in any masechta. In English, Hebrew and French.",
-   "more": [
-    "Daf Yomi, Mishna Yomi, Rambam, Nach Yomi, Tehillim, Tanya and more",
-    "A Hebrew or English month with a tick for each day",
-    "Keeps its records in your own Google Drive if you want"
-   ],
-   "notes": [
-    "Its learning links open in a browser, if the phone has one"
-   ],
-   "released": "2026-12-29",
    "url": "https://github.com/joka-7/AzKavanu/releases/download/android-1.0.129/AzKavanu.apk",
    "package": "app.kavanu",
    "code": 129,
@@ -8208,7 +8216,20 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "beb6520490f4999834f9f3920c2a7f82efed7d3f7a6c4aa68d3feb89bf7afcac"
+   "cert": "beb6520490f4999834f9f3920c2a7f82efed7d3f7a6c4aa68d3feb89bf7afcac",
+   "other": "אז קבענו",
+   "kinds": [
+    "Keeping track of learning"
+   ],
+   "more": [
+    "Daf Yomi, Mishna Yomi, Rambam, Nach Yomi, Tehillim, Tanya and more",
+    "A Hebrew or English month with a tick for each day",
+    "Keeps its records in your own Google Drive if you want"
+   ],
+   "notes": [
+    "Its learning links open in a browser, if the phone has one"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "zing",
@@ -8272,6 +8293,7 @@
     "Shows adverts",
     "Some features have to be paid for"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -8380,6 +8402,7 @@
    "notes": [
     "Contains texts and translations of all kinds, not only heimish ones"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -8426,6 +8449,7 @@
    "kinds": [
     "Shiurim"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -8480,6 +8504,7 @@
     "Shiurim",
     "Halacha"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -8566,6 +8591,7 @@
    "kinds": [
     "Daf Yomi"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -8616,6 +8642,7 @@
    "notes": [
     "Shows videos"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -8672,6 +8699,7 @@
    "notes": [
     "Shows videos"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -8733,6 +8761,7 @@
    "notes": [
     "Shows videos"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -8793,6 +8822,7 @@
    "notes": [
     "Shows videos"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -8852,6 +8882,7 @@
    "notes": [
     "Shows videos"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -8915,6 +8946,7 @@
    "notes": [
     "Shows videos"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -9017,6 +9049,7 @@
    "notes": [
     "Some shiurim are videos"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -9057,6 +9090,7 @@
    "notes": [
     "Shows videos"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -9181,6 +9215,7 @@
    "kinds": [
     "Minyanim and shuls"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -9236,6 +9271,7 @@
    "kinds": [
     "Siddurim"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -9292,6 +9328,7 @@
    "kinds": [
     "Siddurim"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -9341,6 +9378,7 @@
     "Some tefillos in Edot HaMizrach too",
     "Krias Shema and bentching also in Russian letters"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -9382,6 +9420,7 @@
    "kinds": [
     "Zmanim"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -9452,6 +9491,7 @@
     "Shows adverts",
     "Some features have to be paid for"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -9533,6 +9573,7 @@
    "notes": [
     "Shows adverts"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -9642,6 +9683,7 @@
     "Shows adverts",
     "Check each hechsher yourself"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -9693,6 +9735,7 @@
    "notes": [
     "Check each hechsher yourself"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -9754,6 +9797,7 @@
    "notes": [
     "Shows videos"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -9799,6 +9843,7 @@
     "Continues after a phone call",
     "Slower or faster, from half speed to double"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -9854,6 +9899,7 @@
     "Continues from where you left off",
     "Shows siyumim around the world"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -9919,6 +9965,7 @@
    "notes": [
     "Shows videos"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -9955,6 +10002,7 @@
    "notes": [
     "Some features have to be paid for"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -10012,6 +10060,7 @@
     "A compass that shows which way to daven",
     "Free, without adverts"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -10062,6 +10111,7 @@
     "The words light up in the text as they are said",
     "Keeps count of what you have learned"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -10684,6 +10734,7 @@
     "Shows adverts",
     "Shows videos"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -10732,6 +10783,7 @@
    "notes": [
     "Shows adverts"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -10793,6 +10845,7 @@
     "Shows adverts",
     "Shows videos"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -10847,6 +10900,7 @@
     "Shows videos",
     "Readers can write comments"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -10901,6 +10955,7 @@
     "Shows adverts",
     "Shows videos"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -10950,6 +11005,7 @@
     "Shows adverts",
     "Shows videos"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -10993,6 +11049,7 @@
     "Siddurim",
     "Tehillim"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -11014,6 +11071,7 @@
    "notes": [
     "In summer 2026 some users reported that parts of it did not always open"
    ],
+   "merged": true,
    "play": true,
    "package": "com.sidduron.siduronandroid"
   },
@@ -11095,6 +11153,7 @@
    "notes": [
     "Some features have to be paid for"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -11193,6 +11252,7 @@
     "Goes back to days you missed",
     "Works offline"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -11235,6 +11295,7 @@
     "Opens where you stopped",
     "Search inside a siman"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -11286,6 +11347,7 @@
     "Zmanim, and which way to daven",
     "People add and correct the shuls themselves"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -11343,6 +11405,7 @@
    "notes": [
     "Shows videos"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -11407,6 +11470,7 @@
     "Shows adverts",
     "Ask a Rav how far to rely on it"
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -11475,6 +11539,7 @@
    "notes": [
     "It shows adverts."
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -11574,6 +11639,7 @@
    "notes": [
     "Some features need a paid subscription."
    ],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -11612,6 +11678,7 @@
     "Brochos and the Omer"
    ],
    "more": [],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -11650,6 +11717,7 @@
     "Kosher places"
    ],
    "more": [],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
@@ -11681,6 +11749,7 @@
     "Zmanim"
    ],
    "more": [],
+   "merged": true,
    "released": "2026-12-29"
   },
   {
