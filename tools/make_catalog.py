@@ -26,6 +26,7 @@ sys.path.insert(0, str(HERE))
 import scan
 
 SCAN, AGAIN = bool(os.environ.get('SCAN')), '--again' in sys.argv
+OWN = '--own' in sys.argv        # only the store itself, right after a new version of it: quicker
 OUT = HERE.parent / 'app/src/main/assets/catalog.json'
 ICON = 96           # the smallest icon size wanted, in pixels
 MOST_ICON = 30_000  # bytes
@@ -367,7 +368,7 @@ def main():
     saved = json.loads(OUT.read_text('utf-8')) if OUT.exists() else {}
     old = {a['id']: a for a in saved.get('apps', [])}
     with ThreadPoolExecutor(3) as pool:
-        made = list(pool.map(lambda a: make(a, old, tools, ready), apps['apps']))
+        made = list(pool.map(lambda a: (old[a['id']], None) if OWN and a['id'] in old and a['id'] != 'kosher-apps' else make(a, old, tools, ready), apps['apps']))
     for _, problem in made:
         if problem:
             print(problem)

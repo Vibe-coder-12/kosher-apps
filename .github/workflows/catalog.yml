@@ -44,7 +44,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           SCAN: 1
-          AGAIN: ${{ (github.event.schedule == '47 3 * * 0' || inputs.again) && '--again' || '' }}
+          AGAIN: ${{ (github.event.schedule == '47 3 * * 0' || inputs.again) && '--again' || github.event_name == 'workflow_run' && '--own' || '' }}
         run: |
           python3 -I tools/make_catalog.py "$(ls -d "$ANDROID_HOME"/build-tools/3* | sort -V | tail -1)" $AGAIN | tee list.log
           { echo '```'; cat free.log list.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
