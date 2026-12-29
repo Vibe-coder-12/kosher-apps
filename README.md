@@ -13,13 +13,13 @@ from the browser, and later to allow Kosher Apps to install apps.
 ## What it does
 
 - **Sections and search**, in English and Hebrew, also with other spellings.
+- **Filter:** show only apps that work with a keypad, fit your phone, don't use the internet, are small, or are only in Google Play.
 - **Details of each app:** version, size, what it can ask to use, and whether it fits your phone. "More details"
   has what the app does, what is new in it and where it comes from.
 - **New:** a list of the apps that came into the store lately.
 - **Safety scan:** every app's file is scanned before it comes into the list, and again every week: for viruses (ClamAV),
   spying apps (Echap's list) and addresses of bad websites. The app's page shows the day, and also whether there is code for adverts or for
   counting its use in it. An app in which something harmful is found is taken out, and the store tells whoever has it.
-  No scan finds everything.
 - **Similar apps:** a siddur's page leads to the other siddurim, a zmanim app's to the other zmanim apps, and so on.
 - **Who made it** is on every app, with whose work it is built on, and there is a list of all the developers.
 - **Install, open and remove.** The file comes straight from the page or website where the app's maker publishes it,

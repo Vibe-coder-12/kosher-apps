@@ -52,6 +52,8 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
+import java.util.Set;
+import java.util.LinkedHashSet;
 import java.util.TreeMap;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
@@ -61,7 +63,7 @@ import java.util.concurrent.Executors;
  * links and no web pages; an app that only Google Play has is opened in Google Play.
  *
  * Keys: 2/8 or up/down move, 4/6 or left/right move sideways, and at the side change tab, OK/5 chooses, 1/3 jump five rows, 0 looks for
- * newer versions, # searches, Menu opens the settings, Back goes back.
+ * newer versions, # searches, * opens the filter, Menu opens the settings, Back goes back.
  */
 public class StoreActivity extends Activity {
     private static final int WHITE = Color.WHITE;      // on blue, and on the coloured pictures
@@ -74,11 +76,11 @@ public class StoreActivity extends Activity {
     private static Typeface plain, strong;
 
     static final int APPS = 0, MINE = 1, SETTINGS = 2, SECTION = 3, DETAILS = 4, SEARCH = 5, ABOUT = 6, MORE = 7, MAKERS = 8,
-            MAKER = 9, KIND = 10, FRESH = 11;
+            MAKER = 9, KIND = 10, FRESH = 11, FILTER = 12;
     private static final String[] TABS = {"Apps", "My apps", "Settings"};
     private static final int[] TAB_ICONS = {R.drawable.ic_apps, R.drawable.ic_mine, R.drawable.ic_options};
     private static final String ALL = "All apps, A to Z", KEYPAD = "Works with a keypad", PLAY = "Google Play only",
-            MAKER_LIST = "Developers", NEW = "New";
+            MAKER_LIST = "Developers", NEW = "New", FILTERS = "Filter apps";
     private static final long STALE = 6 * 3600_000L;
     private static final int MOST_NEW = 40;
 
@@ -95,6 +97,10 @@ public class StoreActivity extends Activity {
     /** Phone.state by app id; empty until it has been worked out. */
     private volatile Map<String, Integer> states = new HashMap<>();
     private final Map<String, Bitmap> icons = new HashMap<>();
+    /** What the filter lets through: each part that is on has to be true of an app. Off again on going back to a tab. */
+    private final Set<String> filter = new LinkedHashSet<>();
+    private static final String KEYS = "Works with a keypad", FITS = "Works on this phone", ABSENT = "Not installed yet", OFFLINE = "Does not use the internet",
+            SMALL = "Smaller than 10 MB", HERE = "Installs from this store", ONLY_PLAY = "Only in Google Play";
     private boolean looking;
     private String news = "";
     /** Chosen to install before Android allowed the store to: goes on when the person comes back. */
@@ -397,6 +403,7 @@ public class StoreActivity extends Activity {
         box = new EditText(this);
         box.setHint("App, developer or subject");
         box.setSingleLine(true);
+        if (Build.VERSION.SDK_INT >= 26) box.setImportantForAutofill(View.IMPORTANT_FOR_AUTOFILL_NO);
         box.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
         box.setImeOptions(EditorInfo.IME_ACTION_SEARCH | EditorInfo.IME_FLAG_NO_EXTRACT_UI);
         box.setTextSize(TypedValue.COMPLEX_UNIT_SP, 16);
@@ -441,6 +448,7 @@ public class StoreActivity extends Activity {
 
     private void tab(int to) {
         path.clear();
+        filter.clear();
         page = to;
         hideKeyboard();
         draw(false);
@@ -484,6 +492,7 @@ public class StoreActivity extends Activity {
         page = p.page;
         section = p.section;
         open = p.app;
+        if (page < TABS.length) filter.clear();
         hideKeyboard();
         draw(false);
         View v = p.row >= 0 && p.row < spots.size() ? spots.get(p.row) : null;
@@ -511,7 +520,7 @@ public class StoreActivity extends Activity {
         back.setVisibility(home ? View.GONE : View.VISIBLE);
         seek.setVisibility(page == SEARCH || page == APPS && roomy() ? View.GONE : View.VISIBLE);
         refresh.setVisibility(home ? View.VISIBLE : View.GONE);
-        tabBar.setVisibility(home || page == SECTION || page == MAKERS || page == MAKER || page == KIND || page == FRESH ? View.VISIBLE : View.GONE);
+        tabBar.setVisibility(home || page == SECTION || page == MAKERS || page == MAKER || page == KIND || page == FRESH || page == FILTER ? View.VISIBLE : View.GONE);
         int under = under(), updates = updates().size();
         for (int i = 0; i < tabs.length; i++) {
             boolean on = i == under;
@@ -534,10 +543,13 @@ public class StoreActivity extends Activity {
             case MINE: drawMine(); break;
             case SETTINGS: drawSettings(); break;
             case SECTION: drawSection(); break;
-            case MAKER: drawApps(by(section), "Nothing"); break;
-            case KIND: drawApps(kind(section), ""); break;
+            case MAKER: case KIND:
+                filterRow();
+                drawApps(passed(all(page)), NONE);
+                break;
             case MAKERS: drawMakers(); break;
             case MORE: drawMore(); break;
+            case FILTER: drawFilter(); break;
             case SEARCH: drawSearch(); break;
             case ABOUT: drawAbout(); break;
             default: drawDetails();
@@ -559,7 +571,8 @@ public class StoreActivity extends Activity {
     }
 
     private View firstRow() {
-        return spots.isEmpty() ? null : spots.get(0);
+        if (spots.isEmpty()) return null;
+        return spots.size() > 1 && "filter".equals(spots.get(0).getTag()) ? spots.get(1) : spots.get(0);       // the first app, not the filter above it
     }
 
     /** What the keys have selected, or null. */
@@ -576,9 +589,8 @@ public class StoreActivity extends Activity {
         App a = catalog.of(open);
         boolean one = (page == DETAILS || page == MORE) && a != null;
         title.setText(page == SECTION || page == MAKER || page == KIND ? section : one ? a.name : page == ABOUT ? "About" : page == SEARCH ? "Search"
-                : page == MAKERS ? MAKER_LIST : page == APPS ? "Kosher Apps" : page == FRESH ? "New in the store" : TABS[page]);
-        String s = one ? "by " + a.maker : page == SECTION ? count(inSection(section).size()) : page == MAKER ? count(by(section).size())
-                : page == KIND ? count(kind(section).size()) : page == FRESH ? (fresh().isEmpty() ? "None yet" : count(fresh().size()) + ", newest first") : page == MAKERS ? makers().size() + " developers, A to Z" : shown().size() + " apps" + (room() < 280 ? "" : ", updated " + date(catalog.made));
+                : page == MAKERS ? MAKER_LIST : page == APPS ? "Kosher Apps" : page == FRESH ? "New in the store" : page == FILTER ? "Filter" : TABS[page]);
+        String s = one ? "by " + a.maker : page == SECTION || page == MAKER || page == KIND ? some(all(page).size(), passed(all(page)).size()) : page == FILTER ? "Choose what to see" : page == FRESH ? (fresh().isEmpty() ? "None yet" : count(fresh().size()) + ", newest first") : page == MAKERS ? makers().size() + " developers, A to Z" : shown().size() + " apps" + (room() < 280 ? "" : ", updated " + date(catalog.made));
         state.setText(news.isEmpty() || one ? s : news);
         // A long name gets smaller letters rather than being cut
         float size = roomy() ? 23 : wide < 300 ? 16 : 18, taken = (roomy() ? 24 : 12) + 12;
@@ -591,6 +603,10 @@ public class StoreActivity extends Activity {
 
     private static String count(int n) {
         return n == 1 ? "1 app" : n + " apps";
+    }
+
+    private static String some(int all, int passed) {
+        return passed == all ? count(all) : passed + " of " + count(all);
     }
 
     private static String date(String iso) {
@@ -609,7 +625,7 @@ public class StoreActivity extends Activity {
 
     /** Those in the ordinary sections: without the ones that don't fit, if chosen so. */
     private List<App> shown() {
-        boolean all = Phone.prefs(this).getBoolean("unfit", true), play = mixed();
+        boolean all = Phone.prefs(this).getBoolean("unfit", true), play = mixed() || filter.contains(ONLY_PLAY);
         List<App> some = new ArrayList<>();
         for (App a : catalog.apps) if (a.play ? play : all || Phone.problem(this, a) == null) some.add(a);
         return some;
@@ -716,6 +732,7 @@ public class StoreActivity extends Activity {
         int fresh = fresh().size();
         tiles.add(tile(NEW, fresh == 0 ? "Nothing yet" : count(fresh), v -> go(FRESH, null)));
         section(tiles, PLAY);
+        tiles.add(tile(FILTERS, "Phone, size...", v -> go(FILTER, null)));
         grid(tiles);
     }
 
@@ -740,6 +757,7 @@ public class StoreActivity extends Activity {
             case ALL: return new int[]{R.drawable.cat_all, 0xFF2F6FDB, 0xFF2A4BB0, 0};
             case MAKER_LIST: return new int[]{R.drawable.cat_makers, 0xFF8350D0, 0xFF5B35A5, 0};
             case NEW: return new int[]{R.drawable.ic_new, 0xFFC23F88, 0xFF8E2F87, 0};
+            case FILTERS: return new int[]{R.drawable.ic_filter, 0xFFC05518, 0xFF9B3420, 0};
             case PLAY: return new int[]{R.drawable.cat_play, 0xFF1F8450, 0xFF12633F, 0};
             default: return new int[]{R.drawable.cat_other, 0xFF5D6B85, 0xFF414C68};
         }
@@ -852,20 +870,144 @@ public class StoreActivity extends Activity {
     }
 
     private void drawSection() {
+        filterRow();
         if (!section.equals(PLAY)) {
-            drawApps(inSection(section), "");
+            drawApps(passed(inSection(section)), NONE);
             return;
         }
         note(Phone.store(this) == null ? "These apps are only available from Google Play. This phone does not have Google Play, so they cannot be installed on it."
                 : "These apps are only available from Google Play. Choose one to open it there.");
         String now = "";
         for (String s : catalog.sections) {
-            for (App a : apart()) {
+            for (App a : passed(apart())) {
                 if (!a.section.equals(s)) continue;
                 if (!now.equals(s)) heading(now = s);
                 app(a);
             }
         }
+        if (now.isEmpty()) note(NONE);
+    }
+
+    // --- the filter
+
+    private static final String NONE = "No apps match this filter. Change it, or clear it.";
+
+    /** Everything on a page with a list, before the filter. */
+    private List<App> all(int page) {
+        return page == MAKER ? by(section) : page == KIND ? kind(section) : page == SEARCH ? found() : page == SECTION ? inSection(section) : inSection(ALL);
+    }
+
+    private List<App> passed(List<App> some) {
+        List<App> all = new ArrayList<>();
+        for (App a : some) if (passes(a)) all.add(a);
+        return all;
+    }
+
+    /** About an app in Google Play the list knows neither what it uses nor its size, so it doesn't pass those. */
+    private boolean passes(App a) {
+        for (String f : filter) {
+            boolean ok;
+            switch (f) {
+                case KEYS: ok = a.keypad; break;
+                case FITS: ok = Phone.problem(this, a) == null; break;
+                case ABSENT: ok = Phone.info(this, a.pkg) == null; break;
+                case OFFLINE: ok = !a.play && !a.permissions.contains("INTERNET"); break;
+                case SMALL: ok = !a.play && a.size < 10_000_000; break;
+                case HERE: ok = !a.play; break;
+                default: ok = a.play;
+            }
+            if (!ok) return false;
+        }
+        return true;
+    }
+
+    /** The first row of a list: opens the filter, and tells what is chosen in it. */
+    private void filterRow() {
+        LinearLayout c = card();
+        c.setOrientation(LinearLayout.HORIZONTAL);
+        c.setGravity(Gravity.CENTER_VERTICAL);
+        c.setTag("filter");
+        c.setPadding(dp(12), dp(roomy() ? 9 : 5), dp(12), dp(roomy() ? 12 : 8));
+        ImageView v = new ImageView(this);
+        v.setImageResource(R.drawable.ic_filter);
+        v.setImageTintList(ColorStateList.valueOf(filter.isEmpty() ? DIM : LIGHT));
+        c.addView(v, new LinearLayout.LayoutParams(dp(18), dp(18)));
+        TextView t = more(text(filter.isEmpty() ? "Filter" : "Filter: " + TextUtils.join(", ", filter), 14, filter.isEmpty() ? DIM : LIGHT, !filter.isEmpty()));
+        t.setPadding(dp(10), 0, 0, 0);
+        c.addView(t, new LinearLayout.LayoutParams(0, -2, 1));
+        c.setOnClickListener(x -> go(FILTER, null));
+        add(c);
+    }
+
+    private void drawFilter() {
+        final int from = path.isEmpty() ? APPS : path.peek().page;
+        int n = passed(all(from)).size();
+        View show = button(n == 0 ? "No apps match" : "Show " + count(n), v -> {
+            if (passed(all(from)).isEmpty()) return;
+            if (from == APPS) go(SECTION, ALL);
+            else back();
+        });
+        show.setTag("show");
+        add(show);
+        heading("Only show apps that match");
+        for (String f : new String[]{KEYS, FITS, ABSENT, OFFLINE, SMALL}) {
+            String under = f.equals(KEYS) ? "For flip phones without a touch screen" : "";
+            add(option(f, under, filter.contains(f), false, v -> flip(f)));
+        }
+        heading("Where to get them");
+        boolean here = filter.contains(HERE), play = filter.contains(ONLY_PLAY);
+        add(option("Anywhere", "", !here && !play, true, v -> flip(null)));
+        add(option(HERE, "", here, true, v -> flip(HERE)));
+        add(option(ONLY_PLAY, "", play, true, v -> flip(ONLY_PLAY)));
+        if (!filter.isEmpty()) add(button("Clear filter", v -> {
+            filter.clear();
+            draw(false);
+        }));
+    }
+
+    private void flip(String f) {
+        if (f == null || f.equals(HERE) || f.equals(ONLY_PLAY)) {
+            filter.remove(HERE);
+            filter.remove(ONLY_PLAY);
+            if (f != null) filter.add(f);
+        } else if (!filter.remove(f)) filter.add(f);
+        draw(true);
+    }
+
+    /** A line that can be chosen: a switch, or one of several of which one is on. */
+    private LinearLayout option(String name, String under, boolean on, boolean one, View.OnClickListener click) {
+        LinearLayout c = card();
+        c.setOrientation(LinearLayout.HORIZONTAL);
+        c.setGravity(Gravity.CENTER_VERTICAL);
+        c.setTag("option:" + name);
+        c.setMinimumHeight(dp(roomy() ? 54 : 40));
+        c.setPadding(dp(12), dp(roomy() ? 8 : 5), dp(12), dp(roomy() ? 11 : 8));
+        LinearLayout t = column();
+        t.addView(text(name, 15, TEXT, false));
+        if (!under.isEmpty()) t.addView(text(under, 12, DIM, false));
+        t.setPadding(0, 0, dp(10), 0);
+        c.addView(t, new LinearLayout.LayoutParams(0, -2, 1));
+        LinearLayout mark = row();
+        View knob = new View(this);
+        if (one) {
+            GradientDrawable ring = round(Color.TRANSPARENT, 10);
+            ring.setStroke(dp(2), on ? ACCENT : DIM);
+            mark.setBackground(ring);
+            mark.setGravity(Gravity.CENTER);
+            knob.setBackground(round(on ? ACCENT : Color.TRANSPARENT, 5));
+            mark.addView(knob, new LinearLayout.LayoutParams(dp(10), dp(10)));
+            c.addView(mark, new LinearLayout.LayoutParams(dp(20), dp(20)));
+        } else {
+            mark.setBackground(round(on ? ACCENT : QUIET, 10));
+            mark.setPadding(dp(3), 0, dp(3), 0);
+            mark.setGravity(Gravity.CENTER_VERTICAL | (on ? Gravity.RIGHT : Gravity.LEFT));
+            knob.setBackground(round(on ? WHITE : DIM, 7));
+            mark.addView(knob, new LinearLayout.LayoutParams(dp(14), dp(14)));
+            c.addView(mark, new LinearLayout.LayoutParams(dp(36), dp(20)));
+        }
+        c.setContentDescription(name + (on ? ": on" : ": off"));
+        c.setOnClickListener(click);
+        return c;
     }
 
     /** The apps that fit the phone first. */
@@ -1119,14 +1261,12 @@ public class StoreActivity extends Activity {
             if (a.partly) say.add("The app is very large, so some parts could not be checked.");
             if (!a.ads.isEmpty()) say.add("It may show adverts (" + TextUtils.join(", ", a.ads) + ").");
             if (!a.counts.isEmpty()) say.add("It may send information about how you use it to " + TextUtils.join(", ", a.counts) + ".");
-            say.add("No scan can find every problem.");
         }
         info("scan", clean ? "Safety scan: nothing harmful found" : a.play ? "Safety scan: not checked by this store" : "Safety scan: not done yet", clean ? GREEN : DIM, say);
 
         if (!a.play) {
             say = permissions(a);
             info("may", say.isEmpty() ? "Needs no special access" : "What this app can use", TEXT, say);
-            if (!say.isEmpty()) foot("Android will ask you before allowing some of these.");
         }
     }
 
@@ -1266,47 +1406,55 @@ public class StoreActivity extends Activity {
             note("Type an app's name, a developer or a subject, in English or Hebrew.");
             return;
         }
+        filterRow();
+        drawApps(passed(found()), filter.isEmpty() ? "No apps found. Try another word or spelling." : "No apps found with this filter. Change the filter, or try another word.");
+    }
+
+    /** What the typed words find, the best first. */
+    private List<App> found() {
+        String typed = box.getText().toString().trim();
+        if (typed.isEmpty()) return new ArrayList<>();
         List<List<App>> found = new ArrayList<>();
         for (int i = 0; i < 4; i++) found.add(new ArrayList<>());
         List<App> all = shown();
-        all.addAll(apart());
+        if (!filter.contains(ONLY_PLAY)) all.addAll(apart());
         for (App a : all) {
             int m = a.match(typed);
             if (m >= 0) found.get(m).add(a);
         }
         List<App> some = new ArrayList<>();
         for (List<App> f : found) some.addAll(f);
-        drawApps(some, "No apps found. Try another word or spelling.");
+        return some;
     }
 
     private void drawSettings() {
-        String[] names = {"Off", "Notify me", "Install automatically"};
-        String[] under = {"Updates are only shown in My apps.", "You get a notification when an app has an update.",
-                "Apps that you installed from this store are updated without asking, where Android allows it."};
-        int now = Updates.choice(this);
-        if (!Updates.canInstallAlone()) now = Math.min(now, Updates.TELL);
-        final int chosen = now;
-        LinearLayout c = choice("App updates", names[now], under[now] + (Updates.canInstallAlone() ? "" : " On this phone, Android asks you before each update."), v -> {
-            Phone.prefs(this).edit().putInt("auto", (chosen + 1) % (Updates.canInstallAlone() ? 3 : 2)).apply();
-            Updates.schedule(this, true);
-            draw(true);
-        });
-        c.setTag("set:auto");
-        add(c);
+        heading("When an app has an update");
+        boolean alone = Updates.canInstallAlone();
+        String[] names = {"Only show it in My apps", "Notify me", "Install it automatically"};
+        int now = alone ? Updates.choice(this) : Math.min(Updates.choice(this), Updates.TELL);
+        for (int i = 0; i < (alone ? 3 : 2); i++) {
+            final int to = i;
+            add(option(names[i], "", i == now, true, v -> {
+                Phone.prefs(this).edit().putInt("auto", to).apply();
+                Updates.schedule(this, true);
+                draw(true);
+            }));
+        }
+        setting("Check for updates on Wi-Fi only", "wifi", true);
+        heading("Display");
         boolean light = Phone.prefs(this).getBoolean("light", false);
-        c = choice("Colours", light ? "Light" : "Dark", light ? "Dark text on a light background." : "Light text on a dark background.", v -> {
+        add(option("Light colours", "", light, false, v -> {
             Phone.prefs(this).edit().putBoolean("light", !light).apply();
             build();
             draw(false);
-            select(list.findViewWithTag("set:light"));
-        });
-        c.setTag("set:light");
-        add(c);
-        setting("Check for updates using", "wifi", true, "Wi-Fi only", "Wi-Fi or mobile data", "The store does not check by itself on Shabbos or Yom Tov.");
-        setting("Apps that do not work on this phone", "unfit", true, "Shown", "Hidden", "");
-        setting("Apps from Google Play", "play", Phone.store(this) != null, "Shown with the other apps", "In a separate list", Phone.store(this) != null ? "" : "This phone does not have Google Play, so these apps cannot be installed on it.");
+            select(list.findViewWithTag("option:Light colours"));
+        }));
+        heading("Apps in the lists");
+        setting("Show apps that do not work on this phone", "unfit", true);
+        setting("Mix Google Play apps with the others", "play", Phone.store(this) != null);
+        heading("More");
         if (!Phone.mayInstall(this)) {
-            c = action("Allow installing apps", "Android has not given this store permission to install apps yet.", v -> {
+            LinearLayout c = opens("Allow installing apps", v -> {
                 try {
                     startActivity(Phone.permissionPage(this));
                 } catch (ActivityNotFoundException | SecurityException e) {
@@ -1316,20 +1464,18 @@ public class StoreActivity extends Activity {
             c.setTag("set:allow");
             add(c);
         }
-        c = action("About Kosher Apps", "How the store works, safety and keypad shortcuts", v -> go(ABOUT, null));
+        LinearLayout c = opens("About Kosher Apps", v -> go(ABOUT, null));
         c.setTag("set:about");
         add(c);
     }
 
-    private void setting(String name, String pref, boolean first, String yes, String no, String under) {
+    private void setting(String name, String pref, boolean first) {
         boolean on = Phone.prefs(this).getBoolean(pref, first);
-        LinearLayout c = choice(name, on ? yes : no, under, v -> {
+        add(option(name, "", on, false, v -> {
             Phone.prefs(this).edit().putBoolean(pref, !on).apply();
             if (pref.equals("wifi")) Updates.schedule(this, true);
             draw(true);
-        });
-        c.setTag("set:" + pref);
-        add(c);
+        }));
     }
 
     private void drawAbout() {
@@ -1354,15 +1500,16 @@ public class StoreActivity extends Activity {
         info("about:from", "Where do the apps come from?", LIGHT, Arrays.asList("Each app is downloaded directly from the page where its developer publishes it.",
                 "Before installing, the store checks that the file really is from that developer.", "Apps that are only in Google Play open there."));
         info("about:safe", "Are the apps checked?", LIGHT, Arrays.asList("Every app that this store installs is scanned for viruses and spyware before it is added and again every week.",
-                "No scan can find every problem. Each app's page shows its result and what the app can use."));
+                "Each app's page shows its result and what the app can use."));
         info("about:more", "Further information", LIGHT, Arrays.asList("Nobody has checked every zman, halacha or text in the apps. For halacha, ask your Rav.",
-                "Each app belongs to its developer, whose name is on the app's page. The developers have not approved or sponsored this store."));
+                "Each app belongs to its developer, whose name is on the app's page. The developers have not approved or sponsored this store.",
+                "The store does not check for updates by itself on Shabbos or Yom Tov."));
 
         LinearLayout c = card();
         c.setTag("about:keys");
         c.addView(text("Keypad shortcuts", roomy() ? 17 : 15, LIGHT, true));
         String[][] keys = {{"2  8", "Up and down"}, {"4  6", "Left and right, or change tab"}, {"4", "Go back, on an app's page"}, {"5  OK", "Open or choose"},
-                {"1  3", "Jump up or down 5 rows"}, {"0", "Check for updates"}, {"#", "Search"}, {"Menu", "Settings"}};
+                {"1  3", "Jump up or down 5 rows"}, {"0", "Check for updates"}, {"#", "Search"}, {"*", "Filter"}, {"Menu", "Settings"}};
         for (String[] k : keys) {
             LinearLayout r = row();
             r.setPadding(0, dp(3), 0, dp(3));
@@ -1397,7 +1544,7 @@ public class StoreActivity extends Activity {
     }
 
     private View button(String name, View.OnClickListener click) {
-        boolean quiet = name.equals("Remove") || name.equals("Stop");
+        boolean quiet = name.equals("Remove") || name.equals("Stop") || name.equals("Clear filter");
         TextView t = text(name, 16, TEXT, true);
         t.setTextColor(new ColorStateList(new int[][]{{android.R.attr.state_focused}, {android.R.attr.state_pressed}, {}}, new int[]{WHITE, WHITE, quiet ? TEXT : WHITE}));
         t.setGravity(Gravity.CENTER);
@@ -1458,11 +1605,13 @@ public class StoreActivity extends Activity {
         add(c);
     }
 
-    /** A setting: its name, what is chosen, and what that means. */
-    private LinearLayout choice(String name, String chosen, String under, View.OnClickListener click) {
+    /** A line in the settings that opens a page. */
+    private LinearLayout opens(String name, View.OnClickListener click) {
         LinearLayout c = action(name, "", click);
-        c.addView(text(chosen, 15, LIGHT, true));
-        if (!under.isEmpty()) c.addView(text(under, 13, DIM, false));
+        c.setGravity(Gravity.CENTER_VERTICAL);
+        c.setMinimumHeight(dp(roomy() ? 54 : 40));
+        ((TextView) c.getChildAt(0)).setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
+        ((TextView) c.getChildAt(0)).setTypeface(plain);
         return c;
     }
 
@@ -1602,6 +1751,9 @@ public class StoreActivity extends Activity {
                 return true;
             case KeyEvent.KEYCODE_POUND: case KeyEvent.KEYCODE_SEARCH:
                 if (!down) search();        // when let go, or the # would be typed in the box
+                return true;
+            case KeyEvent.KEYCODE_STAR:
+                if (!down && (page == APPS || page == SECTION || page == MAKER || page == KIND)) go(FILTER, null);
                 return true;
             case KeyEvent.KEYCODE_SOFT_LEFT:        // flip phones: the keys under the screen, and the "clear" key
                 if (!down) search();

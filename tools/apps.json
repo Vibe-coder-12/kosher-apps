@@ -4750,6 +4750,600 @@
    ],
    "play": true,
    "package": "world.kusher.app"
+  },
+  {
+   "id": "torahcalc",
+   "name": "TorahCalc",
+   "maker": "Fresh Idea",
+   "section": "Torah and Shiurim",
+   "kinds": [
+    "Words and gematria",
+    "Zmanim"
+   ],
+   "about": "Calculators for learning and everyday use: gematria, halachic measures, zmanim, molad and the Hebrew date.",
+   "more": [
+    "Gematria in 25 ways, and a search by gematria",
+    "Changes measures from Tanach and the Gemara into modern ones",
+    "Date converter, Yomim Tovim, Sefiras Haomer and Daf Yomi"
+   ],
+   "play": true,
+   "package": "com.freshidea.newtorahcalc"
+  },
+  {
+   "id": "gematria-grayt",
+   "name": "Gematria Calculator",
+   "other": "מחשבון גימטריא",
+   "maker": "Grayt Apps",
+   "section": "Torah and Shiurim",
+   "kinds": [
+    "Words and gematria"
+   ],
+   "about": "Works out the gematria of a word or phrase in 20 ways, and finds words and pesukim in the Torah with the same gematria.",
+   "more": [],
+   "notes": [
+    "It shows adverts."
+   ],
+   "play": true,
+   "package": "com.gematriyacalculator"
+  },
+  {
+   "id": "gematria-plus",
+   "name": "Gematria+",
+   "maker": "Sagital",
+   "section": "Torah and Shiurim",
+   "kinds": [
+    "Words and gematria"
+   ],
+   "about": "Works out the gematria in 10 ways while you type, and compares two phrases. In Hebrew and English.",
+   "more": [
+    "Shows the value of each letter",
+    "Finds words with the same gematria",
+    "Has a Hebrew keyboard, favourites and a history"
+   ],
+   "notes": [
+    "It shows adverts, but not on Shabbos or Yom Tov."
+   ],
+   "play": true,
+   "package": "www.sagital.net"
+  },
+  {
+   "id": "ez-maaser",
+   "name": "EZ-Maaser",
+   "maker": "Talicom",
+   "section": "Tools",
+   "kinds": [
+    "Money and maaser"
+   ],
+   "about": "Keeps track of your income and tzedakah, and works out how much maaser or chomesh is left to give.",
+   "more": [
+    "Business expenses can be taken off",
+    "Your information stays on your phone"
+   ],
+   "notes": [
+    "Some features need a paid subscription."
+   ],
+   "play": true,
+   "package": "com.talicom.ez_maaser"
+  },
+  {
+   "id": "chabad-omer",
+   "name": "Omer Counter by Chabad.org",
+   "maker": "Chabad.org",
+   "section": "Siddur and Tehillim",
+   "kinds": [
+    "Brochos and the Omer"
+   ],
+   "about": "Reminds you to count Sefiras Haomer, with the brocha and a thought for each day.",
+   "more": [],
+   "play": true,
+   "package": "org.chabad.OmerCounter"
+  },
+  {
+   "id": "eluna",
+   "name": "eLuna Kosher Restaurants",
+   "maker": "eLuna",
+   "section": "Kashrus",
+   "kinds": [
+    "Kosher places"
+   ],
+   "about": "Finds kosher restaurants in Israel by name or place.",
+   "more": [],
+   "play": true,
+   "package": "com.elunaKosher"
+  },
+  {
+   "id": "shabbos-countdown",
+   "name": "Shabbos Countdown",
+   "maker": "Tiferes",
+   "section": "Zmanim and Luach",
+   "kinds": [
+    "Zmanim"
+   ],
+   "about": "Counts down to candle lighting in large numbers.",
+   "more": [],
+   "play": true,
+   "package": "com.shabbos.countdown"
+  },
+  {
+   "id": "reading-practice",
+   "name": "Korim BeKef: Reading Practice",
+   "other": "קוראים בכיף",
+   "maker": "Yarom1",
+   "section": "Tools",
+   "kinds": [
+    "For children"
+   ],
+   "about": "Helps children learn to read Hebrew: the phone reads each line aloud, then the child reads it. In Hebrew.",
+   "more": [
+    "41 short pieces in five levels, with or without nekudos",
+    "Reading games and medals",
+    "Parents can add texts of their own, for several children",
+    "Does not use the internet"
+   ],
+   "notes": [
+    "Reading aloud needs a Hebrew voice on the phone."
+   ],
+   "package": "com.korimbekef.reading",
+   "cert": "2dba944cd2748b9eae0c8703cd154376f81386baded6b3edf4b985570baf52b3",
+   "url": "https://github.com/Yarom1/Reading-Practice/releases/download/v1.0.21/korim-bekef-1.0.21.apk",
+   "repo": "Yarom1/Reading-Practice",
+   "file": "korim-bekef-.*\\.apk"
+  },
+  {
+   "id": "hebrew-word-clock",
+   "name": "Hebrew Word Clock",
+   "other": "שעון מילים עברי",
+   "maker": "bnayahu",
+   "section": "Tools",
+   "kinds": [
+    "Hebrew calendars"
+   ],
+   "about": "A clock for the home screen that writes the time in Hebrew words, with nekudos.",
+   "more": [
+    "Choose whether it also says morning, afternoon or night",
+    "The size and colours fit your home screen by themselves"
+   ],
+   "package": "com.jbworks.wordclock",
+   "cert": "bc413341e0b6aa39a3da29a767138fe0b2fb71ab0179c2da86939744dafedadc",
+   "url": "https://github.com/bnayahu/hebrew-word-clock/releases/download/1.0.2/hebrew-word-clock.apk",
+   "repo": "bnayahu/hebrew-word-clock",
+   "file": "hebrew-word-clock\\.apk"
+  },
+  {
+   "id": "ani-parve",
+   "name": "Ani Pareve",
+   "other": "אני פרווה",
+   "maker": "s0586002009-create",
+   "section": "Tools",
+   "kinds": [
+    "Kosher timers"
+   ],
+   "about": "Counts down the time between fleishig and milchig, and between milchig and fleishig, for each person. In Hebrew.",
+   "more": [
+    "Several people at once, each with their own waiting time",
+    "Can be started late, for a meal that has already ended",
+    "A widget for the home screen",
+    "Does not use the internet"
+   ],
+   "notes": [
+    "Ask your Rav how long to wait."
+   ],
+   "package": "il.co.aniparve",
+   "cert": "892fbc1080625bb1ec26e5ec3fcb96441f190a596c1a7f27f96746c5e8639a42",
+   "url": "https://github.com/s0586002009-create/par/releases/download/build-207/ani-parve.apk",
+   "repo": "s0586002009-create/par",
+   "file": "ani-parve.*\\.apk"
+  },
+  {
+   "id": "dumberkit-calculator",
+   "name": "DumberKit Calculator",
+   "maker": "lbockaj",
+   "section": "Tools",
+   "kinds": [
+    "Calculators"
+   ],
+   "about": "A calculator for keypad phones: type the sum with the number keys. Also changes units and currencies.",
+   "more": [
+    "Keeps a history",
+    "Works on phones such as the Qin F21",
+    "The touch screen is switched off in the app, so nothing is pressed by accident"
+   ],
+   "credit": "Built on Fossify Calculator.",
+   "keypad": true,
+   "package": "com.dumberkit.calculator",
+   "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
+   "url": "https://github.com/lbockaj/DumberKit-Calculator/releases/download/v1.1.1/dumberkit-calculator.apk",
+   "repo": "lbockaj/DumberKit-Calculator",
+   "file": "dumberkit-calculator\\.apk"
+  },
+  {
+   "id": "dumberkit-calendar",
+   "name": "DumberKit Calendar",
+   "maker": "lbockaj",
+   "section": "Tools",
+   "kinds": [
+    "Calendars and clocks"
+   ],
+   "about": "A calendar for keypad phones that shows the calendars already on the phone, and adds events to them.",
+   "more": [
+    "The events of each day in a list, or a whole month",
+    "Reminders",
+    "The touch screen is switched off in the app, so nothing is pressed by accident"
+   ],
+   "credit": "Built on Fossify Calendar.",
+   "keypad": true,
+   "package": "com.dumberkit.calendar",
+   "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
+   "url": "https://github.com/lbockaj/DumberKit-Calendar/releases/download/v1.0.0/dumberkit-calendar.apk",
+   "repo": "lbockaj/DumberKit-Calendar",
+   "file": "dumberkit-calendar\\.apk"
+  },
+  {
+   "id": "dumberkit-clock",
+   "name": "DumberKit Clock",
+   "maker": "lbockaj",
+   "section": "Tools",
+   "kinds": [
+    "Calendars and clocks"
+   ],
+   "about": "A clock, alarm, stopwatch and timer for keypad phones.",
+   "more": [
+    "Shows the time in other places",
+    "Several timers at once",
+    "The touch screen is switched off in the app, so nothing is pressed by accident"
+   ],
+   "credit": "Built on Fossify Clock.",
+   "keypad": true,
+   "package": "com.dumberkit.clock",
+   "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
+   "url": "https://github.com/lbockaj/DumberKit-Clock/releases/download/v1.0.2/dumberkit-clock.apk",
+   "repo": "lbockaj/DumberKit-Clock",
+   "file": "dumberkit-clock\\.apk"
+  },
+  {
+   "id": "dumberkit-contacts",
+   "name": "DumberKit Contacts",
+   "maker": "lbockaj",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Phoning"
+   ],
+   "about": "Contacts for keypad phones: everything can be done with the keys.",
+   "more": [
+    "Favourites and groups",
+    "The green key calls the contact that is selected",
+    "The touch screen is switched off in the app, so nothing is pressed by accident"
+   ],
+   "credit": "Built on Fossify Contacts.",
+   "keypad": true,
+   "package": "com.dumberkit.contacts",
+   "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
+   "url": "https://github.com/lbockaj/DumberKit-Contacts/releases/download/v1.1.0/dumberkit-contacts.apk",
+   "repo": "lbockaj/DumberKit-Contacts",
+   "file": "dumberkit-contacts\\.apk"
+  },
+  {
+   "id": "dumberkit-messages",
+   "name": "DumberKit Messages",
+   "maker": "lbockaj",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Messages and mail"
+   ],
+   "about": "Text messages for keypad phones. The list of messages has no photos.",
+   "more": [
+    "Finds a contact by number or name as you type",
+    "The green key calls the sender",
+    "The touch screen is switched off in the app, so nothing is pressed by accident"
+   ],
+   "credit": "Built on Fossify Messages.",
+   "keypad": true,
+   "package": "com.dumberkit.messages",
+   "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
+   "url": "https://github.com/lbockaj/DumberKit-Messages/releases/download/v1.0.0/dumberkit-messages.apk",
+   "repo": "lbockaj/DumberKit-Messages",
+   "file": "dumberkit-messages\\.apk"
+  },
+  {
+   "id": "dumberkit-notes",
+   "name": "DumberKit Notes",
+   "maker": "lbockaj",
+   "section": "Tools",
+   "kinds": [
+    "Notes and documents"
+   ],
+   "about": "Notes and checklists for keypad phones.",
+   "more": [
+    "Notes can be locked",
+    "Can put a note on the home screen",
+    "The touch screen is switched off in the app, so nothing is pressed by accident"
+   ],
+   "credit": "Built on Fossify Notes.",
+   "keypad": true,
+   "package": "com.dumberkit.notes",
+   "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
+   "url": "https://github.com/lbockaj/DumberKit-Notes/releases/download/v1.0.0/dumberkit-notes.apk",
+   "repo": "lbockaj/DumberKit-Notes",
+   "file": "dumberkit-notes\\.apk"
+  },
+  {
+   "id": "dumberkit-phone",
+   "name": "DumberKit Phone",
+   "maker": "lbockaj",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Phoning"
+   ],
+   "about": "Makes and answers calls on keypad phones, with the call history and contacts.",
+   "more": [
+    "Start typing a number to dial",
+    "Large buttons during a call, chosen with the arrow keys",
+    "The touch screen is switched off in the app, so nothing is pressed by accident"
+   ],
+   "credit": "Built on Fossify Phone.",
+   "keypad": true,
+   "package": "com.dumberkit.phone",
+   "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
+   "url": "https://github.com/lbockaj/DumberKit-Phone/releases/download/v1.1.0/dumberkit-phone.apk",
+   "repo": "lbockaj/DumberKit-Phone",
+   "file": "dumberkit-phone\\.apk"
+  },
+  {
+   "id": "qin-calculator",
+   "name": "Calculator for Qin",
+   "maker": "stesweo",
+   "section": "Tools",
+   "kinds": [
+    "Calculators"
+   ],
+   "about": "A calculator with a unit converter, made for the Qin F21 Pro.",
+   "more": [
+    "Works with the keys or by touch",
+    "Keeps a history",
+    "Does not use the internet"
+   ],
+   "keypad": true,
+   "package": "app.qincalc",
+   "cert": "daf1b11540a4b5d41003884cdcdf650fab1ced428bfa1de155735e08dec9b547",
+   "url": "https://github.com/stesweo/calculator/releases/download/v1.0.12/Calculator-v1.0.12.apk",
+   "repo": "stesweo/calculator",
+   "file": "Calculator-v.*\\.apk"
+  },
+  {
+   "id": "qin-clock",
+   "name": "Clock for Qin",
+   "maker": "stesweo",
+   "section": "Tools",
+   "kinds": [
+    "Calendars and clocks"
+   ],
+   "about": "Alarms, a timer, a stopwatch and the time in other places, made for the Qin F21 Pro.",
+   "more": [
+    "Worked with the arrow keys",
+    "Does not use the internet"
+   ],
+   "keypad": true,
+   "package": "app.qinclock",
+   "cert": "45206e01f7e8b3f8c9e63337caf21365cb9d86b36d5576c69c55a6baa276fd41",
+   "url": "https://github.com/stesweo/clock/releases/download/v1.0.29/Clock-v1.0.29.apk",
+   "repo": "stesweo/clock",
+   "file": "Clock-v.*\\.apk"
+  },
+  {
+   "id": "qin-dialer",
+   "name": "Phone for Qin",
+   "maker": "stesweo",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Phoning"
+   ],
+   "about": "Makes and answers calls with the keys, made for the Qin F21 Pro.",
+   "more": [
+    "Finds a contact by number or name as you type",
+    "Back silences the ringing",
+    "Does not use the internet"
+   ],
+   "keypad": true,
+   "package": "app.qindialer",
+   "cert": "45206e01f7e8b3f8c9e63337caf21365cb9d86b36d5576c69c55a6baa276fd41",
+   "url": "https://github.com/stesweo/dialer/releases/download/v1.0.25/Dialer-v1.0.25.apk",
+   "repo": "stesweo/dialer",
+   "file": "Dialer-v.*\\.apk"
+  },
+  {
+   "id": "qin-messages",
+   "name": "Messages for Qin",
+   "maker": "stesweo",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Messages and mail"
+   ],
+   "about": "Text, picture and group messages with the keys, made for the Qin F21 Pro.",
+   "more": [
+    "Search, archive and block",
+    "Does not use the internet, but picture messages need mobile data"
+   ],
+   "keypad": true,
+   "package": "app.qinmessages",
+   "cert": "31b6f575a968b2d6921102bf6a7ff03abc9ba09fb85fec0f3a8a21fb320821f9",
+   "url": "https://github.com/stesweo/messages/releases/download/v1.0.13/Messages-v1.0.13.apk",
+   "repo": "stesweo/messages",
+   "file": "Messages-v.*\\.apk"
+  },
+  {
+   "id": "flip-weather",
+   "name": "FlipWeather",
+   "maker": "SimFone",
+   "section": "Tools",
+   "kinds": [
+    "Weather"
+   ],
+   "about": "Weather for places in America, made for Kyocera flip phones: now, by the hour and by the day, with a rain map.",
+   "more": [
+    "Shows the last forecast immediately, then updates it",
+    "The rain map also works on older flip phones"
+   ],
+   "keypad": true,
+   "package": "com.flipweather.app",
+   "cert": "6c8682d87ad161a416852e2d91c1c69f7d96c6bad90e82908b8c9196b4cc7c47",
+   "url": "https://github.com/SimFone/FlipWeather/releases/download/v1.0/FlipWeather_v1.0-release.apk",
+   "repo": "SimFone/FlipWeather",
+   "file": "FlipWeather.*\\.apk"
+  },
+  {
+   "id": "turbocal",
+   "name": "TurboCal",
+   "maker": "SimFone",
+   "section": "Tools",
+   "kinds": [
+    "Calendars and clocks"
+   ],
+   "about": "A calendar for flip phones, by month, week or day. It can also show an online calendar, such as one shared by your family.",
+   "more": [
+    "Add your own events with the keypad",
+    "Keeps working without the internet"
+   ],
+   "notes": [
+    "This is an early version."
+   ],
+   "keypad": true,
+   "package": "com.turbocal.app",
+   "cert": "6c8682d87ad161a416852e2d91c1c69f7d96c6bad90e82908b8c9196b4cc7c47",
+   "url": "https://github.com/SimFone/TurboCal/releases/download/v0.1.2/TurboCal-0.1.2.apk",
+   "repo": "SimFone/TurboCal",
+   "file": "TurboCal-.*\\.apk"
+  },
+  {
+   "id": "turbotext",
+   "name": "TurboText",
+   "maker": "Ben-Showalter",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Messages and mail"
+   ],
+   "about": "Text messages for the Kyocera E4810 flip phone, with groups, pictures and sending at a later time.",
+   "more": [
+    "Send the same message to many people, each one separately",
+    "Search in a conversation"
+   ],
+   "notes": [
+    "Not fully tested on phones other than the Kyocera E4810.",
+    "Typing by voice needs an account with a paid service. Everything else works without it."
+   ],
+   "keypad": true,
+   "package": "com.turbotext.app",
+   "cert": "393c3c681e09c02df78a3e069cfe4ae9b288cb903bd27f41f9a5d9831ea35f81",
+   "url": "https://github.com/Ben-Showalter/TurboText/releases/download/v1.1.1/TurboText_v1.1.1-release.apk",
+   "repo": "Ben-Showalter/TurboText",
+   "file": "TurboText.*\\.apk"
+  },
+  {
+   "id": "fiero-launcher",
+   "name": "Fiero Launcher",
+   "maker": "SuperFieroStatus",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Home screens"
+   ],
+   "about": "A simple home screen for flip phones, made for the TCL Flip 2: a large clock, and your missed calls and messages.",
+   "more": [
+    "Each arrow key opens an app that you choose",
+    "Finds an app when you type its name",
+    "Under 100 KB"
+   ],
+   "keypad": true,
+   "package": "dev.mike.fierolauncher",
+   "cert": "0b16a1beef7d5df1d46c731293908e28ff2e86367b324726585e9aec9672332e",
+   "url": "https://github.com/SuperFieroStatus/fiero-launcher/releases/download/v0.4.0/fiero-launcher-0.4.0.apk",
+   "repo": "SuperFieroStatus/fiero-launcher",
+   "file": "fiero-launcher-.*\\.apk"
+  },
+  {
+   "id": "fiero-nav",
+   "name": "Fiero Nav",
+   "maker": "SuperFieroStatus",
+   "section": "Maps and Travel",
+   "kinds": [
+    "Maps and journeys"
+   ],
+   "about": "Spoken driving directions for flip phones, made for the TCL Flip 2. Goes on with the phone closed.",
+   "more": [
+    "Saves home, work and other places",
+    "Finds a new way if you miss a turn",
+    "Works without Google"
+   ],
+   "keypad": true,
+   "package": "dev.mike.fieronav",
+   "cert": "0b16a1beef7d5df1d46c731293908e28ff2e86367b324726585e9aec9672332e",
+   "url": "https://github.com/SuperFieroStatus/fiero-nav/releases/download/v0.5.0/fiero-nav-0.5.0.apk",
+   "repo": "SuperFieroStatus/fiero-nav",
+   "file": "fiero-nav-.*\\.apk"
+  },
+  {
+   "id": "fiero-weather",
+   "name": "Fiero Weather",
+   "maker": "SuperFieroStatus",
+   "section": "Tools",
+   "kinds": [
+    "Weather"
+   ],
+   "about": "A small weather app for flip phones, made for the TCL Flip 2: now, the next 24 hours and 7 days.",
+   "more": [
+    "For where you are, or a town that you add",
+    "In Fahrenheit and miles per hour",
+    "Under 100 KB"
+   ],
+   "keypad": true,
+   "package": "dev.mike.fieroweather",
+   "cert": "0b16a1beef7d5df1d46c731293908e28ff2e86367b324726585e9aec9672332e",
+   "url": "https://github.com/SuperFieroStatus/fiero-weather/releases/download/v0.1.0/fiero-weather-0.1.0.apk",
+   "repo": "SuperFieroStatus/fiero-weather",
+   "file": "fiero-weather-.*\\.apk"
+  },
+  {
+   "id": "flip-flashlight",
+   "name": "Flashlight for flip phones",
+   "maker": "jameswagar",
+   "section": "Tools",
+   "kinds": [
+    "Flashlights"
+   ],
+   "about": "Turns the whole screen into a light, made for the TCL Flip 2.",
+   "more": [
+    "The arrow keys change how bright it is, and white, amber or red",
+    "Under 20 KB"
+   ],
+   "keypad": true,
+   "package": "com.dumbphone.flashlight",
+   "cert": "10c5a8bc471c4d7edf466d811edc063db403f48ffdba0086ecc9259dab1c85e8",
+   "url": "https://github.com/jameswagar/TCL-Flip-2-Flashlight/releases/download/v0.3.2/Flashlight-v0.3.2.apk",
+   "repo": "jameswagar/TCL-Flip-2-Flashlight",
+   "file": "Flashlight-.*\\.apk"
+  },
+  {
+   "id": "kav",
+   "name": "Kav",
+   "other": "קו",
+   "maker": "ImNoammm",
+   "section": "Maps and Travel",
+   "kinds": [
+    "Maps and journeys"
+   ],
+   "about": "Buses, trains and light rail in Israel, with live times. In Hebrew and English.",
+   "more": [
+    "Plans a journey, with the price of each way",
+    "Shows the buses on a map as they travel",
+    "The map and timetable also work offline",
+    "No adverts and no account"
+   ],
+   "notes": [
+    "Extra parts made by other people can be added to it. Nobody has checked those."
+   ],
+   "package": "uk.noammm.kav",
+   "cert": "9d183d4386584059f53376987ce0a5de4960cd7a9bf4495e2cf0e120f0580f44",
+   "url": "https://github.com/ImNoammm/Kav/releases/download/v5.5/kav-5.5.apk",
+   "repo": "ImNoammm/Kav",
+   "file": "kav-.*\\.apk"
   }
  ]
 }
