@@ -256,12 +256,7 @@
    "name": "Shulert",
    "maker": "Shulert Inc.",
    "section": "Siddur and Tehillim",
-   "kinds": [
-    "Siddurim",
-    "Minyanim and shuls"
-   ],
    "about": "A siddur in several nuschaos, a minyan finder for shuls worldwide, zmanim and a compass towards Yerushalayim.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/shulert.apk",
@@ -301,18 +296,19 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Siddurim",
+    "Minyanim and shuls"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "smart-siddur",
    "name": "Smart Siddur",
    "maker": "Karri Apps",
    "section": "Siddur and Tehillim",
-   "kinds": [
-    "Siddurim"
-   ],
    "about": "A siddur that shows the tefillah for the day.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/smart-siddur.apk",
@@ -346,18 +342,18 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Siddurim"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "godaven",
    "name": "GoDaven",
    "maker": "GoDaven",
    "section": "Siddur and Tehillim",
-   "kinds": [
-    "Minyanim and shuls"
-   ],
    "about": "Finds minyanim near you.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/godaven.apk",
@@ -397,7 +393,11 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Minyanim and shuls"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "nexgen-siddur",
@@ -725,14 +725,7 @@
    "name": "Siddur One",
    "maker": "Beezyworks",
    "section": "Siddur and Tehillim",
-   "kinds": [
-    "Siddurim"
-   ],
    "about": "A weekday siddur in nusach Ashkenaz, Sefard and Edot HaMizrach, with zmanim.",
-   "notes": [
-    "Shows adverts"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/siddur-one.apk",
@@ -771,19 +764,21 @@
    "icon": "UklGRqAEAABXRUJQVlA4IJQEAABQFwCdASpgAGAAPlEkj0WjoiETK20YOAUEswBovui/TdZA6r+N37AdNpvZ4XykPwn8s/5X9e6gH4r9gD9PekB5gP2w9f/0L+gB/KP75//+wA9AD9oPSw/bT4J/3R/ZH2pP//ScseT/U+N/eDsCbwMMFMx8df0d7BP62LoJkM1cN++sdJbtQYgQ0VblE7pXHmRg9juG3uvSscXMfuiFsznynFBD4uk99WU25RzwfvQjRORM5UAKY7TyqHmrTkwlP2LQ3yAA/su3+Pn8GVdPj6P8ij+QU1fGtkI3UxE/I8BfoxfeFw4/ujSTV4xYaBRn8MTJnd8nnmNl6o4z1Xo8VsjVNRDs0XntOkhdD8vwyk5moCOSUDfOzpFuR57cQv7AAznu240hjoFC35rwITwousTaWcTZ9W7TDP2ChXePg+oiAkE36FT8/lpdVZPZG6TMyjOL2+Zx3ceUwv7colmWeMZJukgMJW8V1T6Ejy5acEUidZ08AFvxzy4RN22//RxxjKzqfVZ0zfXNqOsdbOowcIiHSvYyocvH5LGrj8oDBrzXlKvDhisyBEdCsfKO87ZChi1UZmHeHUToM/pc8JE92BoTI/34TPrL429C8VwftvD8JECd/JBrvyt5S95jMbk9g9zJAbqKzj+0ldKRGM/Kg6+M+PAoyfq8IV+qoFbVLN/DQCo5YxkCskAXe2gMPZxGNlKYgj8XbyKRL1eUGV6F4W8HhP/xzHF76qOeGXBc2K8Pes/ZhdkhtrI5TLl+RuZiRahJm4aS+AVmu1NQ2jzs9JdePl+sbPDj/D9KEnppWintfablHHCiQ7oYvAUaa7FZR8vhXP9Jg8srBzhSyZyMytCugZj/v5R0c9ExDmPZ8U7y5ZVOAILP/hOGG/HPKp2J179CSB0k26E/GqHbTqJ7gFiIR3PaO8er1yW7afY9xKwSIvVoF6v6bepWrrPzKIaLe2uxCcQob1tk/lfk/m8u9v8nglph/6q9hBdQNtcSkgPOczVIxycycAdrq+Iq56QbFKTt2yLEvrDv9aLBkvuJz70q+BuY81NLNWTYfkET22ylnEzT81NqN7krX/VtUIGyVFTXqTmngvsc2xDoni6TXawMM6toCufLAlwt8c+k8unOEiPmSTP21yxHkQ7effHYeoO6Mj6Q/tqwb895h/iVQviAljmyrwyBufvEIGu7nuUDs5Boa3OMBkJrKBXZg9bcUrKTVa5d1rS2H0Af5rH+Lvr96cRq+YLcXapBqvt/vdaFrsKLr38zUY5BjJUJ82N+6X7O3PUgtdMWGff7dxKdzy69z1Mydu8mRKQDMmMld0/ri2eysaM3zLyM38oRMu9liBh/xadQL51OQH8ryrq88oE/4/UnG+UMxoWrnsykISBUuvgvX4FP8JZSgLDXXkdI6B/20o/jnM7r/elUIUQsCf6w0F8nf5J2Fpt5BwXQd3qCEor+8uRIh+zJtzlKuMdzT/jUcHL97xMm4SsgAXIBS1dM5cO7wJOCTfpSXoMBmV7l5lNa36WxWSA6IFCmhl4Qv4ymCFWswD+0t4dhESsygOwWfQAAAA==",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Siddurim"
+   ],
+   "notes": [
+    "Shows adverts"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "tfilon",
    "name": "Tfilon",
-   "other": "תפילון",
    "maker": "Tfilon",
    "section": "Siddur and Tehillim",
-   "kinds": [
-    "Siddurim"
-   ],
    "about": "A siddur that shows the tefillos for the Hebrew date. Works offline.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/tfilon.apk",
@@ -800,7 +795,12 @@
    "icon": "UklGRpwKAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSJQBAAABkKP9/yFGv5k25gVsO7lBUuXJAYw6F7DTpdXa3d5gt7JtlDbn//99F6N95rtWRLANwDaNFVKgG1q6QMLguCJZjcMbh28+fPo8ATx9cOPQ+mBDpojrSGzUTp9C4jgxWSWxUbL/OaCesZoYrPEUeLa7IE64kr5iAegnIFGmCsDMp4gbWWoufB6BAgrgdEVk7XkO4+spGGDwuCsiRqKvw3CZvtATvb7zVFAFukMO1L+Efm6pGBRPKgM160rIKtniuTR/rMIoCKEGSyLiSDUQWKVbhC0Sx5WDxIH94krLayhIoXheK7Liu51JGTAr+VegvKE4k93puwottWgeh8fceBjbD8scFtvOgpgDFkfuQ5Wa3XvHHi8MN1G8NtzNVxH//Se/wAh/XpE/L8qf1yXPSxts5c+r8+sC/LoGvy4jrW9ASxUvaoVfFyPX9YrFIdcl+XVVel34K9C1yXV5Zl+BxvAViNSS+SLOVHD7Ory5FHFj+VIOPAcsgS/l6Z6CL/DVzDD4aiYqJRzxfEE3HiTmC1obiPYFCVZQOCDiCAAA0CQAnQEqYABgAD5RKI5GI6KhISOYDABwCgljAL4D6FI+yUI+BHak/0vqi/yfp1dCPzG/pX+3fvBeiT/Xb790WHrE/4GgX8/vwz205KcSPuP/VedPf7r58FPrnhSfYP9f4aeFvzTeM68d9gD+X/470VP9vzu/UnsH/zT+4f8RSbUW8MzvKhML7/2EXOqRNxAe2et4x0jJwHw1XdnZ3/g89sfDtZheVly7cPyqjAHNzvfRQaJ2a/tqVSXTYvRbvjGzyJG9m1232QusIw1COSBPvS+7n5VTHeAynPzthUamYzGhAZ/KmPhtg8T7v6MnIbpkr3U/OR+x34KTbXtZIKivn1H9aNLjuWGd9SXWDHq82JZLmXLdv6MpCcN4HL1YsU+SgsbwFEMRf5Z5I1f/MxDgAP7/djYkE8vb/hagof5z/MG4iw5OYfUkEoovsAsk5JLcx70HMchIkDDDYpScebLo8KzbXLKrwxOpf5vQaXMUMclRzZnNfBD8spFb3HOzd3pxxCPN0BPgjIxsUIHU8XyYo6hMR9vjL2fgR07AwC0FXvT9bFuILq5fmIlizgTXMO315en8CI6oCCkKvCueOim61xAOx+EuBE483+l8Gudw+loZirbmhQxX1g4VFvYsgr7X0/AtfD4KzKU97IVUNquAX1/yD9jcsXkxAEZCsQDsLiUS0s54iml4DRN4scBjYNI1kC/boH8gFbwOslW4v8YuQ/50bJL7KlKamnmrg8YMi/aGyhX0uTVZGLplwRFFCySSPc2+zZY19eNEx+jo1Y3wKnSjdeSlFbaxqYgwiGLsgs9WO3944IcN4bsMg1RLnvbhE+u3Lsf4ttzfQIWrjjGpugR65DpVC85ULG7JL4qA/TOWZ0r6Zvf3qwyU7Ur2LXQeZGvhm9PwHaMHX9zB41YMexR2X0Y6NEC/TkWfnPmIihTQs5Y7SPBRFUtKRSrHfNz0tJrxw5QRsgPK5/744bibSsYf2+TIfmR9e4PPtZc92UTxu3MZBq4ChXkZpVaTlkkSG2F+YPLd3NMn3rO9EJL635ilFGPBqEwYCa79WqYwzHIMrb9WnPL1Jn9nHhh1pir1actR8xmJsigAjbFSqxY+149XguLs+vQ9AeHl3y9ZuJnw+8Cb9fDZnR3zgv6FLUpH2yxmz7UnwmscLluCPXvCVXR3U15RjyZS+0GrpUSjM+Ue5XpIYdjo40lGzVyjS+Rtn99KOJ4NZsbijUqpA0aFjrzLz3QOn1Zv+mA6SadHAAXWuxrEXFN0JFndLqKxrwhOAz9NGgVNRMWVwiVHPMKH6ysUh8uOZVbgJhwe2ujnrDEYQ8IJEh5ZrxerSUH0aUHKt273pgtNWcNF+v0izxQo9Riw0z445yEJOnbbyMZ1IwzzxYNcw0nyP/3/qNIP5iHaMb4va/ZcerQuPdkmHeq0fGU5mh+douFOArLXbF8yTxrRhoRkK85X+0Q5D30Q6I1jgA9UsBxXMtJXEV1MdzATm9WXmxATG4CSH/y+838aWdadRT//m2M/Nhz7rGXPSYHwj9mUXM8yBNNwERNB+a1auZfl7+O+3ccc6q1YGGBL31g4cC9z/6Dj/FqmP6m253yhU3pvzPqLndSe697BHvWLSJ/aLghGg9M2rgasvHYgPpnpYaXqFN/IiDWoOZ8XFBhj+v+yqhf8KjDj8UCHQvmlkCCgovqv39NXhKoGbKXt8z859VPlFXJchsGmyCqIXSI9M5w7yJ7Zvekhw+Gaza25L5Tb7pnLMfXK/i6j0obWbUxq2cD5tmnVWBo52mnS8N7vWsqjdOQXJWfcwdjL1y69SYLXg9PrYrPzPy3qglt+TlbdjP28B5p/0eMt4rDUqN/sFa66MjOwBV/VMUAGv1yrQ/+UmR1RJtr3EyDaCp/qdE8R+PHHbPKkGuQ4JjuQ52w5pi1Gn3nJceDzv+yOgVEnzyisMJzRlyP62su18viVVHA5s8b+a2y2myuz5fFyTf8T7drYMxc9/ey5pocJQXhNpxtGloupc9rFaPrpZse4PhCxm+X7TpD326JfanwIQtjAZYhiu0YRMcGgMZhAYi5oeMcjF4SodQ9exFknh/p4h9uYCPa2hWoXWtPJ+iRX5TDsJ+DvVckuDhEfvzumLbyeFQ1sCgeBbxsfAl4WLagEYJoXXxMOqYu53U/XKdaybz5/pUW7UCZPvsZmrgEUs67QNgghhhkz04HQ/QKS3I6oYGJy61bXcv5l7/yTKLdn1cVpMfJk7/x+JKOY4wxL/Slxl6FGl/NFgX/j3OWX4fmr9i+UMhJuhEf0Dbb7Su9jCOq1S5ldD1ry+fnc6m9dMbpkQHGM9IoVtUzlp2QhePzhihnP5BajcTHrvMejd0VVv62HbD9jObTHEBaCjnImxHyTz1H1Qs8N3g7MDNwvAvTzo/SDk1o0p79jEfxZq2vvPpv9JSE69ZGrm2C/TtvNW47//Hat8IcJi1//DIzJpVFcM8+jZvYsvFD1l6CvZB4Ps+bKaiAN8VQO5FaRfzjsxggwwFLYv4pcN8/j0L29ClUwKGpwPAyU+C1xF/YYcPjp/4BJWs+Vsa0Gg7nL8YhYCiwN3/ePFrMZRhdgZpucMPo0Hr2XM0Z17AlmGY1mseZHJzbe7bHxD5XlG235Ao/HRPkuOkLzdEwy7/JiZczkM9poS5HLV8y+JdvgStev+9IMOuJw0+VU2bV4D3CH2ppOTXy9MMMFU30KR8F0e0+TkR1Czy43yflM8K2OenqV6YGr8fc+kTRsapvM3oAPa++ZjKaNhw+Vvc2bC6rjkRdRJ7flooOHaAXc8x8+Z4stVK2fTsVTi1qHaUqBdshqA8AUAP8SDjLP8R8CafFxvUC2Kwv2/V8Nxw+9pocv4GdaobuhrIRfORvjmgqUfbT2mkOBwQ3zVlApFnPq3b4m4g/e3LYZ8qq7kZ4Nq/fLqUYE/PYgTA9bfEs5sTUw2OaXrGLt4mWwIwCyvJlUgFUDJdcQdjjEDQoRaguRN/kOBIP6+pRdB5Dfgf8MdoWBaSYjRXWWBLl6AAAA",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "0f6d40d630d947aa91eda06abdbbef74823042d9d4651c1a3da5b39aac95ba39"
+   "cert": "0f6d40d630d947aa91eda06abdbbef74823042d9d4651c1a3da5b39aac95ba39",
+   "other": "תפילון",
+   "kinds": [
+    "Siddurim"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "brochos",
@@ -972,20 +972,9 @@
   {
    "id": "kiddush-levana",
    "name": "Luach HaZmanim",
-   "other": "קידוש לבנה",
    "maker": "261Hz",
    "section": "Zmanim and Luach",
-   "kinds": [
-    "Zmanim",
-    "Hebrew calendars"
-   ],
    "about": "Zmanim, the moon and the Hebrew calendar. Shows the times for Kiddush Levana and when the moon should be visible.",
-   "more": [
-    "The chance of seeing the moon each night, based on several weather forecasts",
-    "The molad, and the earliest and latest times",
-    "Shows how each number was calculated"
-   ],
-   "released": "2026-12-17",
    "url": "https://github.com/261Hz/Kiddush-Levana/releases/download/latest-build/kiddush-levana.apk",
    "package": "com.kiddushlevana.predictor",
    "code": 294,
@@ -1027,7 +1016,18 @@
    "icon": "UklGRvQDAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSFABAAABkGPbtmlbc+O90AhtuwwvdmXwbf+QlbFZARsX6cGan4/zWxGhsG3bxkq62wMaX4DPcQGomjt1vUzjlmJ8dvnoXBUQHVbHAwMHH1CGByvtgF9VEVV7EtKy3LZelmdGllcqEFZRwNhtMjXKYCl5dQxxlVwsMOEnpAaFqS8iYo7MKMdnET57baiQCSaZszAEDxeq7lMyyYz3q4KL2MeUoqTch+h6k8xUZVnS63DoU6/bHULVE5qujE+qZphTmJwz55gpK+O5G+rNjTJNWcYy5TH9lOe///oDXD8+/+rPadrj5+fV6zIXT6rXlQ7NqU+mq56ZCac9q8F27brkClxzOTfZPi/Uu4gl5brwEqILlXdUI+PVSu/gMVxgrpmFdngAHlMFWV+B/8K4MCXpi3g3hQB8HpK+jotdqxtH9Hwpr1cqEKR9NU2r+GoUfUEHp1f1BQFWUDggfgIAAHAOAJ0BKmAAYAA+USaQRaOiIZOc/Lg4BQS0gGnewHOLfcq7ffX0FfBXXHWyaZv+tXnf+nfYE/WPfQCPo/T0LSo7TwZH1P2jQ7eN5tCzMbP8qvXfjN9jW845a8AIwm4Wf+qIk+TlBafjn+StjOuoBWBzuJytmn1/C0yIQgAA/v86fsilfj8FZwrJxcXVz7MIAVjxogzwxzl3AQxXueb3ljeQP0hafiG0/EU4SGu6NCPYjAt8Ovc33EOiV2wufQdpoCLUkB5jzxD2/XgZo9C5GRHyLLdOPYWDqGFJgdH9JiMTfuDLzj4D9Z82ZtBsAuTGFjap0fZkrEs7LIpheUSrrNI0pp/2w7G10iyHBJR/mxhD6oht77ew1+Adsbvx+D4WpyCFKiUgUiArxjem5RW+uhFMxpA46EsPT99Edc+Vtx2GcL8ay+t9Sf8zLcytrZsPtBM2ot6W+FYd2vGXVvvl3ZhDc2VCYYP/Kv0Ieeq0HYtbqNcTIrrHlCsOiYQ5Vg9AnJVo/+LVGt5meBGCqRNcqQ2/rcvS2HelYaFMs7qi9K7cXe97yrD1oBQIPjWVxvQCn1vDFl3FL94fm4OLJgNFP7UArkoZUHSE3SYbANtx2CIjb7LF/4uGKyxlLogHpDBIsjRUQlmEgkZeypwowchX44r3z8cm5YVnQJzDFTeh3ABtAP2YI6o07PBDVzszXsPLV+lHUwgTOL8XP5Tbf0e+Kbvg4aY7CPEqYMmBy/2Cye4pzm2HK4n2aHKkNm5pQ9/ircfxYbNuCCa3p62q/b9vOpf4Aa/6Q2AUo58ehP8kxWY+sbJk3/EgWyeye9QAj+fPl8+YYLdhvXyrEJZcj8gA",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "29cc0a6ad63c0e279f391d9b4747bc0474b8a3a3a7995d8e9946b9cba35cdda7"
+   "cert": "29cc0a6ad63c0e279f391d9b4747bc0474b8a3a3a7995d8e9946b9cba35cdda7",
+   "other": "קידוש לבנה",
+   "kinds": [
+    "Zmanim",
+    "Hebrew calendars"
+   ],
+   "more": [
+    "The chance of seeing the moon each night, based on several weather forecasts",
+    "The molad, and the earliest and latest times",
+    "Shows how each number was calculated"
+   ],
+   "released": "2026-12-17"
   },
   {
    "id": "shul-widget",
@@ -1192,11 +1192,7 @@
    "name": "MyZmanim",
    "maker": "MyZmanim",
    "section": "Zmanim and Luach",
-   "kinds": [
-    "Zmanim"
-   ],
    "about": "Zmanim for your location, from MyZmanim.com.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/myzmanim.apk",
@@ -1220,18 +1216,18 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "afb60767ba1dab70e9c9dd1fb9a657f5b7e6c6ade424d1f875818bc74f9bee6b"
+   "cert": "afb60767ba1dab70e9c9dd1fb9a657f5b7e6c6ade424d1f875818bc74f9bee6b",
+   "kinds": [
+    "Zmanim"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "zmanim-gindin",
    "name": "Zmanim",
    "maker": "Jay Gindin",
    "section": "Zmanim and Luach",
-   "kinds": [
-    "Zmanim"
-   ],
    "about": "Zmanim and Yom Tov times for your location, with alerts before a zman.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/zmanim-gindin.apk",
@@ -1258,18 +1254,18 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "5d569a66c2a39184bcaef675e49d0b5e6859322268506bfcff5862cfd636725a"
+   "cert": "5d569a66c2a39184bcaef675e49d0b5e6859322268506bfcff5862cfd636725a",
+   "kinds": [
+    "Zmanim"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "simple-luach",
    "name": "Simple Luach",
    "maker": "KosherDev",
    "section": "Zmanim and Luach",
-   "kinds": [
-    "Hebrew calendars"
-   ],
    "about": "A Jewish calendar.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/simple-luach.apk",
@@ -1301,7 +1297,11 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Hebrew calendars"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "ovadiah-yosef",
@@ -1360,12 +1360,7 @@
    "name": "Focused: Shul Ringer",
    "maker": "Josh Grosinger",
    "section": "Zmanim and Luach",
-   "kinds": [
-    "Minyanim and shuls",
-    "Alarm clocks"
-   ],
    "about": "Puts the phone on vibrate when you come into shul, and turns the sound back on when you leave.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/focused.apk",
@@ -1401,7 +1396,12 @@
    "icon": "UklGRl4DAABXRUJQVlA4IFIDAABwEQCdASpgAGAAPlEmkUWjoiGSuqysOAUEsYM4BnDLuQ0jwQ49vTzQ+o4ehX5aPs2eUZLGesYDA7MTFtskmVDBnHyWfU5Mbj7/nNmi9DRtYhaJI0hxt6bkgK9MTk4+g7Pzn65T5HPhaJgYP4dhab6qUATz7z25ohU5fFPZMyncWxBvjzguAFlVLHYRqpeE2FEKQBHAAP78DaPtVpPcWclCs2a7U8WUrDWLQQSYcQUrs/f6T9mSCUa0Rq+dX/9y4R+CSfl0AtjVeTRU6qkPSLThYQn2C0k0n8EyY6bbiIF9b5y2T909rv+75AfoUeZS85Lafn8sJDGkXBnxOPFX6l8l/qBWG1qyRd7QCBLMNbvbOqq/ORQx97LoA6vfFsYY+0hWfKD82D3uNKZDcGPNwuFQHjduBX5+M7M1Roj8cYs0SHQYmtvCZbOvwW3DjkSjJ+AsR1YzhMAxxWFddvfn3Q5/1EJURu2wFHqfMo3+hWtLX/Q6+KwM5hvH/GQku098LXtpy3OJCH2W6B87aWmALlUibfKV7GSfW6YYLzP7+RtMN4L7on/zje5lbUZVC4UDWkfKUXehXYdfyCi9Umzgqb3602zfTOupelxzlYS/svlNx6dtNAAvMAAzW784lWOMJDyqgx5rmLx/zIEFCe+t+lXN1gZ5xoU4e37mtEuzeU4g+5+D0b4fJv8cMQ4SvtJF9s7E47sBJwKc21HE79vdTt6mP0HxY/50PQYM+5axvKDtmscYojTiUEomvnM+M++K9fDBoJNnoLw/F9xH5kFGmaIOxvN9dHP9D4j7pHQHf0d5vEm7vzPTSRUuVk4jggWm+Tf0ffpLtdv7Gq/QklEJX15n4v8S1nPFI3y03gCutXgn+ukPvv9DjsNxnDP9/LwCH+NzGJbHQ3amhLze0bY/0lvRanB6ZKF7c1d23s4wP8YVdtJwi0Je66bpwnOyzZOl9k6y0P9dwOuVPM1hWZSUEsOVo+XArRwoI2XF7wb8aBxhVc3Al1Y9OliS7gGFRNG9OxsQzEb4IiuYYmPFcsqVZ5QWQzsx+8RYMkj8YJVAZw3x50FEskd2DgpXoe78RalGcY9OicuQGXLd0J/3FMVvadG4/R1GXhZ5BdtZEzvQAAAAAAAA",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Minyanim and shuls",
+    "Alarm clocks"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "visible-zmanim",
@@ -1692,13 +1692,7 @@
    "name": "CalJ Jewish Calendar",
    "maker": "Gabriel Zerbib",
    "section": "Zmanim and Luach",
-   "kinds": [
-    "Zmanim",
-    "Hebrew calendars",
-    "Yahrzeits and birthdays"
-   ],
    "about": "Shabbos and Yom Tov times, zmanim, and yahrzeit reminders.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/calj.apk",
@@ -1724,7 +1718,13 @@
    "icon": "UklGRsYFAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSLsAAAABgCJt27LqHWh/RDOJ6A4bYAcM2V12pI2hsgSy2wL8SHJ747F7TmQiYgKU8sYj342hB7yPIp3uDDotm+jUjTfCe4jS6dhGp2W8vZlO23gPITodpr6Mc33lme6zRrcXuEuSritw90G6gcBNLHQZgZsacM9O+efp1KDTDN7EQqdpvPsgnXbxLkk63eN91uj0jHd95M3yyzQPIfkyTVvg9ma6ssCtbXAPWYEbCZ2brmOC27mE7aMocAehK30bAFZQOCDkBAAAEBoAnQEqYABgAD5RJI5FI6IhFAuNVDgFBLMAZmcRP0n8Zu9k+P2z8ZvaBq386/COT58+X4b+X+oD1J+YB+lf+Z/KTtJ+Yr9j/2796r0N+gB/Qv6z1jPoAeWB+5PwkfuB+2ntW0y5mH9VA1267xE4rsIKQrgjyhjtISMFpXnc69zVZJU448Bg9+6psnEJOlHFWN1UB5QMuPDin4Yj9xROouJoGSEQ/yYnpsZI2y+d7sy1dd9Q3zyBPj/+HDv9FqQm1Y2LNsqEqWyuqxUy7/2PlrrvfdE+lq9sAAD+73FwkCEhBbzzGu4pT51xsCkR7NNrKumEue42OK/RGFZX/kv5Km/6qPv9bDF3ppstC1caGluFsFeDcmoZfOtjsssP+pH2//4GaVEaNg2mLpBrbbqsuH+Xy0TvTyPrpxqaPPzlc4FeIDOQtKY9FuiQWkyvUhgJaIDnLR24pqgU/IJFpcQSExKN9B3iy0IrEU3dzm1I9qNsVSRcy68HNGL1cwIl+LnC6GJP04PPsuvzNQ/dPgFcXEfYtAj4KI/I2fvHhp9Fv5HwxVj7t/Y0rV5vJZVqLTw9b0EropAaiRyREUwFmUuAgf1dvHChaNSEf1CJ7eGqXwpHwmtlG3t2JxXR4WW+2GosUnuRdXxzbcYTaB18NiLctX2uxXf16SdxT+LqgcL9+yEWW7DqLyLSZl+xJ2c2aO/fYCMt3gJ41Fv5Qfjdlbu13Tr25salwSUKpyIaaaZqzbjAjuichNr9zA7OZQMjEPsZ8PjYzRRccPNPIaq/60/6eLq7/yhQu9ResJ0vwhCrfKxL44n4qgEyaClmbe0ACFT9N5ReUdWUdEtCY+gK0RuAS+TuvJgKZXc+9GEtd3L5i6zNT6/nfGh6Y7bTAk02X3gYAx82DxIVO0kCDtBnQNs8upx0cQMGw10NDi99GxQ1X4sLqzeSNYeUCdeJLK+o4jFLe60L3Zb0KXUXU39tYg2dTndz4G9AWr50vK+yoeCKHpd6++QCsuMFARct613iN5ppTukX6nArEHoFVkluqFY/n3Csn4aWYbMe2FxhojuUg5Fm/cclKw/P4Gn6UHZl9/4M7z6bhz4nvbCMArZXxdiuqroM7yf3o3KmpY+Psq/bxtereVgIpYWZnHvz8CweKUhfPwXeW2zjt7hXnZwkqN7NdW0Syb/wq4NA+ZoiC13GXWVPc8UTL9PYwQygqMJ4rU/GDbCNYelSQCKNQX73bmHYnJm3lybiCEPK2NVdz2qqAUxMa7V91UqCH5Jv6LGLHzaDHt0/N/1Tf8MHmXAM/OLMzWpJYyVNnqTiWO9P69Jk6dMQ0iZIBW7cr7uc1YhqGtsqggMfso9Wncjk2ZboLgMFYs8JGhS+EpH6RgSv7GS1ol+HdVA63k9cxFihwWozmLUPQ9Zybz8viZG572CDsaK0Y/cIQbnSJlT5GuvwX2+RM0l/B1Z1Y1u3r3dXteGerW986cqR1NKLbIlyoudT9uKf/M1shIAuhE4Aua6epLwP9S09XTRnDRFam0d5BxVan+xXbGZ5Z7a/04292neTD9WFI2oyxvKMCdylfTmoua7iOOOYGOIyeNUdGkJPvTBN5TTi1BGlBQhgP7oD0tq5BdaYXiZdRUvmOUv/ocQv/+CccO9tqip5iWw+dkvcG9mA/MBN78AAAA==",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "86d70f5ceb33ac987344fa7609f6124be7fcf9729683d9ac663d307860c9da16"
+   "cert": "86d70f5ceb33ac987344fa7609f6124be7fcf9729683d9ac663d307860c9da16",
+   "kinds": [
+    "Zmanim",
+    "Hebrew calendars",
+    "Yahrzeits and birthdays"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "halachic-times",
@@ -1976,11 +1976,7 @@
    "name": "Shabbat and Holiday Times",
    "maker": "Chabad.org",
    "section": "Zmanim and Luach",
-   "kinds": [
-    "Zmanim"
-   ],
    "about": "Candle lighting times for Shabbos and Yom Tov.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/chabad-shabbos.apk",
@@ -2014,7 +2010,11 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Zmanim"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "kosher-audio",
@@ -2260,14 +2260,9 @@
   {
    "id": "kol-halashon",
    "name": "Kol Halashon",
-   "other": "קול הלשון",
    "maker": "Kol Halashon Ltd.",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Shiurim"
-   ],
    "about": "The Kol Halashon library of shiurim.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/kol-halashon.apk",
@@ -2291,21 +2286,19 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "other": "קול הלשון",
+   "kinds": [
+    "Shiurim"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "all-daf",
    "name": "All Daf",
    "maker": "Orthodox Union",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Daf Yomi"
-   ],
    "about": "Shiurim and other help for learning Daf Yomi.",
-   "notes": [
-    "Shows videos"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/all-daf.apk",
@@ -2354,21 +2347,21 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Daf Yomi"
+   ],
+   "notes": [
+    "Shows videos"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "torahanytime",
    "name": "TorahAnytime",
    "maker": "TorahAnytime.com",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Shiurim"
-   ],
    "about": "A large library of shiurim.",
-   "notes": [
-    "Shows videos"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/torahanytime.apk",
@@ -2416,21 +2409,21 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Shiurim"
+   ],
+   "notes": [
+    "Shows videos"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "artscroll",
    "name": "ArtScroll Digital Library",
    "maker": "ArtScroll / Mesorah Publications",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Seforim"
-   ],
    "about": "Reads the digital ArtScroll seforim you have bought.",
-   "notes": [
-    "The seforim cost money"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/artscroll.apk",
@@ -2475,18 +2468,21 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "fd5bf7ad8ca116bc8bb2ec203abe31f1beb7f2162b028cd62a519c7c8bb37c07"
+   "cert": "fd5bf7ad8ca116bc8bb2ec203abe31f1beb7f2162b028cd62a519c7c8bb37c07",
+   "kinds": [
+    "Seforim"
+   ],
+   "notes": [
+    "The seforim cost money"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "ou-torah",
    "name": "OU Torah",
    "maker": "Orthodox Union",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Shiurim"
-   ],
    "about": "Shiurim from the OU.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/ou-torah.apk",
@@ -2533,7 +2529,11 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Shiurim"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "chovos-hayom",
@@ -2942,12 +2942,7 @@
    "name": "All Mishnah",
    "maker": "Orthodox Union",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Mishnayos",
-    "Shiurim"
-   ],
    "about": "Shiurim on Mishnayos.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/all-mishnah.apk",
@@ -2995,19 +2990,19 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Mishnayos",
+    "Shiurim"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "all-parsha",
    "name": "All Parsha",
    "maker": "Orthodox Union",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Parsha and leining",
-    "Shiurim"
-   ],
    "about": "Shiurim on the parsha.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/all-parsha.apk",
@@ -3056,19 +3051,19 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Parsha and leining",
+    "Shiurim"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "portal-daf",
    "name": "Portal HaDaf HaYomi",
-   "other": "פורטל הדף היומי",
    "maker": "Portal HaDaf HaYomi",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Daf Yomi"
-   ],
    "about": "Daf Yomi: the text of the daf and shiurim to listen to.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/portal-daf.apk",
@@ -3111,18 +3106,19 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "c4a6fa8132baab9594ecb4bf630b654e2c42b081e26105666fd27c9b42aa7705"
+   "cert": "c4a6fa8132baab9594ecb4bf630b654e2c42b081e26105666fd27c9b42aa7705",
+   "other": "פורטל הדף היומי",
+   "kinds": [
+    "Daf Yomi"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "real-clear-daf",
    "name": "Real Clear Daf",
    "maker": "Real Clear Daf",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Daf Yomi"
-   ],
    "about": "Daf Yomi shiurim.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/real-clear-daf.apk",
@@ -3156,18 +3152,18 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Daf Yomi"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "crc",
    "name": "cRc Kosher",
    "maker": "Chicago Rabbinical Council",
    "section": "Kashrus",
-   "kinds": [
-    "Kosher products"
-   ],
    "about": "Hechsherim that the cRc recommends, food and drink lists, and kashrus alerts.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/crc.apk",
@@ -3212,18 +3208,18 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "164e779288d10826006341532feb06504f4642e56037ef0823df8c967e36165f"
+   "cert": "164e779288d10826006341532feb06504f4642e56037ef0823df8c967e36165f",
+   "kinds": [
+    "Kosher products"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "ou-kosher",
    "name": "OU Kosher",
    "maker": "Orthodox Union",
    "section": "Kashrus",
-   "kinds": [
-    "Kosher products"
-   ],
    "about": "Looks up products with an OU hechsher.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/ou-kosher.apk",
@@ -3266,18 +3262,18 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Kosher products"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "klbd",
    "name": "Is It Kosher? UK",
    "maker": "isitkosher.uk",
    "section": "Kashrus",
-   "kinds": [
-    "Kosher products"
-   ],
    "about": "Searches the London Beth Din (KLBD) list of kosher products. Works offline on most phones.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/klbd.apk",
@@ -3297,21 +3293,18 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Kosher products"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "koshergator",
    "name": "Is It Kosher?",
    "maker": "KosherDev",
    "section": "Kashrus",
-   "kinds": [
-    "Kosher products"
-   ],
    "about": "Looks up whether products are kosher, from the lists of many hechsherim.",
-   "notes": [
-    "Shows adverts"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/koshergator.apk",
@@ -3346,18 +3339,21 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Kosher products"
+   ],
+   "notes": [
+    "Shows adverts"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "star-k",
    "name": "STAR-K Kosher Info",
    "maker": "STAR-K",
    "section": "Kashrus",
-   "kinds": [
-    "Kosher products"
-   ],
    "about": "Kashrus information from the STAR-K.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/star-k.apk",
@@ -3388,7 +3384,11 @@
    "icon": "UklGRtYDAABXRUJQVlA4IMoDAAAwEwCdASpgAGAAPlEmj0WjoiERzAVgOAUEsoBrNOBe59md3+3D9AG2A57v0NbwB6AHly+xt/h6/yo0Y+/9a8CvwZlBGQNE/4lqOX9RPXr/3PJ38/fsZ8Bf6rf5TgPCcxbC4uMV+RDzcXlIx7nMcTXpNjSNa2fhSW5mVAGPDZVo/AeVl2f3eSZ6wT97a70oqvndQ93jldNN06/Hb+eUOLg9xAAA/vAb3/8Q4rVp2q7/5gncbcbxEAD9yodraFCe8rZb2AZ3/zGpQ+VH4omV+9p4sekR5hCjA7KQ0xgf0XUaS4GKgOCgfpCJ/jO8zObN3T/72wDD4EVFOkl0HVgwLgWqm1pqcvh27t/9VovQRJZy8WQb/9SgxqA1v+fna+2vqC5Ngc9O9tYQtbGzxjamFmlUIHKqo7LH9js3Y9mhmRjcLzbLvMyTTGijvSdS+2rsftVzNycdtnZPs+FsNn8o2InvevybFmrfOO3qyHBst0+y9NqDcQ2y2jDsxsknsSLAgHeJsGkZUfzpDSFC3qxsn5duwKp06zMf+rmfoF2X0pCmhealpXsY3TBF96357WmTqC+gJPJl0vhMGdTRpMnPKVkOAdn5rzfOB2/4LnnWkUP1nklhGn/NFSiRzHdRaPPniORrT0WOlveFLsCrfLyOifD5aIr0nhAtUQBKnp9OHdAfMKQRUNf4FDKD2G2PAEf7vkR2hN0UcVoY+o+8m7kaWlsHsKpVhmwabmgvxd21zRwyLQCSO4LCg+AMxSRDGvUHP6pfa8p7Z5xFgOE3ycCd8OMWN9w10EzGiRxPy0FKiS7beVuaEPChZ3YJz+zo6CD7mQET8ZU6WM0iA0ipUxz1O1SUJnAS0eew6z5hq967JuZjXTnh8B4r1Y78lE5jE16SHmZTHA7YAVd2pt/z0+aLVAfE6U57LduOEns0eBVabQtCY+G3ODJsHvWvHn7jYw/yvnJK9QQW0pKzp43+laY0DMWz+VJ/tRBeaPDzJ1YilbfFXvkLiwMLX8Nxj97OeVyqoQUAAsnvlDKOtQ04rm3UieUYMyZd04uFQJbezKugvIH+rLZJzRyODl9T/t0niqBcRB+wl//mZQozPCHqOwBiRfvC8E11IFxWpYg5RZtye2v49oCjMoGVo15lHEgDOgxT6bESPbS0JYod32dAmY3uzk1cLxd9eV7O6En4vCddtO1V2JP+YRq9RGppvj5vLILp6z+vdN8cVycBhGSgS7UpCRG2uTQJAQoZtzK0A5igqOBODL0rqoDQEwVeWvfy/R0DXxzhkCwpptgAAAAA",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Kosher products"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "kosher-news",
@@ -3643,12 +3643,7 @@
    "name": "Yiddish24",
    "maker": "Yiddish 24",
    "section": "News and Radio",
-   "kinds": [
-    "News",
-    "Radio"
-   ],
    "about": "News and podcasts in Yiddish.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/yiddish24.apk",
@@ -3681,18 +3676,19 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "News",
+    "Radio"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "naki",
    "name": "Naki Audio",
    "maker": "Naki Radio",
    "section": "News and Radio",
-   "kinds": [
-    "Radio"
-   ],
    "about": "Jewish audio programmes.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/naki.apk",
@@ -3723,18 +3719,18 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Radio"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "24six",
    "name": "24Six",
    "maker": "24Six",
    "section": "Music",
-   "kinds": [
-    "Music to stream"
-   ],
    "about": "Jewish music.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/24six.apk",
@@ -3772,7 +3768,11 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Music to stream"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "kosher-weather",
@@ -3933,8 +3933,6 @@
    "maker": "Vibe-coder-12",
    "section": "Tools",
    "about": "This store. No browser, links or adverts.",
-   "keypad": true,
-   "released": "2026-12-29",
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/apk-latest/KosherApps.apk",
    "package": "org.kosherapps",
    "code": 225,
@@ -3960,7 +3958,9 @@
    "icon": "UklGRjYIAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSFYBAAABgGTbthrl/Z8U7u7uDMZ1AO4yFndoV4tMBXd3d0j+f0gM8qrJIiLQtm0bOUnbrbtyAQRaGIH8BK5y+MV48H1u+k1ITLTHiQmBryjcBQpA+YC2tHvseXaXtP4yAMVFl86/IZm8zZY6lgJN94i6IYT0PEIYOuJ9o0MpMIioSzpD6oi9tqVALRoCSUUYWGtTnOXcy68mVvIum3HrOYE6kouO45aDQ96LlPSQ8iUPTIcKnWggwRjYDqp5LEiaSM08gK2joIjADWa6QdQRSpocRgL7JumCJhLPE80knv/7z59PkuiSZCbykKo3OYz44jvLVFm0ajc/Va/kN4s3FVqperFmqxfLper1coBbnsM0veQQKFavmnFN0atepzEOYDkqUAhiLbDCQTz3EvXatlV3Q8vLX9e6EP+F05T2CmYKXS0uQFm/trRHdi8CgCu09jqo76UQ36sJsABWUDggugYAALAgAJ0BKmAAYAA+USCNRCOiIRK3uDgFBLYAYIr0v47qVNPeA/JT+Ae9TVf719+Ob7LR2paCf6Z/ef4B+wHys8wD9MvOO/wHsA/YD1J/sj/sf8d7un+J/Zb3M+gB/Uf9P1oXoAfrp6Wf/S/1vwc/uD/y/9r7T/UAf//hQOrTkL3D/3ThTle+270U7Xnjkonv+R6g2ejNq6xoTEmUq/qalmLaDyx9DC13+632aCyBN415O2HdvxfeNkW66Ejb6rP/n+k0tnkz8VGRWzBhYoHCQnkv3mkMk4Pr+5rL2G2kZKng6nO2k4nJjU9qaCHR6IpIG0rbBuColNzNlsd9sbFW0tywXjuPXvRSp+5qU5mmAAD+usrDmyzaOGjpvBdVZDhne51MlpK8HQRKVxFYOy2h1yR7zR/i7uCgQ2zMJVPb+76oZNGB6yl+du/n6dCiqq5RmE6Ds2vjscjbENGHhwW3zquouYd0D8/+OTaqV6k4oO/SEAdrQTBbME9XHo5QPcGjW9Zj/QZvQI/RuJ1+Rz/3Nko69vb7n99Bae8/xVnMYcQO8htu/mqhMmNbolMXBhOI3AxQSBhhF0cHYXJ4tQNxt+IE/FGALsydxIsXEy/m/gqVMoaOHo125a7TkkC5AgdYuG02wwyVcoLyC/hA5CzU8D/w2Idkl3uHXqSDOe3ZteuUxRAcV6OlekYewA/lbPL7j5P6vb8H5tu8WSmG+OPKHns1VLh1Sq1g6PIO4sWMofdt+7wgoN52aWB9QjqsFUoBm3Kx6u01rDRbFTTsCbDMwefI0QN+iPaO1wMGpifobgJgg9zle4u+a3b22udxdrd2hGNNMcMbgetWaSXx77Fghd/TZzZ7jC7lSsJgR7Gx+1hCuuB/CwI/HmAQ5oaZyZvIAoNw0SMyU3x4Y/8JJtRWPS58HShC+p6EvPzmr4qcC6wulX92nNEi9dZQlXQlvzG4DsvSsXLizoArIAi1gJfGKr8F0/Xt5iZSvLcoKkZcS8noCZCWsbi9pQ3qjZ/3SCn9bsYpKmjx1JvEUz9Qz0m6kkWwVWgoYnGAz1CZBTAQLweq0Vjtd4XUKb5M8B1DzK1Aw2v8sH9e/b7xb5vh5EH/VzmCQ4X69bryM8+zrQb2zYfPA8o0UrchJoBw2N/kqEdsAQzx0GZqB2jcttLT7FWMDdORGbGxORSip31E/g18xcxCn/ot/7GiqMhTUeDujy7QFbou7T6xE4qZCNAGKVMaPKBgbNCBBuO8O/Br6B/y8PCc39Oi3/TtfvvnkckB8r2ZpXk3vDhlG/crZf5coLEYd/3lIud7fEsb4Q/871VyA9C6Lw6L333PPiQja/auyRXyXYIP45JjoLU1y+6eWOCMYgJlOLyV1I9dA0wLN7tG9ujFs81CKS2+UrxS8mZiKtkSbgtvyhZNUB7M8olrrp3EPd/Z6n7tpPy4wE7QsAKqRkqi0SYVNZpBi/rIRAAHYG/Px35SNPEyMiz+lnDwc+epYjqrfAspvOhpQHh7YXee0xsGDibU7XP/FidrwhJ/Pdv/Fh/wcx+S+1LmNxMX7Gr/8j5zpil2G/EeRLe3FnkjgkddGQEQjVu4SP5OScg4hblgkiFs+xXgvXwo2DQhXYJCgdFzEx7OiB2K2AdH9DD/IL7iAhDEkDGyIQ2siEI98GLfjYNCDKycmtaDuGV7/mb7OGstQ+WDZW3LR1+BQ89ZOO3zgR54t9/csRks6vTlnfezZ+pdXO6fxcXujUZp2ujvzmNTmCfZKg1N/C/0cUNorMkvXu0SXW1Dw3ccBSOui2/Uhq+FKZhOnVpywteVTCipR0aHe0gVV589WnlvtOXOMCpkMxQWkydQWDmLXJvjpUcjSG2kok1VypD5QyyrMchptpKRqCefT2lQKbT3G705+zVmVfAcWFEzPGoRZtJUJ91YE3rUDM5z36AZXDDH8lJWSSiCzK0+UWBbAaJ2ieZVsS5FQQmMG4Gt4I5FdEpJF1TcCPEkMNyErpBhzYSoWtpiMd/rVvbYqVeYoun03H+O4+2J47OQZFufrbqBEJUq/uol0GUp5LNiICVwrIF6ikfXSIgBCC01oR4J5+yqsvOvIN7T61H/ymm6hN6xmANmz3L4L3Ygy9pUQh6kcz6mb7xfXZ2g3e1p/tivTRPe76MjKCcK4wo2osE2nZ08+g6ASC5V8fw+Av8AxWvUg3pGU6dN3VP+a0A0YZoIZ+5uHVj2yHdfUu6YAusHyn4C1toY3L+IgHZ6jPYkBCUtsLF2rk1KzDR7fnwLiW8eRdLfOJWMOg1HZLEPM+cMvRAAAA==",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1"
+   "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1",
+   "keypad": true,
+   "released": "2026-12-29"
   },
   {
    "id": "mahasrot",
@@ -8178,15 +8178,15 @@
     "Its learning links open in a browser, if the phone has one"
    ],
    "released": "2026-12-29",
-   "url": "https://github.com/joka-7/AzKavanu/releases/download/android-1.0.128/AzKavanu.apk",
+   "url": "https://github.com/joka-7/AzKavanu/releases/download/android-1.0.129/AzKavanu.apk",
    "package": "app.kavanu",
-   "code": 128,
-   "version": "1.0.128",
+   "code": 129,
+   "version": "1.0.129",
    "min": 24,
    "target": 36,
    "abis": [],
    "size": 10013405,
-   "sha256": "122ae74504b0956c431cd13ed85d280d06c512575d7b82d655692591755da950",
+   "sha256": "74e5306d57143efc50fb5cdd368d61d10ad0da27956c5f7965fd9d7b29156ad5",
    "permissions": [
     "ACCESS_ADSERVICES_AD_ID",
     "ACCESS_ADSERVICES_ATTRIBUTION",
@@ -8215,19 +8215,7 @@
    "name": "Zing",
    "maker": "Zing Music Inc.",
    "section": "Music",
-   "kinds": [
-    "Music to stream"
-   ],
    "about": "Jewish music to stream, with stories, podcasts and shiurim, in Yiddish, Hebrew and English.",
-   "more": [
-    "Parents can set limits",
-    "You can pay for Premium, which has no adverts"
-   ],
-   "notes": [
-    "Shows adverts",
-    "Some features have to be paid for"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/zing.apk",
@@ -8272,7 +8260,19 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Music to stream"
+   ],
+   "more": [
+    "Parents can set limits",
+    "You can pay for Premium, which has no adverts"
+   ],
+   "notes": [
+    "Shows adverts",
+    "Some features have to be paid for"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "jstream",
@@ -8327,23 +8327,9 @@
   {
    "id": "sefaria",
    "name": "Sefaria",
-   "other": "ספריא",
    "maker": "Sefaria",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Seforim"
-   ],
    "about": "A large library: Tanach, Gemara, halacha, Midrash and commentaries, in Hebrew and English.",
-   "more": [
-    "Seforim linked to each other, with search",
-    "The whole library can be kept on the phone (about 500 MB)",
-    "Free",
-    "Without Google Play: SoferBooks Library, Sefaria Reader and Zil Gmor in this list show the same texts"
-   ],
-   "notes": [
-    "Contains texts and translations of all kinds, not only heimish ones"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/sefaria.apk",
@@ -8380,18 +8366,28 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "other": "ספריא",
+   "kinds": [
+    "Seforim"
+   ],
+   "more": [
+    "Seforim linked to each other, with search",
+    "The whole library can be kept on the phone (about 500 MB)",
+    "Free",
+    "Without Google Play: SoferBooks Library, Sefaria Reader and Zil Gmor in this list show the same texts"
+   ],
+   "notes": [
+    "Contains texts and translations of all kinds, not only heimish ones"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "yutorah",
    "name": "YUTorah",
    "maker": "Yeshiva University",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Shiurim"
-   ],
    "about": "Over 450,000 shiurim to listen to, by speaker and subject.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/yutorah.apk",
@@ -8426,20 +8422,18 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Shiurim"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "dirshu",
    "name": "Daf Hayomi B'Halacha",
-   "other": "דף היומי בהלכה",
    "maker": "RAW Media for Dirshu",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Shiurim",
-    "Halacha"
-   ],
    "about": "The day's learning and shiurim for Dirshu's daily Mishna Berura.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/dirshu.apk",
@@ -8480,18 +8474,20 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "other": "דף היומי בהלכה",
+   "kinds": [
+    "Shiurim",
+    "Halacha"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "lakewood-daf",
    "name": "Lakewood Daf Yomi",
    "maker": "Sruly",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Daf Yomi"
-   ],
    "about": "The Lakewood Daf Yomi shiurim.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/lakewood-daf.apk",
@@ -8524,18 +8520,18 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "35faf13975be77019f8605e38c35d655918fd45dfa7c8cd3bc46bcc9fe27a6c9"
+   "cert": "35faf13975be77019f8605e38c35d655918fd45dfa7c8cd3bc46bcc9fe27a6c9",
+   "kinds": [
+    "Daf Yomi"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "shas-illuminated",
    "name": "Shas Illuminated",
    "maker": "Shas Illuminated Inc.",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Daf Yomi"
-   ],
    "about": "Shiurim on all of Shas, to stream or to save for listening offline.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/shas-illuminated.apk",
@@ -8566,21 +8562,18 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Daf Yomi"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "daf-hachaim",
    "name": "Daf HaChaim",
    "maker": "Daf HaChaim",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Daf Yomi"
-   ],
    "about": "Daf Yomi shiurim with pictures and diagrams.",
-   "notes": [
-    "Shows videos"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/daf-hachaim.apk",
@@ -8616,25 +8609,21 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Daf Yomi"
+   ],
+   "notes": [
+    "Shows videos"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "itorah",
    "name": "iTorah",
    "maker": "Torah Learning Resources",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Shiurim"
-   ],
    "about": "Shiurim from speakers such as Rabbi Eli Mansour, Rabbi Joey Haber and Rabbi Meyer Yedid.",
-   "more": [
-    "Save shiurim to listen offline",
-    "Play faster or slower"
-   ],
-   "notes": [
-    "Shows videos"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/itorah.apk",
@@ -8672,25 +8661,25 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Shiurim"
+   ],
+   "more": [
+    "Save shiurim to listen offline",
+    "Play faster or slower"
+   ],
+   "notes": [
+    "Shows videos"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "all-halacha",
    "name": "All Halacha",
    "maker": "Orthodox Union",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Shiurim",
-    "Halacha"
-   ],
    "about": "Halacha shiurim from under a minute to 45 minutes, with Mishna Berura and Dirshu's cycle.",
-   "more": [
-    "Choose speakers and subjects"
-   ],
-   "notes": [
-    "Shows videos"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/all-halacha.apk",
@@ -8733,21 +8722,25 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Shiurim",
+    "Halacha"
+   ],
+   "more": [
+    "Choose speakers and subjects"
+   ],
+   "notes": [
+    "Shows videos"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "tat-daily-dose",
    "name": "Daily Dose",
    "maker": "TorahAnytime.com",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Shiurim"
-   ],
    "about": "A few short words of Torah each day, from TorahAnytime's speakers.",
-   "notes": [
-    "Shows videos"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/tat-daily-dose.apk",
@@ -8793,21 +8786,21 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Shiurim"
+   ],
+   "notes": [
+    "Shows videos"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "meaningful-minute",
    "name": "Meaningful Minute",
    "maker": "Meaningful Minute",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Shiurim"
-   ],
    "about": "Short words of chizuk from many speakers.",
-   "notes": [
-    "Shows videos"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/meaningful-minute.apk",
@@ -8852,7 +8845,14 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Shiurim"
+   ],
+   "notes": [
+    "Shows videos"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "eight-min-daf",
@@ -8871,14 +8871,7 @@
    "name": "MDY Shiurim",
    "maker": "Hi Five Web",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Daf Yomi"
-   ],
    "about": "Rabbi Eli Stefansky's Daf Yomi shiurim.",
-   "notes": [
-    "Shows videos"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/mdy.apk",
@@ -8915,20 +8908,21 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Daf Yomi"
+   ],
+   "notes": [
+    "Shows videos"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "peninei-halacha",
    "name": "Peninei Halacha",
-   "other": "פניני הלכה",
    "maker": "Janer",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Halacha",
-    "Seforim"
-   ],
    "about": "The seforim of Rabbi Eliezer Melamed. In Hebrew.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/peninei-halacha.apk",
@@ -8952,7 +8946,13 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "2216350e0f94c06d3b9568c3cf9f343a6216472cbd8fe5ccde44954b6215c2b1"
+   "cert": "2216350e0f94c06d3b9568c3cf9f343a6216472cbd8fe5ccde44954b6215c2b1",
+   "other": "פניני הלכה",
+   "kinds": [
+    "Halacha",
+    "Seforim"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "shnaim-mikra-play",
@@ -8978,14 +8978,7 @@
    "name": "Daily Torah Study",
    "maker": "Chabad.org",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Keeping track of learning"
-   ],
    "about": "Chitas, Rambam, Hayom Yom and Daf Yomi for each day, to read or listen to.",
-   "notes": [
-    "Some shiurim are videos"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/chabad-daily-study.apk",
@@ -9017,21 +9010,21 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Keeping track of learning"
+   ],
+   "notes": [
+    "Some shiurim are videos"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "chabad-org",
    "name": "Chabad.org",
    "maker": "Chabad.org",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Shiurim"
-   ],
    "about": "Articles, shiurim, the parsha and the Jewish calendar from Chabad.org.",
-   "notes": [
-    "Shows videos"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/chabad-org.apk",
@@ -9057,7 +9050,14 @@
    "features": [],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Shiurim"
+   ],
+   "notes": [
+    "Shows videos"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "shazak-parsha",
@@ -9140,11 +9140,7 @@
    "name": "TfilaFinder",
    "maker": "Daniel Doitch",
    "section": "Siddur and Tehillim",
-   "kinds": [
-    "Minyanim and shuls"
-   ],
    "about": "Finds minyanim and shuls near you.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/tfilafinder.apk",
@@ -9181,18 +9177,18 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Minyanim and shuls"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "tefilor",
    "name": "Tefilor: The Smart Siddur",
    "maker": "Siddurim.com",
    "section": "Siddur and Tehillim",
-   "kinds": [
-    "Siddurim"
-   ],
    "about": "A siddur that shows what is said by the date, the time and the place, with zmanim, a luach and Tehillim.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/tefilor.apk",
@@ -9236,19 +9232,18 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Siddurim"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "klilat-yofi",
    "name": "Klilat Yofi",
-   "other": "כלילת יופי",
    "maker": "Siddurim.com",
    "section": "Siddur and Tehillim",
-   "kinds": [
-    "Siddurim"
-   ],
    "about": "Siddur, nusach Ashkenaz.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/klilat-yofi.apk",
@@ -9292,22 +9287,19 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "other": "כלילת יופי",
+   "kinds": [
+    "Siddurim"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "toldot-siddur",
    "name": "Toldot Siddur",
    "maker": "Yehudim ve-Yahadut",
    "section": "Siddur and Tehillim",
-   "kinds": [
-    "Siddurim"
-   ],
    "about": "A siddur for Russian speakers, in Hebrew and Russian, nusach Ashkenaz, with short explanations.",
-   "more": [
-    "Some tefillos in Edot HaMizrach too",
-    "Krias Shema and bentching also in Russian letters"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/toldot-siddur.apk",
@@ -9341,18 +9333,22 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Siddurim"
+   ],
+   "more": [
+    "Some tefillos in Edot HaMizrach too",
+    "Krias Shema and bentching also in Russian letters"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "qin-yid",
    "name": "Qin Yid",
    "maker": "Kosher Qin Phone",
    "section": "Zmanim and Luach",
-   "kinds": [
-    "Zmanim"
-   ],
    "about": "Zmanim for your location, plain and quick, for Qin phones.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/qin-yid.apk",
@@ -9382,27 +9378,18 @@
    "icon": "UklGRiwFAABXRUJQVlA4ICAFAAAQFwCdASpgAGAAPlEmj0WjoiESuV14OAUEoGevarwmN9AOF4fzd6o/k+NaO1CA/Oe8A8wH7Tesz/gPUx/iPUA/wHUAegB5cPshfuF6aWgyJ4dFukvwy7/ZSfWvvf95F/AegGlExd/8f09P9rzT/SPsGfrYTdD9/JrH1pW5FIyOlCw8KIzB/wNd3YvFrqH7g399f91TrKwyI+wZXy+1sryLBk8XrdBnLPZkfpmyeEyoMnT+g8Tr/8Yn4IxTkcQ/f6QAAP7txC8AiP/83z/Dv5cVT//6Jx/wnH/CcbHkF6uGZ5w5YoYbZEuh56PtamT5FCGb1ou6LOb7G5T/1So/zZCFv2+uIMF1wL87I8ZGbN3ZAVW9dCM+S/VgtAvJ4fRMaLAy5cXzpwtgoWxKMQnq77GI41JuyNwKX5nl4uuLa5lV9f9kSLgdVWKS9Vc/ahM59AfYEklBuhB5CzmlT5tn9htDon9CZlhFbcb5PINfOVSccXbKTzgJR0vjHwafkzsX45udAvOQ7sUxqBk4FmZNBWO8DdyOWdrt6qw4+pDqTL+eh/cVd7mY2o6CefK2wTosBpFrRrUUk9kG7aekZ+M6KpC4uWvSgt+OXk9jGI08u9JmiRwYJD0OBXPQ4ou2Bt8nVR2NNHfrRZcVu9R75ozFTYn4EzAy+QVKzlW6ubhxp++crg50BSOFMK+w+irEAT4lHy/wvmCUjb8Ex5DSoPmMPSpugsVc1/+ua2FlVApwA8s0/1HKcgeri/fVIzDfB397JTREqN6yt3Jye2i+I3XejdYpY0LXaH83ldFI2bJE2ez0QxhO2mvSYjD+0R5HU2jkbHinaSFRVd8/PKi0PdxS6lXW+UmkSGpws+qUR/mtSrc8KgZJXBeDjRyAJBWEy3tgCXy2Q0JO+rLYiyOqOf+5kfPKlpG0KK0iBRRKnBHJ8d5xlsvPre2P8ESj86Aox3BXgmQ6RFSqX0MZd98wsiydy0Tx7qMW7+j3aBzpnkMZEwJGEMMKhtr4qJtLX5t4r6+05+NGayD/Zj6LpwY18FyZZF7pprBpmgLvch/wuBSxylpanCW6ihVfBVIo0KoOjZW/U0AqSr5gjWd5XTf+Lbvt0PNdlA2es/Doft8qurjNFeuqFE5T/GP2RZv0h4/UmhdxnfVTXUnANMf1Ilg99c2ZmEvkJ/hOZH2C0+0dct5PX0l/6/K9z1QND6g6AnR5wZyJUSJsWCgJGeIac1z+2zTRicLj8ODmKaC82z8ZDTviMrxEZBfptTdHCpa84IUNBXUfMWoJv/YoLtCe8fyZRZjAc8kmI3D+NeT6UBUdE6lJJi+TNN4++jx/eoDhh0JoqSa75LVXqmW3lu24/h35Sd+uN4WterV4gw4A//6iFi41syx6iEpmnFAn00BRC7C/rqGpcR68Xf4eYLWC8UcYlimwEm90/53R0eRwVl6pVtf+KDB6AOI1pV6xaJ5jBBaT7N3GziFS+YdH7GmUdMrNbeivb+JX4r8NFcN9mNJLlrivvPFsxT7PUvOXK2nBH+9lYQuvQh2scf1p8+2Ul2C5NCtRXqB7jlWNZpkDCybmTZC6CoNrs1us+rfqQkq9W655wpAIkC9pihF+HL10VegXKQVXgh7/sDduPO50RybwJnP501METURVvBqxCTjeLVH7BioLq3B+rYbYrYzUbQHKhRB/7Ry1XGVxB2rKTmjgchoY/8Qp9Dgb6p1PfPaN+UbXmZo3sj0FfAfy2AQY88qOtiGQAAAA",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Zmanim"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "hebdate",
    "name": "HebDate Hebrew Calendar",
    "maker": "Lionscribe",
    "section": "Zmanim and Luach",
-   "kinds": [
-    "Hebrew calendars",
-    "Yahrzeits and birthdays"
-   ],
    "about": "A Hebrew calendar with month, week and day pages, your own events, Daf Yomi and zmanim for any location.",
-   "more": [
-    "A countdown to the next zman",
-    "A widget for the home screen"
-   ],
-   "notes": [
-    "Shows adverts",
-    "Some features have to be paid for"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/hebdate.apk",
@@ -9452,25 +9439,27 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Hebrew calendars",
+    "Yahrzeits and birthdays"
+   ],
+   "more": [
+    "A countdown to the next zman",
+    "A widget for the home screen"
+   ],
+   "notes": [
+    "Shows adverts",
+    "Some features have to be paid for"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "smartlist",
    "name": "Smartlist Phone",
    "maker": "Lionscribe",
    "section": "Tools",
-   "kinds": [
-    "Phoning",
-    "Communities"
-   ],
    "about": "The phone books of more than 20 heimish communities, searched offline. Shows who is calling.",
-   "more": [
-    "Search by name, address, number or kind of business"
-   ],
-   "notes": [
-    "Shows adverts"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/smartlist.apk",
@@ -9533,7 +9522,18 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Phoning",
+    "Communities"
+   ],
+   "more": [
+    "Search by name, address, number or kind of business"
+   ],
+   "notes": [
+    "Shows adverts"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "nedarim-plus",
@@ -9570,15 +9570,7 @@
    "name": "COR Kosher",
    "maker": "Kashruth Council of Canada",
    "section": "Kashrus",
-   "kinds": [
-    "Kosher products",
-    "Kosher places"
-   ],
    "about": "Restaurants under the COR, its kashrus guides and Pesach lists.",
-   "more": [
-    "Ask one of the COR's Rabbonim a question"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/cor-kosher.apk",
@@ -9597,25 +9589,22 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "15227513078d8ffb03245cc81a4a9e6578a6eb4f4e68dfe9bcd08b477cb81436"
+   "cert": "15227513078d8ffb03245cc81a4a9e6578a6eb4f4e68dfe9bcd08b477cb81436",
+   "kinds": [
+    "Kosher products",
+    "Kosher places"
+   ],
+   "more": [
+    "Ask one of the COR's Rabbonim a question"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "gokosher",
    "name": "goKosher",
    "maker": "GK Media",
    "section": "Maps and Travel",
-   "kinds": [
-    "Kosher places"
-   ],
    "about": "About 18,000 kosher hotels, restaurants, shuls and mikvaos, with Pesach programmes.",
-   "more": [
-    "Candle lighting times for many towns"
-   ],
-   "notes": [
-    "Shows adverts",
-    "Check each hechsher yourself"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/gokosher.apk",
@@ -9642,22 +9631,25 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Kosher places"
+   ],
+   "more": [
+    "Candle lighting times for many towns"
+   ],
+   "notes": [
+    "Shows adverts",
+    "Check each hechsher yourself"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "kehillafinder",
    "name": "KehillaFinder",
    "maker": "Cedric Studio2b",
    "section": "Maps and Travel",
-   "kinds": [
-    "Minyanim and shuls",
-    "Kosher places"
-   ],
    "about": "Finds shuls, kosher food, shops and mikvaos near you or in another town, with zmanim.",
-   "notes": [
-    "Check each hechsher yourself"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/kehillafinder.apk",
@@ -9693,27 +9685,22 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Minyanim and shuls",
+    "Kosher places"
+   ],
+   "notes": [
+    "Check each hechsher yourself"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "torahapp",
    "name": "TorahApp",
    "maker": "Herztech",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Shiurim",
-    "Seforim"
-   ],
    "about": "Over 6,000 seforim with English translations, and over 900,000 shiurim from YUTorah, Chabad and others.",
-   "more": [
-    "Texts can be kept to read offline",
-    "Daf Yomi and Nach Yomi calendars, and Sefiras HaOmer",
-    "Free"
-   ],
-   "notes": [
-    "Shows videos"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/torahapp.apk",
@@ -9754,23 +9741,27 @@
     "notification-listener"
    ],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Shiurim",
+    "Seforim"
+   ],
+   "more": [
+    "Texts can be kept to read offline",
+    "Daf Yomi and Nach Yomi calendars, and Sefiras HaOmer",
+    "Free"
+   ],
+   "notes": [
+    "Shows videos"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "daf-23",
    "name": "23 Minutes a Daf",
    "maker": "Daf Yomi Shiur 23",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Daf Yomi"
-   ],
    "about": "A Daf Yomi shiur of about 23 minutes a day.",
-   "more": [
-    "See the daf while you listen",
-    "Continues after a phone call",
-    "Slower or faster, from half speed to double"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/daf-23.apk",
@@ -9799,23 +9790,23 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Daf Yomi"
+   ],
+   "more": [
+    "See the daf while you listen",
+    "Continues after a phone call",
+    "Slower or faster, from half speed to double"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "daf-mishnayos",
    "name": "Daf Mishnayos",
-   "other": "משניות דף היומי",
    "maker": "Ace Web Optimization",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Mishnayos"
-   ],
    "about": "Mishnayos to learn day by day, with reminders and marks for what is done.",
-   "more": [
-    "Continues from where you left off",
-    "Shows siyumim around the world"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/daf-mishnayos.apk",
@@ -9854,7 +9845,16 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "other": "משניות דף היומי",
+   "kinds": [
+    "Mishnayos"
+   ],
+   "more": [
+    "Continues from where you left off",
+    "Shows siyumim around the world"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "taiglich",
@@ -9877,19 +9877,7 @@
    "name": "Lehallel",
    "maker": "Kolbo Products",
    "section": "Music",
-   "kinds": [
-    "Tehillim",
-    "Music to stream"
-   ],
    "about": "Jewish music, radio, shiurim, seforim, Tehillim and zmanim in one app.",
-   "more": [
-    "Free, without adverts",
-    "Some seforim can be read offline"
-   ],
-   "notes": [
-    "Shows videos"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/lehallel.apk",
@@ -9919,7 +9907,19 @@
    "icon": "UklGRjgDAABXRUJQVlA4ICwDAABwEQCdASpgAGAAPlEkjkUjoiEU66TMOAUEsYBpqgana6zwju4l8lXrp/Qa6XcsBbdzmpFRAYzZQQJy8DT8BfBHDXO7L8gzwmXj2S3r1uEjAVGCHKD+6xLO+aXyWdYxhlC4ltvS3H1WQpudRxZrABS5OkWU+qA7g4HRM55cd1xhlE3Jl0mQEc+V0bdtLCkRgMKAougAAP79rgfZyQz6stl81l21XrJWAICqlFlrj/NotTrP9QxdMV5nNdqqgsyObSrBaA6q3fsuY7FTEgrat4n02xAHAkmNeC7hDAa4DnCNqQA0IdLbd4Lry7ilgN+uU0PlusBzDlpEqTv+htBLNPKjDq/Od4GbbhpzWChLVcspPDi85NDM/if9/Lg+CggMTAdCcxidMW14V8VSFnabgPqB0VP92XPOAwRj6eBSIUSvQskubsRWb4sSmQTC7g1aL9qjBdRiSeA8yB/Zj6NlPNAySvQLcvbCfkYYMHpvr+c6/Ql7zZLxEJveyjENU9a6/J2zPiVa9kx/+nny0HGqDWnDOiSDJZEnppVe3t+ImOxJXxBUaNiv8Y3uxOJFvyWTWyGe+OUZij4yPCbU7oVd6bEBoU94I0W4xWVkPdta//palXcp1LcwFdU89o03TR3JftxtibyHvIJdQf/b3ylLvg5qeS/ECOiegpvM5iD8TpixB681/NwwGK+YRwhlL2FiCk7+uOM4E7kU6JSoCS+XrLq3qie+dZYVb/OW9Eo1W8fVtkRtRIA6MNlknDfj4XyneAoxl76ykY64NDGQwPIkC1DViVT8c6A/it4z33V6k+UfOS7gKUjGv/p1kxWV2Tgh4cRVung2gPLkNxBmhgrY6m0iJLbJh2m9IzVE6CBf/NycLHiz9/eRbirVYxxmHmXFhTnzGQuiPGMXk/H61a7ewVMpBE9ATStySRUgyxk5axchlO8G8+x4AuFRWs8NfNnO1W3BSYemmAB8Ii8Fq/YBgY85avZm6MKoSMzf66N32rXliRp+TqeETe0A3yhdwMxqw7nHUBxnnXUUFzfQfddm2XOrfzz4GlVickannrvm4kYkc8VrrhyXgJkwAAAAAA==",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Tehillim",
+    "Music to stream"
+   ],
+   "more": [
+    "Free, without adverts",
+    "Some seforim can be read offline"
+   ],
+   "notes": [
+    "Shows videos"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "playtime613",
@@ -9927,15 +9927,6 @@
    "maker": "Yossi Freundlich",
    "section": "Tools",
    "about": "Jewish games for children from 4 to 15, such as Noach's Teivah and a chess academy.",
-   "more": [
-    "No adverts",
-    "Parents set times and choose the games, behind a PIN",
-    "Works offline once paid for"
-   ],
-   "notes": [
-    "Some features have to be paid for"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/playtime613.apk",
@@ -9955,24 +9946,23 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "more": [
+    "No adverts",
+    "Parents set times and choose the games, behind a PIN",
+    "Works offline once paid for"
+   ],
+   "notes": [
+    "Some features have to be paid for"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "siddur-hayom",
    "name": "Siddur Hayom",
-   "other": "סידור היום",
    "maker": "Itamar Zerem",
    "section": "Siddur and Tehillim",
-   "kinds": [
-    "Siddurim"
-   ],
    "about": "A siddur in Ashkenaz, Sefard, Edot HaMizrach and Chabad nusach, with a library of over 700 seforim.",
-   "more": [
-    "Works offline",
-    "A compass that shows which way to daven",
-    "Free, without adverts"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/siddur-hayom.apk",
@@ -10012,22 +10002,24 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "other": "סידור היום",
+   "kinds": [
+    "Siddurim"
+   ],
+   "more": [
+    "Works offline",
+    "A compass that shows which way to daven",
+    "Free, without adverts"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "real-clear-mishnah",
    "name": "Real Clear Mishnah",
    "maker": "Real Clear Daf",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Mishnayos"
-   ],
    "about": "Shiurim in English that follow the Mishnah Yomi.",
-   "more": [
-    "The words light up in the text as they are said",
-    "Keeps count of what you have learned"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/real-clear-mishnah.apk",
@@ -10062,7 +10054,15 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Mishnayos"
+   ],
+   "more": [
+    "The words light up in the text as they are said",
+    "Keeps count of what you have learned"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "jtech-forums",
@@ -10638,18 +10638,9 @@
   {
    "id": "ams",
    "name": "Ams (MS)",
-   "other": "אמס קול חי ומיוזיק",
    "maker": "Radio Kol Chai",
    "section": "News and Radio",
-   "kinds": [
-    "Radio"
-   ],
    "about": "Radio Kol Chai and Kol Chai Music live, with news, podcasts, shiurim and music channels. In Hebrew.",
-   "notes": [
-    "Shows adverts",
-    "Shows videos"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/ams.apk",
@@ -10684,23 +10675,23 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "other": "אמס קול חי ומיוזיק",
+   "kinds": [
+    "Radio"
+   ],
+   "notes": [
+    "Shows adverts",
+    "Shows videos"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "kol-play",
    "name": "Kol Play",
-   "other": "קול פליי",
    "maker": "Wizzo",
    "section": "Music",
-   "kinds": [
-    "Radio",
-    "Music to stream"
-   ],
    "about": "Charedi music live all day, with playlists. In Hebrew.",
-   "notes": [
-    "Shows adverts"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/kol-play.apk",
@@ -10732,26 +10723,23 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "other": "קול פליי",
+   "kinds": [
+    "Radio",
+    "Music to stream"
+   ],
+   "notes": [
+    "Shows adverts"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "kikar-hashabbat",
    "name": "Kikar HaShabbat",
-   "other": "כיכר השבת",
    "maker": "Kikar HaShabbat",
    "section": "News and Radio",
-   "kinds": [
-    "News"
-   ],
    "about": "The Charedi news site Kikar HaShabbat. In Hebrew.",
-   "more": [
-    "Headlines on the home screen"
-   ],
-   "notes": [
-    "Shows adverts",
-    "Shows videos"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/kikar-hashabbat.apk",
@@ -10793,27 +10781,26 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "other": "כיכר השבת",
+   "kinds": [
+    "News"
+   ],
+   "more": [
+    "Headlines on the home screen"
+   ],
+   "notes": [
+    "Shows adverts",
+    "Shows videos"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "bechadrei",
    "name": "Bechadrei Charedim",
-   "other": "בחדרי חרדים",
    "maker": "Bechadrei Charedim",
    "section": "News and Radio",
-   "kinds": [
-    "News"
-   ],
    "about": "The Charedi news site Bechadrei Charedim. In Hebrew.",
-   "more": [
-    "Pictures of Rabbonim and Rebbes"
-   ],
-   "notes": [
-    "Shows adverts",
-    "Shows videos",
-    "Readers can write comments"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/bechadrei.apk",
@@ -10847,26 +10834,27 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "other": "בחדרי חרדים",
+   "kinds": [
+    "News"
+   ],
+   "more": [
+    "Pictures of Rabbonim and Rebbes"
+   ],
+   "notes": [
+    "Shows adverts",
+    "Shows videos",
+    "Readers can write comments"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "jdn",
    "name": "JDN",
-   "other": "חדשות היהדות החרדית",
    "maker": "JDN News",
    "section": "News and Radio",
-   "kinds": [
-    "News"
-   ],
    "about": "News of the Charedi and Chassidic world. In Hebrew.",
-   "more": [
-    "Pictures from the courts of the Rebbes"
-   ],
-   "notes": [
-    "Shows adverts",
-    "Shows videos"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/jdn.apk",
@@ -10901,26 +10889,26 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
-  },
-  {
-   "id": "hamechadesh",
-   "name": "HaMechadesh",
-   "other": "המחדש",
-   "maker": "Lomdaat",
-   "section": "News and Radio",
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "other": "חדשות היהדות החרדית",
    "kinds": [
     "News"
    ],
-   "about": "The Charedi news site HaMechadesh. In Hebrew.",
    "more": [
-    "Headlines on the home screen"
+    "Pictures from the courts of the Rebbes"
    ],
    "notes": [
     "Shows adverts",
     "Shows videos"
    ],
-   "released": "2026-12-29",
+   "released": "2026-12-29"
+  },
+  {
+   "id": "hamechadesh",
+   "name": "HaMechadesh",
+   "maker": "Lomdaat",
+   "section": "News and Radio",
+   "about": "The Charedi news site HaMechadesh. In Hebrew.",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/hamechadesh.apk",
@@ -10950,20 +10938,26 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "other": "המחדש",
+   "kinds": [
+    "News"
+   ],
+   "more": [
+    "Headlines on the home screen"
+   ],
+   "notes": [
+    "Shows adverts",
+    "Shows videos"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "hidabroot",
    "name": "Hidabroot Al HaDerech",
-   "other": "הידברות על הדרך",
    "maker": "Hidabroot",
    "section": "Siddur and Tehillim",
-   "kinds": [
-    "Siddurim",
-    "Tehillim"
-   ],
    "about": "A siddur, Tehillim, a daily halacha, questions and answers, and a podcast. In Hebrew.",
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/hidabroot.apk",
@@ -10993,7 +10987,13 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "other": "הידברות על הדרך",
+   "kinds": [
+    "Siddurim",
+    "Tehillim"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "siduron",
@@ -11037,21 +11037,9 @@
   {
    "id": "klilat-yofi-sefard",
    "name": "Klilat Yofi Sefard",
-   "other": "כלילת יופי ספרד",
    "maker": "Siddurim.com",
    "section": "Siddur and Tehillim",
-   "kinds": [
-    "Siddurim"
-   ],
    "about": "The siddur Klilat Yofi, nusach Sefard, which looks like a printed one and shows the davening of the day.",
-   "more": [
-    "Luach, zmanim and Tehillim",
-    "A compass that shows which way to daven"
-   ],
-   "notes": [
-    "Some features have to be paid for"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/klilat-yofi-sefard.apk",
@@ -11095,22 +11083,26 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "other": "כלילת יופי ספרד",
+   "kinds": [
+    "Siddurim"
+   ],
+   "more": [
+    "Luach, zmanim and Tehillim",
+    "A compass that shows which way to daven"
+   ],
+   "notes": [
+    "Some features have to be paid for"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "tehillat-hashem",
    "name": "Siddur Tehillat Hashem",
-   "other": "סידור תהלת ה'",
    "maker": "Abraham Makovetsky",
    "section": "Siddur and Tehillim",
-   "kinds": [
-    "Siddurim"
-   ],
    "about": "A siddur in nusach Chabad for the weekdays, which shows the davening of that day and time.",
-   "more": [
-    "Zmanim, and which way to daven"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/tehillat-hashem.apk",
@@ -11144,24 +11136,22 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "46227e362eae659ecf61322aab5f6004c0754baa28c21b3af53d05b00faaf33a"
+   "cert": "46227e362eae659ecf61322aab5f6004c0754baa28c21b3af53d05b00faaf33a",
+   "other": "סידור תהלת ה'",
+   "kinds": [
+    "Siddurim"
+   ],
+   "more": [
+    "Zmanim, and which way to daven"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "chofetz-chaim",
    "name": "Chofetz Chaim",
-   "other": "חפץ חיים הלכה יומית",
    "maker": "Avraham Broide",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Halacha"
-   ],
    "about": "A halacha each day from the Chofetz Chaim on guarding the tongue, in seven languages, also Yiddish and Hebrew.",
-   "more": [
-    "A reminder each day",
-    "Goes back to days you missed",
-    "Works offline"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/chofetz-chaim.apk",
@@ -11193,24 +11183,24 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "other": "חפץ חיים הלכה יומית",
+   "kinds": [
+    "Halacha"
+   ],
+   "more": [
+    "A reminder each day",
+    "Goes back to days you missed",
+    "Works offline"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "mishna-berura",
    "name": "Mishna Berura",
-   "other": "משנה ברורה",
    "maker": "Yenuka",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Halacha",
-    "Seforim"
-   ],
    "about": "Shulchan Aruch with Mishna Berura and Biur Halacha, linked to one another. In Hebrew.",
-   "more": [
-    "Opens where you stopped",
-    "Search inside a siman"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/mishna-berura.apk",
@@ -11235,23 +11225,24 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "other": "משנה ברורה",
+   "kinds": [
+    "Halacha",
+    "Seforim"
+   ],
+   "more": [
+    "Opens where you stopped",
+    "Search inside a siman"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "beit-knesset",
    "name": "Beit Knesset",
-   "other": "בית כנסת מניינים וזמני תפילה",
    "maker": "Elhanan Klugger",
    "section": "Siddur and Tehillim",
-   "kinds": [
-    "Minyanim and shuls"
-   ],
    "about": "Finds shuls and minyanim near you or in another place, with the times of davening. In Hebrew.",
-   "more": [
-    "Zmanim, and which way to daven",
-    "People add and correct the shuls themselves"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/beit-knesset.apk",
@@ -11286,27 +11277,23 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "other": "בית כנסת מניינים וזמני תפילה",
+   "kinds": [
+    "Minyanim and shuls"
+   ],
+   "more": [
+    "Zmanim, and which way to daven",
+    "People add and correct the shuls themselves"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "mdy-hebrew",
    "name": "MDY Shiurim in Hebrew",
-   "other": "הרב אלי סטפנסקי שיעורי דף יומי",
    "maker": "Hi Five Web",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Daf Yomi"
-   ],
    "about": "The Daf Yomi shiurim of Rabbi Eli Stefansky, in Hebrew.",
-   "more": [
-    "Audio or video, which you can also download",
-    "The page and charts",
-    "Keeps count of what you have learned"
-   ],
-   "notes": [
-    "Shows videos"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/mdy-hebrew.apk",
@@ -11343,7 +11330,20 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "other": "הרב אלי סטפנסקי שיעורי דף יומי",
+   "kinds": [
+    "Daf Yomi"
+   ],
+   "more": [
+    "Audio or video, which you can also download",
+    "The page and charts",
+    "Keeps count of what you have learned"
+   ],
+   "notes": [
+    "Shows videos"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "kosher-gps",
@@ -11368,18 +11368,9 @@
   {
    "id": "kashrus-world",
    "name": "Kashrus World",
-   "other": "כשרות וורלד",
    "maker": "Sh.Sherotim",
    "section": "Kashrus",
-   "kinds": [
-    "Kosher products"
-   ],
    "about": "Looks up products by name or barcode, with news about kashrus. In Hebrew.",
-   "notes": [
-    "Shows adverts",
-    "Ask a Rav how far to rely on it"
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/kashrus-world.apk",
@@ -11407,7 +11398,16 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "other": "כשרות וורלד",
+   "kinds": [
+    "Kosher products"
+   ],
+   "notes": [
+    "Shows adverts",
+    "Ask a Rav how far to rely on it"
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "torahcalc",
@@ -11430,18 +11430,9 @@
   {
    "id": "gematria-grayt",
    "name": "Gematria Calculator",
-   "other": "מחשבון גימטריא",
    "maker": "Grayt Apps",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Words and gematria"
-   ],
    "about": "Works out the gematria of a word or phrase in 20 ways, and finds words and pesukim in the Torah with the same gematria.",
-   "more": [],
-   "notes": [
-    "It shows adverts."
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/gematria-grayt.apk",
@@ -11475,26 +11466,23 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "other": "מחשבון גימטריא",
+   "kinds": [
+    "Words and gematria"
+   ],
+   "more": [],
+   "notes": [
+    "It shows adverts."
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "gematria-plus",
    "name": "Gematria+",
    "maker": "Sagital",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Words and gematria"
-   ],
    "about": "Works out the gematria in 10 ways while you type, and compares two phrases. In Hebrew and English.",
-   "more": [
-    "Shows the value of each letter",
-    "Finds words with the same gematria",
-    "Has a Hebrew keyboard, favourites and a history"
-   ],
-   "notes": [
-    "It shows adverts, but not on Shabbos or Yom Tov."
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/gematria-plus.apk",
@@ -11523,25 +11511,26 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "53bf7b0499c8cf5256ecc5212575a9feeb811892657d946ffa4d419788382c44"
+   "cert": "53bf7b0499c8cf5256ecc5212575a9feeb811892657d946ffa4d419788382c44",
+   "kinds": [
+    "Words and gematria"
+   ],
+   "more": [
+    "Shows the value of each letter",
+    "Finds words with the same gematria",
+    "Has a Hebrew keyboard, favourites and a history"
+   ],
+   "notes": [
+    "It shows adverts, but not on Shabbos or Yom Tov."
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "ez-maaser",
    "name": "EZ-Maaser",
    "maker": "Talicom",
    "section": "Tools",
-   "kinds": [
-    "Money and maaser"
-   ],
    "about": "Keeps track of your income and tzedakah, and works out how much maaser or chomesh is left to give.",
-   "more": [
-    "Business expenses can be taken off",
-    "Your information stays on your phone"
-   ],
-   "notes": [
-    "Some features need a paid subscription."
-   ],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/ez-maaser.apk",
@@ -11574,19 +11563,25 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Money and maaser"
+   ],
+   "more": [
+    "Business expenses can be taken off",
+    "Your information stays on your phone"
+   ],
+   "notes": [
+    "Some features need a paid subscription."
+   ],
+   "released": "2026-12-29"
   },
   {
    "id": "chabad-omer",
    "name": "Omer Counter by Chabad.org",
    "maker": "Chabad.org",
    "section": "Siddur and Tehillim",
-   "kinds": [
-    "Brochos and the Omer"
-   ],
    "about": "Reminds you to count Sefiras Haomer, with the brocha and a thought for each day.",
-   "more": [],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/chabad-omer.apk",
@@ -11612,19 +11607,19 @@
    "icon": "UklGRjIFAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSCEBAAABgGNteyrl/3NzRyvc3d2lngXgsB2XBdBRcViPu1dajftAkjLh5K/QiJgA+GKNJH4GciCRozEGwKtbmi1vqeEAzBCDkuWDcDpleTp8sFwCzAhC55Ui8qoL0ABi6Z0qCEmgKKiHMkQ9B9ZUQRGZV9vg6IHnRAoqhLj0AeogNEaUpEKqeLuJ3iwluWETfRlSRkwMkJIfI2/cxOC//34/GMqSMmGiK0ZJckAPWMmlFFQIeV/B9Fy+o96peFe7Hhe0ncDwi3qX0j4p39XbqN/Rw2DZ9JMi8nmuNIh6wEvrQnuPqbzthdTjfqiulINB9FY0t01OLS1avjQ12dZc6UUTwLwlja3tHda3tzaW+BiYRTdYVFZhfVlR0EUwjg53recOwtdSAFZQOCDqAwAAUBkAnQEqYABgAD5RJo9GI6IhISK1WmhwCglG4ACtAJMD+V/hnsMngOQY5PiDOleQP7F9xXao7wDrKeYD9gP1u99L0LegB/gP8B6uX+79gD9cvYA8sT2LP3R9ITNWv5R9IHYS2Nv93gQJWGjA88TQXqC/qJ/qt5JUgw/vsmx2OfCyQOehRoWvCEiHPct8rO5JEXvJ7wG+XePBQi3AHpJ7INDFmoHxhAWd76qB4hZlRUYpG3N0FOg0b/xdb6xuebajIkivKkuTr7tzrxFvo5tv442pQAD+vCH+oMjcAFpikAXSBvPV/SqYq9Mrmk8bS2uW/js1icmC+ryN/H/Ex/6tiF9n00j2zVks53QRIdmg5Hi7cl9K3+oAlqDQJHGXL9YqjOCbucj5EYbKtKqLtOFZMMW+OFFoDTqzWFlieOXZVYp0Ef/NW2qb9OAeg8bnDNvV5AEyedoPuXGKoXqqfhQo9n0ZbH/2/4xHumij6xisD8d2b6+1ws4axsRvTcXjEQQu2s0PPDyG7faWPqHCZl7r/Wz0713xH+nZQu//cgASry2AL19qr/DbfZp4M24eJuOEUf/7ovw1paqNRPaPGnQLviusb5BhIFrFusLpyOFANlSekNLSyQxZmPrf4o30N0/Zu+SVgTyD2jd3nntBHH9oXYhUfKqdah7kM6kXe3OrOFqAv58uQGHuE3+PeEom4ZWaEexwdKU14g2ov9OmS7wjBmak5+j0a9cFJttUn++e0Cfm7TaGrNBOJE7cIXABWiXz2rL/CcDDiaGiX2zL90AJF93kevsnVFcIvSKd9NlY5QlCMW9puvJf/3fxoLYgGeUoV8FQWuUZupVeZkztPRA25FEITvm7Tt0SX0NvaENpP5BR/xB9O0EiNJKiYs65Z/fh+J720ogcmObX0BUOdWVCZAoV39y/2WIc0cxOCBqYAVToJsnw8zw8BmLvnrOklL1l05rSTR4j0ctBKua3KBRHZqewb1BUtyuFYX6qpPH58Gc3q/ZWg4JVDxbpN/C4TBtfXfveC6xZN+Z3adLOYdeU+PNrtH6djdC20qO5HBOuC2/tS8K9DtKhpszK+PG/x2nGZ5HLnUa/lH8X+yddD3p+AHu0cXUUb6GTuzPfTjS2mDv/T/v/yY47uaPZkVOfe7OntP4r21Kh0B27qSYHcb9kRlRp4thtTgTKQoruymdO5Id55S2CSji4XZ/7IPdv7q8NUAg4N/0/CZT+SZRsK4/1Tt9h7P/Cs5btP+klst7Xtv8H0ABM/txguyRS9/EGCPOfRsVohFO0/mtwgYxgRyQ3fne5W1OT3Ecu/PiZa9+HNafiyr8/0zVQwgAA",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Brochos and the Omer"
+   ],
+   "more": [],
+   "released": "2026-12-29"
   },
   {
    "id": "eluna",
    "name": "eLuna Kosher Restaurants",
    "maker": "eLuna",
    "section": "Kashrus",
-   "kinds": [
-    "Kosher places"
-   ],
    "about": "Finds kosher restaurants in Israel by name or place.",
-   "more": [],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/eluna.apk",
@@ -11650,19 +11645,19 @@
    ],
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Kosher places"
+   ],
+   "more": [],
+   "released": "2026-12-29"
   },
   {
    "id": "shabbos-countdown",
    "name": "Shabbos Countdown",
    "maker": "Tiferes",
    "section": "Zmanim and Luach",
-   "kinds": [
-    "Zmanim"
-   ],
    "about": "Counts down to candle lighting in large numbers.",
-   "more": [],
-   "released": "2026-12-29",
    "play": true,
    "direct": true,
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/play-apps/shabbos-countdown.apk",
@@ -11681,7 +11676,12 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-29",
-   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850"
+   "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
+   "kinds": [
+    "Zmanim"
+   ],
+   "more": [],
+   "released": "2026-12-29"
   },
   {
    "id": "reading-practice",
