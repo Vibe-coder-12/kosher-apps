@@ -75,14 +75,19 @@ Some phones, such as several LG flip phones, only allow apps chosen by the maker
 **How often is the list updated?**
 The store looks for new versions of the apps every six hours. New apps are added after somebody has looked at them.
 
-## Suggest an app, or report a problem
+## Send in an app
 
-Open the [forms page](https://github.com/Vibe-coder-12/kosher-apps/issues/new/choose) (this needs a free GitHub account):
+**To put your own app in the store**, or suggest one that you know of:
 
-- **Suggest an app:** your own, or one that you know of.
-- **Report a problem:** something that does not work, or a wrong detail about an app.
-- **Developers:** use the same page to have your app changed or taken out. If your app is on GitHub, you can also give its
-  repository the topic `kosher-apps`, and it will be found.
+1. Put the APK file on GitHub, under "Releases" of your app's page.
+2. Fill in the [Suggest an app](https://github.com/Vibe-coder-12/kosher-apps/issues/new?template=app.yml) form (this needs a free GitHub account).
+
+Within about ten minutes the file is checked by itself, also for viruses and spyware, and the answer comes under the form.
+If it passes, somebody looks whether the app suits a frum home, and then it goes into the store on everybody's phone.
+Later versions come in by themselves: just put them on your page.
+
+**Something is wrong**, or your app should be changed or taken out? Use the
+[Report a problem](https://github.com/Vibe-coder-12/kosher-apps/issues/new?template=problem.yml) form.
 
 ## For programmers
 
@@ -93,6 +98,7 @@ Open the [forms page](https://github.com/Vibe-coder-12/kosher-apps/issues/new/ch
 | `tools/apps.json` | The list of apps, written by hand |
 | `tools/make_catalog.py` | Finds the newest versions, checks them and makes `catalog.json` |
 | `tools/scan.py` | The safety scan |
+| `tools/submit.py` | Checks the apps that people send in with the form |
 | `tools/find.py` | Finds new apps on GitHub, for somebody to look at |
 | `tools/share_free.py`, `tools/free.txt` | Puts the apps with a free licence on the `free-apps` release |
 | `.github/workflows/` | How GitHub builds the store and updates the list |

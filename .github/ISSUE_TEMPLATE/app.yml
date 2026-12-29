@@ -1,17 +1,23 @@
 name: Suggest an app
-description: Your own app, or one that you know of
+description: Send in your own app, or one that you know of. It is checked by itself, and you get an answer here
 title: "App: "
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you. The store takes apps made for the frum community, and simple tools that suit a frum home or a keypad phone.
-        It does not take browsers, open chats or other app stores. Everybody can read what you write here.
+        Thank you. This is what happens after you send the form:
+        1. **Within about ten minutes** the file is checked by itself: that it can be installed and updated, and for viruses and spyware. The answer comes here.
+        2. **If it passes, somebody looks** whether it suits the store.
+        3. **It then comes into the store** on everybody's phone. Later versions come in by themselves: just put them on your page.
+
+        The store takes apps made for the frum community, and simple tools that suit a frum home or a keypad phone.
+        It does not take browsers, open chats, other app stores, or apps with pictures, video, music or texts that are not suitable for a frum home.
+        Everybody can read what you write here.
   - type: input
     id: page
     attributes:
       label: Where is the app?
-      description: The developer's own page, with the APK file. On GitHub, the file should be under "Releases".
+      description: The developer's page on GitHub. The APK file has to be there under "Releases".
       placeholder: https://github.com/name/app
     validations:
       required: true
@@ -19,13 +25,37 @@ body:
     id: about
     attributes:
       label: What does the app do?
-  - type: textarea
-    id: know
-    attributes:
-      label: What should people know before installing?
-      description: For example adverts, payment, pictures or video, and whether it works with a keypad.
+      description: A few sentences. They will be used for the app's page in the store.
+    validations:
+      required: true
   - type: dropdown
     id: whose
     attributes:
       label: Did you make this app?
       options: ["Yes", "No"]
+    validations:
+      required: true
+  - type: dropdown
+    id: keypad
+    attributes:
+      label: Does it work with a keypad, without touching the screen?
+      options: ["Yes", "No", "I don't know"]
+    validations:
+      required: true
+  - type: checkboxes
+    id: has
+    attributes:
+      label: What is in the app?
+      description: Mark everything that is in it.
+      options:
+        - label: Adverts
+        - label: Payment, or parts that cost money
+        - label: Pictures or video
+        - label: Opens websites, or has links to them
+        - label: People can write to each other
+        - label: Texts written or translated by a computer (AI)
+  - type: textarea
+    id: know
+    attributes:
+      label: Anything else to know?
+      description: For example where the texts, recordings or zmanim come from.

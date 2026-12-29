@@ -1,0 +1,58 @@
+# When somebody sends in the "Suggest an app" form: checks the app's file and answers under the form.
+# What is written there comes from strangers, so it is only passed on as environment variables, and this
+# may write answers but can't change the repository. Nothing comes into the store by itself.
+name: Check an app that was sent in
+
+on:
+  issues:
+    types: [opened, edited]
+  workflow_dispatch:
+    inputs:
+      page:
+        description: To try it out - the page of an app. The answer is only printed
+        required: true
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: submit-${{ github.event.issue.number || github.run_id }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    if: github.event_name == 'workflow_dispatch' || github.event.issue.state == 'open' && contains(github.event.issue.body, '### Where is the app?')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BODY: ${{ github.event.issue.body }}
+          PAGE: ${{ inputs.page }}
+          AUTHOR: ${{ github.event.issue.user.login || '' }}
+        run: |
+          python3 -I tools/submit.py "$(ls -d "$ANDROID_HOME"/build-tools/3* | sort -V | tail -1)" answer.md > verdict.txt
+          cat verdict.txt answer.md | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Answer
+        if: github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$NUMBER" --body-file answer.md
+          case "$(cat verdict.txt)" in
+            passed) label='checks passed' ;;
+            change) label='needs a change' ;;
+            *) label='to look at' ;;
+          esac
+          for l in 'checks passed' 'needs a change' 'to look at'; do
+            gh label create "$l" 2>/dev/null || true
+            [ "$l" = "$label" ] || gh issue edit "$NUMBER" --remove-label "$l" 2>/dev/null || true
+          done
+          gh issue edit "$NUMBER" --add-label "$label"
