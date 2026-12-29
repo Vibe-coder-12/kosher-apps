@@ -348,7 +348,7 @@ public class StoreActivity extends Activity {
         seek.setScaleType(ImageView.ScaleType.FIT_CENTER);
         seek.setPadding(dp(10), dp(10), dp(10), dp(10));
         seek.setBackground(round(0x33FFFFFF, 24));
-        top.addView(seek, new LinearLayout.LayoutParams(dp(48), dp(48)));
+        top.addView(seek, new LinearLayout.LayoutParams(dp(seekSize()), dp(seekSize())));
         top.addView(refresh, new LinearLayout.LayoutParams(dp(44), dp(44)));
         head.addView(top);
 
@@ -568,14 +568,25 @@ public class StoreActivity extends Activity {
         return spots.contains(v) ? v : null;
     }
 
+    private int seekSize() {
+        return wide < 300 ? 42 : 48;
+    }
+
     private void header() {
         App a = catalog.of(open);
         boolean one = (page == DETAILS || page == MORE) && a != null;
         title.setText(page == SECTION || page == MAKER || page == KIND ? section : one ? a.name : page == ABOUT ? "About" : page == SEARCH ? "Search"
                 : page == MAKERS ? MAKER_LIST : page == APPS ? "Kosher Apps" : page == FRESH ? "New in the store" : TABS[page]);
         String s = one ? "by " + a.maker : page == SECTION ? count(inSection(section).size()) : page == MAKER ? count(by(section).size())
-                : page == KIND ? count(kind(section).size()) : page == FRESH ? (fresh().isEmpty() ? "None yet" : count(fresh().size()) + ", newest first") : page == MAKERS ? makers().size() + " developers, A to Z" : shown().size() + " apps, updated " + date(catalog.made);
+                : page == KIND ? count(kind(section).size()) : page == FRESH ? (fresh().isEmpty() ? "None yet" : count(fresh().size()) + ", newest first") : page == MAKERS ? makers().size() + " developers, A to Z" : shown().size() + " apps" + (room() < 280 ? "" : ", updated " + date(catalog.made));
         state.setText(news.isEmpty() || one ? s : news);
+        // A long name gets smaller letters rather than being cut
+        float size = roomy() ? 23 : wide < 300 ? 16 : 18, taken = (roomy() ? 24 : 12) + 12;
+        if (back.getVisibility() == View.VISIBLE) taken += wide < 300 ? 32 : 40;
+        if (seek.getVisibility() == View.VISIBLE) taken += seekSize();
+        if (refresh.getVisibility() == View.VISIBLE) taken += 44;
+        do title.setTextSize(TypedValue.COMPLEX_UNIT_SP, size);
+        while (title.getPaint().measureText(title.getText().toString()) > dp(Math.round(wide - taken)) && --size >= 12);
     }
 
     private static String count(int n) {
@@ -763,8 +774,21 @@ public class StoreActivity extends Activity {
         return c;
     }
 
+    /** On a small screen, or with large writing, a name goes on over the next lines. */
+    private static TextView more(TextView t) {
+        t.setSingleLine(false);
+        t.setMaxLines(3);
+        t.setEllipsize(TextUtils.TruncateAt.END);
+        return t;
+    }
+
+    /** The width of the screen as the writing sees it: less with the phone's large letters. */
+    private int room() {
+        return Math.round(wide / getResources().getConfiguration().fontScale);
+    }
+
     private int columns() {
-        return wide >= 600 ? 3 : wide >= 300 ? 2 : 1;
+        return room() >= 600 ? 3 : room() >= 280 ? 2 : 1;
     }
 
     /** Puts tiles beside each other, as many as the screen has room for. */
@@ -875,14 +899,14 @@ public class StoreActivity extends Activity {
         c.addView(picture(a, roomy() ? 52 : 40));
         LinearLayout t = column();
         t.setPadding(dp(roomy() ? 12 : 10), 0, 0, 0);
-        t.addView(line(a.name, 16, why == null ? TEXT : DIM, true));
+        t.addView(more(line(a.name, 16, why == null ? TEXT : DIM, true)));
         t.addView(line("by " + a.maker, 12, LIGHT));
         TextView under;
         if (j != null && j.step != Installer.DONE) {
-            under = line(j.text(), 12, j.step == Installer.FAILED ? WARM : LIGHT);
+            under = more(line(j.text(), 12, j.step == Installer.FAILED ? WARM : LIGHT));
             under.setTag("text:" + a.id);
         } else if (a.play && s == Phone.NONE) under = line("From Google Play", 12, DIM);
-        else if (why != null) under = line(why, 12, DIM);
+        else if (why != null) under = more(line(why.split("\\. ")[0], 12, DIM));
         else if (s == Phone.OLD) under = line("Update available", 12, WARM);
         else if (s != Phone.NONE) under = line("Installed", 12, GREEN);
         else under = line(roomy() ? a.about : a.sizeText(), 12, DIM);
@@ -1091,7 +1115,7 @@ public class StoreActivity extends Activity {
         if (a.play) say.add("This store only scans the apps that it installs itself. Google Play does its own checks.");
         else if (!clean) say.add("This app is waiting for its scan.");
         else {
-            say.add("Checked on " + date(a.scanned) + " for viruses, spyware, and links to indecent or gambling websites.");
+            say.add("Checked on " + date(a.scanned) + " for viruses and spyware.");
             if (a.partly) say.add("The app is very large, so some parts could not be checked.");
             if (!a.ads.isEmpty()) say.add("It may show adverts (" + TextUtils.join(", ", a.ads) + ").");
             if (!a.counts.isEmpty()) say.add("It may send information about how you use it to " + TextUtils.join(", ", a.counts) + ".");
@@ -1329,11 +1353,10 @@ public class StoreActivity extends Activity {
                 "The store itself has no adverts, no links and no browser."));
         info("about:from", "Where do the apps come from?", LIGHT, Arrays.asList("Each app is downloaded directly from the page where its developer publishes it.",
                 "Before installing, the store checks that the file really is from that developer.", "Apps that are only in Google Play open there."));
-        info("about:safe", "Are the apps checked?", LIGHT, Arrays.asList("Every app that this store installs is scanned for viruses, spyware and links to bad websites, before it is added and again every week.",
+        info("about:safe", "Are the apps checked?", LIGHT, Arrays.asList("Every app that this store installs is scanned for viruses and spyware before it is added and again every week.",
                 "No scan can find every problem. Each app's page shows its result and what the app can use."));
-        info("about:halacha", "Is this a hechsher?", WARM, Arrays.asList("No. Being in this store is not a hechsher on an app.",
-                "Nobody has checked every zman, halacha or text in the apps. For halacha, ask your Rav."));
-        info("about:owners", "Who owns the apps?", LIGHT, Arrays.asList("Each app belongs to its developer, whose name is on the app's page. The developers have not approved or sponsored this store."));
+        info("about:more", "Further information", LIGHT, Arrays.asList("Nobody has checked every zman, halacha or text in the apps. For halacha, ask your Rav.",
+                "Each app belongs to its developer, whose name is on the app's page. The developers have not approved or sponsored this store."));
 
         LinearLayout c = card();
         c.setTag("about:keys");
@@ -1580,6 +1603,13 @@ public class StoreActivity extends Activity {
             case KeyEvent.KEYCODE_POUND: case KeyEvent.KEYCODE_SEARCH:
                 if (!down) search();        // when let go, or the # would be typed in the box
                 return true;
+            case KeyEvent.KEYCODE_SOFT_LEFT:        // flip phones: the keys under the screen, and the "clear" key
+                if (!down) search();
+                return true;
+            case KeyEvent.KEYCODE_CLEAR: case KeyEvent.KEYCODE_DEL:
+                if (first) back();
+                return true;
+            case KeyEvent.KEYCODE_SOFT_RIGHT:
             case KeyEvent.KEYCODE_MENU:
                 if (first) tab(page == SETTINGS ? APPS : SETTINGS);
                 return true;

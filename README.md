@@ -33,7 +33,7 @@ from the browser, and later to allow Kosher Apps to install apps.
 - **Keypad phones:** 2/8 move, 4/6 change tab (4 goes back from an app's page), OK or 5 opens, 1/3 jump, 0 looks for newer versions,
   # searches, Menu opens the settings.
 
-Being in the list is not a hechsher: nobody has checked every zman, halacha or text in the apps.
+Nobody has checked every zman, halacha or text in the apps.
 
 **Makers:** to have your app added, changed or taken out, please open an issue on this repository.
 

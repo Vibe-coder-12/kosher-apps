@@ -17,7 +17,7 @@
    "name": "Amud",
    "maker": "Nt-f",
    "section": "Siddur and Tehillim",
-   "about": "A siddur that shows each day's davening as it is said, including what is added or left out. Four nusachim, zmanim, a Jewish calendar, Tehillim and Chumash. Works offline, in English, Hebrew or Yiddish.",
+   "about": "A siddur that shows each day's davening as it is said, including what is added or left out. Four nuschaos, zmanim, a Jewish calendar, Tehillim and Chumash. Works offline, in English, Hebrew or Yiddish.",
    "url": "https://github.com/Nt-f/amud/releases/latest/download/amud-android.apk",
    "package": "page.amud",
    "code": 41,
@@ -260,7 +260,7 @@
     "Siddurim",
     "Minyanim and shuls"
    ],
-   "about": "A siddur in several nusachos, a minyan finder for shuls worldwide, zmanim and a compass towards Yerushalayim.",
+   "about": "A siddur in several nuschaos, a minyan finder for shuls worldwide, zmanim and a compass towards Yerushalayim.",
    "play": true,
    "package": "com.shulert"
   },
@@ -369,7 +369,7 @@
    "name": "Shomer Siddur",
    "maker": "Shomer-TCL",
    "section": "Siddur and Tehillim",
-   "about": "A siddur made for keypad flip phones such as the TCL Flip 2, in four nusachos. Opens at the tefillah for the time of day. No adverts and no internet.",
+   "about": "A siddur made for keypad flip phones such as the TCL Flip 2, in four nuschaos. Opens at the tefillah for the time of day. No adverts and no internet.",
    "url": "https://github.com/Shomer-TCL/Siddur-For-TCL/releases/download/v0.1.0/shomer-siddur-0.1.0.apk",
    "package": "com.shomer.siddur",
    "code": 1,
@@ -3533,9 +3533,6 @@
     "Its own library of songs and playlists you like"
    ],
    "credit": "Built on Metrolist, a free music app",
-   "notes": [
-    "Shows album pictures"
-   ],
    "released": "2026-12-23",
    "news": [
     "Zemer in Hebrew",
@@ -3752,7 +3749,7 @@
     "Keeps articles, so you can read offline"
    ],
    "notes": [
-    "The sites' news is shown as it is, with their pictures, not filtered"
+    "The sites' news is shown as it is, not filtered"
    ],
    "released": "2026-09-29"
   },
@@ -3803,7 +3800,7 @@
    "name": "Torah Daily",
    "maker": "avisteinsfoods-cpu",
    "section": "Siddur and Tehillim",
-   "about": "Shabbos times, a siddur in all nusachim, Tehillim and daily learning in one app.",
+   "about": "Shabbos times, a siddur in all nuschaos, Tehillim and daily learning in one app.",
    "url": "https://github.com/avisteinsfoods-cpu/torah-daily/releases/download/latest/app-release.apk",
    "package": "com.avi.torah_daily",
    "code": 1,
@@ -5711,9 +5708,6 @@
     "Groups the results by your folders",
     "Works offline. Free"
    ],
-   "notes": [
-    "Needs to read all the files on the phone"
-   ],
    "released": "2026-11-15",
    "news": [
     "מיזוג תיקיות חכם (סידור המאגר › מיזוג תיקיות)",
@@ -7462,7 +7456,7 @@
    ],
    "about": "Articles, shiurim, the parsha and the Jewish calendar from Chabad.org.",
    "notes": [
-    "Shows videos and pictures"
+    "Shows videos"
    ],
    "play": true,
    "package": "org.chabad.mobile"
@@ -7533,7 +7527,7 @@
    "kinds": [
     "Siddurim"
    ],
-   "about": "The weekday tefillos in four nusachim: Ashkenaz, Sefard, Edot HaMizrach and Chabad, with zmanim, a luach and a minyan finder.",
+   "about": "The weekday tefillos in four nuschaos: Ashkenaz, Sefard, Edot HaMizrach and Chabad, with zmanim, a luach and a minyan finder.",
    "more": [
     "Works offline"
    ],
@@ -7914,7 +7908,7 @@
    ],
    "credit": "Soft keys by theOnionsAreWatching (Yapchik)",
    "notes": [
-    "An open forum with pictures: anyone can write there, and nobody checks it first. Links to other sites open in the phone's browser, if it has one"
+    "An open forum: anyone can write there, and nobody checks it first. Links to other sites open in the phone's browser, if it has one"
    ],
    "keypad": true,
    "released": "2026-12-07",
@@ -7972,7 +7966,7 @@
    ],
    "credit": "Not made by the forum itself. © רב יהודה פרחים",
    "notes": [
-    "An open forum with pictures: anyone can write there, and nobody checks it first. Links to other sites open in the phone's browser, if it has one"
+    "An open forum: anyone can write there, and nobody checks it first. Links to other sites open in the phone's browser, if it has one"
    ],
    "released": "2026-12-14",
    "news": [
@@ -8201,9 +8195,6 @@
     "Shows what takes up the most space",
     "Opens pictures, music, videos and text automatically"
    ],
-   "notes": [
-    "Needs to read all the files on the phone"
-   ],
    "released": "2026-12-26",
    "news": [
     "מנהל הקבצים X, גרסה 2.6",
@@ -8251,9 +8242,6 @@
     "Memory card, recycle bin and ZIP files",
     "Shows what takes up the most space",
     "In Hebrew, offline"
-   ],
-   "notes": [
-    "Needs to read all the files on the phone"
    ],
    "released": "2026-12-26",
    "news": [
@@ -8323,9 +8311,6 @@
     "A recycle bin, and a page that shows what fills the phone",
     "Opens and makes archives",
     "Plays sound files and cuts them"
-   ],
-   "notes": [
-    "Asks for access to all the files on the phone"
    ],
    "released": "2026-12-10",
    "news": [
@@ -8497,7 +8482,7 @@
    ],
    "notes": [
     "Shows adverts",
-    "Shows videos and pictures"
+    "Shows videos"
    ],
    "play": true,
    "package": "kikar.hashabat"
@@ -8517,7 +8502,7 @@
    ],
    "notes": [
     "Shows adverts",
-    "Shows videos and pictures",
+    "Shows videos",
     "Readers can write comments"
    ],
    "play": true,
@@ -8538,7 +8523,7 @@
    ],
    "notes": [
     "Shows adverts",
-    "Shows videos and pictures"
+    "Shows videos"
    ],
    "play": true,
    "package": "co.il.jdn.new_app"
@@ -8558,7 +8543,7 @@
    ],
    "notes": [
     "Shows adverts",
-    "Shows videos and pictures"
+    "Shows videos"
    ],
    "play": true,
    "package": "com.hm_news"
