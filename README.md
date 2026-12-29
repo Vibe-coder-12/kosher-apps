@@ -13,7 +13,7 @@ from the browser, and later to allow Kosher Apps to install apps.
 ## What it does
 
 - **Sections and search**, in English and Hebrew, also with other spellings.
-- **Filter:** show only apps that work with a keypad, fit your phone, don't use the internet, are small, or are only in Google Play.
+- **Choose apps:** show only apps that were made for your phone, work with a keypad, fit your phone, don't use the internet, are small, or are only in Google Play.
 - **Details of each app:** version, size, what it can ask to use, and whether it fits your phone. "More details"
   has what the app does, what is new in it and where it comes from.
 - **New:** a list of the apps that came into the store lately.

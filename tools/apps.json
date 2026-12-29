@@ -156,6 +156,7 @@
   },
   {
    "id": "usher-siddur",
+   "phones": ["TCL Flip 2"],
    "name": "PureFlip Siddur",
    "other": "סידור",
    "maker": "UsherK62",
@@ -180,6 +181,7 @@
   },
   {
    "id": "shomer-siddur",
+   "phones": ["TCL Flip 2"],
    "name": "Shomer Siddur",
    "other": "סידור",
    "maker": "Shomer-TCL",
@@ -206,6 +208,7 @@
   },
   {
    "id": "hegyon-libi",
+   "phones": ["Qin 1s"],
    "name": "Hegyon Libi",
    "other": "הגיון ליבי",
    "maker": "Yair Daniel",
@@ -332,6 +335,7 @@
   },
   {
    "id": "ozer-luach",
+   "phones": ["Qin 1s"],
    "name": "Ozer Luach",
    "other": "לוח שנה עברי",
    "maker": "Yair Daniel",
@@ -618,6 +622,7 @@
   },
   {
    "id": "yiddish-calendar",
+   "phones": ["TCL Flip 2"],
    "name": "Yiddish Calendar",
    "other": "אידישער קאלענדאר",
    "maker": "UsherK62",
@@ -984,6 +989,7 @@
   },
   {
    "id": "chovos-hayom",
+   "phones": ["Sonim XP5s"],
    "name": "Chovos Hayom",
    "other": "חובות היום",
    "maker": "SYKhayyat",
@@ -1048,6 +1054,7 @@
   },
   {
    "id": "ner-leragli",
+   "phones": ["Qin 1s"],
    "name": "Ner Leragli",
    "other": "נר לרגלי",
    "maker": "Yair Daniel",
@@ -1558,6 +1565,7 @@
   },
   {
    "id": "ozer-ishi",
+   "phones": ["Qin 1s"],
    "name": "Ozer Ishi",
    "other": "עוזר אישי",
    "maker": "Yair Daniel",
@@ -1581,6 +1589,7 @@
   },
   {
    "id": "ozer-notes",
+   "phones": ["Qin 1s"],
    "name": "Ozer Notes",
    "other": "פנקס",
    "maker": "Yair Daniel",
@@ -1604,6 +1613,7 @@
   },
   {
    "id": "ozer-recorder",
+   "phones": ["Qin"],
    "name": "Ozer Recorder",
    "other": "מקליט קול",
    "maker": "Yair Daniel",
@@ -1672,6 +1682,7 @@
   },
   {
    "id": "qinpad",
+   "phones": ["Qin 1s"],
    "name": "QinPad",
    "other": "מקלדת",
    "maker": "AshiVered",
@@ -1693,6 +1704,7 @@
   },
   {
    "id": "chinook",
+   "phones": ["Kyocera DuraXE Epic"],
    "name": "Chinook Weather",
    "maker": "auker-web",
    "section": "Tools",
@@ -2102,6 +2114,7 @@
   },
   {
    "id": "zmanimgo",
+   "phones": ["TCL Flip 2"],
    "name": "ZmanimGo",
    "maker": "shlomo1383",
    "section": "Zmanim and Luach",
@@ -2172,6 +2185,7 @@
   },
   {
    "id": "kompakt-luach",
+   "phones": ["Mudita Kompakt"],
    "name": "Zmanim & Luach",
    "maker": "michael412133",
    "section": "Zmanim and Luach",
@@ -2507,6 +2521,7 @@
   },
   {
    "id": "kosher-mafteiach",
+   "phones": ["TCL Flip"],
    "name": "Kosher Mafteiach",
    "maker": "shlomo1383",
    "section": "Torah and Shiurim",
@@ -2680,6 +2695,7 @@
   },
   {
    "id": "spekim",
+   "phones": ["Qin F21", "Qin F22"],
    "name": "HaSpekim",
    "other": "הספקים",
    "maker": "Haalfasi",
@@ -2915,6 +2931,7 @@
   },
   {
    "id": "feather-launcher",
+   "phones": ["Qin F22", "TIQ M5"],
    "name": "Feather Launcher",
    "maker": "ktdi",
    "section": "Phone and Keyboard",
@@ -2938,6 +2955,7 @@
   },
   {
    "id": "my-launcher",
+   "phones": ["Qin"],
    "name": "My Launcher",
    "maker": "848848448",
    "section": "Phone and Keyboard",
@@ -2958,6 +2976,7 @@
   },
   {
    "id": "monolaunch",
+   "phones": ["Qin 1s"],
    "name": "MonoLauncher",
    "maker": "AshiVered",
    "section": "Phone and Keyboard",
@@ -2979,6 +2998,7 @@
   },
   {
    "id": "qinboard-t9",
+   "phones": ["Qin"],
    "name": "QinBoard T9",
    "maker": "AshiVered",
    "section": "Phone and Keyboard",
@@ -2999,6 +3019,7 @@
   },
   {
    "id": "puretech-dialer",
+   "phones": ["Qin F21", "TIQ M5"],
    "name": "PureTech Dialer",
    "maker": "PureTech",
    "section": "Phone and Keyboard",
@@ -3019,6 +3040,7 @@
   },
   {
    "id": "missed-calls",
+   "phones": ["Qin 1s", "Qin F21", "Qin F22"],
    "name": "Missed Calls",
    "other": "שיחות שלא נענו",
    "maker": "BSDBSDBSDBSD",
@@ -3370,6 +3392,7 @@
   },
   {
    "id": "vela-nova",
+   "phones": ["Kyocera DuraXE Epic"],
    "name": "Vela Maps Nova",
    "maker": "auker-web",
    "section": "Maps and Travel",
@@ -4241,6 +4264,7 @@
   },
   {
    "id": "shomer-calendar",
+   "phones": ["TCL Flip 2"],
    "name": "Shomer Calendar",
    "other": "אידישער לוח",
    "maker": "Shomer-TCL",
@@ -4936,6 +4960,7 @@
   },
   {
    "id": "dumberkit-calculator",
+   "phones": ["Qin F21", "Dumber Mini", "Doov R77"],
    "name": "DumberKit Calculator",
    "maker": "lbockaj",
    "section": "Tools",
@@ -4958,6 +4983,7 @@
   },
   {
    "id": "dumberkit-calendar",
+   "phones": ["Qin F21", "Dumber Mini", "Doov R77"],
    "name": "DumberKit Calendar",
    "maker": "lbockaj",
    "section": "Tools",
@@ -4980,6 +5006,7 @@
   },
   {
    "id": "dumberkit-clock",
+   "phones": ["Qin F21", "Dumber Mini", "Doov R77"],
    "name": "DumberKit Clock",
    "maker": "lbockaj",
    "section": "Tools",
@@ -5002,6 +5029,7 @@
   },
   {
    "id": "dumberkit-contacts",
+   "phones": ["Qin F21", "Dumber Mini", "Doov R77"],
    "name": "DumberKit Contacts",
    "maker": "lbockaj",
    "section": "Phone and Keyboard",
@@ -5024,6 +5052,7 @@
   },
   {
    "id": "dumberkit-messages",
+   "phones": ["Qin F21", "Dumber Mini", "Doov R77"],
    "name": "DumberKit Messages",
    "maker": "lbockaj",
    "section": "Phone and Keyboard",
@@ -5046,6 +5075,7 @@
   },
   {
    "id": "dumberkit-notes",
+   "phones": ["Qin F21", "Dumber Mini", "Doov R77"],
    "name": "DumberKit Notes",
    "maker": "lbockaj",
    "section": "Tools",
@@ -5068,6 +5098,7 @@
   },
   {
    "id": "dumberkit-phone",
+   "phones": ["Qin F21", "Dumber Mini", "Doov R77"],
    "name": "DumberKit Phone",
    "maker": "lbockaj",
    "section": "Phone and Keyboard",
@@ -5090,6 +5121,7 @@
   },
   {
    "id": "qin-calculator",
+   "phones": ["Qin F21"],
    "name": "Calculator for Qin",
    "maker": "stesweo",
    "section": "Tools",
@@ -5111,6 +5143,7 @@
   },
   {
    "id": "qin-clock",
+   "phones": ["Qin F21"],
    "name": "Clock for Qin",
    "maker": "stesweo",
    "section": "Tools",
@@ -5131,6 +5164,7 @@
   },
   {
    "id": "qin-dialer",
+   "phones": ["Qin F21"],
    "name": "Phone for Qin",
    "maker": "stesweo",
    "section": "Phone and Keyboard",
@@ -5152,6 +5186,7 @@
   },
   {
    "id": "qin-messages",
+   "phones": ["Qin F21"],
    "name": "Messages for Qin",
    "maker": "stesweo",
    "section": "Phone and Keyboard",
@@ -5172,6 +5207,7 @@
   },
   {
    "id": "flip-weather",
+   "phones": ["Kyocera DuraXV Extreme"],
    "name": "FlipWeather",
    "maker": "SimFone",
    "section": "Tools",
@@ -5192,6 +5228,7 @@
   },
   {
    "id": "turbocal",
+   "phones": ["Kyocera DuraXV Extreme"],
    "name": "TurboCal",
    "maker": "SimFone",
    "section": "Tools",
@@ -5215,6 +5252,7 @@
   },
   {
    "id": "turbotext",
+   "phones": ["Kyocera DuraXV Extreme"],
    "name": "TurboText",
    "maker": "Ben-Showalter",
    "section": "Phone and Keyboard",
@@ -5239,6 +5277,7 @@
   },
   {
    "id": "fiero-launcher",
+   "phones": ["TCL Flip 2"],
    "name": "Fiero Launcher",
    "maker": "SuperFieroStatus",
    "section": "Phone and Keyboard",
@@ -5260,6 +5299,7 @@
   },
   {
    "id": "fiero-nav",
+   "phones": ["TCL Flip 2"],
    "name": "Fiero Nav",
    "maker": "SuperFieroStatus",
    "section": "Maps and Travel",
@@ -5281,6 +5321,7 @@
   },
   {
    "id": "fiero-weather",
+   "phones": ["TCL Flip 2"],
    "name": "Fiero Weather",
    "maker": "SuperFieroStatus",
    "section": "Tools",
@@ -5302,6 +5343,7 @@
   },
   {
    "id": "flip-flashlight",
+   "phones": ["TCL Flip"],
    "name": "Flashlight for flip phones",
    "maker": "jameswagar",
    "section": "Tools",

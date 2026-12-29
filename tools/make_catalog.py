@@ -300,12 +300,12 @@ BAD = []        # harmful, and in the list until now
 
 
 def make(app, old, tools, ready):
-    base = {k: app[k] for k in ('id', 'name', 'other', 'maker', 'section', 'kinds', 'about', 'more', 'credit', 'notes', 'keypad') if k in app}
+    base = {k: app[k] for k in ('id', 'name', 'other', 'maker', 'section', 'kinds', 'about', 'more', 'credit', 'notes', 'keypad', 'phones') if k in app}
     if app.get('play') and not app.get('direct'):
         return dict(base, play=True, package=app['package']), None
     before = old.get(app['id'])
     if before:      # what was found out about the file, without the words of apps.json, which may have been taken out
-        before = {k: v for k, v in before.items() if k not in ('other', 'kinds', 'more', 'credit', 'notes', 'keypad', 'released', 'news')}
+        before = {k: v for k, v in before.items() if k not in ('other', 'kinds', 'more', 'credit', 'notes', 'keypad', 'phones', 'released', 'news')}
     kept = before and dict(base, **{k: v for k, v in before.items() if k not in base},
                            **{k: old[app['id']][k] for k in ('released', 'news') if k in old[app['id']]})
     try:

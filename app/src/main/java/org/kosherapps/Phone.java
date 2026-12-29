@@ -18,8 +18,10 @@ import java.io.InputStream;
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.HashSet;
 import java.util.List;
+import java.util.Locale;
 import java.util.Set;
 
 /** What this phone is, which apps are on it, and whether an app fits it. */
@@ -27,6 +29,42 @@ final class Phone {
     static final int NONE = 0, NEWEST = 1, OLD = 2, OTHER = 3;
 
     private Phone() { }
+
+    /** The names in the list (`phones`) that mean this phone: its model, then its whole family. */
+    static List<String> names() {
+        return names(Build.MANUFACTURER + " " + Build.BRAND, Build.MODEL);
+    }
+
+    static List<String> names(String maker, String model) {
+        String by = " " + maker.toLowerCase(Locale.ROOT) + " ", m = model.toLowerCase(Locale.ROOT).replaceAll("[ _-]+", " ").trim();
+        List<String> all = new ArrayList<>();
+        // Other companies have an F21 too
+        if (m.matches("((duo)?qin )?f ?2[0-9]( ?(pro|s|plus))*( ?\\+)?") && !by.matches(".* (casio|oppo|hisense|orbys|realme|zte) .*")) {
+            all.add("Qin F" + m.replaceAll("^\\D*(2[0-9]).*", "$1"));
+            all.add("Qin");
+        } else if (m.matches("(duo)?qin( .*)?") || by.matches(".* (duo)?qin.*")) {
+            if (m.matches("(.* )?(qin )?1 ?s.*")) all.add("Qin 1s");
+            all.add("Qin");
+        } else if (m.matches("(.* )?4058[a-z]?( .*)?")) {
+            all.add("TCL Flip 2");
+            all.add("TCL Flip");
+        } else if (m.matches("(.* )?(t408dl|4056[a-z]?)( .*)?") || by.contains(" tcl ") && m.contains("flip")) {
+            all.add("TCL Flip");
+        } else if (by.contains("kyocera")) {
+            if (m.matches(".*e481[01].*")) all.add("Kyocera DuraXV Extreme");
+            if (m.matches(".*e483[0-9].*")) all.add("Kyocera DuraXE Epic");
+        } else if (m.matches("(sonim )?xp5(s|800).*")) all.add("Sonim XP5s");
+        else if (by.contains(" tiq ") || m.startsWith("tiq ") && m.contains("m5")) all.add("TIQ M5");
+        else if (by.contains(" dumber") || m.startsWith("dumber")) all.add("Dumber Mini");
+        else if (by.contains(" doov ") && m.contains("r77")) all.add("Doov R77");
+        else if (m.contains("kompakt")) all.add("Mudita Kompakt");
+        return all;
+    }
+
+    /** Whether the maker made it for this phone. */
+    static boolean madeFor(App a) {
+        return !Collections.disjoint(a.phones, names());
+    }
 
     static SharedPreferences prefs(Context c) {
         return c.getSharedPreferences("store", Context.MODE_PRIVATE);
