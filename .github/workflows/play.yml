@@ -64,6 +64,13 @@ jobs:
             curl -sL "https://github.com/nicbarker/apkeditor/releases/latest/download/APKEditor.jar" -o APKEditor.jar || true
           fi
 
+          # Create a debug keystore for signing merged App Bundles
+          mkdir -p ~/.android
+          keytool -genkeypair -v -keystore ~/.android/debug.keystore \
+            -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 36500 \
+            -storepass android -keypass android \
+            -dname "CN=KosherApps, O=KosherApps, C=US"
+
       - name: Write auth file
         env:
           GPLAY_AUTH: ${{ secrets.GPLAY_AUTH }}
