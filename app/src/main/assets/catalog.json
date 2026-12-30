@@ -992,8 +992,8 @@
    "released": "2026-12-17",
    "url": "https://github.com/261Hz/Kiddush-Levana/releases/download/latest-build/kiddush-levana.apk",
    "package": "com.kiddushlevana.predictor",
-   "code": 296,
-   "version": "1.0.296",
+   "code": 297,
+   "version": "1.0.297",
    "min": 26,
    "target": 37,
    "abis": [
@@ -1002,8 +1002,8 @@
     "x86",
     "x86_64"
    ],
-   "size": 13468977,
-   "sha256": "e40fbb170bd03ebff0b70d5e5514a3b1f73fee05d8418091125155f728697b8b",
+   "size": 13472913,
+   "sha256": "44a94ff0f888e2639b05e1944ba4a5ec9ebfc82c6c40df2a370930117dc5e39b",
    "permissions": [
     "ACCESS_BACKGROUND_LOCATION",
     "ACCESS_COARSE_LOCATION",
@@ -1311,18 +1311,9 @@
   {
    "id": "ovadiah-yosef",
    "name": "Rabbi Ovadiah Yosef Calendar",
-   "other": "זמני יוסף",
    "maker": "Zemaneh Yosef",
    "section": "Zmanim and Luach",
-   "kinds": [
-    "Zmanim"
-   ],
    "about": "Zmanim and dates according to Rav Ovadiah Yosef zt\"l.",
-   "more": [
-    "An explanation of each zman inside the app",
-    "Widgets and alerts"
-   ],
-   "released": "2023-07-12",
    "url": "https://github.com/Zemaneh-Yosef/RabbiOvadiahYosefCalendarAndroidApp/releases/download/28.9/app-release.apk",
    "package": "com.EJ.ROvadiahYosefCalendar",
    "code": 276,
@@ -1358,7 +1349,16 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-30",
-   "cert": "f46710b75cd07c92c25da69f104477f6f7dc7c7c29fa02ab9a6908cfa01dff4c"
+   "cert": "f46710b75cd07c92c25da69f104477f6f7dc7c7c29fa02ab9a6908cfa01dff4c",
+   "other": "זמני יוסף",
+   "kinds": [
+    "Zmanim"
+   ],
+   "more": [
+    "An explanation of each zman inside the app",
+    "Widgets and alerts"
+   ],
+   "released": "2023-07-12"
   },
   {
    "id": "focused",
@@ -3609,18 +3609,35 @@
   {
    "id": "niggun",
    "name": "Niggun",
+   "other": "ניגון",
    "maker": "sh774",
    "section": "Music",
+   "kinds": [
+    "Music to stream"
+   ],
    "about": "Streams a selection of Jewish music. No adverts.",
-   "url": "https://github.com/adminsh774/niggun-android/releases/download/v2026.12.29.3/Niggun-2026.12.29.3.apk",
+   "more": [
+    "Over 2,000 singers",
+    "A Kol Isha filter, which you have to turn on in the settings",
+    "Shuffle, repeat and a sleep timer",
+    "An account is only needed to keep songs on several devices"
+   ],
+   "notes": [
+    "Turn on its Kol Isha filter in the settings"
+   ],
+   "released": "2026-12-30",
+   "news": [
+    "Phone and tablet browsers show a small Get the app banner; better background autoplay; reporting a song now needs a free account; diagnostic logs to help fix problems."
+   ],
+   "url": "https://github.com/adminsh774/niggun-android/releases/download/v2026.12.30/Niggun-2026.12.30.apk",
    "package": "uk.sh774.niggun",
-   "code": 26122903,
-   "version": "2026.12.29.3",
+   "code": 26123001,
+   "version": "2026.12.30",
    "min": 24,
    "target": 34,
    "abis": [],
-   "size": 2123632,
-   "sha256": "937038551fe97ff33ad674a7203acbb31d5b6615a62eba2dd15a1ebca55642fa",
+   "size": 2135271,
+   "sha256": "9afa8ec1d2a150a3231ca34e1b7c2db600570902ca158d4136277a30edadb747",
    "permissions": [
     "ACCESS_COARSE_LOCATION",
     "ACCESS_FINE_LOCATION",
@@ -3636,25 +3653,8 @@
    "features": [],
    "icon": "UklGRiwDAABXRUJQVlA4ICADAABQEQCdASpgAGAAPlEmkEUjoiGWOkwwOAUEsROAMEFWqKGe+UhaNGY29HmO/WnJWvQA6VfycmZcG2fla+eCkPJg3oW1yuGSloO8ADHbsahT51g1qcjk2wyMOYeEvIg0OotRQ55o/RfzTVZ9TXHPZgCC3+sFIoauSmcFcmUeE868ejFixafIKEk3uH4plKB9XZlXvAAA/u2v24Nsf+5wP/cHH/uDj54gv71SVZSiRvFjX+WPKvrDZpxBVaU1ZjEPcyPNyl77XBkMO2KIe6EDpPl5g5+UhlnK1Ab9sCHqs+SvvNqUn2TL9sTCvhNNSGGwlAiUANDaTHao4uCzVwL/F35tP1f9BrQEEF/mnyO2SrRHkwfodvE7JxT++r8IWNO1TmhguZZkUAkfrnMOycZQliw0M9qwexZY3ooZ+XubiJ9wwfF5YHSXEZ8tgYsMPOqLjkH8htbQCjMJAyJfhoeUL76LP2Jtn/A8YjjzZ/Yow6DnbDWPWo97hvVPX11DMJuAXN4E/lPseS33I/49b9/8m6XXVrl3y1aetZLTL4awbuUa9COVemi1gDQf4edC5z/siMYo7NIHm+wGXgIjUPPV7WGg+OecbzvLGJ+ggpU6o0zWkqg17kRhO3UyxFpZbXEXQchYGTmDrmURt5dppnsa8Nb0WEKAiU6OXnziMopSG9GiqaTEBLQHHAAVGJpN2HN/n/9wt/HsXoADvbsgSO4J17v22AQTYCU4ehrS1jE7X1jrnSf3UykUR+rC9Db9CnTy2V2bdl4cynRWaXol32gn9IrVza/uCr9reoL+9Nfg7TYZX+xtZeY45vdEbDrG5P2K7iazQQQQOV/H+I4MJOo+IbfXc9oZPdF7nERZ+N9otjZqb+W+FmYoewSVMuSkFiNGbQBdjXa9B8RS7Vk1f0kPaj8db8/7hBl0M1VOqY38yEE3ht2CRT8kP1ed5i39xs/255/05KkDiBJuPMsG47/kk0Zam1NomG2te9IrJtKwvqCOrAsLSdI+sEyU2xTbWQBcIF9vDlWH8tt95RSERvXB0pZSEUVE6AiYR0SCO8I1sAAAAA==",
    "services": [],
-   "scanned": "2026-12-29",
-   "cert": "814af59346c515a705820d097cfc1061d0008a0e5f3b9784621ac984e6ceb0f9",
-   "other": "ניגון",
-   "kinds": [
-    "Music to stream"
-   ],
-   "more": [
-    "Over 2,000 singers",
-    "A Kol Isha filter, which you have to turn on in the settings",
-    "Shuffle, repeat and a sleep timer",
-    "An account is only needed to keep songs on several devices"
-   ],
-   "notes": [
-    "Turn on its Kol Isha filter in the settings"
-   ],
-   "released": "2026-12-29",
-   "news": [
-    "Links to play.sh774.uk (shared links and the email sign-in link) now open in the app."
-   ]
+   "scanned": "2026-12-30",
+   "cert": "814af59346c515a705820d097cfc1061d0008a0e5f3b9784621ac984e6ceb0f9"
   },
   {
    "id": "yiddish24",
@@ -3954,8 +3954,6 @@
    "maker": "Vibe-coder-12",
    "section": "Tools",
    "about": "This store. No browser, links or adverts.",
-   "keypad": true,
-   "released": "2026-12-30",
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/apk-latest/KosherApps.apk",
    "package": "org.kosherapps",
    "code": 227,
@@ -3981,7 +3979,9 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-30",
-   "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1"
+   "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1",
+   "keypad": true,
+   "released": "2026-12-30"
   },
   {
    "id": "mahasrot",
@@ -4803,20 +4803,9 @@
   {
    "id": "baksimha-siddur",
    "name": "Siddur",
-   "other": "סידור",
    "maker": "baksimha",
    "section": "Siddur and Tehillim",
-   "kinds": [
-    "Siddurim"
-   ],
    "about": "Siddur in Nusach Sefard, Ashkenaz and Edot HaMizrach that automatically shows what is added each day. Works offline.",
-   "more": [
-    "Tehillim and haftaros",
-    "The day's Mishna Berura",
-    "Zmanim for your location",
-    "Can silence the phone for davening"
-   ],
-   "released": "2026-12-30",
    "url": "https://github.com/baksimha/siddur/releases/download/build-163/siddur-3.38.7.apk",
    "package": "com.baksimha.siddur",
    "code": 94,
@@ -4840,7 +4829,18 @@
    "icon": "UklGRrwEAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSJIBAAABkKNtkyI3f3WtLiAz2zHDHUShmelEuoGZmWJBZGamWDxyPFX1i7FCQ0RMAKZXACtOnOv6VHERV5+6zh5fDkAxaxFgz80Bpth/fQ8gMgsFWrtJhnksrnALkl2tgM6ogU0PSLdgimFO3l8HnYFi9y+6MVFzftsNnUbRUbFmsjWrDugUBVt+05iucXQzCgCRZZ9pTNj4cZkIUHCPNVOueQ8FinYakza2Q6XpGT0r51MVHKEzbecB4EFYXhYPsHKYkVdwaOUZOhN3nrlCy8x4oZeembP3CyOz4JeKyVeRXfC///98XWVXfWZkFvzcS8/M2XWOlpnx3ClGZsFTq4YYeQWHV+FxWF4WD4Fj9LychyDlKT0rj6cqinZaUmFsh6LgHuucjHdQAJFlH2kZGT80iwAo2FzR8jGObkbBZEXLEC0b43ALFFMrtr2neSZufLcdiukVy+6TbpFDmJP3l0ExUwUOPyFJM4/FFG5Gkk8PAoqZC1D2X+tjin3X9hdAMOsGgKWHOu++HFpMgy/udB5aCqCB6QFWUDggBAMAAPAUAJ0BKmAAYAA+USSQRCOiohY8lLg4BQSxB1wXoAO0vAf4D8gNpp5T+KH5R8k32g5HUzHVb+S/i3mS+yDxAOkB5gP1p/WP3nekA/TvrIvQT8rH9wPhQ/bH9a/ZIaIItz5gaTuYt49PoH2A90AMIYE3jMk1/6U/fB/PzZk5Z8qUuZ8ulmpHuaMjj1JlXwZjf/XRIGF+olrTHOYj77zDJ8gciXUdm44m0kZJJiWqAAAAAO3map2Fq3wD/ZyWp5GuBPWePcMveqN/ocE0E8wZqgzmqBaeJTECnR5rejxvZhg6W31dIVWWsfLyhRUpqa/XNwhTyLZCEeD1UvK3VRVRIZ+kehDgZbhAUvAeuPSBzNzwVlohPCLUMjHdPA7kW5HiY+calekHgaT+SD6gYkq/A4u8m4lsEkVkoYx+Qo4CVxC2PKLHjjNVXr2vr5236W0KIVQgcKlYHkIAO8LAAcDJ3GXeO471ujjzmpmhR1SAKvI1RSr2/vdhJ07A65Ca0NcgArFF2pq9+fxJJmoFss6RTtaEXj7/h+uZdwabsQtYtdPWkNQuWn5lVY9NnjNplaGtP0fNmeEN+xiqEcjd+MugDzHoclVAvOBe2/GRdmQIuwKAA26gpQuS9xagbWi9S28NwHdFjqdHXI+47qdGmsxQUZigozE8hrMDfNRwPdb3lySIIQa7CgZjjTZmBdQfcyUGjfOZEIIKb68/dnuRVWiG0hpLBbPeQj86TGkPyzF28XDFogNUYc3lYtFyyf636hUmZmUGiEUhT938L4EV0VZvLLCmA4dklCHSLFsL6YGdZXG+9OmzDBk+MoBzAOmKEm6krr4Edkfa+6e/+PyqRTS3q+lzZj9o8cHd/SVcVv6qeUH7Kp1MmXvkm6CqaIyrOm7orOnOlCYrtVWxxsRIK9fW+jfKUXWd3IzGX+XFyQDIz0tfL8Wa/zcZeW+FlpgAQo4hrJLpKIDhHXhVLGnfmXammu6iuqfpbfBSh9TSDnZMnhIYXAceXLPwCRd9GCn3QzOyGgK4AAA=",
    "services": [],
    "scanned": "2026-12-30",
-   "cert": "076129cce8929aad07560e3a2975737311e34b05b83e3d4b1b2bca478a07acf0"
+   "cert": "076129cce8929aad07560e3a2975737311e34b05b83e3d4b1b2bca478a07acf0",
+   "other": "סידור",
+   "kinds": [
+    "Siddurim"
+   ],
+   "more": [
+    "Tehillim and haftaros",
+    "The day's Mishna Berura",
+    "Zmanim for your location",
+    "Can silence the phone for davening"
+   ],
+   "released": "2026-12-30"
   },
   {
    "id": "torah-daily",
@@ -8183,18 +8183,31 @@
   {
    "id": "az-kavanu",
    "name": "Az Kavanu",
+   "other": "אז קבענו",
    "maker": "joka-7",
    "section": "Torah and Shiurim",
+   "kinds": [
+    "Keeping track of learning"
+   ],
    "about": "Learning schedules: about 20 known cycles, or your own pace in any masechta. In English, Hebrew and French.",
-   "url": "https://github.com/joka-7/AzKavanu/releases/download/android-1.0.129/AzKavanu.apk",
+   "more": [
+    "Daf Yomi, Mishna Yomi, Rambam, Nach Yomi, Tehillim, Tanya and more",
+    "A Hebrew or English month with a tick for each day",
+    "Keeps its records in your own Google Drive if you want"
+   ],
+   "notes": [
+    "Its learning links open in a browser, if the phone has one"
+   ],
+   "released": "2026-12-30",
+   "url": "https://github.com/joka-7/AzKavanu/releases/download/android-1.0.130/AzKavanu.apk",
    "package": "app.kavanu",
-   "code": 129,
-   "version": "1.0.129",
+   "code": 130,
+   "version": "1.0.130",
    "min": 24,
    "target": 36,
    "abis": [],
-   "size": 10013405,
-   "sha256": "74e5306d57143efc50fb5cdd368d61d10ad0da27956c5f7965fd9d7b29156ad5",
+   "size": 9717605,
+   "sha256": "a9a0c4bbbef0d5f8fb24f34d9d6692dd035421ddbb5a4fe239b8044acdfc47db",
    "permissions": [
     "ACCESS_ADSERVICES_AD_ID",
     "ACCESS_ADSERVICES_ATTRIBUTION",
@@ -8215,21 +8228,8 @@
     "Facebook"
    ],
    "services": [],
-   "scanned": "2026-12-29",
-   "cert": "beb6520490f4999834f9f3920c2a7f82efed7d3f7a6c4aa68d3feb89bf7afcac",
-   "other": "אז קבענו",
-   "kinds": [
-    "Keeping track of learning"
-   ],
-   "more": [
-    "Daf Yomi, Mishna Yomi, Rambam, Nach Yomi, Tehillim, Tanya and more",
-    "A Hebrew or English month with a tick for each day",
-    "Keeps its records in your own Google Drive if you want"
-   ],
-   "notes": [
-    "Its learning links open in a browser, if the phone has one"
-   ],
-   "released": "2026-12-29"
+   "scanned": "2026-12-30",
+   "cert": "beb6520490f4999834f9f3920c2a7f82efed7d3f7a6c4aa68d3feb89bf7afcac"
   },
   {
    "id": "zing",
@@ -10276,31 +10276,9 @@
   {
    "id": "shomer-calendar",
    "name": "Shomer Calendar",
-   "other": "אידישער לוח",
    "maker": "Shomer-TCL",
    "section": "Zmanim and Luach",
-   "kinds": [
-    "Hebrew calendars"
-   ],
    "about": "A Jewish calendar in Yiddish for keypad flip phones, first made for the TCL Flip 2. Does not use the internet.",
-   "more": [
-    "Hebrew dates, parsha and Yomim Tovim",
-    "Zmanim",
-    "Your own events, also in the phone's calendar"
-   ],
-   "credit": "Built on Yiddish Calendar by UsherK62",
-   "keypad": true,
-   "phones": [
-    "TCL Flip 2"
-   ],
-   "released": "2026-12-30",
-   "news": [
-    "Offline Hebrew and Gregorian calendar for keypad phones with Jewish dates, holidays, zmanim and recurring events. Supports English, Hebrew and Yiddish independently, saved...",
-    "Rebuilt all three languages as independent interfaces, with consistent date and calendar terminology, localized dialogs and Help.",
-    "Yiddish Save uses the familiar English label.",
-    "Language, calendar type and grid direction are independent choices.",
-    "Added offline Daf Yomi and Dirshu Amud Yomi with exact daf and page side from validated Hebcal schedule data; each can be shown or hidden separately."
-   ],
    "url": "https://github.com/Shomer-TCL/Yiddish-Calendar-for-TCL/releases/download/v0.1.6/shomer-calendar-0.1.6.apk",
    "package": "com.shomer.calendar",
    "code": 7,
@@ -10320,7 +10298,29 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-30",
-   "cert": "10e9ff9c5eab7e2a12b56eb0a92a012848c3e1953c7ae1a9941cdde2809e3eda"
+   "cert": "10e9ff9c5eab7e2a12b56eb0a92a012848c3e1953c7ae1a9941cdde2809e3eda",
+   "other": "אידישער לוח",
+   "kinds": [
+    "Hebrew calendars"
+   ],
+   "more": [
+    "Hebrew dates, parsha and Yomim Tovim",
+    "Zmanim",
+    "Your own events, also in the phone's calendar"
+   ],
+   "credit": "Built on Yiddish Calendar by UsherK62",
+   "keypad": true,
+   "phones": [
+    "TCL Flip 2"
+   ],
+   "released": "2026-12-30",
+   "news": [
+    "Offline Hebrew and Gregorian calendar for keypad phones with Jewish dates, holidays, zmanim and recurring events. Supports English, Hebrew and Yiddish independently, saved...",
+    "Rebuilt all three languages as independent interfaces, with consistent date and calendar terminology, localized dialogs and Help.",
+    "Yiddish Save uses the familiar English label.",
+    "Language, calendar type and grid direction are independent choices.",
+    "Added offline Daf Yomi and Dirshu Amud Yomi with exact daf and page side from validated Hebcal schedule data; each can be shown or hidden separately."
+   ]
   },
   {
    "id": "nagan",
