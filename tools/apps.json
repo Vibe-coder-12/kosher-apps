@@ -432,26 +432,6 @@
    "url": "https://github.com/rimon5624/yoman-yehudi-app/releases/latest/download/yoman-yehudi.apk"
   },
   {
-   "id": "kiddush-levana",
-   "name": "Luach HaZmanim",
-   "other": "קידוש לבנה",
-   "maker": "261Hz",
-   "section": "Zmanim and Luach",
-   "kinds": [
-    "Zmanim",
-    "Hebrew calendars"
-   ],
-   "about": "Zmanim, the moon and the Hebrew calendar. Shows the times for Kiddush Levana and when the moon should be visible.",
-   "more": [
-    "The chance of seeing the moon each night, based on several weather forecasts",
-    "The molad, and the earliest and latest times",
-    "Shows how each number was calculated"
-   ],
-   "package": "com.kiddushlevana.predictor",
-   "cert": "29cc0a6ad63c0e279f391d9b4747bc0474b8a3a3a7995d8e9946b9cba35cdda7",
-   "url": "https://github.com/261Hz/Kiddush-Levana/releases/download/latest-build/kiddush-levana.apk"
-  },
-  {
    "id": "shul-widget",
    "name": "Shul Widget",
    "maker": "Shalom Karr",
