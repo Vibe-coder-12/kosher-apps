@@ -977,13 +977,24 @@
   {
    "id": "kiddush-levana",
    "name": "Luach HaZmanim",
+   "other": "קידוש לבנה",
    "maker": "261Hz",
    "section": "Zmanim and Luach",
+   "kinds": [
+    "Zmanim",
+    "Hebrew calendars"
+   ],
    "about": "Zmanim, the moon and the Hebrew calendar. Shows the times for Kiddush Levana and when the moon should be visible.",
+   "more": [
+    "The chance of seeing the moon each night, based on several weather forecasts",
+    "The molad, and the earliest and latest times",
+    "Shows how each number was calculated"
+   ],
+   "released": "2026-12-17",
    "url": "https://github.com/261Hz/Kiddush-Levana/releases/download/latest-build/kiddush-levana.apk",
    "package": "com.kiddushlevana.predictor",
-   "code": 298,
-   "version": "1.0.298",
+   "code": 300,
+   "version": "1.0.300",
    "min": 26,
    "target": 37,
    "abis": [
@@ -992,8 +1003,8 @@
     "x86",
     "x86_64"
    ],
-   "size": 13473449,
-   "sha256": "6c20c814b05ae6d7902e053d53f11db5d57d5cdedf16d6f5413413bbb5c30bcc",
+   "size": 20348693,
+   "sha256": "b1f234a790ebdf75fdc13d00c7a4b04e9760bcfb1b87a9569eabd3987720fd8e",
    "permissions": [
     "ACCESS_BACKGROUND_LOCATION",
     "ACCESS_COARSE_LOCATION",
@@ -1021,18 +1032,7 @@
    "icon": "UklGRvQDAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSFABAAABkGPbtmlbc+O90AhtuwwvdmXwbf+QlbFZARsX6cGan4/zWxGhsG3bxkq62wMaX4DPcQGomjt1vUzjlmJ8dvnoXBUQHVbHAwMHH1CGByvtgF9VEVV7EtKy3LZelmdGllcqEFZRwNhtMjXKYCl5dQxxlVwsMOEnpAaFqS8iYo7MKMdnET57baiQCSaZszAEDxeq7lMyyYz3q4KL2MeUoqTch+h6k8xUZVnS63DoU6/bHULVE5qujE+qZphTmJwz55gpK+O5G+rNjTJNWcYy5TH9lOe///oDXD8+/+rPadrj5+fV6zIXT6rXlQ7NqU+mq56ZCac9q8F27brkClxzOTfZPi/Uu4gl5brwEqILlXdUI+PVSu/gMVxgrpmFdngAHlMFWV+B/8K4MCXpi3g3hQB8HpK+jotdqxtH9Hwpr1cqEKR9NU2r+GoUfUEHp1f1BQFWUDggfgIAAHAOAJ0BKmAAYAA+USaQRaOiIZOc/Lg4BQS0gGnewHOLfcq7ffX0FfBXXHWyaZv+tXnf+nfYE/WPfQCPo/T0LSo7TwZH1P2jQ7eN5tCzMbP8qvXfjN9jW845a8AIwm4Wf+qIk+TlBafjn+StjOuoBWBzuJytmn1/C0yIQgAA/v86fsilfj8FZwrJxcXVz7MIAVjxogzwxzl3AQxXueb3ljeQP0hafiG0/EU4SGu6NCPYjAt8Ovc33EOiV2wufQdpoCLUkB5jzxD2/XgZo9C5GRHyLLdOPYWDqGFJgdH9JiMTfuDLzj4D9Z82ZtBsAuTGFjap0fZkrEs7LIpheUSrrNI0pp/2w7G10iyHBJR/mxhD6oht77ew1+Adsbvx+D4WpyCFKiUgUiArxjem5RW+uhFMxpA46EsPT99Edc+Vtx2GcL8ay+t9Sf8zLcytrZsPtBM2ot6W+FYd2vGXVvvl3ZhDc2VCYYP/Kv0Ieeq0HYtbqNcTIrrHlCsOiYQ5Vg9AnJVo/+LVGt5meBGCqRNcqQ2/rcvS2HelYaFMs7qi9K7cXe97yrD1oBQIPjWVxvQCn1vDFl3FL94fm4OLJgNFP7UArkoZUHSE3SYbANtx2CIjb7LF/4uGKyxlLogHpDBIsjRUQlmEgkZeypwowchX44r3z8cm5YVnQJzDFTeh3ABtAP2YI6o07PBDVzszXsPLV+lHUwgTOL8XP5Tbf0e+Kbvg4aY7CPEqYMmBy/2Cye4pzm2HK4n2aHKkNm5pQ9/ircfxYbNuCCa3p62q/b9vOpf4Aa/6Q2AUo58ehP8kxWY+sbJk3/EgWyeye9QAj+fPl8+YYLdhvXyrEJZcj8gA",
    "services": [],
    "scanned": "2026-12-30",
-   "cert": "29cc0a6ad63c0e279f391d9b4747bc0474b8a3a3a7995d8e9946b9cba35cdda7",
-   "other": "קידוש לבנה",
-   "kinds": [
-    "Zmanim",
-    "Hebrew calendars"
-   ],
-   "more": [
-    "The chance of seeing the moon each night, based on several weather forecasts",
-    "The molad, and the earliest and latest times",
-    "Shows how each number was calculated"
-   ],
-   "released": "2026-12-17"
+   "cert": "29cc0a6ad63c0e279f391d9b4747bc0474b8a3a3a7995d8e9946b9cba35cdda7"
   },
   {
    "id": "shul-widget",
@@ -12784,23 +12784,17 @@
     "Kyocera DuraXV Extreme"
    ],
    "released": "2026-12-17",
-   "url": "https://github.com/SimFone/MatChat/releases/download/v0.2.5-touch1/app-universal-release.apk",
+   "url": "https://github.com/SimFone/MatChat/releases/download/v0.2.5-touch1/app-arm64-v8a-release.apk",
    "package": "org.matchat.client",
    "code": 14,
    "version": "0.2.5-touch1",
    "min": 24,
    "target": 35,
    "abis": [
-    "arm64-v8a",
-    "armeabi",
-    "armeabi-v7a",
-    "mips",
-    "mips64",
-    "x86",
-    "x86_64"
+    "arm64-v8a"
    ],
-   "size": 300187984,
-   "sha256": "1eadccaff7a48544daf2f20f88eb577810cb727dcaba3edd9454f009c8021c60",
+   "size": 79248797,
+   "sha256": "35079b13220334a11990f3c3528a4d5a9e2fd5293e53f9122fbd3c07e8ae09c3",
    "permissions": [
     "ACCESS_NETWORK_STATE",
     "BLUETOOTH",
@@ -12831,6 +12825,18 @@
    ],
    "scanned": "2026-12-30",
    "cert": "f76df7253e87b8239e157773bc512cb43801211ec87095c3bad5d80dfeb7b127",
+   "second": {
+    "code": 14,
+    "version": "0.2.5-touch1",
+    "min": 24,
+    "target": 35,
+    "abis": [
+     "armeabi-v7a"
+    ],
+    "size": 52202915,
+    "sha256": "c59c0c842be55f418ebe7b39683401a5cde466e60703ca94139141a8ff800ee4",
+    "url": "https://github.com/SimFone/MatChat/releases/download/v0.2.5-touch1/app-armeabi-v7a-release.apk"
+   },
    "added": "2026-12-30"
   },
   {
