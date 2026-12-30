@@ -5756,7 +5756,8 @@
    "keypad": true,
    "prerelease": true,
    "repo": "SimFone/MatChat",
-   "file": "app-universal-release\\.apk"
+   "file": "app-universal-release\\.apk",
+   "url": "https://github.com/SimFone/MatChat/releases/download/v0.2.4-M4/app-universal-release.apk"
   },
   {
    "id": "fiero-nav",
