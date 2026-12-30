@@ -84,6 +84,8 @@ def check(tools, body, author):
     lines = [f"- **File:** {clean(file['name'])}, version {clean(got['version'], 30)}, {got['size'] / 1e6:.1f} MB",
              f"- **Installs on:** phones with Android API {got['min']} or newer" + (f" ({clean(', '.join(got['abis']))})" if got['abis'] else ''),
              '- **Viruses and spyware:** nothing found' + (' (the file is too large to be scanned to the end)' if partly else ''),
+             '- **Icon:** ' + ('found' if got['icon'] else 'none that the store can show. If you are the developer, please put a picture (PNG, 96 pixels or more) '
+                               'as the app icon into your next version. Without it the store shows the first letter of the name'),
              '- **Can use:** ' + (', '.join(wants) or 'nothing special'),
              '- **Code for adverts:** ' + (clean(', '.join(told['ads'])) or 'none found'),
              '- **Code that counts its use:** ' + (clean(', '.join(told['counts'])) or 'none found'),

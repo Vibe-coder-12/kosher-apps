@@ -8,7 +8,7 @@ package name and the signing certificate written in apps.json; otherwise the old
 problem is printed. An app without "cert" is not added: its details are printed, to be checked and
 written in by hand. GH_TOKEN is used to ask GitHub for the newest release ("repo" + "file"; without the token, "url", the last one known).
 "file2" and "url2": a second file of the same version, for phones with another kind of processor.
-With Pillow installed, the icons are made smaller.
+With Pillow installed, the icons are made smaller. With rsvg-convert, icons that are only a drawing are made into a picture (draw_icon.py).
 With SCAN set (as on GitHub), every new file is looked at by scan.py first, and what was not scanned before is
 downloaded for it. A harmful file does not come into the list; if it was in it already, the app is taken out and
 written under "harmful", so that the store warns whoever has it. "--again": all are downloaded and scanned anew.
@@ -24,6 +24,7 @@ except ImportError:
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import scan
+from draw_icon import draw
 
 SCAN, AGAIN = bool(os.environ.get('SCAN')), '--again' in sys.argv
 OWN = '--own' in sys.argv        # only the store itself, right after a new version of it: quicker
@@ -141,7 +142,7 @@ def png_size(b):
 
 
 def icon(tools, apk, badging):
-    """The app's own icon as a small picture, or None if it only has a drawing."""
+    """The app's own icon as a small picture; made from its drawing if it has only that. None if there is none, or it can't be drawn."""
     names = re.findall(r"application-icon-\d+:'([^']+)'", badging)
     with zipfile.ZipFile(apk) as z:
         have = set(z.namelist())
@@ -158,7 +159,11 @@ def icon(tools, apk, badging):
                 good.append((png_size(b) or len(b) / 60, b))    # webp: a guess by its length
     good = [g for g in good if len(g[1]) <= MOST_ICON]
     if not good:
-        return None
+        try:
+            return base64.b64encode(draw(tools, apk)).decode()
+        except Exception as e:      # an app without an icon is still an app
+            print(f'{Path(apk).stem}: no icon: {e}', file=sys.stderr)
+            return None
     big = [g for g in good if g[0] >= ICON]
     return base64.b64encode((min if big else max)(big or good, key=lambda g: g[0])[1]).decode()
 
@@ -176,7 +181,7 @@ def smaller(icon):
 
 
 def own_icon(app, got):
-    """tools/icons has the icons of apps that hold only a drawing."""
+    """tools/icons has icons made by hand; they come before the app's own."""
     drawn = HERE / 'icons' / (app['id'] + '.png')
     if drawn.exists():
         got['icon'] = base64.b64encode(drawn.read_bytes()).decode()
@@ -373,6 +378,8 @@ def main():
     for _, problem in made:
         if problem:
             print(problem)
+    if bare := [a['id'] for a, _ in made if a and 'sha256' in a and not a.get('icon')]:
+        print('without an icon:', ', '.join(bare))
     long_ago = (datetime.date.today() - datetime.timedelta(NEW_DAYS)).isoformat()
     for a, _ in made:       # the day it came into the store; without it, it is not in the store's New list
         if a and a['id'] not in old:
