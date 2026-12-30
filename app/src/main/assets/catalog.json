@@ -581,21 +581,9 @@
   {
    "id": "minyanim-krovim",
    "name": "Minyanim Krovim",
-   "other": "מניינים קרובים",
    "maker": "Yair Daniel",
    "section": "Siddur and Tehillim",
-   "kinds": [
-    "Minyanim and shuls"
-   ],
    "about": "Shows which minyan starts next, with zmanim and reminders, from a list of minyanim that you load into it. In Hebrew.",
-   "more": [
-    "How long is left until the next minyan, or since the last one began",
-    "Search by town or neighbourhood, and choose how far around it to look",
-    "Any day of the week, and Shabbos",
-    "Zmanim with alerts"
-   ],
-   "keypad": true,
-   "released": "2026-12-30",
    "url": "https://github.com/YairDaniel11/minyanim-krovim/releases/download/build-63/minyanim-krovim-1.32-release.apk",
    "package": "com.meir.minyanimkrovim",
    "code": 63,
@@ -622,7 +610,19 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-30",
-   "cert": "07084dee33c9622565620434d920025ed46b97d0bcc95c7a2cefd42c940c04a9"
+   "cert": "07084dee33c9622565620434d920025ed46b97d0bcc95c7a2cefd42c940c04a9",
+   "other": "מניינים קרובים",
+   "kinds": [
+    "Minyanim and shuls"
+   ],
+   "more": [
+    "How long is left until the next minyan, or since the last one began",
+    "Search by town or neighbourhood, and choose how far around it to look",
+    "Any day of the week, and Shabbos",
+    "Zmanim with alerts"
+   ],
+   "keypad": true,
+   "released": "2026-12-30"
   },
   {
    "id": "imrei-pi",
@@ -977,13 +977,24 @@
   {
    "id": "kiddush-levana",
    "name": "Luach HaZmanim",
+   "other": "קידוש לבנה",
    "maker": "261Hz",
    "section": "Zmanim and Luach",
+   "kinds": [
+    "Zmanim",
+    "Hebrew calendars"
+   ],
    "about": "Zmanim, the moon and the Hebrew calendar. Shows the times for Kiddush Levana and when the moon should be visible.",
+   "more": [
+    "The chance of seeing the moon each night, based on several weather forecasts",
+    "The molad, and the earliest and latest times",
+    "Shows how each number was calculated"
+   ],
+   "released": "2026-12-17",
    "url": "https://github.com/261Hz/Kiddush-Levana/releases/download/latest-build/kiddush-levana.apk",
    "package": "com.kiddushlevana.predictor",
-   "code": 297,
-   "version": "1.0.297",
+   "code": 298,
+   "version": "1.0.298",
    "min": 26,
    "target": 37,
    "abis": [
@@ -992,8 +1003,8 @@
     "x86",
     "x86_64"
    ],
-   "size": 13472913,
-   "sha256": "44a94ff0f888e2639b05e1944ba4a5ec9ebfc82c6c40df2a370930117dc5e39b",
+   "size": 13473449,
+   "sha256": "6c20c814b05ae6d7902e053d53f11db5d57d5cdedf16d6f5413413bbb5c30bcc",
    "permissions": [
     "ACCESS_BACKGROUND_LOCATION",
     "ACCESS_COARSE_LOCATION",
@@ -1021,18 +1032,7 @@
    "icon": "UklGRvQDAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSFABAAABkGPbtmlbc+O90AhtuwwvdmXwbf+QlbFZARsX6cGan4/zWxGhsG3bxkq62wMaX4DPcQGomjt1vUzjlmJ8dvnoXBUQHVbHAwMHH1CGByvtgF9VEVV7EtKy3LZelmdGllcqEFZRwNhtMjXKYCl5dQxxlVwsMOEnpAaFqS8iYo7MKMdnET57baiQCSaZszAEDxeq7lMyyYz3q4KL2MeUoqTch+h6k8xUZVnS63DoU6/bHULVE5qujE+qZphTmJwz55gpK+O5G+rNjTJNWcYy5TH9lOe///oDXD8+/+rPadrj5+fV6zIXT6rXlQ7NqU+mq56ZCac9q8F27brkClxzOTfZPi/Uu4gl5brwEqILlXdUI+PVSu/gMVxgrpmFdngAHlMFWV+B/8K4MCXpi3g3hQB8HpK+jotdqxtH9Hwpr1cqEKR9NU2r+GoUfUEHp1f1BQFWUDggfgIAAHAOAJ0BKmAAYAA+USaQRaOiIZOc/Lg4BQS0gGnewHOLfcq7ffX0FfBXXHWyaZv+tXnf+nfYE/WPfQCPo/T0LSo7TwZH1P2jQ7eN5tCzMbP8qvXfjN9jW845a8AIwm4Wf+qIk+TlBafjn+StjOuoBWBzuJytmn1/C0yIQgAA/v86fsilfj8FZwrJxcXVz7MIAVjxogzwxzl3AQxXueb3ljeQP0hafiG0/EU4SGu6NCPYjAt8Ovc33EOiV2wufQdpoCLUkB5jzxD2/XgZo9C5GRHyLLdOPYWDqGFJgdH9JiMTfuDLzj4D9Z82ZtBsAuTGFjap0fZkrEs7LIpheUSrrNI0pp/2w7G10iyHBJR/mxhD6oht77ew1+Adsbvx+D4WpyCFKiUgUiArxjem5RW+uhFMxpA46EsPT99Edc+Vtx2GcL8ay+t9Sf8zLcytrZsPtBM2ot6W+FYd2vGXVvvl3ZhDc2VCYYP/Kv0Ieeq0HYtbqNcTIrrHlCsOiYQ5Vg9AnJVo/+LVGt5meBGCqRNcqQ2/rcvS2HelYaFMs7qi9K7cXe97yrD1oBQIPjWVxvQCn1vDFl3FL94fm4OLJgNFP7UArkoZUHSE3SYbANtx2CIjb7LF/4uGKyxlLogHpDBIsjRUQlmEgkZeypwowchX44r3z8cm5YVnQJzDFTeh3ABtAP2YI6o07PBDVzszXsPLV+lHUwgTOL8XP5Tbf0e+Kbvg4aY7CPEqYMmBy/2Cye4pzm2HK4n2aHKkNm5pQ9/ircfxYbNuCCa3p62q/b9vOpf4Aa/6Q2AUo58ehP8kxWY+sbJk3/EgWyeye9QAj+fPl8+YYLdhvXyrEJZcj8gA",
    "services": [],
    "scanned": "2026-12-30",
-   "cert": "29cc0a6ad63c0e279f391d9b4747bc0474b8a3a3a7995d8e9946b9cba35cdda7",
-   "other": "קידוש לבנה",
-   "kinds": [
-    "Zmanim",
-    "Hebrew calendars"
-   ],
-   "more": [
-    "The chance of seeing the moon each night, based on several weather forecasts",
-    "The molad, and the earliest and latest times",
-    "Shows how each number was calculated"
-   ],
-   "released": "2026-12-17"
+   "cert": "29cc0a6ad63c0e279f391d9b4747bc0474b8a3a3a7995d8e9946b9cba35cdda7"
   },
   {
    "id": "shul-widget",
@@ -6853,16 +6853,7 @@
    "name": "YoMessages",
    "maker": "yodiidev",
    "section": "Phone and Keyboard",
-   "kinds": [
-    "Messages and mail"
-   ],
    "about": "A messaging app in the style of Google Messages, with d-pad navigation for keypad phones.",
-   "more": [
-    "In-app MMS download, so phones that cannot receive voice notes can still get them",
-    "In-app updates"
-   ],
-   "keypad": true,
-   "released": "2026-12-30",
    "url": "https://github.com/yodiidev/YoMessages-2/releases/download/v260/YoMessages_260.apk",
    "package": "com.mycompany.myapp",
    "code": 260,
@@ -6909,6 +6900,15 @@
    "services": [],
    "scanned": "2026-12-30",
    "cert": "876f7c02529fc8f371c3e86407381aa7d19b44411f599297936acd63cee250bc",
+   "kinds": [
+    "Messages and mail"
+   ],
+   "more": [
+    "In-app MMS download, so phones that cannot receive voice notes can still get them",
+    "In-app updates"
+   ],
+   "keypad": true,
+   "released": "2026-12-30",
    "added": "2026-12-30"
   },
   {
