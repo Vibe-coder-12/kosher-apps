@@ -975,66 +975,6 @@
    "released": "2026-12-27"
   },
   {
-   "id": "kiddush-levana",
-   "name": "Luach HaZmanim",
-   "other": "קידוש לבנה",
-   "maker": "261Hz",
-   "section": "Zmanim and Luach",
-   "kinds": [
-    "Zmanim",
-    "Hebrew calendars"
-   ],
-   "about": "Zmanim, the moon and the Hebrew calendar. Shows the times for Kiddush Levana and when the moon should be visible.",
-   "more": [
-    "The chance of seeing the moon each night, based on several weather forecasts",
-    "The molad, and the earliest and latest times",
-    "Shows how each number was calculated"
-   ],
-   "url": "https://github.com/261Hz/Kiddush-Levana/releases/download/latest-build/kiddush-levana.apk",
-   "package": "com.kiddushlevana.predictor",
-   "code": 300,
-   "version": "1.0.300",
-   "min": 26,
-   "target": 37,
-   "abis": [
-    "arm64-v8a",
-    "armeabi-v7a",
-    "x86",
-    "x86_64"
-   ],
-   "size": 20348693,
-   "sha256": "b1f234a790ebdf75fdc13d00c7a4b04e9760bcfb1b87a9569eabd3987720fd8e",
-   "permissions": [
-    "ACCESS_BACKGROUND_LOCATION",
-    "ACCESS_COARSE_LOCATION",
-    "ACCESS_FINE_LOCATION",
-    "ACCESS_LOCATION_EXTRA_COMMANDS",
-    "ACCESS_NETWORK_STATE",
-    "CAMERA",
-    "FOREGROUND_SERVICE",
-    "FOREGROUND_SERVICE_LOCATION",
-    "FOREGROUND_SERVICE_SPECIAL_USE",
-    "INTERNET",
-    "MODIFY_AUDIO_SETTINGS",
-    "POST_NOTIFICATIONS",
-    "READ_CALENDAR",
-    "RECEIVE_BOOT_COMPLETED",
-    "RECORD_AUDIO",
-    "REQUEST_INSTALL_PACKAGES",
-    "SCHEDULE_EXACT_ALARM",
-    "UPDATE_PACKAGES_WITHOUT_USER_ACTION",
-    "USE_LOCATION_BUTTON",
-    "VIBRATE",
-    "WAKE_LOCK"
-   ],
-   "features": [],
-   "icon": "UklGRvQDAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSFABAAABkGPbtmlbc+O90AhtuwwvdmXwbf+QlbFZARsX6cGan4/zWxGhsG3bxkq62wMaX4DPcQGomjt1vUzjlmJ8dvnoXBUQHVbHAwMHH1CGByvtgF9VEVV7EtKy3LZelmdGllcqEFZRwNhtMjXKYCl5dQxxlVwsMOEnpAaFqS8iYo7MKMdnET57baiQCSaZszAEDxeq7lMyyYz3q4KL2MeUoqTch+h6k8xUZVnS63DoU6/bHULVE5qujE+qZphTmJwz55gpK+O5G+rNjTJNWcYy5TH9lOe///oDXD8+/+rPadrj5+fV6zIXT6rXlQ7NqU+mq56ZCac9q8F27brkClxzOTfZPi/Uu4gl5brwEqILlXdUI+PVSu/gMVxgrpmFdngAHlMFWV+B/8K4MCXpi3g3hQB8HpK+jotdqxtH9Hwpr1cqEKR9NU2r+GoUfUEHp1f1BQFWUDggfgIAAHAOAJ0BKmAAYAA+USaQRaOiIZOc/Lg4BQS0gGnewHOLfcq7ffX0FfBXXHWyaZv+tXnf+nfYE/WPfQCPo/T0LSo7TwZH1P2jQ7eN5tCzMbP8qvXfjN9jW845a8AIwm4Wf+qIk+TlBafjn+StjOuoBWBzuJytmn1/C0yIQgAA/v86fsilfj8FZwrJxcXVz7MIAVjxogzwxzl3AQxXueb3ljeQP0hafiG0/EU4SGu6NCPYjAt8Ovc33EOiV2wufQdpoCLUkB5jzxD2/XgZo9C5GRHyLLdOPYWDqGFJgdH9JiMTfuDLzj4D9Z82ZtBsAuTGFjap0fZkrEs7LIpheUSrrNI0pp/2w7G10iyHBJR/mxhD6oht77ew1+Adsbvx+D4WpyCFKiUgUiArxjem5RW+uhFMxpA46EsPT99Edc+Vtx2GcL8ay+t9Sf8zLcytrZsPtBM2ot6W+FYd2vGXVvvl3ZhDc2VCYYP/Kv0Ieeq0HYtbqNcTIrrHlCsOiYQ5Vg9AnJVo/+LVGt5meBGCqRNcqQ2/rcvS2HelYaFMs7qi9K7cXe97yrD1oBQIPjWVxvQCn1vDFl3FL94fm4OLJgNFP7UArkoZUHSE3SYbANtx2CIjb7LF/4uGKyxlLogHpDBIsjRUQlmEgkZeypwowchX44r3z8cm5YVnQJzDFTeh3ABtAP2YI6o07PBDVzszXsPLV+lHUwgTOL8XP5Tbf0e+Kbvg4aY7CPEqYMmBy/2Cye4pzm2HK4n2aHKkNm5pQ9/ircfxYbNuCCa3p62q/b9vOpf4Aa/6Q2AUo58ehP8kxWY+sbJk3/EgWyeye9QAj+fPl8+YYLdhvXyrEJZcj8gA",
-   "services": [],
-   "scanned": "2026-12-30",
-   "cert": "29cc0a6ad63c0e279f391d9b4747bc0474b8a3a3a7995d8e9946b9cba35cdda7",
-   "released": "2026-12-17"
-  },
-  {
    "id": "shul-widget",
    "name": "Shul Widget",
    "maker": "Shalom Karr",
@@ -2032,18 +1972,7 @@
    "name": "Kosher Audio",
    "maker": "Vibe-coder-12",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Shiurim"
-   ],
    "about": "Hundreds of series of heimish shiurim and podcasts, with search, favorites and downloads. No pictures, video or links.",
-   "more": [
-    "Over 370 series and 170,000 recordings",
-    "Search by speaker, series or title, also with different spellings",
-    "Continues from where you left off",
-    "Save recordings to listen offline"
-   ],
-   "keypad": true,
-   "released": "2026-12-30",
    "url": "https://github.com/Vibe-coder-12/kosher-audio/releases/download/apk-latest/KosherAudio.apk",
    "package": "org.kosheraudio",
    "code": 202,
@@ -2065,7 +1994,18 @@
    "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAAAwFBMVEUTRTzqujD+/v5LZDgoUToTRTvXsDEGPTf2wC8AAAAVSULKqDKKhjWEnplvdzeumTPe5ePi5+UAVVUSRDsjTjumubUHPj0SRTuekDQTRTwTRTu9oTNYe3R2k44sWVDP2dcORytpiYORqKQURTpgbzhig32IoZy3xsNFbGR+gDY1YFhAXjmdsq4APx8ASEg/aGBegHoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACgpEt4AAAAQHRSTlP+/////9f///8A//////////8Db///CUf/jLb//////wn//z3///////////8IB///AAAAAAAAAAAAAAAAAAAAHSCWVgAABDpJREFUeJztmmubqiAQgCk0TFyoLavd7u39ci7//9edAUQxFbDo09l5nj6kMC8zjDA6oLGQ+/H4sHx4jAPJ48PyIJWCIKV/MYtRUIlnC0VAUv8SpWH1I1C4lAQALMYzdY3Abx5dKXPQQ5S+GagGwP14lir1OKOUjq4UUJFhOVaUzkA5Ev6RgukgmFCsdIKX0HihpneVwI0khHapaKWmegEuUg7i4jJnOIAwLgi8cBI6xFr/GpfTc42ADrzWNsQH9CSuMdDPUQDtWsCIhAl9T+hB/If5peG0mxof0GNhAA44flCJwYRnUPmIxBSshIMCC0yDmIVYAmjhMNewSvFoy5SPJGBO3R6C2xFmmRSGI+SKCOGjEhCNAGDXHjEOo0gKgb6cRXYGAEaRHwDimg+Ss4cc/nNsQ3gDCGKdixRl3QhvAKaWBSqh3f08AZlracuuAZDIHL6YWym1VTehUaubfAAi1CrtPMNiuxKbHs64yWgNcQ8AeTaGKaKy1ENE3BrGPbcQ3IBq/ElbtIjoSiw2uAGVf7L2YCRGBDQJToC4KGXUvYoQXDaKegN40bUjSApCpB/CxmrsAJBM+TdZd2tXsi4afpyNwwGI9Phd+uXeJeXMSQ4ATzpc25RispIzJ9kBOoJ89tEynBsqLABlQJJ57dPFfCWrWmsroJiB0dxHfxXRNX/aAORDDclnn5btWdIMJKsFtJcBsPyNmiFnAygPec6ANKF4akwfWQCFxfY8oC4qkGo+tVmgYqhPLjmnjUfBBqDtq4tNeGMSLAAVdT2moJwE88G3AZoOdQJYY5YtANz25Duk2acboNcW2z7QsCBqrF2dAEgZVGOZ4voJpMWqT1b16QLoZ+aCpaIeGt2AQSlgsP11oLhr5k8egCrdwWn+luen7WbX8voJV3ab7SmHJmkF8LHABAwL2ecvO5NByO4l3+u7VwAmw1Km33+qzO49r24MJ1cApkNT8p3sTXZ57fI0GGA4PIom27OLIQHDLSHn+sMCXgl5vSngjpC7/x7ArgMwFwB9Da4BDL6QC6Dz3osAxrbfDZgXGf8g8QfoHnzuAYCXb/XxtI8F6pMpM5RYc1OkPuIic7HrBkxS3d47N9XiDWiRH8AP4AfwAwgG8FxNLwag983muD29TdoBk7fT9rjZvLd29QPor/mfL/m0DpjmL5/I9rG/x8dxRUqP+wqwP6auIkJPgGCgv3uV2e03HvWk/gCB+BYWnLzKVZcAAAEBk/q9uZkA5FFi6Su1EosA9Hmv9wKYRSLxZhm8zMXVG2csC3Uicer15cApslCHZaHu5qVGWSx9DlssJbJYilWx9Jcs94pyNQ1X7qVlufd3rWC9DlOwXpd5tihY65I7v1XJvTw0wGwFs54InWfLQwO3PvYgDoYEPrihw7E4uCGPnsThj57E5dGTGx2eOVSHZ+RJnUXY4z8LffznH6VvVexTbIYWAAAAAElFTkSuQmCC",
    "services": [],
    "scanned": "2026-12-30",
-   "cert": "319cb5010aae919d0ac49a772d40a1a5865d17ef61d0a35813c3b08a085ef6d0"
+   "cert": "319cb5010aae919d0ac49a772d40a1a5865d17ef61d0a35813c3b08a085ef6d0",
+   "kinds": [
+    "Shiurim"
+   ],
+   "more": [
+    "Over 370 series and 170,000 recordings",
+    "Search by speaker, series or title, also with different spellings",
+    "Continues from where you left off",
+    "Save recordings to listen offline"
+   ],
+   "keypad": true,
+   "released": "2026-12-30"
   },
   {
    "id": "siyum",
@@ -3417,18 +3357,7 @@
    "name": "Kosher Jewish News",
    "maker": "Vibe-coder-12",
    "section": "News and Radio",
-   "kinds": [
-    "News"
-   ],
    "about": "Headlines and whole articles from frum news sites in English and Hebrew, as plain text with a strict word filter. No pictures or links.",
-   "more": [
-    "Yeshiva World News, Matzav, VIN News, Kikar HaShabbat and HaMechadesh",
-    "Hebrew articles can be shown in English",
-    "Keeps the latest news, to read offline",
-    "New headlines every 15 minutes while it is open"
-   ],
-   "keypad": true,
-   "released": "2026-12-30",
    "url": "https://github.com/Vibe-coder-12/kosher-news/releases/download/apk-latest/KosherJewishNews.apk",
    "package": "org.koshernews.koshernews",
    "code": 1024100,
@@ -3449,24 +3378,25 @@
    "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAAAwFBMVEUac+j9/f7I1+sPbOartsUZc+gAAAAmeulCiuo2hOrl7fdUlu1upu+pyfONuPHY5/oOevibwvS40/ihrr7CytUZde0ade0AAP+6xNAadu4AVapgnu8adewAVf8Af78Aqv8A//99sPIAX+Qfb+8Zd+8Amf8kbdqCruigv+fI0NkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC9sBvrAAAAQHRSTlP+/////3MA////////////Df////8nygH/SwP/uwMEAwH//xCABQf///8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAJ3lqpwAABCVJREFUeJztmut2oyAQgEGqREVA2yRN0qbt3vf9X3BnwAsm1hCFH3tO57RJ1GQ+hrk4KiSz8gb/+nBIQ8hBg7Lz3iom5vV9n+n0hQSTlxQYegDAxzScdivpMTt2gGOmA46+k902e7UAnW134fWDbNEGAvOv4+gnRMPgyV7HmB8ru5/HPTmH9+8gafZG9t/j6cdJIjENQBNIFs0DKLt3omPqh1Alh7iAA3FdwFbJJCB1Aaysm2SpVIJMIVwAk3SVKD5BcABMrNNPaXLDArUWQMtrEwYAy1frp3IWsDHfafJFYqe3vg1QEAq+Qdm94LsNEA9Axbjd5Nx9cz7z7iPjed5HJiu9Ae1mAt/m8DNFclXgkaJURc5IA55kNcx2XsHOpHPr/YACYwIjl6DzYavIFT1hJIAnFRUMYq6B/w1bCFDGHydaIGADE8NZBbpPMGqkcFAI9iTdDxZZAPqEBeTGj4I2xpcEJg4VgoV5uVk6RYrWZpwGUEkpS3QIgyFTiMkKB0+x/Fz4gN8BKCWtW4BNIg6mgFupkOACwmv0jRgB5HVdnQEIQtEKBIhNWXICw5dUclqZSIL5EUlfHSwgkSgiZ34AW/16HxCITrALw4dydpICdlZjJ9O2dAvmB8BQslFk9hpgDkqhbIK3C46AxgUU3clhqHozUQQjLFsLqCqKYoPhqQwGooW3eSAmAdVtCxLIKg7jhEwurJc3GDmQZbANA2QcM1mNndwDkt4NnwKcWsStmE3n0EQtGgCbzwCqjzHWvzqxx5xDxI1HW009ALTK+RKx5wMfwCr5AnwBfNU8P1zLc0DA0+ME4PHpPwLQCf13TVEjjDSDRrvDo/n2AxS2ug3NdnumDQaAxgdrdHsSBGkL92393j6wZ5HugkeOtoIAqD0fQRdxnwH+AGX35HcacEeYyqGNuDYgSCbbvoM1HaoeDoVJtA+rN1fGHaPrt+cAgKI/3jYQlTvRU5n8cN8Uuc3lpQFz4p8H4y6cNTNKlwBQPSv7Hsy/DHoCTD/LJO3bQl8DfAEmMjEw24QuZ1QuApiRmy6d3TdDvoCyA3RZ9jFWszqTB0B35TFywvpMdgBu1ZszYDGgvfIdnc2mM7lYCOiqnlsrAjoZf9OW6yIWoL2o8ksGb4C99dGKsD1AHRIA8m1QmNu2JQkGkCfosk6DvgS3RelxVo7YXT8FBExn8t9wgMlMfgjYXa/P5OUyDwhwa3n2Zoi9D7hOVKe/6ruGoLf3uxteiRpueYV8QNHrT373OkcAbFWSxdJU1Z/KiHQfI4wAgR4SXdzWjP6YS8cFbGM/atTxH5budUyAzuAv9gPrY7RH+uABvSeZznQswBYXDeCyim0s/a924cZrlIUVw8INtOEc3NM/fhn97eIZXOqSBrRid7F4Jsv2Z3jZhln9kx62zvKffztKTY8Q1435AAAAAElFTkSuQmCC",
    "services": [],
    "scanned": "2026-12-30",
-   "cert": "63f7221a95420a8cbe78e53c096493bf7e07fec7c36546f506e4cc712883dfb6"
+   "cert": "63f7221a95420a8cbe78e53c096493bf7e07fec7c36546f506e4cc712883dfb6",
+   "kinds": [
+    "News"
+   ],
+   "more": [
+    "Yeshiva World News, Matzav, VIN News, Kikar HaShabbat and HaMechadesh",
+    "Hebrew articles can be shown in English",
+    "Keeps the latest news, to read offline",
+    "New headlines every 15 minutes while it is open"
+   ],
+   "keypad": true,
+   "released": "2026-12-30"
   },
   {
    "id": "kosher-world-news",
    "name": "Kosher World News",
    "maker": "Vibe-coder-12",
    "section": "News and Radio",
-   "kinds": [
-    "News"
-   ],
    "about": "Like Kosher Jewish News, but with general news sites as well. Plain text with a strict word filter.",
-   "more": [
-    "Also BBC, Fox, NBC and CBS",
-    "Hebrew articles can be shown in English",
-    "Keeps the latest news, to read offline"
-   ],
-   "keypad": true,
-   "released": "2026-12-30",
    "url": "https://github.com/Vibe-coder-12/kosher-news/releases/download/world-apk-latest/KosherWorldNews.apk",
    "package": "org.koshernews.koshernewsplus",
    "code": 1024100,
@@ -3487,25 +3417,24 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-30",
-   "cert": "63f7221a95420a8cbe78e53c096493bf7e07fec7c36546f506e4cc712883dfb6"
+   "cert": "63f7221a95420a8cbe78e53c096493bf7e07fec7c36546f506e4cc712883dfb6",
+   "kinds": [
+    "News"
+   ],
+   "more": [
+    "Also BBC, Fox, NBC and CBS",
+    "Hebrew articles can be shown in English",
+    "Keeps the latest news, to read offline"
+   ],
+   "keypad": true,
+   "released": "2026-12-30"
   },
   {
    "id": "kosher-radio",
    "name": "Kosher Radio",
    "maker": "Vibe-coder-12",
    "section": "News and Radio",
-   "kinds": [
-    "Radio"
-   ],
    "about": "British and American news and talk stations, and news podcasts. Sound only.",
-   "more": [
-    "BBC, LBC, GB News, Times Radio, Talk, NPR, Fox News Radio, Bloomberg and more",
-    "Go back to the start of the hour or the programme",
-    "News podcasts to listen to or download",
-    "Plays with the screen off"
-   ],
-   "keypad": true,
-   "released": "2026-12-30",
    "url": "https://github.com/Vibe-coder-12/kosher-radio/releases/download/apk-latest/KosherRadio.apk",
    "package": "org.kosherradio",
    "code": 207,
@@ -3527,25 +3456,25 @@
    "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAAAwFBMVEUeOV79/f4gO2EAAAAeOl4QLFQbN2MfOmAiM2YvSWtDWXjR1t6tt8R0hZyIl6poepPm6e2ap7c5UXLW2+KlsL4gOl/FzNYZOVkeOmAAVVW6ws0AAH8eOmEeOmEgOmFKYH4AHUgAf39WaoZecYt6iqDc4eYAAP8APz8eOl8eOmEeO2EgO2ELLFgaOl8gPWKhrLwfOmAqKlUgO1wgOV6Aj6QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACRQ6qwAAAAQHRSTlP+//4A2v8R2w///////////////////w61A/8CeUG1//8C/////wEElTWVLwgwjv//Bi/P/wAAAAAAAAAAAAAA4UHCIAAAA/ZJREFUeJztmll7qyAQhhFDUgwSlyQam6XZurdn/f+/7YCiEZcIEfuci34XbRJ95oVxmBkVYGfaP7I/v6KxAUXvzNTjXhgG2b+Vbb+s49HEiEbx+iU1WQLYmy00qu1LaQb3dvQJITAqCD8jZljMINoaNp8itpGYwf37ZAD7jDAZ33PAyn4dxD4jPDPjYGVvBrLPCBt7xVwUDweIuYs+BrPPCB8MsB4SsGYAAyHauojg1gZPo54AmJpvNgL/PIFxH8CCW0cIOy0EOIrA3c2AdOgIBC7xrASCRSPg7lZANnS4o0srlYuazNwKEI45+qGVyxyg7JiLiCEXZUNfOLljMi1p+0XWAGQRA/Ch5BjL8ogbsF9bVoI6oNkxoX/ECImV0AMgIuZAp7JjdvCqdUWAcMzsR4NjrltXANzoGEVAdSllmio4Rg2QOuYoR0yi5hglAARYdszZn+E0HmHTitIGMPvlsatEjDIg68zQ30rELNQ6uk5Afgo6iog58IjRGLNsrQZgn7EQSd3OFARYXXJSqgEgcJL8ynqWdy5fZSV5iVMmVAHMvq7FusqEOmDZbaBLy3YABEF/+5YVXAg1gAEPST76BnwDUp0TQsi0/nvok3lZfrGEdAAedXhZ4zU5qRyiD/xAIfDg3gCgEIn0zfL1IZSO+QiX0zRGJ22A5/ASk9UvXiEAkQFyYkbaM/ACJCV3NgsiAyTpA5xqv8y+li4ErZQhbQCt9+OsUJdmsJArzU+qBwjzdpy3EbmrIKJWt9QA+Q0Fjx/ereRTUKhxagCcncVM0uWU7HKCdJ37AJaF/WwRH8V3NDMEEFEO0Y/su5fNSClbKQGyGFpcfD5DsBpHvQCnqj1a/SFxT25JJ5doAfIZwOoMiraAPiBJmsmuuAYi8M95nO6KM0ClpdNLdtPipHTmnpNHUTHOvuk6yOMUzHxCcX0dJLOK5nqAPBXBrOAUK9nqlhrAywcNSm0/RL4xQLWg1I73BojAlOzDsNXqDQDrIFU09hmq9d7qRd8tbirTsh8ojV+rq0gcfn+24CcgXKk1PpburAKsWdGEyAzzw/hAq5Wmd00udJ5Ow4Y6xlKF1BdppopusRlIqeL2GbQonBNJ86J//d+662+ADFDJxp3CrQB2QKGv6hK5+igBK+abdoX4CkB0ij20pGX7jc+LdJ4+NQgByVzTE69aIdMR7HriZVhfAoiGBUT9X3NdB6yMvKhrB8Rf8arx95CAN3v4173Dv7De288DEeAzM843DYyH3TTAtz0MQYCT6LJxY/xqfuPG6/iycYNvPYnVXkCoKt7Im2f2tv22jkdGds+MRvH6LTVZ3jyz4tt/bBO7f8ZjbulRbM6x/wGT+U/RpWHOMgAAAABJRU5ErkJggg==",
    "services": [],
    "scanned": "2026-12-30",
-   "cert": "9f7523ce8d140bb6eb895e6aac5289a2711357fc244cfe2d9b7c58bcad856c24"
+   "cert": "9f7523ce8d140bb6eb895e6aac5289a2711357fc244cfe2d9b7c58bcad856c24",
+   "kinds": [
+    "Radio"
+   ],
+   "more": [
+    "BBC, LBC, GB News, Times Radio, Talk, NPR, Fox News Radio, Bloomberg and more",
+    "Go back to the start of the hour or the programme",
+    "News podcasts to listen to or download",
+    "Plays with the screen off"
+   ],
+   "keypad": true,
+   "released": "2026-12-30"
   },
   {
    "id": "kosher-music",
    "name": "Kosher Music",
    "maker": "Vibe-coder-12",
    "section": "Music",
-   "kinds": [
-    "Radio",
-    "Music to stream"
-   ],
    "about": "Live Jewish music stations. Sound only.",
-   "more": [
-    "Kol Chai Music, Nachum Segal, Kol Barama, Radio Breslev and more",
-    "Kol Chai Music's channels by style, occasion or singer",
-    "Plays with the screen off"
-   ],
-   "keypad": true,
-   "released": "2026-12-30",
    "url": "https://github.com/Vibe-coder-12/kosher-music/releases/download/apk-latest/KosherMusic.apk",
    "package": "org.koshermusic",
    "code": 204,
@@ -3567,7 +3496,18 @@
    "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAAAwFBMVEUaK1r+/v7rujAnNFgaLFpGSVHZrjMAAAAbKVURM1QLHU+Ci6WvtcTl5+zzwS69ws8qOmWOlq0dL2BWVE0bLFtXZIXEyNRuZUg5QVO3lzprdpQAAH8AAFVHVXoaLFsbLFsbLFsaLVs4R2+jij7esjOcpLfY2+IAAP93gZ3AnTnP09wfMF1QXYAAAD8cHFUTJ2IZM2YAVVUAf3+dhUCiqrzf4ecAPz8cMF0qKlVBTnVkb46pr8EAAAAAAAAAAAAAAAAAfGuiAAAAQHRSTlP+////2///ABEO/////////////7X///////8CA/8veZNB//////8B//////8ECQ0KAwL///8EPwb///8AAAAAm/yxDAAAAzpJREFUeJztmtmWojAQhsMiYAREBVFwxb11unt6mfX932sSFiUhPahU7qwLUc/x/1KVAMG/kJlFvCMvvyyYIFK7OBdG2eG7ac7mvg4U/nyWSpYA5tJHfQQWfeT/ZDJ4XsCJF7F4vgAsPx+9Nmo1jpGWZ+FbOSC29Ex/sDJUgDBWg4ygv8YUMDEXqf5o7LoQ+qrquuNRSlgQcTQxl9nwVSLvqmujYawznSyJpTkhJfIzffL1OGxpjaMVjmklUoJPSzRL60NTC6EWUEjV0irNCGBOZ4BCBxgKgAe0HORNf04AtEIDV3VDpEEBNBQSQVok30TfdHJcueoYSj2LsequyEH/gSwC0AyaAGiQFAxSEd1CbQogc9KCBbSIJAW0UwD5tG40ARgduW+0dTrmC8C4G4CRF/SGex5ggAAycUdRlA63xgEAF3EFHsCKAwMycYULAMBROHJAgHjkYICvRg4EiLr/EwcA2DXyD8DXAKfbc6QBiHjgISQH4AypOBX1JADO4qkSLMBhxKEBDi8ODbBFGydIQFe0c4IFSM/gAXgAHoAH4B7AUSoAYywzAy+I9lH0G/KeXAZEdr6Z3CoSAHj6pHABC4h4eWDAn6o+KMCT8IRTBuCeQL8ZQGMzED5G3QnIf4UZQGUF3Q9I9n+H2+2THQ1rM4huB+Apv6fO52AjAkz5stYDqnOZZzAV6A/5X9cDPqoqOUC0jPgEagF4Lxjm+UyuPI9EvH4tQHgyXS52bA5OUN121wCw4GpTBpQXwGfPq8jXAwRl5mYyiXp21/7onDTh3611AOFSZG849HaWvdwD6IgAmxv+Gq6bZNFaV4Lr9evPA8Gjd+VkagTwPiuABBSAki0r71RO1oYA5DEryfZu0r/qco2TXn7p325uG/6VAHq/SU5BcEoqj/dQgAbxANwOaGZQCACMQTEqbC+4GJ0tFukmUWFzHWABh9zmmsgx6nDJqJNvNUo3S0t27wHG7j0wdi9nWKtNDWu1YljHZ8tdhbLc1bPlHqdNA69F08A7TNPAe9E00I6LtgddRtuDXrQ9kDzaC6gFdIlF24xltp4s2eaZN/jmmTe2eWZC23/MF4jmnxeqtJvkwv8AVMtbCaBKkkoAAAAASUVORK5CYII=",
    "services": [],
    "scanned": "2026-12-30",
-   "cert": "8ac063fec7a2a5feb30814e912ba1d527d9b161f344bd1f249a14e2ac615f35e"
+   "cert": "8ac063fec7a2a5feb30814e912ba1d527d9b161f344bd1f249a14e2ac615f35e",
+   "kinds": [
+    "Radio",
+    "Music to stream"
+   ],
+   "more": [
+    "Kol Chai Music, Nachum Segal, Kol Barama, Radio Breslev and more",
+    "Kol Chai Music's channels by style, occasion or singer",
+    "Plays with the screen off"
+   ],
+   "keypad": true,
+   "released": "2026-12-30"
   },
   {
    "id": "frum-radio",
@@ -3613,26 +3553,9 @@
   {
    "id": "niggun",
    "name": "Niggun",
-   "other": "ניגון",
    "maker": "sh774",
    "section": "Music",
-   "kinds": [
-    "Music to stream"
-   ],
    "about": "Streams a selection of Jewish music. No adverts.",
-   "more": [
-    "Over 2,000 singers",
-    "A Kol Isha filter, which you have to turn on in the settings",
-    "Shuffle, repeat and a sleep timer",
-    "An account is only needed to keep songs on several devices"
-   ],
-   "notes": [
-    "Turn on its Kol Isha filter in the settings"
-   ],
-   "released": "2026-12-30",
-   "news": [
-    "Not for me: hide a song, artist or album from suggestions, and smarter suggestions; Video mode on phones and tablets keeps playing as audio if the video stops; report wrong..."
-   ],
    "url": "https://github.com/adminsh774/niggun-android/releases/download/v2026.12.30.2/Niggun-2026.12.30.2.apk",
    "package": "uk.sh774.niggun",
    "code": 26123002,
@@ -3658,7 +3581,24 @@
    "icon": "UklGRiwDAABXRUJQVlA4ICADAABQEQCdASpgAGAAPlEmkEUjoiGWOkwwOAUEsROAMEFWqKGe+UhaNGY29HmO/WnJWvQA6VfycmZcG2fla+eCkPJg3oW1yuGSloO8ADHbsahT51g1qcjk2wyMOYeEvIg0OotRQ55o/RfzTVZ9TXHPZgCC3+sFIoauSmcFcmUeE868ejFixafIKEk3uH4plKB9XZlXvAAA/u2v24Nsf+5wP/cHH/uDj54gv71SVZSiRvFjX+WPKvrDZpxBVaU1ZjEPcyPNyl77XBkMO2KIe6EDpPl5g5+UhlnK1Ab9sCHqs+SvvNqUn2TL9sTCvhNNSGGwlAiUANDaTHao4uCzVwL/F35tP1f9BrQEEF/mnyO2SrRHkwfodvE7JxT++r8IWNO1TmhguZZkUAkfrnMOycZQliw0M9qwexZY3ooZ+XubiJ9wwfF5YHSXEZ8tgYsMPOqLjkH8htbQCjMJAyJfhoeUL76LP2Jtn/A8YjjzZ/Yow6DnbDWPWo97hvVPX11DMJuAXN4E/lPseS33I/49b9/8m6XXVrl3y1aetZLTL4awbuUa9COVemi1gDQf4edC5z/siMYo7NIHm+wGXgIjUPPV7WGg+OecbzvLGJ+ggpU6o0zWkqg17kRhO3UyxFpZbXEXQchYGTmDrmURt5dppnsa8Nb0WEKAiU6OXnziMopSG9GiqaTEBLQHHAAVGJpN2HN/n/9wt/HsXoADvbsgSO4J17v22AQTYCU4ehrS1jE7X1jrnSf3UykUR+rC9Db9CnTy2V2bdl4cynRWaXol32gn9IrVza/uCr9reoL+9Nfg7TYZX+xtZeY45vdEbDrG5P2K7iazQQQQOV/H+I4MJOo+IbfXc9oZPdF7nERZ+N9otjZqb+W+FmYoewSVMuSkFiNGbQBdjXa9B8RS7Vk1f0kPaj8db8/7hBl0M1VOqY38yEE3ht2CRT8kP1ed5i39xs/255/05KkDiBJuPMsG47/kk0Zam1NomG2te9IrJtKwvqCOrAsLSdI+sEyU2xTbWQBcIF9vDlWH8tt95RSERvXB0pZSEUVE6AiYR0SCO8I1sAAAAA==",
    "services": [],
    "scanned": "2026-12-30",
-   "cert": "814af59346c515a705820d097cfc1061d0008a0e5f3b9784621ac984e6ceb0f9"
+   "cert": "814af59346c515a705820d097cfc1061d0008a0e5f3b9784621ac984e6ceb0f9",
+   "other": "ניגון",
+   "kinds": [
+    "Music to stream"
+   ],
+   "more": [
+    "Over 2,000 singers",
+    "A Kol Isha filter, which you have to turn on in the settings",
+    "Shuffle, repeat and a sleep timer",
+    "An account is only needed to keep songs on several devices"
+   ],
+   "notes": [
+    "Turn on its Kol Isha filter in the settings"
+   ],
+   "released": "2026-12-30",
+   "news": [
+    "Not for me: hide a song, artist or album from suggestions, and smarter suggestions; Video mode on phones and tablets keeps playing as audio if the video stops; report wrong..."
+   ]
   },
   {
    "id": "yiddish24",
@@ -3804,19 +3744,7 @@
    "name": "Kosher Weather",
    "maker": "Vibe-coder-12",
    "section": "Tools",
-   "kinds": [
-    "Weather"
-   ],
    "about": "The weather, from the source you choose: Met Office, BBC, Yr and more. No photos or videos.",
-   "more": [
-    "Met Office, BBC, Yr, NOAA, DWD, ECMWF, Canada and the US Weather Service",
-    "Hourly and daily forecasts, with all the sources side by side",
-    "Works for 170,000 towns, or your location",
-    "A widget, and a morning message if you want it (never on Shabbos or Yom Tov)"
-   ],
-   "credit": "Forecasts from the services it names, mostly through Open-Meteo",
-   "keypad": true,
-   "released": "2026-12-30",
    "url": "https://github.com/Vibe-coder-12/kosher-weather/releases/download/apk-latest/KosherWeather.apk",
    "package": "org.kosherweather",
    "code": 202,
@@ -3837,7 +3765,19 @@
    "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAAAwFBMVEVnjLgDVVubss0cTJBCZICey+z/02L+340bUJIAAP/+89YbUJGZk2ECPowvVnwbUI+7t5fQvHoYTY/+/v4dUJDruy/9yDsrV4gaTo5NaXfYsDgAAAB7w/2Byv7+0Taasc1sem74xkPGqUepmVLVtEq5ok7NqzxyuPMZTY0AVaoxaKdNea1YmdU0YpZ7gWZmqeUaTY/K1uUTP3+ck1Y7dbPmvESHiGcbTo9ccXJKiMaQqcjb4+/+56zl6/IWSY4aTo4oIRE/AAAAQHRSTlP/BP8r/////9kB/67///95///+//7////X//8A////////////////bgP///////9H/wf/////i////////wy0o2+EAQAABT5JREFUeJzNmglX4joUx6OCOqMz772QNiBQS2mBAcoqy8CA3/9bzU26paVt0sVz3p2jc2r1/8tdsugN6jL71e1eV4fPdk32eVhduSgY8vSv/7RJrfY8uXoExPVX8CWM2Ucd5mmRFScAYNOd8C+xd7QG4wyGmIA0AH6BPqeSztYavVW2kbXtEM+LCYijO4gPJ5qWVptZpufEqnuHvm3awMNkqNenr2n6kIu2N98QCxD8c5j+cNGpwRZDRnC47KSLHrgDbPxWp54iwrhjMR+4Cw/ogUXLBH3mVE0GAQeCydLwgA7wmY40bURx+jQIKriAkUARkwP6JJ4DnUwZr7ILEjqQB3CBfCJYIjA45GSOfz8Y7Ev44GjaFgBtAGAMOVmka8BQDF3XG0UJBC+gauB/DmABy4gQfCPoe/kqBuh4afUAbzkA0ygNeMsAEBKtqzcA8WVJACvbsDKTgNjLcgCCXWs3DCYF5EAEwPc6Oydrxih6gC1DNyxfJF5F8K02vMwqaUUA3YFiQIB473e2iSnx9VlN7aQRyg/RkI1ZZwSuShuut0kF+sa2YoioxQgGWw2pObQHYPb2yGcnf+FUriKPYMMmZ+vcG1DVIU6YB8+pWEUBwdhTx1f3bYhfDUX9fAAjbO09K5iYQeL39itRmtT5AK9+bD1phhW8rApgFWMZNwCWeOptWZUB3gqRsIGud374A5AwZICUAA3Yp8f/EEIzPi/yEVmAcNc2U8b/+Od7y7PzPZIseRmAcLWAY0xy+E+BumeX+9xyyvKgszBNcwHno2SEHuPyzNaznDClAmBdM9icZXNsENd/upFndsoOU7oHoeyuMVDQZ4SyAFcADDL1cwgZIVr4mibfEwL9x0z9VgtlHqfSk9wwmTVgVxM8yNFvtVycOrPlZWqEDvzJBTR9wQREOtGOig60WjPshjueHBCZreYA2AU+1u+z+NRWWOwUHQjtjMSprbBcD40Bq9W8EkoiZuKuKN1wMNvQYIFTB4hFK90yHfv1p/10uwCpEmSbPju//XsuKt9iNUWkAP98VSg2oZ3lHnB9herMMBSeabMBjpG3vkns4p9p8w6/gwLVn+VCrgdwYCkbILB7OYA6FRxorRWq6AeqAPCSIJkH9xUALRXA+v8MOH81YC2dBxVzcPpqwEwFMC2vf5avptWSIF/s+NtZWf21wn5QJQsXVxVAywUp3Pblx5YyhEt0rJD/jobxqah+0xUrUXaygyf3/VJEfoZjdSIDeH/cmqHTu4qdkBs/nKoACjZESCLECgCc+bdsmvKYdF8JEAUrebDMfiwDwNMPIhbI9IOKj1R8LAWY9/tLQXDW649DScCN+71p8qcLAECh3+v1o0MnHcPjPAIs+73+8vanCgDmDPA7BHz0BQDge2DjKiFiI+6FQeAjFh36LfJKAPwRL8NHl4847FmQGL4UgEcIpY/YT9BNCtQB8NIfcfCaRygKWCxBpQAoJ6fET5BbHuCP+CN9xGGCZDN5pGnHVIA/RKEKl/GSmov42A8ehRZLTpMIqqTfa4YxBsWmMGJIeZNP65SRCU0igreaNszKwXQ8nkdFiemytxSKksx74xQHsNDm4o06LSfLhMYeky0WmvbHQa9Rd+SNuqDVaN0uiYFkfKuK65OUtRrHWo1Rs5TW1SyFETtRs3QTtntH9bV7R2G79xprWFv1NKytWMP6y1vu0aWBUX36I+HSQHTtgR7ruvZwpMK1hy4nBNX2FRc3ul2I0nP9V0+eIT7R5ZnN5LmmSeBb7PIMv6lztzq81HX95+VltQmu//wFUp3zum9Jwu8AAAAASUVORK5CYII=",
    "services": [],
    "scanned": "2026-12-30",
-   "cert": "1118c758a7f3663f058b8455c563201fd3fc6afa2ade580bf428f43b6822344a"
+   "cert": "1118c758a7f3663f058b8455c563201fd3fc6afa2ade580bf428f43b6822344a",
+   "kinds": [
+    "Weather"
+   ],
+   "more": [
+    "Met Office, BBC, Yr, NOAA, DWD, ECMWF, Canada and the US Weather Service",
+    "Hourly and daily forecasts, with all the sources side by side",
+    "Works for 170,000 towns, or your location",
+    "A widget, and a morning message if you want it (never on Shabbos or Yom Tov)"
+   ],
+   "credit": "Forecasts from the services it names, mostly through Open-Meteo",
+   "keypad": true,
+   "released": "2026-12-30"
   },
   {
    "id": "halachic-converter",
@@ -3845,14 +3785,6 @@
    "maker": "Vibe-coder-12",
    "section": "Tools",
    "about": "Converts halachic measures into modern ones according to several shitos, and shows what coins are worth at the current silver price.",
-   "more": [
-    "Length, area, volume, weight and coins",
-    "R' Chaim Naeh, the Chazon Ish, Rav Moshe Feinstein and more",
-    "The value of a coin in pounds, dollars, euros or shekels",
-    "A calculator, and names in English or Hebrew"
-   ],
-   "keypad": true,
-   "released": "2026-12-30",
    "url": "https://github.com/Vibe-coder-12/halachic-converter/releases/download/apk-latest/HalachicConverter.apk",
    "package": "org.halachicconverter.halachicconverter",
    "code": 1024100,
@@ -3872,7 +3804,15 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-30",
-   "cert": "0d5b28a749a90fd4d0b511344cd357f79bd951d66f2c163ac7daa747efaabaa1"
+   "cert": "0d5b28a749a90fd4d0b511344cd357f79bd951d66f2c163ac7daa747efaabaa1",
+   "more": [
+    "Length, area, volume, weight and coins",
+    "R' Chaim Naeh, the Chazon Ish, Rav Moshe Feinstein and more",
+    "The value of a coin in pounds, dollars, euros or shekels",
+    "A calculator, and names in English or Hebrew"
+   ],
+   "keypad": true,
+   "released": "2026-12-30"
   },
   {
    "id": "smart-t9",
@@ -6135,23 +6075,7 @@
    "name": "Kosher Mafteiach",
    "maker": "shlomo1383",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Seforim"
-   ],
    "about": "Opens mafteiach.app, an index to the Rebbe's sichos, on flip phones with keys.",
-   "more": [
-    "Reads PDF files inside the app",
-    "YouTube and other video sites are blocked",
-    "Keys: arrows, search on the left soft key, menu on the right"
-   ],
-   "keypad": true,
-   "phones": [
-    "TCL Flip"
-   ],
-   "released": "2026-12-30",
-   "news": [
-    "Fixes the splash logo shifting and removes the duplicate keys popup."
-   ],
    "url": "https://github.com/shlomo1383/kosher-mafteiach-tcl-flip/releases/download/v2.0/mafteiach.apk",
    "package": "com.apple.six",
    "code": 2,
@@ -6168,7 +6092,23 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-30",
-   "cert": "dd0a3e9d8ef12a1b2d5d0a7b2946579f6b93e276f341fda9d7e13c45039779ad"
+   "cert": "dd0a3e9d8ef12a1b2d5d0a7b2946579f6b93e276f341fda9d7e13c45039779ad",
+   "kinds": [
+    "Seforim"
+   ],
+   "more": [
+    "Reads PDF files inside the app",
+    "YouTube and other video sites are blocked",
+    "Keys: arrows, search on the left soft key, menu on the right"
+   ],
+   "keypad": true,
+   "phones": [
+    "TCL Flip"
+   ],
+   "released": "2026-12-30",
+   "news": [
+    "Fixes the splash logo shifting and removes the duplicate keys popup."
+   ]
   },
   {
    "id": "mishna-yomit",
@@ -6903,6 +6843,7 @@
    "services": [],
    "scanned": "2026-12-30",
    "cert": "876f7c02529fc8f371c3e86407381aa7d19b44411f599297936acd63cee250bc",
+   "icon": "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",
    "kinds": [
     "Messages and mail"
    ],
@@ -6912,7 +6853,6 @@
    ],
    "keypad": true,
    "released": "2026-12-30",
-   "icon": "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",
    "added": "2026-12-30"
   },
   {
@@ -8251,22 +8191,9 @@
   {
    "id": "az-kavanu",
    "name": "Az Kavanu",
-   "other": "אז קבענו",
    "maker": "joka-7",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Keeping track of learning"
-   ],
    "about": "Learning schedules: about 20 known cycles, or your own pace in any masechta. In English, Hebrew and French.",
-   "more": [
-    "Daf Yomi, Mishna Yomi, Rambam, Nach Yomi, Tehillim, Tanya and more",
-    "A Hebrew or English month with a tick for each day",
-    "Keeps its records in your own Google Drive if you want"
-   ],
-   "notes": [
-    "Its learning links open in a browser, if the phone has one"
-   ],
-   "released": "2026-12-30",
    "url": "https://github.com/joka-7/AzKavanu/releases/download/android-1.0.131/AzKavanu.apk",
    "package": "app.kavanu",
    "code": 131,
@@ -8297,7 +8224,20 @@
    ],
    "services": [],
    "scanned": "2026-12-30",
-   "cert": "beb6520490f4999834f9f3920c2a7f82efed7d3f7a6c4aa68d3feb89bf7afcac"
+   "cert": "beb6520490f4999834f9f3920c2a7f82efed7d3f7a6c4aa68d3feb89bf7afcac",
+   "other": "אז קבענו",
+   "kinds": [
+    "Keeping track of learning"
+   ],
+   "more": [
+    "Daf Yomi, Mishna Yomi, Rambam, Nach Yomi, Tehillim, Tanya and more",
+    "A Hebrew or English month with a tick for each day",
+    "Keeps its records in your own Google Drive if you want"
+   ],
+   "notes": [
+    "Its learning links open in a browser, if the phone has one"
+   ],
+   "released": "2026-12-30"
   },
   {
    "id": "zing",
