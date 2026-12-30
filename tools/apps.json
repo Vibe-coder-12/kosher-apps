@@ -3019,6 +3019,7 @@
    "keypad": true,
    "package": "com.mycompany.myapp",
    "cert": "876f7c02529fc8f371c3e86407381aa7d19b44411f599297936acd63cee250bc",
+   "url": "https://github.com/yodiidev/YoMessages-2/releases/download/v260/YoMessages_260.apk",
    "repo": "yodiidev/YoMessages-2",
    "file": "YoMessages_\\d+\\.apk",
    "allow": [
