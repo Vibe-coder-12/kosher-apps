@@ -11,6 +11,8 @@ on:
       page:
         description: To try it out - the page of an app. The answer is only printed
         required: true
+      author:
+        description: To try it out - the GitHub name of whoever sends it in
 
 permissions:
   contents: read
@@ -36,7 +38,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           BODY: ${{ github.event.issue.body }}
           PAGE: ${{ inputs.page }}
-          AUTHOR: ${{ github.event.issue.user.login || '' }}
+          AUTHOR: ${{ github.event.issue.user.login || inputs.author || '' }}
+          FORM: ${{ github.event.issue.html_url }}
         run: |
           python3 -I tools/submit.py "$(ls -d "$ANDROID_HOME"/build-tools/3* | sort -V | tail -1)" answer.md > verdict.txt
           cat verdict.txt answer.md | tee -a "$GITHUB_STEP_SUMMARY"
@@ -47,14 +50,22 @@ jobs:
           GH_REPO: ${{ github.repository }}
           NUMBER: ${{ github.event.issue.number }}
         run: |
-          gh issue comment "$NUMBER" --body-file answer.md
+          # Only one answer under a form: after a change in the form, the same one is written anew
+          old=$(gh api --paginate "repos/$GH_REPO/issues/$NUMBER/comments" --jq '.[] | select(.user.login == "github-actions[bot]" and (.body | contains("written by the store'"'"'s program"))) | .id' | tail -1)
+          if [ -n "$old" ]; then
+            gh api -X PATCH "repos/$GH_REPO/issues/comments/$old" -F body=@answer.md --silent
+          else
+            gh issue comment "$NUMBER" --body-file answer.md
+          fi
           case "$(cat verdict.txt)" in
             passed) label='checks passed' ;;
             change) label='needs a change' ;;
+            listed) label='in the store' ;;
             *) label='to look at' ;;
           esac
-          for l in 'checks passed' 'needs a change' 'to look at'; do
+          for l in 'checks passed' 'needs a change' 'to look at' 'in the store'; do
             gh label create "$l" 2>/dev/null || true
             [ "$l" = "$label" ] || gh issue edit "$NUMBER" --remove-label "$l" 2>/dev/null || true
           done
           gh issue edit "$NUMBER" --add-label "$label"
+          if [ "$label" = 'in the store' ]; then gh issue close "$NUMBER"; fi

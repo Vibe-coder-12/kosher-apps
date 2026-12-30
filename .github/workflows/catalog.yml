@@ -21,6 +21,7 @@ on:
 
 permissions:
   contents: write
+  issues: write         # to tell whoever sent in an app that it is in
 
 concurrency:
   group: catalog
@@ -62,5 +63,10 @@ jobs:
           git commit -m "Newer versions in the list"
           git pull -q --rebase
           git push
+      - name: Tell whoever sent in an app that it is in
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: python3 -I tools/submit.py --in || true
       - name: Say so if something harmful was found
         run: "! grep HARMFUL list.log"

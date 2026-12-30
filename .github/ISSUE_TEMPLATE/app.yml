@@ -7,11 +7,12 @@ body:
       value: |
         Thank you. This is what happens after you send the form:
         1. **Within about ten minutes** the file is checked by itself: that it can be installed and updated, and for viruses and spyware. The answer comes here.
-        2. **If it passes, somebody looks** whether it suits the store. This is done once a week.
-        3. **It then comes into the store** on everybody's phone. Later versions come in by themselves: just put them on your page.
+        2. **If it passes, somebody looks** whether it suits the store. This is done every day.
+        3. **It then comes into the store** on everybody's phone, and the answer here changes to say so. Later versions come in by themselves: just put them on your page.
 
         The store takes apps made for the frum community, and simple tools that suit a frum home or a keypad phone.
-        It does not take browsers, open chats, other app stores, or apps with pictures, video, music or texts that are not suitable for a frum home.
+        Apps for the phone's own messages (SMS) and calls are welcome.
+        It does not take browsers, forums and open chats (where strangers can find each other or anybody can join), other app stores, or apps with pictures, video, music or texts that are not suitable for a frum home.
         Everybody can read what you write here.
   - type: input
     id: page
@@ -52,7 +53,7 @@ body:
         - label: Payment, or parts that cost money
         - label: Pictures or video
         - label: Opens websites, or has links to them
-        - label: People can write to each other
+        - label: A forum or a chat over the internet (not SMS, the phone's own messages)
         - label: Texts written or translated by a computer (AI)
   - type: textarea
     id: know
