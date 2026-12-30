@@ -5732,6 +5732,33 @@
    "file": "fiero-launcher-.*\\.apk"
   },
   {
+   "id": "matchat",
+   "phones": [
+    "Kyocera DuraXV Extreme"
+   ],
+   "name": "MatChat",
+   "maker": "SimFone",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Messages and mail"
+   ],
+   "about": "Group messaging for keypad phones, using the Matrix network. Works with the d-pad only. End-to-end encryption.",
+   "more": [
+    "No room directory, no people search: join only by invitation or by typing an address you know",
+    "Encrypted messages that only the sender and receiver can read",
+    "Made for the Kyocera and similar small phones"
+   ],
+   "notes": [
+    "People can write to each other on the Matrix network. Nobody checks what is written there.",
+    "Pictures"
+   ],
+   "credit": "Uses the Matrix protocol. Licensed under GPL-2.0.",
+   "keypad": true,
+   "prerelease": true,
+   "repo": "SimFone/MatChat",
+   "file": "app-universal-release\\.apk"
+  },
+  {
    "id": "fiero-nav",
    "phones": [
     "TCL Flip 2"
