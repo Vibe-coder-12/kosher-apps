@@ -3016,9 +3016,6 @@
     "In-app MMS download, so phones that cannot receive voice notes can still get them",
     "In-app updates"
    ],
-   "notes": [
-    "People can write to each other. Nobody checks what is written there."
-   ],
    "keypad": true,
    "package": "com.mycompany.myapp",
    "cert": "876f7c02529fc8f371c3e86407381aa7d19b44411f599297936acd63cee250bc",
