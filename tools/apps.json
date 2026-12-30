@@ -5733,6 +5733,8 @@
   },
   {
    "id": "matchat",
+   "package": "org.matchat.client",
+   "cert": "f76df7253e87b8239e157773bc512cb43801211ec87095c3bad5d80dfeb7b127",
    "phones": [
     "Kyocera DuraXV Extreme"
    ],
