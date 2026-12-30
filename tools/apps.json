@@ -3004,6 +3004,33 @@
    "file": "app-debug\\.apk"
   },
   {
+   "id": "yomessages",
+   "name": "YoMessages",
+   "maker": "yodiidev",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Messages and mail"
+   ],
+   "about": "A messaging app in the style of Google Messages, with d-pad navigation for keypad phones.",
+   "more": [
+    "In-app MMS download, so phones that cannot receive voice notes can still get them",
+    "In-app updates"
+   ],
+   "notes": [
+    "People can write to each other. Nobody checks what is written there."
+   ],
+   "keypad": true,
+   "package": "com.mycompany.myapp",
+   "cert": "876f7c02529fc8f371c3e86407381aa7d19b44411f599297936acd63cee250bc",
+   "repo": "yodiidev/YoMessages-2",
+   "file": "YoMessages_\\d+\\.apk",
+   "allow": [
+    "READ_SMS",
+    "RECEIVE_SMS",
+    "SEND_SMS"
+   ]
+  },
+  {
    "id": "d-sms",
    "name": "D-SMS (NovaLox)",
    "maker": "theOnionsAreWatching",
