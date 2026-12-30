@@ -581,18 +581,30 @@
   {
    "id": "minyanim-krovim",
    "name": "Minyanim Krovim",
+   "other": "מניינים קרובים",
    "maker": "Yair Daniel",
    "section": "Siddur and Tehillim",
+   "kinds": [
+    "Minyanim and shuls"
+   ],
    "about": "Shows which minyan starts next, with zmanim and reminders, from a list of minyanim that you load into it. In Hebrew.",
-   "url": "https://github.com/YairDaniel11/minyanim-krovim/releases/download/build-63/minyanim-krovim-1.32-release.apk",
+   "more": [
+    "How long is left until the next minyan, or since the last one began",
+    "Search by town or neighbourhood, and choose how far around it to look",
+    "Any day of the week, and Shabbos",
+    "Zmanim with alerts"
+   ],
+   "keypad": true,
+   "released": "2026-12-30",
+   "url": "https://github.com/YairDaniel11/minyanim-krovim/releases/download/build-64/minyanim-krovim-1.33-release.apk",
    "package": "com.meir.minyanimkrovim",
-   "code": 63,
-   "version": "1.32",
+   "code": 64,
+   "version": "1.33",
    "min": 19,
    "target": 34,
    "abis": [],
-   "size": 18759358,
-   "sha256": "9d8b9ab131fa98b864ee9323033edc8dad2a5846334f8622e9614573b667d5f2",
+   "size": 18759348,
+   "sha256": "065f315a679b9531f9a8659df0f61396d17b23f2a1449e733478a08505a00c89",
    "permissions": [
     "ACCESS_COARSE_LOCATION",
     "ACCESS_FINE_LOCATION",
@@ -610,19 +622,7 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-30",
-   "cert": "07084dee33c9622565620434d920025ed46b97d0bcc95c7a2cefd42c940c04a9",
-   "other": "מניינים קרובים",
-   "kinds": [
-    "Minyanim and shuls"
-   ],
-   "more": [
-    "How long is left until the next minyan, or since the last one began",
-    "Search by town or neighbourhood, and choose how far around it to look",
-    "Any day of the week, and Shabbos",
-    "Zmanim with alerts"
-   ],
-   "keypad": true,
-   "released": "2026-12-30"
+   "cert": "07084dee33c9622565620434d920025ed46b97d0bcc95c7a2cefd42c940c04a9"
   },
   {
    "id": "imrei-pi",
@@ -977,20 +977,9 @@
   {
    "id": "kiddush-levana",
    "name": "Luach HaZmanim",
-   "other": "קידוש לבנה",
    "maker": "261Hz",
    "section": "Zmanim and Luach",
-   "kinds": [
-    "Zmanim",
-    "Hebrew calendars"
-   ],
    "about": "Zmanim, the moon and the Hebrew calendar. Shows the times for Kiddush Levana and when the moon should be visible.",
-   "more": [
-    "The chance of seeing the moon each night, based on several weather forecasts",
-    "The molad, and the earliest and latest times",
-    "Shows how each number was calculated"
-   ],
-   "released": "2026-12-17",
    "url": "https://github.com/261Hz/Kiddush-Levana/releases/download/latest-build/kiddush-levana.apk",
    "package": "com.kiddushlevana.predictor",
    "code": 298,
@@ -1032,7 +1021,18 @@
    "icon": "UklGRvQDAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSFABAAABkGPbtmlbc+O90AhtuwwvdmXwbf+QlbFZARsX6cGan4/zWxGhsG3bxkq62wMaX4DPcQGomjt1vUzjlmJ8dvnoXBUQHVbHAwMHH1CGByvtgF9VEVV7EtKy3LZelmdGllcqEFZRwNhtMjXKYCl5dQxxlVwsMOEnpAaFqS8iYo7MKMdnET57baiQCSaZszAEDxeq7lMyyYz3q4KL2MeUoqTch+h6k8xUZVnS63DoU6/bHULVE5qujE+qZphTmJwz55gpK+O5G+rNjTJNWcYy5TH9lOe///oDXD8+/+rPadrj5+fV6zIXT6rXlQ7NqU+mq56ZCac9q8F27brkClxzOTfZPi/Uu4gl5brwEqILlXdUI+PVSu/gMVxgrpmFdngAHlMFWV+B/8K4MCXpi3g3hQB8HpK+jotdqxtH9Hwpr1cqEKR9NU2r+GoUfUEHp1f1BQFWUDggfgIAAHAOAJ0BKmAAYAA+USaQRaOiIZOc/Lg4BQS0gGnewHOLfcq7ffX0FfBXXHWyaZv+tXnf+nfYE/WPfQCPo/T0LSo7TwZH1P2jQ7eN5tCzMbP8qvXfjN9jW845a8AIwm4Wf+qIk+TlBafjn+StjOuoBWBzuJytmn1/C0yIQgAA/v86fsilfj8FZwrJxcXVz7MIAVjxogzwxzl3AQxXueb3ljeQP0hafiG0/EU4SGu6NCPYjAt8Ovc33EOiV2wufQdpoCLUkB5jzxD2/XgZo9C5GRHyLLdOPYWDqGFJgdH9JiMTfuDLzj4D9Z82ZtBsAuTGFjap0fZkrEs7LIpheUSrrNI0pp/2w7G10iyHBJR/mxhD6oht77ew1+Adsbvx+D4WpyCFKiUgUiArxjem5RW+uhFMxpA46EsPT99Edc+Vtx2GcL8ay+t9Sf8zLcytrZsPtBM2ot6W+FYd2vGXVvvl3ZhDc2VCYYP/Kv0Ieeq0HYtbqNcTIrrHlCsOiYQ5Vg9AnJVo/+LVGt5meBGCqRNcqQ2/rcvS2HelYaFMs7qi9K7cXe97yrD1oBQIPjWVxvQCn1vDFl3FL94fm4OLJgNFP7UArkoZUHSE3SYbANtx2CIjb7LF/4uGKyxlLogHpDBIsjRUQlmEgkZeypwowchX44r3z8cm5YVnQJzDFTeh3ABtAP2YI6o07PBDVzszXsPLV+lHUwgTOL8XP5Tbf0e+Kbvg4aY7CPEqYMmBy/2Cye4pzm2HK4n2aHKkNm5pQ9/ircfxYbNuCCa3p62q/b9vOpf4Aa/6Q2AUo58ehP8kxWY+sbJk3/EgWyeye9QAj+fPl8+YYLdhvXyrEJZcj8gA",
    "services": [],
    "scanned": "2026-12-30",
-   "cert": "29cc0a6ad63c0e279f391d9b4747bc0474b8a3a3a7995d8e9946b9cba35cdda7"
+   "cert": "29cc0a6ad63c0e279f391d9b4747bc0474b8a3a3a7995d8e9946b9cba35cdda7",
+   "other": "קידוש לבנה",
+   "kinds": [
+    "Zmanim",
+    "Hebrew calendars"
+   ],
+   "more": [
+    "The chance of seeing the moon each night, based on several weather forecasts",
+    "The molad, and the earliest and latest times",
+    "Shows how each number was calculated"
+   ],
+   "released": "2026-12-17"
   },
   {
    "id": "shul-widget",
@@ -1785,18 +1785,37 @@
   {
    "id": "ozer-clock",
    "name": "Ozer Clock",
+   "other": "שעון",
    "maker": "Yair Daniel",
    "section": "Zmanim and Luach",
+   "kinds": [
+    "Zmanim",
+    "Alarm clocks"
+   ],
    "about": "An alarm clock and timers for keypad phones. Can ring by the zmanim, and stay quiet on Shabbos and Yom Tov. In Hebrew.",
-   "url": "https://github.com/YairDaniel11/ozer-clock-android/releases/download/v1.8/ozer-clock.apk",
+   "more": [
+    "Alarms for weekdays only, by the Hebrew calendar",
+    "Rings by zmanim such as netz or shkia, by town",
+    "Several timers at once",
+    "Keys: * or a number to snooze, # to stop"
+   ],
+   "keypad": true,
+   "released": "2026-12-30",
+   "news": [
+    "נודניק אוטומטי: בהגדרות השעון, \"נודניק אוטומטי (אם לא עונים)\". אם השעון הושתק בלי תגובה, הוא חוזר לבד אחרי זמן הנודניק, עד כמה פעמים שבחרתם. \"כיבוי\" עוצר הכל, ובהתראת הנודניק...",
+    "כיבוי לכל היום: כפתור במסך הצלצול (או לחיצה ארוכה על), בהתראת הצלצול ובתפריט. כל השעונים שנשארו היום לא יצלצלו, ומחר הכל כרגיל. \"החזרת השעונים של היום\" בתפריט מבטלת את זה.",
+    "במסך הצלצול, לחיצה קצרה על מכבה כשמשחררים את המקש.",
+    "השעונים, הטיימרים וההגדרות נשמרים."
+   ],
+   "url": "https://github.com/YairDaniel11/ozer-clock-android/releases/download/v1.9/ozer-clock.apk",
    "package": "il.ozerishi.clock",
-   "code": 21,
-   "version": "1.8",
+   "code": 23,
+   "version": "1.9",
    "min": 19,
    "target": 36,
    "abis": [],
-   "size": 224084,
-   "sha256": "a4cfed8296dc69fd9aba48acc421967603f319632e45266988a1647edba33e91",
+   "size": 228904,
+   "sha256": "12dbaef3c18c03a65b8822a61a71813cc11c43e996ae410adc893336855798a7",
    "permissions": [
     "ACCESS_NETWORK_STATE",
     "FOREGROUND_SERVICE",
@@ -1818,24 +1837,8 @@
    "features": [],
    "icon": "UklGRo4FAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSNwAAAABBre1tj1JC3Rm3YDjFGmN7ARQUVrjJJQswixmLclgeMzxiwiHbdtIEtXDPfFU8L+/UvTW0JqeJWv415WjVcbu1j9rWxlXjlGw9z4gsQsHM+c+pLkcRnN8UI52gIbno5JGLtXzYYmax/FxOTkMH5iRqTgnmkuWmY9Msj4tdkxSSZv40CTNpZL0J/WGaiNJTR+bJHW5ukk9rl7Ohwb4o8Pkkp//XiD4d0X+XZR/1+Xfpfl3dfwuwN81+LsMflfi72L4XQ+/S/J3VfwujN+16bs8/l0B/V0E/V3H3dUfVlA4IIwEAADwGACdASpgAGAAPlEijkQjoiGYeow8OAUEtABiiPb/Xewix303zgbR/W+KJO12D4sf8P7Mvzj/kvcA5wHmA/XP/b/5n3d/7f/sf8d7kf7f6gH9E/0fWU+hL+t3pj/uZ8LX+S/5PpXxTkwws5DJldXdi3M8bRsgGQYLUFpWqi2RSRmQ1aDcFA5PUuhfQnH0OatWvEzDf4LIpBoqnX3XtSFtaAjY5gOOxu4GYbYIV4M1sduGeyz0dc8+etkf2It7j1VJCA2e6qR8Lb4xJv6oNc2AAP72UH/+Sb//I4f/+Q22h4vr7So85rbvPu4QYqqwXf3a9e9JF+1Qfp1S/4QngfovrhR4WAXA1y8ARKGU4Cr/zlkxRg8BvCa/dmINctHJSbtiQ0rM7+A8PRvlinORc6erBg/RhR9PX6qyMmxEUwOBWlXN1HvHv9hp+xpe4tgSEAVyNK8jWRqND+QkjwY3vMXXB35uCpcxDTqzghsdWuE9vzp+tRAWgKbYsVSk7gTpDoWH0OgdSWVxDZInYUrTU7H3yuNbAVL38vpA/CJL9qcLpszcSIglKPSN+2ak2yHLBDqzOfenE8A1zAhYhLemK6TSEQAg1e1lUaJGp7+l4QyUIZQoU8bhS5mvG4ty5GdbCzjbk46H96tL97z2SAr7Jx7p2CYPWAGezqrDm+wUPoe2shzeNkgeob9TaQdZk0f1X0Y1/xUscxmelzqnBJlKEss89hVp/LhfzwRnLLTdPdoWg/RPSJJT8rgDXSlFj6mjW3m4yMCD9OdZRkU0ju9EzfbUXNVQqaxbXkA4mbGgLwl36i48pfhC+P0OBns6Kft8Ba1Xc7Q9uyZGuFuFBpjcT8Vv/vHX+ktrobiqui4ueEQTVl6PjHwXnbH/uCinT8fzJLgO8+C/f8hLuiyiXionbdaiobpeQWFvoD97i3mW568u901dQrJfD/Tf/o7fVdwJGd9Q2aUIMcR+s1dNOnQtYUV0cBcDJqiYFnN77vbT0awZjcS9ZnCEZnX+K9F+G9ZsYnOWOi2qbF83qouay2hXE/JCfLvREl9vH1aaqHVCsJZVdSkMl0Z1Ukpp86u+FPbVrqLVtXA+aGMl1NDJNXCkyqvJOfzJnY9FWwNnGnMDvHl4zLbf2c5KyPcIpqUiufN1K1f9Fzt6GCKjN906sUfLqzhnv9iw4/Zh2hR4qpWHged+PMjBcPalU7uP+Fy2gYKlFyD45mLTbyyysoSDdHdVg0xSMZSoRI7HvAnkhOjXjawhF2h7Rb4i3KXMQ/5ENy67MY/DOBGo3tyei6CQKYyEQAmqn1YC8iR0EOf9hOnQZqrKDSyAGEF9ofT9W3BwyF5T0KLZk4bMFXqbxDVE3CLebPSdBwW4/5+hQYVg1KovomF0aKuFVcjIrRgqMn368MBhxFp2KHheJutpTh/hxbg95SkaJ4J+XXdDUPXI1n9TvHQDSSYt8oNInyeHGQyrVSMLB9M+LTSoD/LTlYn2v38PRWocec4Rj9ft/AAJqPOxbf1PIMxGqr7f8x8uDGeAhI9NWCwaY3z5jPhiIlwzAAA=",
    "services": [],
-   "scanned": "2026-12-28",
-   "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a",
-   "other": "שעון",
-   "kinds": [
-    "Zmanim",
-    "Alarm clocks"
-   ],
-   "more": [
-    "Alarms for weekdays only, by the Hebrew calendar",
-    "Rings by zmanim such as netz or shkia, by town",
-    "Several timers at once",
-    "Keys: * or a number to snooze, # to stop"
-   ],
-   "keypad": true,
-   "released": "2026-12-27",
-   "news": [
-    "שעונים שפוספסו: לחיצה על ההתראה פותחת רשימה של כל שעון שפוספס, עם השעה, השם, היום והסיבה. הרשימה נמצאת גם בתפריט."
-   ]
+   "scanned": "2026-12-30",
+   "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a"
   },
   {
    "id": "zmanim-hayom",
@@ -4029,13 +4032,33 @@
   {
    "id": "ozer-ishi",
    "name": "Ozer Ishi",
+   "other": "עוזר אישי",
    "maker": "Yair Daniel",
    "section": "Tools",
+   "kinds": [
+    "Voice helpers"
+   ],
    "about": "An offline assistant that you talk or type to: the time, Hebrew date, zmanim, parsha, alarms and calls. In Hebrew. Also works on old keypad phones.",
-   "url": "https://github.com/YairDaniel11/ozer-ishi-android/releases/download/v1.5/ozer-ishi.apk",
+   "more": [
+    "Ask \"when is shkia\", \"what is this week's parsha\" or \"how many days to Pesach\"",
+    "Calls people and sends texts",
+    "Alarms, timers and reminders",
+    "Everything stays on the phone"
+   ],
+   "keypad": true,
+   "phones": [
+    "Qin 1s"
+   ],
+   "released": "2026-12-30",
+   "news": [
+    "תיקון ההכתבה בטלפונים של 64 ביט: בגרסה 1.5 ההכתבה לא עבדה בהם, וכתבה או כלום. מי שזה קרה לו צריך להתקין את הגרסה הזאת.",
+    "מילת הפעלה בכל גרסה, מאנדרואיד 4.4: אומרים \"עוזר\" (או \"היי עוזר\") כשהוא סגור, והוא נפתח ומקשיב. מפעילים בהגדרות > פתיחה מהירה. כבויה בהתחלה, כי היא צורכת סוללה.",
+    "מילת הפעלה ושיחות: עד אנדרואיד 9 ההקשבה ברקע נעצרת בזמן שיחה, כדי שהמיקרופון יהיה פנוי. אפליקציות אחרות לא יכולות להקליט כל עוד היא פועלת."
+   ],
+   "url": "https://github.com/YairDaniel11/ozer-ishi-android/releases/download/v1.6/ozer-ishi.apk",
    "package": "il.ozerishi",
-   "code": 112,
-   "version": "1.5",
+   "code": 124,
+   "version": "1.6",
    "min": 19,
    "target": 36,
    "abis": [
@@ -4043,8 +4066,8 @@
     "armeabi-v7a",
     "x86_64"
    ],
-   "size": 89682162,
-   "sha256": "35e23f2fd809c8e9713ba1f295820d442fe6ed7b04d3d26bf09eefd7586adc91",
+   "size": 92532978,
+   "sha256": "e64d8a06293a6ffa79bf7273fb3a4dda447fae9d31178bac9e89dfc57a4b6c13",
    "permissions": [
     "ACCESS_COARSE_LOCATION",
     "ACCESS_FINE_LOCATION",
@@ -4088,31 +4111,8 @@
     "accessibility",
     "notification-listener"
    ],
-   "scanned": "2026-12-28",
-   "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a",
-   "other": "עוזר אישי",
-   "kinds": [
-    "Voice helpers"
-   ],
-   "more": [
-    "Ask \"when is shkia\", \"what is this week's parsha\" or \"how many days to Pesach\"",
-    "Calls people and sends texts",
-    "Alarms, timers and reminders",
-    "Everything stays on the phone"
-   ],
-   "keypad": true,
-   "phones": [
-    "Qin 1s"
-   ],
-   "released": "2026-12-28",
-   "news": [
-    "עוזר אישי 1.5 - עדכון גדול לעוזר הקולי בעברית שעובד בלי אינטרנט.",
-    "חדש: הבנה של הרבה יותר ניסוחים, הכתבה שמקשיבה מיד, חיפוש וקריאה בספרים, נגן בתוך העוזר, חיבור ל\"שמירת סדרים\" ולסידור, מאקרו וכללים, ניווט, והגדרות מסודרות בתשעה נושאים.",
-    "אנדרואיד 4.4 ומעלה, גם במכשירים חדשים של 64 ביט.",
-    "הטיות וניסוחים: העוזר מזהה בנפרד מה לעשות ועל מה, בכל סדר מילים. למשל \"תעשה לי צלצול ליוסי\" ו\"תשמיע לי משהו של\" ואז שם הזמר.",
-    "שמות שנשמעו לא מדויק: זמרים, שירים, אנשי קשר ואפליקציות מושווים למה שבאמת יש בטלפון.",
-    "שגיאות הקלדה מתוקנות לבד."
-   ]
+   "scanned": "2026-12-30",
+   "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a"
   },
   {
    "id": "ozer-notes",
@@ -4167,18 +4167,36 @@
   {
    "id": "ozer-recorder",
    "name": "Ozer Recorder",
+   "other": "מקליט קול",
    "maker": "Yair Daniel",
    "section": "Tools",
+   "kinds": [
+    "Voice recorders"
+   ],
    "about": "A voice recorder for keypad phones, good for recording shiurim. Keeps recording with the screen off. In Hebrew.",
-   "url": "https://github.com/YairDaniel11/ozer-recorder-android/releases/download/v1.6/ozer-recorder.apk",
+   "more": [
+    "Mark places while it records",
+    "Stops for a phone call and goes on afterwards",
+    "Shows how much space is left on the phone",
+    "Small files, or higher quality for typing up later"
+   ],
+   "keypad": true,
+   "phones": [
+    "Qin"
+   ],
+   "released": "2026-12-30",
+   "news": [
+    "מקליט - אפליקציה נלווית ל'עוזר אישי'. הקלטה קולית אופליין, מאנדרואיד 4.4. עובד גם בלי העוזר."
+   ],
+   "url": "https://github.com/YairDaniel11/ozer-recorder-android/releases/download/v1.7/ozer-recorder.apk",
    "package": "il.ozerishi.recorder",
-   "code": 25,
-   "version": "1.6",
+   "code": 28,
+   "version": "1.7",
    "min": 19,
    "target": 36,
    "abis": [],
-   "size": 208762,
-   "sha256": "b54164920ad503327fcab7e93e1823b6b3fb7b6f27a69a1b981cf20ac446cd3c",
+   "size": 210417,
+   "sha256": "f9cbbcda0c8376be2b76333e9cb4212f6e7ac50ddac2b62c492db402a4603128",
    "permissions": [
     "ACCESS_NETWORK_STATE",
     "FOREGROUND_SERVICE",
@@ -4198,26 +4216,8 @@
    "features": [],
    "icon": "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",
    "services": [],
-   "scanned": "2026-12-28",
-   "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a",
-   "other": "מקליט קול",
-   "kinds": [
-    "Voice recorders"
-   ],
-   "more": [
-    "Mark places while it records",
-    "Stops for a phone call and goes on afterwards",
-    "Shows how much space is left on the phone",
-    "Small files, or higher quality for typing up later"
-   ],
-   "keypad": true,
-   "phones": [
-    "Qin"
-   ],
-   "released": "2026-12-25",
-   "news": [
-    "ההקלטות, הסימניות וההגדרות נשמרים."
-   ]
+   "scanned": "2026-12-30",
+   "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a"
   },
   {
    "id": "tefillin-mirror",
