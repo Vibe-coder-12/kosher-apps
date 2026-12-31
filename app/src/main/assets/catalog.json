@@ -11,6 +11,120 @@
   "Maps and Travel",
   "Tools"
  ],
+ "groups": {
+  "Siddur and Tehillim": [
+   {
+    "name": "Siddurim"
+   },
+   {
+    "name": "Minyanim and shuls"
+   },
+   {
+    "name": "Tehillim"
+   },
+   {
+    "name": "Brochos and the Omer"
+   },
+   {
+    "name": "Tefillin"
+   }
+  ],
+  "Zmanim and Luach": [
+   {
+    "name": "Zmanim"
+   },
+   {
+    "name": "Hebrew calendars"
+   },
+   {
+    "name": "Alarm clocks"
+   },
+   {
+    "name": "Yahrzeits and birthdays"
+   },
+   {
+    "name": "Minyanim and shuls"
+   }
+  ],
+  "Torah and Shiurim": [
+   {
+    "name": "Seforim"
+   },
+   {
+    "name": "Shiurim"
+   },
+   {
+    "name": "Daf Yomi"
+   },
+   {
+    "name": "Keeping track of learning"
+   },
+   {
+    "name": "Mishnayos"
+   },
+   {
+    "name": "Parsha and leining"
+   },
+   {
+    "name": "Halacha"
+   },
+   {
+    "name": "Words and gematria"
+   }
+  ],
+  "Music": [
+   {
+    "name": "Live stations",
+    "say": "Play all day: you don't pick the song"
+   },
+   {
+    "name": "Choose your own songs",
+    "say": "Find a song or a singer, and play it from the internet"
+   },
+   {
+    "name": "Music on your phone",
+    "say": "Plays the files you already have"
+   }
+  ],
+  "Phone and Keyboard": [
+   {
+    "name": "Phoning and contacts"
+   },
+   {
+    "name": "Messages and mail"
+   },
+   {
+    "name": "Home screens"
+   },
+   {
+    "name": "Keyboards"
+   }
+  ],
+  "Tools": [
+   {
+    "name": "Calendars and clocks"
+   },
+   {
+    "name": "Money and maaser"
+   },
+   {
+    "name": "Notes and documents"
+   },
+   {
+    "name": "Weather"
+   },
+   {
+    "name": "Files"
+   },
+   {
+    "name": "Phone tools",
+    "say": "A flashlight, a step counter and such"
+   },
+   {
+    "name": "Communities"
+   }
+  ]
+ },
  "apps": [
   {
    "id": "amud",
@@ -3458,8 +3572,8 @@
    "scanned": "2026-12-30",
    "cert": "8ac063fec7a2a5feb30814e912ba1d527d9b161f344bd1f249a14e2ac615f35e",
    "kinds": [
-    "Radio",
-    "Music to stream"
+    "Live stations",
+    "Radio"
    ],
    "more": [
     "Kol Chai Music, Nachum Segal, Kol Barama, Radio Breslev and more",
@@ -3497,8 +3611,8 @@
    "scanned": "2026-12-30",
    "cert": "49e55bc3607964c29987043e0156107ffa8aedfca5b972a2be12ae8eaddc16b2",
    "kinds": [
-    "Radio",
-    "Music to stream"
+    "Live stations",
+    "Radio"
    ],
    "more": [
     "Tap a station to play it, tap again to stop",
@@ -3544,7 +3658,7 @@
    "cert": "814af59346c515a705820d097cfc1061d0008a0e5f3b9784621ac984e6ceb0f9",
    "other": "ניגון",
    "kinds": [
-    "Music to stream"
+    "Choose your own songs"
    ],
    "more": [
     "Over 2,000 singers",
@@ -3695,7 +3809,7 @@
    "scanned": "2026-12-30",
    "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
    "kinds": [
-    "Music to stream"
+    "Choose your own songs"
    ],
    "released": "2026-12-29"
   },
@@ -4475,7 +4589,7 @@
    "cert": "89cd74c05a2bf5d50e742614926d5e5d015b9b344d8576963f130310347b10f5",
    "other": "זמר",
    "kinds": [
-    "Music to stream"
+    "Choose your own songs"
    ],
    "more": [
     "The developers call it a kosher YouTube Music app: the songs come from YouTube, but only from its own list of Jewish singers",
@@ -4529,8 +4643,8 @@
    "cert": "2d5f647dbb815ca22c2283d00645e49f0cd2ed1ae3408a77b33b760bd9e40d93",
    "other": "מיוזיק רדיו",
    "kinds": [
-    "Radio",
-    "Music to stream"
+    "Live stations",
+    "Radio"
    ],
    "more": [
     "Favourite stations, search and categories",
@@ -4583,7 +4697,7 @@
    "scanned": "2026-12-30",
    "cert": "fb41346c7f32b3b807be5361f780d5a3e21d01550eb47e21001c43cb3426a317",
    "kinds": [
-    "Players for your own music"
+    "Music on your phone"
    ],
    "more": [
     "Songs, albums, singers, folders and playlists, also from an SD card",
@@ -4634,7 +4748,7 @@
    "cert": "80a49168850406ba22f12010e7b5c6c25228211e71cea33f351dbca564116670",
    "other": "מסדר שירים",
    "kinds": [
-    "Players for your own music"
+    "Music on your phone"
    ],
    "more": [
     "Finds the singer from the file name, its tags, the folder and the files around it",
@@ -5672,26 +5786,9 @@
   {
    "id": "tefilas-haderech-car",
    "name": "Tefillas Haderech for the Car",
-   "other": "תפילת הדרך",
    "maker": "as0583210-blip",
    "section": "Maps and Travel",
-   "kinds": [
-    "Brochos and the Omer",
-    "Maps and journeys"
-   ],
    "about": "Reminds you to say Tefillas Haderech when you drive out of town. For Android screens in cars. In Hebrew.",
-   "more": [
-    "Shows the words on the screen",
-    "Tells you of zmanim that come up while you drive"
-   ],
-   "notes": [
-    "Follows your location while you drive, and appears on top of other apps"
-   ],
-   "released": "2026-12-31",
-   "news": [
-    "כשמערכת הרכב מוחקת את אישור הנגישות בכיבוי, האפליקציה מסבירה למה ומה לסמן, ואחרי הכיבוי הבא אומרת אם זה עזר.",
-    "באשף ההגדרות מופיע הסבר קצר למה צריך כל הרשאה, לפני שמאשרים אותה."
-   ],
    "url": "https://github.com/as0583210-blip/derech/releases/download/v0.18/derech.apk",
    "package": "com.derech.poc",
    "code": 18,
@@ -5727,7 +5824,24 @@
     "notification-listener"
    ],
    "scanned": "2026-12-31",
-   "cert": "73f4b0ebea83dd0159b0b8b78141d2eb40317a91b00149fb3bbcd328b4c481ce"
+   "cert": "73f4b0ebea83dd0159b0b8b78141d2eb40317a91b00149fb3bbcd328b4c481ce",
+   "other": "תפילת הדרך",
+   "kinds": [
+    "Brochos and the Omer",
+    "Maps and journeys"
+   ],
+   "more": [
+    "Shows the words on the screen",
+    "Tells you of zmanim that come up while you drive"
+   ],
+   "notes": [
+    "Follows your location while you drive, and appears on top of other apps"
+   ],
+   "released": "2026-12-31",
+   "news": [
+    "כשמערכת הרכב מוחקת את אישור הנגישות בכיבוי, האפליקציה מסבירה למה ומה לסמן, ואחרי הכיבוי הבא אומרת אם זה עזר.",
+    "באשף ההגדרות מופיע הסבר קצר למה צריך כל הרשאה, לפני שמאשרים אותה."
+   ]
   },
   {
    "id": "soferbooks",
@@ -6472,7 +6586,8 @@
    "scanned": "2026-12-30",
    "cert": "37823e32ce441caa5a44158aa00a7c2aa6453a270470e53628b3d8a5ed06ffc4",
    "kinds": [
-    "Voice recorders"
+    "Voice recorders",
+    "Parsha and leining"
    ],
    "more": [
     "Quick buttons for this week's parsha, the next Yom Tov and today's Daf Yomi",
@@ -7234,7 +7349,7 @@
    "scanned": "2026-12-30",
    "cert": "b66feda338ffb4c40b08987a677cbf88704e4817488706ce83528e8683493d61",
    "kinds": [
-    "Phoning"
+    "Phoning and contacts"
    ],
    "more": [
     "Made for phones with keys",
@@ -7283,7 +7398,7 @@
    "cert": "f1ce5e199b26ff77221aff5d43810a0c6e583680bd933656a24412f21c98853b",
    "other": "שיחות שלא נענו",
    "kinds": [
-    "Phoning"
+    "Phoning and contacts"
    ],
    "more": [
     "Appears automatically after a missed call, even when the phone is locked",
@@ -7341,7 +7456,7 @@
    "cert": "3431ed9e60e7610c58e5ddf22c81de7cb713773a1dbfa12f2bcd36ea7be1af4b",
    "other": "דיבורית Q8",
    "kinds": [
-    "Phoning"
+    "Phoning and contacts"
    ],
    "more": [
     "Shows contacts and the last calls",
@@ -7392,7 +7507,7 @@
    "cert": "f2b4c4c420b9680286b896f217dd7c0c1e3c8a38e5c2c5555b780cd5669a2c9d",
    "other": "בייביסיטר טלפוני",
    "kinds": [
-    "Phoning"
+    "Phoning and contacts"
    ],
    "more": [
     "The phone it calls needs no app",
@@ -8258,7 +8373,7 @@
    "scanned": "2026-12-30",
    "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
    "kinds": [
-    "Music to stream"
+    "Choose your own songs"
    ],
    "more": [
     "Parents can set limits",
@@ -8276,8 +8391,8 @@
    "maker": "Yossie's Apps",
    "section": "Music",
    "kinds": [
-    "Radio",
-    "Music to stream"
+    "Live stations",
+    "Radio"
    ],
    "about": "Jewish music and radio stations to listen to.",
    "notes": [
@@ -8292,8 +8407,8 @@
    "maker": "Levtec",
    "section": "Music",
    "kinds": [
-    "Radio",
-    "Music to stream"
+    "Live stations",
+    "Radio"
    ],
    "about": "Live Jewish music stations.",
    "more": [
@@ -9539,7 +9654,7 @@
    "scanned": "2026-12-30",
    "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
    "kinds": [
-    "Phoning",
+    "Phoning and contacts",
     "Communities"
    ],
    "more": [
@@ -9930,8 +10045,9 @@
    "scanned": "2026-12-30",
    "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
    "kinds": [
-    "Tehillim",
-    "Music to stream"
+    "Choose your own songs",
+    "Live stations",
+    "Tehillim"
    ],
    "more": [
     "Free, without adverts",
@@ -10273,7 +10389,7 @@
    "cert": "9bc3533aaad5c425bb2693ea9ff39d09c899257808cd983f4c34cc6f75414159",
    "other": "נגן מוזיקה",
    "kinds": [
-    "Players for your own music"
+    "Music on your phone"
    ],
    "more": [
     "Finds your songs automatically",
@@ -10534,7 +10650,7 @@
    "other": "נגן שיעורים",
    "kinds": [
     "Shiurim",
-    "Players for your own music"
+    "Music on your phone"
    ],
    "more": [
     "Add bookmarks and notes in the middle of a shiur",
@@ -10602,7 +10718,7 @@
    "maker": "Radio Kol Chai",
    "section": "Music",
    "kinds": [
-    "Music to stream"
+    "Live stations"
    ],
    "about": "The Jewish music channels of Kol Chai Music: old and new songs, by style, singer and mood, also for children.",
    "more": [
@@ -10705,8 +10821,8 @@
    "cert": "134ca9b4c6c7eef07e0a31bb64aa36e509e9554bef8a1e06f21db48959da1850",
    "other": "קול פליי",
    "kinds": [
-    "Radio",
-    "Music to stream"
+    "Live stations",
+    "Radio"
    ],
    "notes": [
     "Shows adverts"
@@ -11752,7 +11868,8 @@
    "cert": "bc413341e0b6aa39a3da29a767138fe0b2fb71ab0179c2da86939744dafedadc",
    "other": "שעון מילים עברי",
    "kinds": [
-    "Hebrew calendars"
+    "Hebrew calendars",
+    "Calendars and clocks"
    ],
    "more": [
     "Choose whether it also says morning, afternoon or night",
@@ -12020,7 +12137,7 @@
    "scanned": "2026-12-30",
    "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
    "kinds": [
-    "Phoning"
+    "Phoning and contacts"
    ],
    "more": [
     "Favourites and groups",
@@ -12222,7 +12339,7 @@
    "scanned": "2026-12-30",
    "cert": "4b809126ab6d8f4c4a04a0514944b20a9313ddc9a33b830f6a4207a991c8809b",
    "kinds": [
-    "Phoning"
+    "Phoning and contacts"
    ],
    "more": [
     "Start typing a number to dial",
@@ -12355,7 +12472,7 @@
    "scanned": "2026-12-31",
    "cert": "45206e01f7e8b3f8c9e63337caf21365cb9d86b36d5576c69c55a6baa276fd41",
    "kinds": [
-    "Phoning"
+    "Phoning and contacts"
    ],
    "more": [
     "Finds a contact by number or name as you type",
@@ -13480,7 +13597,7 @@
    "scanned": "2026-12-31",
    "cert": "718ee271a49c40c4e72261bf0619f9592abb1c4dff56db3ab3b135944d7266bc",
    "kinds": [
-    "Players for your own music"
+    "Music on your phone"
    ],
    "more": [
     "Songs, albums, singers, folders and playlists",
@@ -13574,7 +13691,7 @@
    "scanned": "2026-12-31",
    "cert": "b0239d4e4d1a790f05a6c63a559d3797857132bc2707e4c2bec113ab1f2c4acb",
    "kinds": [
-    "Players for your own music"
+    "Music on your phone"
    ],
    "more": [
     "Plays MP3 files from the phone or a memory card",
@@ -13708,7 +13825,7 @@
    "scanned": "2026-12-31",
    "cert": "31b6f575a968b2d6921102bf6a7ff03abc9ba09fb85fec0f3a8a21fb320821f9",
    "kinds": [
-    "Phoning"
+    "Phoning and contacts"
    ],
    "more": [
     "Add, change and find contacts",
@@ -13774,7 +13891,7 @@
    "id": "sms-backup-converter",
    "name": "SMS Backup Converter",
    "maker": "Felzy613",
-   "section": "Tools",
+   "section": "Phone and Keyboard",
    "about": "Turns a backup of your text messages into the kind another phone can read, to move them to a new phone. No internet.",
    "url": "https://github.com/Felzy613/FIg-SMS-to-SyncTech-SMS-Backup-and-Restore/releases/download/v1.1.0/SmsBackupConverter-1.1.0.apk",
    "package": "com.smsconverter.sie2sbr",
@@ -13844,7 +13961,7 @@
    "icon": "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",
    "other": "שולח מקשים",
    "kinds": [
-    "Phoning"
+    "Phoning and contacts"
    ],
    "more": [
     "Up to nine buttons, each for its own line and menu",
