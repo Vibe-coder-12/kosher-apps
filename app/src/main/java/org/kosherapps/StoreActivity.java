@@ -76,24 +76,28 @@ public class StoreActivity extends Activity {
     private static Typeface plain, strong;
 
     static final int APPS = 0, MINE = 1, SETTINGS = 2, SECTION = 3, DETAILS = 4, SEARCH = 5, ABOUT = 6, MORE = 7, MAKERS = 8,
-            MAKER = 9, KIND = 10, FRESH = 11, FILTER = 12;
+            MAKER = 9, KIND = 10, FRESH = 11, FILTER = 12, GROUP = 13;
     private static final String[] TABS = {"Apps", "My apps", "Settings"};
     private static final int[] TAB_ICONS = {R.drawable.ic_apps, R.drawable.ic_mine, R.drawable.ic_options};
     private static final String ALL = "All apps, A to Z", KEYPAD = "Works with a keypad", PLAY = "Needs Google Play",
             MAKER_LIST = "Developers", NEW = "New", FILTERS = "Choose apps";
     private static final long STALE = 6 * 3600_000L;
     private static final int MOST_NEW = 40;
+    /** The first and the last line of a section that is divided: everything in it, and what fits none of its groups. */
+    private static final String EVERY = "All", OTHER = "Other";
+    /** A section with no more apps than this is shown as one list, even if it could be divided. */
+    private static final int SHORT = 6;
 
     /** A page that was left to open another one, to come back to the same place. */
     private static final class Place {
         int page, row, y;
-        String section, app;
+        String section, group, app;
         Set<String> filter;
     }
 
     private Catalog catalog;
     private int page = APPS;
-    private String section, open;       // the open section or maker, and the id of the open app
+    private String section, group, open;       // the open section or maker, the group in the section, and the id of the open app
     private final Deque<Place> path = new ArrayDeque<>();
     /** Phone.state by app id; empty until it has been worked out. */
     private volatile Map<String, Integer> states = new HashMap<>();
@@ -466,6 +470,7 @@ public class StoreActivity extends Activity {
         Place p = new Place();
         p.page = page;
         p.section = section;
+        p.group = group;
         p.app = open;
         p.filter = new LinkedHashSet<>(filter);
         p.row = spots.indexOf(current());
@@ -473,6 +478,7 @@ public class StoreActivity extends Activity {
         path.push(p);
         page = to;
         if (to == SECTION || to == MAKER || to == KIND) section = what;
+        if (to == GROUP) group = what;
         if (to == DETAILS || to == MORE) open = what;
         hideKeyboard();
         draw(false);
@@ -499,6 +505,7 @@ public class StoreActivity extends Activity {
         Place p = path.pop();
         page = p.page;
         section = p.section;
+        group = p.group;
         open = p.app;
         hideKeyboard();
         draw(false);
@@ -528,7 +535,7 @@ public class StoreActivity extends Activity {
         back.setVisibility(home ? View.GONE : View.VISIBLE);
         seek.setVisibility(page == SEARCH || page == APPS && roomy() ? View.GONE : View.VISIBLE);
         refresh.setVisibility(home ? View.VISIBLE : View.GONE);
-        tabBar.setVisibility(home || page == SECTION || page == MAKERS || page == MAKER || page == KIND || page == FRESH || page == FILTER ? View.VISIBLE : View.GONE);
+        tabBar.setVisibility(home || page == SECTION || page == MAKERS || page == MAKER || page == KIND || page == GROUP || page == FRESH || page == FILTER ? View.VISIBLE : View.GONE);
         int under = under(), updates = updates().size();
         for (int i = 0; i < tabs.length; i++) {
             boolean on = i == under;
@@ -551,7 +558,7 @@ public class StoreActivity extends Activity {
             case MINE: drawMine(); break;
             case SETTINGS: drawSettings(); break;
             case SECTION: drawSection(); break;
-            case MAKER: case KIND:
+            case MAKER: case KIND: case GROUP:
                 filterRow();
                 drawApps(passed(all(page)), NONE);
                 break;
@@ -599,9 +606,9 @@ public class StoreActivity extends Activity {
     private void header() {
         App a = catalog.of(open);
         boolean one = (page == DETAILS || page == MORE) && a != null;
-        title.setText(page == SECTION || page == MAKER || page == KIND ? section : one ? a.name : page == ABOUT ? "About" : page == SEARCH ? "Search"
+        title.setText(page == SECTION || page == MAKER || page == KIND ? section : page == GROUP ? group.equals(EVERY) ? section : group : one ? a.name : page == ABOUT ? "About" : page == SEARCH ? "Search"
                 : page == MAKERS ? MAKER_LIST : page == APPS ? "Kosher Apps" : page == FRESH ? "New in the store" : page == FILTER ? "Which apps to show" : TABS[page]);
-        String s = one ? "by " + a.maker : page == SECTION || page == MAKER || page == KIND ? some(all(page).size(), passed(all(page)).size()) : page == FILTER ? "Showing " + some(shown().size(), passed(shown()).size()) : page == FRESH ? (fresh().isEmpty() ? "None yet" : count(fresh().size()) + ", newest first") : page == MAKERS ? makers().size() + " developers, A to Z" : some(shown().size(), passed(shown()).size()) + (room() < 280 || !filter.isEmpty() ? "" : ", updated " + date(catalog.made));
+        String s = one ? "by " + a.maker : page == SECTION || page == MAKER || page == KIND || page == GROUP ? some(all(page).size(), passed(all(page)).size()) : page == FILTER ? "Showing " + some(shown().size(), passed(shown()).size()) : page == FRESH ? (fresh().isEmpty() ? "None yet" : count(fresh().size()) + ", newest first") : page == MAKERS ? makers().size() + " developers, A to Z" : some(shown().size(), passed(shown()).size()) + (room() < 280 || !filter.isEmpty() ? "" : ", updated " + date(catalog.made));
         state.setText(news.isEmpty() || one ? s : news);
         // A long name gets smaller letters rather than being cut
         float size = roomy() ? 23 : wide < 300 ? 16 : 18, taken = (roomy() ? 24 : 12) + 12;
@@ -609,7 +616,7 @@ public class StoreActivity extends Activity {
         if (seek.getVisibility() == View.VISIBLE) taken += seekSize();
         if (refresh.getVisibility() == View.VISIBLE) taken += 44;
         do title.setTextSize(TypedValue.COMPLEX_UNIT_SP, size);
-        while (title.getPaint().measureText(title.getText().toString()) > dp(Math.round(wide - taken)) && --size >= 12);
+        while (title.getPaint().measureText(title.getText().toString()) > dp(Math.round(wide - taken - 6)) && --size >= 12);
     }
 
     private static String count(int n) {
@@ -654,6 +661,17 @@ public class StoreActivity extends Activity {
         List<App> some = new ArrayList<>();
         for (App a : shown()) if (name.equals(ALL) || (name.equals(KEYPAD) ? a.keypad : a.section.equals(name))) some.add(a);
         return byName(some);
+    }
+
+    /** Those of one group in the open section. An app of two kinds is in both. */
+    private List<App> inGroup(String name) {
+        if (name.equals(EVERY)) return inSection(section);
+        List<String> names = new ArrayList<>();
+        List<String[]> groups = catalog.groups.get(section);
+        if (groups != null) for (String[] g : groups) names.add(g[0]);
+        List<App> some = new ArrayList<>();
+        for (App a : inSection(section)) if (name.equals(OTHER) ? Collections.disjoint(a.kinds, names) : a.kinds.contains(name)) some.add(a);
+        return some;
     }
 
     private static List<App> byName(List<App> some) {
@@ -885,10 +903,44 @@ public class StoreActivity extends Activity {
         }
     }
 
+    /** The groups of a long section, to choose one. False: it is short, or not divided. */
+    private boolean drawGroups() {
+        int all = passed(inSection(section)).size();
+        List<String[]> groups = new ArrayList<>();
+        if (all > SHORT && catalog.groups.containsKey(section)) groups.addAll(catalog.groups.get(section));
+        groups.add(new String[]{OTHER, "What fits none of these"});
+        List<View> rows = new ArrayList<>();
+        for (String[] g : groups) {
+            int n = passed(inGroup(g[0])).size();
+            if (n > 0 && n < all) rows.add(group(g[0], g[1], n));
+        }
+        if (rows.size() < 2) return false;
+        add(group(EVERY, "", all));
+        for (View v : rows) add(v);
+        return true;
+    }
+
+    private View group(String name, String say, int n) {
+        LinearLayout c = card();
+        c.setOrientation(LinearLayout.HORIZONTAL);
+        c.setGravity(Gravity.CENTER_VERTICAL);
+        c.setPadding(dp(12), dp(roomy() ? 12 : 6), dp(12), dp(roomy() ? 15 : 9));
+        c.setTag("group:" + name);
+        LinearLayout t = column();
+        t.addView(more(text(name, 16, TEXT, true)));
+        if (!say.isEmpty()) t.addView(more(text(say, 12, DIM, false)));
+        c.addView(t, new LinearLayout.LayoutParams(0, -2, 1));
+        TextView many = text(room() < 280 ? String.valueOf(n) : count(n), 13, DIM, false);
+        many.setPadding(dp(8), 0, 0, 0);
+        c.addView(many);
+        c.setOnClickListener(v -> go(GROUP, name));
+        return c;
+    }
+
     private void drawSection() {
         filterRow();
         if (!section.equals(PLAY)) {
-            drawApps(passed(inSection(section)), NONE);
+            if (!drawGroups()) drawApps(passed(inSection(section)), NONE);
             return;
         }
         note(Phone.store(this) == null ? "These apps need Google Play to download. This phone does not have Google Play, so they cannot be installed on it."
@@ -910,7 +962,7 @@ public class StoreActivity extends Activity {
 
     /** Everything on a page with a list, before the filter. */
     private List<App> all(int page) {
-        return page == MAKER ? by(section) : page == KIND ? kind(section) : page == SEARCH ? found() : page == SECTION ? inSection(section) : inSection(ALL);
+        return page == MAKER ? by(section) : page == KIND ? kind(section) : page == GROUP ? inGroup(group) : page == SEARCH ? found() : page == SECTION ? inSection(section) : inSection(ALL);
     }
 
     /** All the lists together. */
@@ -1824,7 +1876,7 @@ public class StoreActivity extends Activity {
                 if (!down) search();        // when let go, or the # would be typed in the box
                 return true;
             case KeyEvent.KEYCODE_STAR:
-                if (!down && (page == APPS || page == SECTION || page == MAKER || page == KIND || page == MAKERS || page == FRESH)) go(FILTER, null);
+                if (!down && (page == APPS || page == SECTION || page == MAKER || page == KIND || page == GROUP || page == MAKERS || page == FRESH)) go(FILTER, null);
                 return true;
             case KeyEvent.KEYCODE_SOFT_LEFT:        // flip phones: the keys under the screen, and the "clear" key
                 if (!down) search();

@@ -14,7 +14,9 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Map;
 
 /** The list of apps: one comes inside the store, and newer ones are downloaded. */
 final class Catalog {
@@ -22,6 +24,8 @@ final class Catalog {
     private static final int FORMAT = 1;
 
     final List<String> sections = new ArrayList<>();
+    /** The kinds that a long section is divided into, by the section's name: each its name and a few words about it (or ""). */
+    final Map<String, List<String[]>> groups = new LinkedHashMap<>();
     final List<App> apps = new ArrayList<>();
     /** Taken out because something harmful was found: only name, package and version. */
     final List<App> harmful = new ArrayList<>();
@@ -35,6 +39,14 @@ final class Catalog {
         made = o.getString("made");
         JSONArray s = o.getJSONArray("sections"), a = o.getJSONArray("apps");
         for (int i = 0; i < s.length(); i++) sections.add(s.getString(i));
+        JSONObject g = o.optJSONObject("groups");
+        for (String name : sections) {
+            JSONArray of = g == null ? null : g.optJSONArray(name);
+            if (of == null) continue;
+            List<String[]> some = new ArrayList<>();
+            for (int i = 0; i < of.length(); i++) some.add(new String[]{of.getJSONObject(i).getString("name"), of.getJSONObject(i).optString("say")});
+            groups.put(name, some);
+        }
         for (int i = 0; i < a.length(); i++) apps.add(App.from(a.getJSONObject(i)));
         JSONArray h = o.optJSONArray("harmful");
         for (int i = 0; h != null && i < h.length(); i++) {
