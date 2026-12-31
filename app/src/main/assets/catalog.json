@@ -5672,13 +5672,30 @@
   {
    "id": "tefilas-haderech-car",
    "name": "Tefillas Haderech for the Car",
+   "other": "תפילת הדרך",
    "maker": "as0583210-blip",
    "section": "Maps and Travel",
+   "kinds": [
+    "Brochos and the Omer",
+    "Maps and journeys"
+   ],
    "about": "Reminds you to say Tefillas Haderech when you drive out of town. For Android screens in cars. In Hebrew.",
-   "url": "https://github.com/as0583210-blip/derech/releases/download/v0.17/derech.apk",
+   "more": [
+    "Shows the words on the screen",
+    "Tells you of zmanim that come up while you drive"
+   ],
+   "notes": [
+    "Follows your location while you drive, and appears on top of other apps"
+   ],
+   "released": "2026-12-31",
+   "news": [
+    "כשמערכת הרכב מוחקת את אישור הנגישות בכיבוי, האפליקציה מסבירה למה ומה לסמן, ואחרי הכיבוי הבא אומרת אם זה עזר.",
+    "באשף ההגדרות מופיע הסבר קצר למה צריך כל הרשאה, לפני שמאשרים אותה."
+   ],
+   "url": "https://github.com/as0583210-blip/derech/releases/download/v0.18/derech.apk",
    "package": "com.derech.poc",
-   "code": 17,
-   "version": "0.17",
+   "code": 18,
+   "version": "0.18",
    "min": 29,
    "target": 35,
    "abis": [
@@ -5687,8 +5704,8 @@
     "x86",
     "x86_64"
    ],
-   "size": 5639866,
-   "sha256": "b50014f6d882cc7d9a7ddfd194ae7e9e558b1c7a7c466bd565acff5595a4dffa",
+   "size": 5656254,
+   "sha256": "96dd50cdc2bbe1910424812d1d3d1c248394a0b8c218275e0cc914b6b40eccaa",
    "permissions": [
     "ACCESS_BACKGROUND_LOCATION",
     "ACCESS_COARSE_LOCATION",
@@ -5709,21 +5726,8 @@
     "accessibility",
     "notification-listener"
    ],
-   "scanned": "2026-12-30",
-   "cert": "73f4b0ebea83dd0159b0b8b78141d2eb40317a91b00149fb3bbcd328b4c481ce",
-   "other": "תפילת הדרך",
-   "kinds": [
-    "Brochos and the Omer",
-    "Maps and journeys"
-   ],
-   "more": [
-    "Shows the words on the screen",
-    "Tells you of zmanim that come up while you drive"
-   ],
-   "notes": [
-    "Follows your location while you drive, and appears on top of other apps"
-   ],
-   "released": "2026-12-31"
+   "scanned": "2026-12-31",
+   "cert": "73f4b0ebea83dd0159b0b8b78141d2eb40317a91b00149fb3bbcd328b4c481ce"
   },
   {
    "id": "soferbooks",
@@ -8371,7 +8375,7 @@
     "Without Google Play: SoferBooks Library, Sefaria Reader and Zil Gmor in this list show the same texts"
    ],
    "notes": [
-    "Contains texts and translations of all kinds, not only heimish ones"
+    "Has a very wide range of texts and translations, not only heimish ones. They have not been checked"
    ],
    "released": "2026-12-29"
   },
@@ -10242,55 +10246,6 @@
    ],
    "keypad": true,
    "released": "2026-09-29"
-  },
-  {
-   "id": "shomer-calendar",
-   "name": "Shomer Calendar",
-   "maker": "Shomer-TCL",
-   "section": "Zmanim and Luach",
-   "about": "A Jewish calendar in Yiddish for keypad flip phones, first made for the TCL Flip 2. Does not use the internet.",
-   "url": "https://github.com/Shomer-TCL/Yiddish-Calendar-for-TCL/releases/download/v0.1.6/shomer-calendar-0.1.6.apk",
-   "package": "com.shomer.calendar",
-   "code": 7,
-   "version": "0.1.6",
-   "min": 21,
-   "target": 30,
-   "abis": [],
-   "size": 1922493,
-   "sha256": "bc9792cfdd574ec38f6a7495a8cabf0f13d338ea624bdac8000adb22eb6665fc",
-   "permissions": [
-    "ACCESS_COARSE_LOCATION",
-    "ACCESS_FINE_LOCATION",
-    "READ_CALENDAR",
-    "WRITE_CALENDAR"
-   ],
-   "features": [],
-   "icon": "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",
-   "services": [],
-   "scanned": "2026-12-30",
-   "cert": "10e9ff9c5eab7e2a12b56eb0a92a012848c3e1953c7ae1a9941cdde2809e3eda",
-   "other": "אידישער לוח",
-   "kinds": [
-    "Hebrew calendars"
-   ],
-   "more": [
-    "Hebrew dates, parsha and Yomim Tovim",
-    "Zmanim",
-    "Your own events, also in the phone's calendar"
-   ],
-   "credit": "Built on Yiddish Calendar by UsherK62",
-   "keypad": true,
-   "phones": [
-    "TCL Flip 2"
-   ],
-   "released": "2026-12-30",
-   "news": [
-    "Offline Hebrew and Gregorian calendar for keypad phones with Jewish dates, holidays, zmanim and recurring events. Supports English, Hebrew and Yiddish independently, saved...",
-    "Rebuilt all three languages as independent interfaces, with consistent date and calendar terminology, localized dialogs and Help.",
-    "Yiddish Save uses the familiar English label.",
-    "Language, calendar type and grid direction are independent choices.",
-    "Added offline Daf Yomi and Dirshu Amud Yomi with exact daf and page side from validated Hebcal schedule data; each can be shown or hidden separately."
-   ]
   },
   {
    "id": "nagan",
@@ -13043,7 +12998,7 @@
    ],
    "credit": "Texts from Hachi Garsinan, the Friedberg Project; built on Talmud-Formulas-Software",
    "notes": [
-    "Its texts are a separate file of about 1 GB from the developer's page, which you have to download and choose in the app",
+    "A large download: the app is small, but its texts are a separate file of about 1 GB. You have to download it from the developer's page and choose it in the app",
     "For personal use only, not for business"
    ],
    "released": "2026-12-25",
@@ -13090,8 +13045,8 @@
    ],
    "credit": "Texts from Sefaria",
    "notes": [
-    "Contains texts and translations of all kinds, not only heimish ones",
-    "Very large: a download of 1.1 GB, and about 3 GB must be free to install it"
+    "Has a very wide range of texts and translations, not only heimish ones. They have not been checked",
+    "A very large download: 1.1 GB. About 3 GB must be free on the phone to install it"
    ],
    "released": "2026-12-09",
    "added": "2026-12-31"
@@ -13886,6 +13841,7 @@
    "services": [],
    "scanned": "2026-12-31",
    "cert": "bd93203da22ca9fc1be015d94d6f099fa4c7ab1cdca2547b9b31e60702fa4324",
+   "icon": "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",
    "other": "שולח מקשים",
    "kinds": [
     "Phoning"
@@ -13902,7 +13858,6 @@
    ],
    "keypad": true,
    "released": "2026-11-30",
-   "icon": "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",
    "added": "2026-12-31"
   },
   {
