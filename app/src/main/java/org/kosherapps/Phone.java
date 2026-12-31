@@ -53,6 +53,7 @@ final class Phone {
         } else if (by.contains("kyocera")) {
             if (m.matches(".*e481[01].*")) all.add("Kyocera DuraXV Extreme");
             if (m.matches(".*e483[0-9].*")) all.add("Kyocera DuraXE Epic");
+            if (m.matches(".*a20[23]kc.*")) all.add("Kyocera DIGNO Keitai 4");
         } else if (m.matches("(sonim )?xp5(s|800).*")) all.add("Sonim XP5s");
         else if (m.matches("(sonim )?xp3 ?(plus|9[0-9]{2}).*")) all.add("Sonim XP3plus");
         else if (by.contains(" tiq ") || m.startsWith("tiq ") && m.contains("m5")) all.add("TIQ M5");
