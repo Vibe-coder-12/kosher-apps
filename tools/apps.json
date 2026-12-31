@@ -1847,6 +1847,9 @@
    "name": "Authenticator",
    "maker": "flipphoneguy",
    "section": "Tools",
+   "kinds": [
+    "Phone tools"
+   ],
    "about": "Gives the six-digit sign-in codes that banks and websites ask for. Made for flip phones, works offline.",
    "more": [
     "Type the code or scan it with the camera",
@@ -5771,7 +5774,8 @@
    "maker": "jameswagar",
    "section": "Tools",
    "kinds": [
-    "Flashlights"
+    "Flashlights",
+    "Phone tools"
    ],
    "about": "Turns the whole screen into a light, made for the TCL Flip 2.",
    "more": [
@@ -6194,6 +6198,9 @@
    "name": "Soneme Step",
    "maker": "userexec",
    "section": "Tools",
+   "kinds": [
+    "Phone tools"
+   ],
    "about": "Counts your steps with the Sonim XP3plus. No account and no internet.",
    "more": [
     "Steps today, and how near you are to your goal",
@@ -6273,6 +6280,9 @@
    "name": "Advanced Settings for TCL Flip 2",
    "maker": "jameswagar",
    "section": "Tools",
+   "kinds": [
+    "Phone tools"
+   ],
    "about": "Opens settings of the TCL Flip 2 that are hidden or hard to find. It changes nothing itself and asks for no permissions.",
    "more": [
     "Shows only the pages that this phone really has",
