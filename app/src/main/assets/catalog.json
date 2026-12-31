@@ -653,18 +653,30 @@
   {
    "id": "minyanim-krovim",
    "name": "Minyanim Krovim",
+   "other": "מניינים קרובים",
    "maker": "Yair Daniel",
    "section": "Siddur and Tehillim",
+   "kinds": [
+    "Minyanim and shuls"
+   ],
    "about": "Shows which minyan starts next, with zmanim and reminders, from a list of minyanim that you load into it. In Hebrew.",
-   "url": "https://github.com/YairDaniel11/minyanim-krovim/releases/download/build-64/minyanim-krovim-1.33-release.apk",
+   "more": [
+    "How long is left until the next minyan, or since the last one began",
+    "Search by town or neighbourhood, and choose how far around it to look",
+    "Any day of the week, and Shabbos",
+    "Zmanim with alerts"
+   ],
+   "keypad": true,
+   "released": "2026-12-31",
+   "url": "https://github.com/YairDaniel11/minyanim-krovim/releases/download/build-66/minyanim-krovim-1.35-release.apk",
    "package": "com.meir.minyanimkrovim",
-   "code": 64,
-   "version": "1.33",
+   "code": 66,
+   "version": "1.35",
    "min": 19,
    "target": 34,
    "abis": [],
-   "size": 18759348,
-   "sha256": "065f315a679b9531f9a8659df0f61396d17b23f2a1449e733478a08505a00c89",
+   "size": 18780990,
+   "sha256": "7b781e21f6a95a080dd416fc748940dcd5eaae228b15e8ec3e6342a12ac68b63",
    "permissions": [
     "ACCESS_COARSE_LOCATION",
     "ACCESS_FINE_LOCATION",
@@ -681,20 +693,8 @@
    "features": [],
    "icon": "UklGRhYGAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSBoBAAABkGNb27E9128O0WytGCOwUTnpjBHYaFPaSfk+1wk/rO8qg4iYANU7OHXuyWda9sOzU0PdauoRIu5o3G0Au5UMBjjfgDZpO1BMQBdgvdRWm/QaTMwKXqleAtcBTmOoCUzcAjV8wAQ2n36zmdhbJLVJBJfapEc4lbkrSSRD0jEqYlcckKDkMmiA8AMzOJmZOUeVrOLcM5zMPPtK+K/89/+ffz/iZObjU8I/PU6VrOL4OE5mxjsJ3ylwLoO0i5KrsEsSOJVBkq5SUhWuS20SwaU2SSu5ZvXrTziReaHfQ8lTQLWC0xhUO4FV72twjgqeq842aTtQnMAFWJDaavvlDQC7lQwGuKCG7yPiDjV1cOrck8+t8+HZqaFu1QtWUDgg1gQAAFAYAJ0BKmAAYAA+USaPRSOiIZQMdVQ4BQSzNutD6Lnh8CADIDR17R5oFWfo34h5Dwu/Xl/G89fqI+4D3AOcB5j/JL/VX3l+gT/QP891l/oG/tV6cH7S/B1+3vpZXg5+KxzXb+JHak3WoYLHJ54+c18Z/v//V9wT9WOq1+2PsifrcNDrXcfoLIv9XVl5so7hHyWsEVgYZFsW5RfCTT31Uq8iX+NKO9rC3EElUqOuYlrmUbiNSuNkr47+1H/MusUZfckIHSBqcYgJ0DSAAP4eh6A0zHM10zKh62DB2HhrsrXmxme4G3R84Ole2X/7unyiH9Xt/4Z1CNouwflH/kl8qIeM9F7jV1YkNAA3PDkAeZww8XyAqCeHN7TjTr465RuAhaHxMZBzDrxOMnAN9mFUOl0c/F88iO6Q6LGlLHtki+ax7FTB5Arti3S+b67Z271+WP/SDnRaPHXhSc5G2WWjk8p9t3VvIQtdutyP/fycOWZN0RBKS+DSqAL9nnFieupKbwKGo3GHrZoqtMLnatT+WKGznlXB224XSeGV9a9ZX6d8RDqMpXDY0wTtvA+9V46B2AlrZSValRMK5Z9d7tfYc6HWz4lUvMTsbWJXMjvTphAnSCiZNBiVOdhgV2Sn0/RR70L2f+XLNp/Gn9+qy6DScmX+TdzugBWn+hCviFk2/cMkyLbC4Tn5MMjf6QTtvi1Lgg4PT9Pjv8lMIMQTx41ftyL3Z2cn+uFkrYlSioOnXAyMln8CxSwzp8AMPn2CEtnm3IUGfjf75/SSPhdtxSB7gp6QbAERuXmd+mRMzfifrvcjlCW0pSw89JsnhFxPEHc5zP9NcIuhJvjMekVygJBhLG2+sxMyuuWJ1pQsuAbaM57fj1dpRPL+ewGtZK9aPSZ08rDJWlF1dYtHOUBcMm03sfSVXh3zV+b4iDlhiD7imuMqaA990vHLTaVKgP8S2JOh/p63p9ryZbcaR0L6ScMMR86TpIKThuqct05CKPLcfWYbUC97kwEXNUq5qq8xtmO+dlKNRRTtRcIh5bGrFPLMSpI29iP5vh/pv/pTjk7+eCzN54OBvcCt13uq/hMnar01l/6ClgO9yuTwHped/4KQGbYHq/tiNwPxuFdt6ZSK4wAbQc0Y33fttRircUpBc+0JVCSC4txxI7vGR/UldeyxRqDYuQW9VnobuhBSlskzGOb02/Yr48yaHJ7l0RDdoscMFHXDgeHt+Anv8d/yDikQKjn7X+EvnjPQ/6ftfro1cSuQzNCRFssoKre9lQz3GRP3M/PokIyDfdDFVHG9KhgK1/DQikvFd5yk2c/z2Iv/E5uJLgk83EMS4yseIMWXgupaepqVmc3Ntw8oU2nRddhiO7fA44npcb8nL5I/HCQTVrvGUA4ROmFOk85T4kP/CiaSdm8w26+ZtQ7SbYRz4+n/QCEI+Xx7ie2A+otyztDUegrTFwNsM+8LMxdcVEy3f5ihC6LR3XQbwCrR7bKp/hAvdtsaOtQ3lPh9/oqgPouc9PNtvt6AyGJEaIJ2+FInnw+yJlYoYW7xGrVwK6nfJM54XJ0fGf7VzrTU3ZdN6MNex0nUgAYGl5fQC4LH9Vtk1wr2MZ46NVAgSA74KmzLSAxw6IWJMMAK0QycpMY0S5szu+6dE8tpwAAA",
    "services": [],
-   "scanned": "2026-12-30",
-   "cert": "07084dee33c9622565620434d920025ed46b97d0bcc95c7a2cefd42c940c04a9",
-   "other": "מניינים קרובים",
-   "kinds": [
-    "Minyanim and shuls"
-   ],
-   "more": [
-    "How long is left until the next minyan, or since the last one began",
-    "Search by town or neighbourhood, and choose how far around it to look",
-    "Any day of the week, and Shabbos",
-    "Zmanim with alerts"
-   ],
-   "keypad": true,
-   "released": "2026-12-30"
+   "scanned": "2026-12-31",
+   "cert": "07084dee33c9622565620434d920025ed46b97d0bcc95c7a2cefd42c940c04a9"
   },
   {
    "id": "imrei-pi",
@@ -997,18 +997,30 @@
   {
    "id": "yoman-yehudi",
    "name": "Yoman Yehudi",
+   "other": "יומן יהודי",
    "maker": "rimon5624",
    "section": "Zmanim and Luach",
+   "kinds": [
+    "Zmanim",
+    "Hebrew calendars"
+   ],
    "about": "A Jewish calendar and diary: zmanim, tasks, yahrzeits, daily learning and a date converter. In Hebrew, works offline.",
+   "more": [
+    "All calculations are done on the phone",
+    "A compass for davening",
+    "Can also show events from the phone's own calendar",
+    "Year, month, week and day pages"
+   ],
+   "released": "2026-12-31",
    "url": "https://github.com/rimon5624/yoman-yehudi-app/releases/latest/download/yoman-yehudi.apk",
    "package": "com.rimon.yomanyehudi",
-   "code": 81,
-   "version": "1.5.81",
+   "code": 83,
+   "version": "1.5.83",
    "min": 24,
    "target": 36,
    "abis": [],
-   "size": 10973625,
-   "sha256": "7cdacc72164c468acc473cf55ff8608edc6b0ac30c837c5070153d23d8694b94",
+   "size": 16393296,
+   "sha256": "7439bf194d98783e9af0419388a9a28c8cbeafdce25fd217f354b514362b6a76",
    "permissions": [
     "ACCESS_COARSE_LOCATION",
     "ACCESS_FINE_LOCATION",
@@ -1033,19 +1045,7 @@
    "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAADDUlEQVR4nO2dPXIUMRCFe7e4Bwlcghs4gJSEiOIIPoaPQDkiITUBN+ASkPgkEGlKnh1pJc0b+vXqfZFdNavaeV93yzPen5MBeP3h4S9inWg8P92f9q4xvMCsoZcYldH9IAVfp1dE88EKvo9WEeeWgxR+P62ZVS0peAy1bih2gMLHUctyU4DCx1PKtGkPEMdxIUDVfxxb2Z6vHSCwrDPWCHJmEaDq/3/kWasDnDmbqfo9SJmrA5x55f0Ecn5//7L8/Pbj13Drj3BiGT95OAlkSEevP4pGkDMS4IwEOAPfhH9++jX4yMsZPb7WsevffXu398ksQDsAGxgvyPOECZgl/ATqfCECZgs/gThvbcLOSIAzNAL+/Phc/Z19/VGo7gUdHQpL6Dk0HTArEuCMBDgjAc5IgDMS4IwE7ODN+8fda0iAM5ALsbwSGC920CAqPwG/EkY+uRnQCHJGApwJL4DhtT17CC0ghR9ZQmgBt0BYAeuqj9oFYQUktl7zGYmQAtbVniRE7IJwAvKQo1e/WUABiXX4UbuA4p/yI6HVHtO6HkMHUXSARxAM4ZuRdMCaa+9muRZeOpb1XTE5FB1gVg8VtfHWxHhBIyCnVKWtwUXakKkEbL2LERUiY/WbkQkwKwfUG1yULqATkHPr1W9GKqB0kbV3HUYoBcwEpQDUrWb2+W9GKiCBGiHMGzKdgFJIveExb7w5VAK2rnhvvQuoBCRKobeGF6X6zYgE1MJFfc4PYxdQ3g29FlBvJzBD0QEeQbHIoeiAnlndcq8/wuxPUHTACKWLtUjhmwUUwPjBe3sIJ8DsssqjVr9ZUAE50bsgrADULWtvwgq4FUILQN8v8iC0ALPY4ZvdgIDoSIAzEuDMGfGVrNH/Fh9l73k/P92fYB0wmwTU+UJH0CwSkOe5jB+WL3KYhTT6tQk7swhAbMaijTxrdYAzLwSoC45nnfFFB0jCcWxlqxHkzKYAdQGeUqbFDpAEHLUsm0LWRdoYLUXctAeoG/ppzaw7WHVDnd5iHa5siXjJ6JSAjJZZZSBG8z+f+ysi+gNgYQAAAABJRU5ErkJggg==",
    "services": [],
    "scanned": "2026-12-31",
-   "cert": "f440d94d79ef3bca097aa0abef54410d4d1f5bc2588e55c591bf8d00738ab8ba",
-   "other": "יומן יהודי",
-   "kinds": [
-    "Zmanim",
-    "Hebrew calendars"
-   ],
-   "more": [
-    "All calculations are done on the phone",
-    "A compass for davening",
-    "Can also show events from the phone's own calendar",
-    "Year, month, week and day pages"
-   ],
-   "released": "2026-12-31"
+   "cert": "f440d94d79ef3bca097aa0abef54410d4d1f5bc2588e55c591bf8d00738ab8ba"
   },
   {
    "id": "shul-widget",
@@ -1627,7 +1627,7 @@
    "maker": "aac137",
    "section": "Zmanim and Luach",
    "about": "Zmanim and a Jewish calendar.",
-   "url": "https://github.com/aac137/zmanim-releases/releases/download/v2.11/Zmanim-40.apk",
+   "url": "https://github.com/aac137/zmanim-releases/releases/download/v2.13/Zmanim-40.apk",
    "package": "app.zmanim.luach",
    "code": 40,
    "version": "2.7.2",
@@ -1657,14 +1657,12 @@
    "kinds": [
     "Zmanim"
    ],
-   "released": "2026-12-30",
+   "released": "2026-12-31",
    "news": [
-    "Paracha de la semaine (Siddour): texte, Targoum, Rachi, français du Rabbinat ou de Chouraqui, montée par montée, avec sa haftara (Rachi, Radak, Metsoudot).",
-    "Fiches de fête: quoi faire, dans l'ordre, aux heures de votre lieu, pour les huit fêtes et jeûnes. Dans la recherche et le calendrier.",
-    "À votre goût: français dessous, à gauche ou à droite, police et fond.",
-    "Pléiade: là où l'app l'a, glissez le texte français sur le côté.",
-    "Sources: renvois de la paracha et du Kaf Haḥaïm à toucher, ouverts à la bonne page.",
-    "Siddour: précisions sur les oublis des dix jours de pénitence."
+    "Fêtes: « En voyage », pour l'Israélien à l'étranger et le visiteur en Israël.",
+    "Siddour: premiers mots en gras, paragraphes sans vide, source d'un verset lisible pendant le défilement.",
+    "Paracha: taille et écriture de Rachi au choix, Pléiade complète dans les haftarot.",
+    "« Que répondre »: sources complétées, ʿAlénou et Hallel corrigés."
    ]
   },
   {
@@ -3972,8 +3970,6 @@
    "maker": "Vibe-coder-12",
    "section": "Tools",
    "about": "This store. No browser, links or adverts.",
-   "keypad": true,
-   "released": "2026-12-31",
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/apk-latest/KosherApps.apk",
    "package": "org.kosherapps",
    "code": 230,
@@ -3999,7 +3995,9 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-31",
-   "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1"
+   "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1",
+   "keypad": true,
+   "released": "2026-12-31"
   },
   {
    "id": "mahasrot",
@@ -5786,13 +5784,34 @@
   {
    "id": "tefilas-haderech-car",
    "name": "Tefillas Haderech for the Car",
+   "other": "תפילת הדרך",
    "maker": "as0583210-blip",
    "section": "Maps and Travel",
+   "kinds": [
+    "Brochos and the Omer",
+    "Maps and journeys"
+   ],
    "about": "Reminds you to say Tefillas Haderech when you drive out of town. For Android screens in cars. In Hebrew.",
-   "url": "https://github.com/as0583210-blip/derech/releases/download/v0.18/derech.apk",
+   "more": [
+    "Shows the words on the screen",
+    "Tells you of zmanim that come up while you drive"
+   ],
+   "notes": [
+    "Follows your location while you drive, and appears on top of other apps"
+   ],
+   "released": "2026-12-31",
+   "news": [
+    "הקראה חדשה וברורה לתפילת הדרך, בשלושה קולות לבחירה, לכל אחד מהנוסחים.",
+    "הטקסט מתקדם יחד עם הקול, שורה אחר שורה.",
+    "אפשר להוסיף נוסח אישי, עם הקלטה או בלי, ולתקן את הסנכרון בנגיעות.",
+    "מסך ההגדרות מסודר מחדש לפי נושאים, ונוח יותר לקריאה.",
+    "התראות הזמנים אומרות בקול מה הזמן (אפשר לכבות), והבועה נשארת 20 שניות.",
+    "בקריאת שמע ובתפילה אפשר לסמן את שתי השיטות יחד, גר\"א ומג\"א."
+   ],
+   "url": "https://github.com/as0583210-blip/derech/releases/download/v0.19/derech.apk",
    "package": "com.derech.poc",
-   "code": 18,
-   "version": "0.18",
+   "code": 19,
+   "version": "0.19",
    "min": 29,
    "target": 35,
    "abis": [
@@ -5801,8 +5820,8 @@
     "x86",
     "x86_64"
    ],
-   "size": 5656254,
-   "sha256": "96dd50cdc2bbe1910424812d1d3d1c248394a0b8c218275e0cc914b6b40eccaa",
+   "size": 11301078,
+   "sha256": "ebec01feefd4e9cda3580c74f501c2ed6d0ac87d26de3e33b9f57d8808f94f66",
    "permissions": [
     "ACCESS_BACKGROUND_LOCATION",
     "ACCESS_COARSE_LOCATION",
@@ -5824,24 +5843,7 @@
     "notification-listener"
    ],
    "scanned": "2026-12-31",
-   "cert": "73f4b0ebea83dd0159b0b8b78141d2eb40317a91b00149fb3bbcd328b4c481ce",
-   "other": "תפילת הדרך",
-   "kinds": [
-    "Brochos and the Omer",
-    "Maps and journeys"
-   ],
-   "more": [
-    "Shows the words on the screen",
-    "Tells you of zmanim that come up while you drive"
-   ],
-   "notes": [
-    "Follows your location while you drive, and appears on top of other apps"
-   ],
-   "released": "2026-12-31",
-   "news": [
-    "כשמערכת הרכב מוחקת את אישור הנגישות בכיבוי, האפליקציה מסבירה למה ומה לסמן, ואחרי הכיבוי הבא אומרת אם זה עזר.",
-    "באשף ההגדרות מופיע הסבר קצר למה צריך כל הרשאה, לפני שמאשרים אותה."
-   ]
+   "cert": "73f4b0ebea83dd0159b0b8b78141d2eb40317a91b00149fb3bbcd328b4c481ce"
   },
   {
    "id": "soferbooks",
@@ -8271,18 +8273,31 @@
   {
    "id": "az-kavanu",
    "name": "Az Kavanu",
+   "other": "אז קבענו",
    "maker": "joka-7",
    "section": "Torah and Shiurim",
+   "kinds": [
+    "Keeping track of learning"
+   ],
    "about": "Learning schedules: about 20 known cycles, or your own pace in any masechta. In English, Hebrew and French.",
-   "url": "https://github.com/joka-7/AzKavanu/releases/download/android-1.0.132/AzKavanu.apk",
+   "more": [
+    "Daf Yomi, Mishna Yomi, Rambam, Nach Yomi, Tehillim, Tanya and more",
+    "A Hebrew or English month with a tick for each day",
+    "Keeps its records in your own Google Drive if you want"
+   ],
+   "notes": [
+    "Its learning links open in a browser, if the phone has one"
+   ],
+   "released": "2026-12-31",
+   "url": "https://github.com/joka-7/AzKavanu/releases/download/android-1.0.133/AzKavanu.apk",
    "package": "app.kavanu",
-   "code": 132,
-   "version": "1.0.132",
+   "code": 133,
+   "version": "1.0.133",
    "min": 24,
    "target": 36,
    "abis": [],
-   "size": 9729893,
-   "sha256": "260941f1b2ffc64ecb249d9659b45bdd75b54061debffa9be31c5f96f20be674",
+   "size": 9738085,
+   "sha256": "f3f782c52d232c9f1a792d9c4f633f036cf85015c1a878b994b0d39ce5aaeb1b",
    "permissions": [
     "ACCESS_ADSERVICES_AD_ID",
     "ACCESS_ADSERVICES_ATTRIBUTION",
@@ -8304,20 +8319,7 @@
    ],
    "services": [],
    "scanned": "2026-12-31",
-   "cert": "beb6520490f4999834f9f3920c2a7f82efed7d3f7a6c4aa68d3feb89bf7afcac",
-   "other": "אז קבענו",
-   "kinds": [
-    "Keeping track of learning"
-   ],
-   "more": [
-    "Daf Yomi, Mishna Yomi, Rambam, Nach Yomi, Tehillim, Tanya and more",
-    "A Hebrew or English month with a tick for each day",
-    "Keeps its records in your own Google Drive if you want"
-   ],
-   "notes": [
-    "Its learning links open in a browser, if the phone has one"
-   ],
-   "released": "2026-12-31"
+   "cert": "beb6520490f4999834f9f3920c2a7f82efed7d3f7a6c4aa68d3feb89bf7afcac"
   },
   {
    "id": "zing",
@@ -10997,8 +10999,7 @@
    "notes": [
     "Shows adverts",
     "Shows videos"
-   ],
-   "released": "2026-12-29"
+   ]
   },
   {
    "id": "hamechadesh",
@@ -13166,18 +13167,29 @@
   {
    "id": "saslow-luach",
    "name": "Luach and Planner",
+   "other": "לוח",
    "maker": "yaakovsaslow",
    "section": "Zmanim and Luach",
+   "kinds": [
+    "Hebrew calendars",
+    "Zmanim"
+   ],
    "about": "A Hebrew and English calendar with zmanim, the parsha, a planner, and reminders before Shabbos and Yom Tov.",
-   "url": "https://github.com/yaakovsaslow/luach/releases/download/build-6/Luach.apk",
+   "more": [
+    "Zmanim by city, by American zip code or by where you are",
+    "Reminders by the Hebrew or English date, each week, month or year",
+    "A list of what to do before Shabbos and Yom Tov"
+   ],
+   "released": "2026-12-31",
+   "url": "https://github.com/yaakovsaslow/luach/releases/download/build-9/Luach.apk",
    "package": "com.luach.app",
-   "code": 6,
+   "code": 9,
    "version": "1.0",
    "min": 26,
    "target": 34,
    "abis": [],
-   "size": 703446,
-   "sha256": "9689ac66b3881a7f206356fc10df59576699991f34299c7726f4838f6a45aba6",
+   "size": 704442,
+   "sha256": "9b0907da8e21fa240df9269f4bf01356d1d3e24d37fdf83c42148d2a81290519",
    "permissions": [
     "INTERNET",
     "POST_NOTIFICATIONS",
@@ -13190,18 +13202,7 @@
    "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAIAAABt+uBvAAAABmJLR0QA/wD/AP+gvaeTAAAD5klEQVR4nO2ayWsTURzH52WaZmkam7QudNPaRWnFtZa6HEQFRVCxKN5E9OJVPPgvKP4FglTwrgjiQa3eXLCg1Gqr1FqDCxWr6RKbpE0yHurSpjP5jjPvVYXv5xTezHxn5pP3e282UXX2qkas8fztA/jXoSAABQEoCEBBAAoCUBCAggAUBKAgAAUBKAhAQQAKAlAQgIIAFASgIAAFASgIsBCCWmr9Xl3IzfTqoqXWLzfTFOWCgj7P6QPlR7aF5cYe3b7ozMHyEr/y41e+g+M7y6Ih/VD7orqlXlmZtYu9B9tKy0r0YzvKZGVaoVZQU6Vv19qQpmm6Rzu5OyIr9tTeqK4LTdN2rws1VhbLijVFraDDW8Pi5+DTXONvrpEwaqxZ7l9d5Zv5LYTW0S65ePNQKKi63Luxfo6Rji2l7mM72ueEtDUGayqkFe98FAravznsEXMmrw11gcpokZvM6nLv+rrA7BYhtH2tErxboUqQEFprQ35BCaG1NgTdxG5uDMxvbGsICMlXEb9RJWjlsuJISJ/fvqne1TC0qd5EUCSkr1iiqspUCVpV6TNtX13lc/xvC6E1WcxZv4Zt6agSFC01T/YWiZDTq7twUC+yuCKPlroa2gqgSlCkxKS+fiwyKz17mZZH6zgTokpQJmtZSJms4TAzY7lo2mkmRJWgrwnLs/k6kXOW+aVA5njWWSZElaDhUfOTGf2WS007FJScMsYnzbe12p17VAl6MpjMmp1L98Ckm9ju1yabZ7PG06Gkm9gCqBI0kcw9j6Xmtz946UrQg36TzXti6UTSYa+EKLzVuPZoPK/lzaep3ljaTWbP2/Tg8FRe443u/B1JRKGg3ljq8cDvnm8YWmdXPGe4mm5yhtF5Jz4749GryZ4hk64qC7WPOy7fjf/q/F09ib53rrrPDP0f0nefJWZ+TyRzl++Nus8sgFpBn0Yz566NTGeMvnepS11xWbEXb8d7Y6ls1rhwfeTzmKr5awaxAF/atzUG+t5LHkdDAU9ztW92CStC1S3MbFScRiKZWwA7Gt+LQSgIILnEttUvPrunxc6aI4n0iSsPbcZ2HttSEbL1xOf8rRf3Bz/bjLWDZEGRYPHG2qidNYfH/2AEWVtdtixs8izR9ADsx9qBJQagIAAFASgIQEEACgJQEICCABQEoCAABQEoCEBBAAoCUBCAggAUBKAgAAUBKAhAQQAKAlAQgIIAFASgIIDkV88fx5I3ez/YWTM+mf+pYQG6+odtvlP+OCb5m5iF+IDqv4YlBqAgAAUBKAhAQQAKAlAQgIIAFASgIAAFASgIQEEACgJQEICCABQEoCAABQEoCPAdKV7nNfK2LbMAAAAASUVORK5CYII=",
    "services": [],
    "scanned": "2026-12-31",
-   "cert": "0a3711e2ba11db265e1fadadd85b244ac532436c4e0b535f2b8831158043ca09",
-   "other": "לוח",
-   "kinds": [
-    "Hebrew calendars",
-    "Zmanim"
-   ],
-   "more": [
-    "Zmanim by city, by American zip code or by where you are",
-    "Reminders by the Hebrew or English date, each week, month or year",
-    "A list of what to do before Shabbos and Yom Tov"
-   ],
-   "released": "2026-12-31"
+   "cert": "0a3711e2ba11db265e1fadadd85b244ac532436c4e0b535f2b8831158043ca09"
   },
   {
    "id": "flipcal2",
@@ -13958,28 +13959,13 @@
   {
    "id": "budget-manager",
    "name": "Budget Manager",
+   "other": "ניהול תקציב",
    "maker": "avicp2023",
    "section": "Tools",
-   "about": "Keeps track of what you earn and spend, with a budget for each kind of expense. In Hebrew. No internet and no permissions.",
-   "url": "https://github.com/avicp2023/budget-manager/releases/download/v2.9/nihul-taktziv-v2.9.apk",
-   "package": "com.avicp2023.budgetmanager",
-   "code": 72,
-   "version": "2.9",
-   "min": 26,
-   "target": 35,
-   "abis": [],
-   "size": 191924,
-   "sha256": "9040102e713230acdfec4f673aebb7f97e3f99a25082cc4b9d1c6e3477960bad",
-   "permissions": [],
-   "features": [],
-   "icon": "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",
-   "services": [],
-   "scanned": "2026-12-31",
-   "cert": "3e0bfd3b5f86bda6292f9381ef59a1e43cfe81d35653537e88591c90c202598e",
-   "other": "ניהול תקציב",
    "kinds": [
     "Money and maaser"
    ],
+   "about": "Keeps track of what you earn and spend, with a budget for each kind of expense. In Hebrew. No internet and no permissions.",
    "more": [
     "Regular payments",
     "Your month can begin on any day",
@@ -13987,13 +13973,28 @@
     "Locked with a PIN if you want",
     "Backup, and reports for Excel"
    ],
-   "released": "2026-12-30",
+   "released": "2026-12-31",
    "news": [
-    "טעינה מדורגת של תנועות: רשימת התנועות נטענת בקבוצות של 50. אפשר לטעון קבוצות נוספות, בעוד שמספר התנועות וסיכומי ההכנסות, ההוצאות והמאזן מחושבים לפי כל התוצאות המתאימות לחיפוש...",
-    "איחוד קטגוריות בסטטיסטיקה: תנועות היסטוריות של קטגוריה שנמחקה משויכות בסטטיסטיקה לקטגוריה חדשה מאותו סוג ובאותו שם. שם וסמל הקטגוריה המוצגים הם של הקטגוריה הנוכחית. קטגוריות...",
-    "שמירת טפסים בעת שינוי תצורת המכשיר: שינויי תצוגה נפוצים, לרבות גודל גופן, מטופלים בלי לבנות מחדש את מסך האפליקציה. טופס פתוח והנתונים שטרם נשמרו נשארים במקומם.",
-    "נוספו בדיקות רגרסיה לעימוד התנועות, לסדר התוצאות ולסיכומים המלאים."
-   ]
+    "סיכום התנועות לפי הסינון: כאשר נבחרות הכנסות בלבד מוצג סך ההכנסות; כאשר נבחרות הוצאות בלבד מוצג סך ההוצאות. סיכום משולב של הכנסות, הוצאות ומאזן מוצג רק כאשר הסינון הוא \"הכול\"....",
+    "שיוך ידני להוראות מחזוריות: ברשימות בחירת תנועות לשיוך מוצגות רק תנועות שהסכום שלהן זהה בדיוק לסכום ההוראה. תנועה בסכום שונה לא תוצע ולא ניתן יהיה לקשר אותה גם דרך אישור חריג....",
+    "מנגנון זיהוי תשלומים אפשריים לצורך מניעת כפילות בחיוב מחזורי נשאר נפרד מהצעות השיוך, כדי לא לשנות את מנגנון הבטיחות של יצירת חיובים.",
+    "נוספו בדיקות לכך שסיכומי הכנסות והוצאות ורשימות התנועות תואמים לסוג הסינון."
+   ],
+   "url": "https://github.com/avicp2023/budget-manager/releases/download/v2.9.1/nihul-taktziv-v2.9.1.apk",
+   "package": "com.avicp2023.budgetmanager",
+   "code": 73,
+   "version": "2.9.1",
+   "min": 26,
+   "target": 35,
+   "abis": [],
+   "size": 192200,
+   "sha256": "0c6852cd1eebc757641bfc65a632095987cf7f29de25f9924ea144c1a68957bf",
+   "permissions": [],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "3e0bfd3b5f86bda6292f9381ef59a1e43cfe81d35653537e88591c90c202598e"
   },
   {
    "id": "maslul",
