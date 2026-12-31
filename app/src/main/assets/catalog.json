@@ -883,21 +883,9 @@
   {
    "id": "yoman-yehudi",
    "name": "Yoman Yehudi",
-   "other": "יומן יהודי",
    "maker": "rimon5624",
    "section": "Zmanim and Luach",
-   "kinds": [
-    "Zmanim",
-    "Hebrew calendars"
-   ],
    "about": "A Jewish calendar and diary: zmanim, tasks, yahrzeits, daily learning and a date converter. In Hebrew, works offline.",
-   "more": [
-    "All calculations are done on the phone",
-    "A compass for davening",
-    "Can also show events from the phone's own calendar",
-    "Year, month, week and day pages"
-   ],
-   "released": "2026-12-31",
    "url": "https://github.com/rimon5624/yoman-yehudi-app/releases/latest/download/yoman-yehudi.apk",
    "package": "com.rimon.yomanyehudi",
    "code": 81,
@@ -931,7 +919,19 @@
    "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAADDUlEQVR4nO2dPXIUMRCFe7e4Bwlcghs4gJSEiOIIPoaPQDkiITUBN+ASkPgkEGlKnh1pJc0b+vXqfZFdNavaeV93yzPen5MBeP3h4S9inWg8P92f9q4xvMCsoZcYldH9IAVfp1dE88EKvo9WEeeWgxR+P62ZVS0peAy1bih2gMLHUctyU4DCx1PKtGkPEMdxIUDVfxxb2Z6vHSCwrDPWCHJmEaDq/3/kWasDnDmbqfo9SJmrA5x55f0Ecn5//7L8/Pbj13Drj3BiGT95OAlkSEevP4pGkDMS4IwEOAPfhH9++jX4yMsZPb7WsevffXu398ksQDsAGxgvyPOECZgl/ATqfCECZgs/gThvbcLOSIAzNAL+/Phc/Z19/VGo7gUdHQpL6Dk0HTArEuCMBDgjAc5IgDMS4IwE7ODN+8fda0iAM5ALsbwSGC920CAqPwG/EkY+uRnQCHJGApwJL4DhtT17CC0ghR9ZQmgBt0BYAeuqj9oFYQUktl7zGYmQAtbVniRE7IJwAvKQo1e/WUABiXX4UbuA4p/yI6HVHtO6HkMHUXSARxAM4ZuRdMCaa+9muRZeOpb1XTE5FB1gVg8VtfHWxHhBIyCnVKWtwUXakKkEbL2LERUiY/WbkQkwKwfUG1yULqATkHPr1W9GKqB0kbV3HUYoBcwEpQDUrWb2+W9GKiCBGiHMGzKdgFJIveExb7w5VAK2rnhvvQuoBCRKobeGF6X6zYgE1MJFfc4PYxdQ3g29FlBvJzBD0QEeQbHIoeiAnlndcq8/wuxPUHTACKWLtUjhmwUUwPjBe3sIJ8DsssqjVr9ZUAE50bsgrADULWtvwgq4FUILQN8v8iC0ALPY4ZvdgIDoSIAzEuDMGfGVrNH/Fh9l73k/P92fYB0wmwTU+UJH0CwSkOe5jB+WL3KYhTT6tQk7swhAbMaijTxrdYAzLwSoC45nnfFFB0jCcWxlqxHkzKYAdQGeUqbFDpAEHLUsm0LWRdoYLUXctAeoG/ppzaw7WHVDnd5iHa5siXjJ6JSAjJZZZSBG8z+f+ysi+gNgYQAAAABJRU5ErkJggg==",
    "services": [],
    "scanned": "2026-12-31",
-   "cert": "f440d94d79ef3bca097aa0abef54410d4d1f5bc2588e55c591bf8d00738ab8ba"
+   "cert": "f440d94d79ef3bca097aa0abef54410d4d1f5bc2588e55c591bf8d00738ab8ba",
+   "other": "יומן יהודי",
+   "kinds": [
+    "Zmanim",
+    "Hebrew calendars"
+   ],
+   "more": [
+    "All calculations are done on the phone",
+    "A compass for davening",
+    "Can also show events from the phone's own calendar",
+    "Year, month, week and day pages"
+   ],
+   "released": "2026-12-31"
   },
   {
    "id": "shul-widget",
@@ -3858,15 +3858,17 @@
    "maker": "Vibe-coder-12",
    "section": "Tools",
    "about": "This store. No browser, links or adverts.",
+   "keypad": true,
+   "released": "2026-12-31",
    "url": "https://github.com/Vibe-coder-12/kosher-apps/releases/download/apk-latest/KosherApps.apk",
    "package": "org.kosherapps",
-   "code": 227,
-   "version": "1.0.227",
+   "code": 229,
+   "version": "1.0.229",
    "min": 21,
    "target": 34,
    "abis": [],
-   "size": 741938,
-   "sha256": "60b6e135ce0b0495d91d73cc81e5afdbb5ee5924143dfd7d9775b5e753861c91",
+   "size": 752900,
+   "sha256": "59aa4025e7489f107876cddbfb1678817c95c23fbb6106d0bd9b65e465a3944e",
    "permissions": [
     "ACCESS_NETWORK_STATE",
     "FOREGROUND_SERVICE",
@@ -3882,10 +3884,8 @@
    "features": [],
    "icon": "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",
    "services": [],
-   "scanned": "2026-12-30",
-   "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1",
-   "keypad": true,
-   "released": "2026-12-30"
+   "scanned": "2026-12-31",
+   "cert": "ce2cb3d80207d42658e09289961593b9966b3305cdabfaa07f51ca28d6ac13c1"
   },
   {
    "id": "mahasrot",
@@ -4414,6 +4414,9 @@
    "services": [],
    "scanned": "2026-12-30",
    "cert": "8ab313b6c589085ed0dece6da205e199aae5af93e0993b14092a5f729f0ca718",
+   "kinds": [
+    "Phone tools"
+   ],
    "more": [
     "Type the code or scan it with the camera",
     "Keep an encrypted backup of your accounts",
@@ -6193,29 +6196,9 @@
   {
    "id": "masa-daf",
    "name": "Masa Daf",
-   "other": "מסע דף",
    "maker": "Shmuli2015",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Daf Yomi",
-    "Keeping track of learning"
-   ],
    "about": "Keeps track of your Daf Yomi through the whole of Shas. In Hebrew.",
-   "more": [
-    "Today's daf with the Hebrew date; go back to days you missed",
-    "Go straight to any masechta and daf",
-    "Asks about yesterday's daf if it wasn't marked",
-    "Reminders"
-   ],
-   "released": "2026-12-31",
-   "news": [
-    "הקראה קולית של הגמרא בקול גברי, עם בחירת מהירות, סימון הקטע המוקרא ואפשרות \"הקרא מכאן\"",
-    "מסך פתיחה חדש בהפעלה ראשונה לבחירת מסלול לימוד והגדרת תזכורות",
-    "הרחבת השלמת פערים וסנכרון היסטוריית הלימוד האישי",
-    "שיפורי חיפוש מסכתות באנגלית, ברירות מחדל ללוח ולהתראות ופרטים טכניים בדיווחי תקלה",
-    "תיקוני באגים בלוח השנה, בהשלמת פערים ובמצב לימוד אישי, רענון מדריך השימוש ושיפורי יציבות",
-    "תיקון הדגשת ציטוטי גמרא קצרים בשטיינזלץ אחרי מילות ציטוט (כגון דהכתיב)"
-   ],
    "url": "https://github.com/Shmuli2015/daf-yomi-app/releases/download/v1.7.0/masa-daf-1.7.0.apk",
    "package": "com.masadaf.app",
    "code": 41,
@@ -6253,7 +6236,27 @@
    ],
    "services": [],
    "scanned": "2026-12-31",
-   "cert": "5d3a1117312d891a06b79ef4e3dcc512edb778dcea78161dad1c0593135c7f6c"
+   "cert": "5d3a1117312d891a06b79ef4e3dcc512edb778dcea78161dad1c0593135c7f6c",
+   "other": "מסע דף",
+   "kinds": [
+    "Daf Yomi",
+    "Keeping track of learning"
+   ],
+   "more": [
+    "Today's daf with the Hebrew date; go back to days you missed",
+    "Go straight to any masechta and daf",
+    "Asks about yesterday's daf if it wasn't marked",
+    "Reminders"
+   ],
+   "released": "2026-12-31",
+   "news": [
+    "הקראה קולית של הגמרא בקול גברי, עם בחירת מהירות, סימון הקטע המוקרא ואפשרות \"הקרא מכאן\"",
+    "מסך פתיחה חדש בהפעלה ראשונה לבחירת מסלול לימוד והגדרת תזכורות",
+    "הרחבת השלמת פערים וסנכרון היסטוריית הלימוד האישי",
+    "שיפורי חיפוש מסכתות באנגלית, ברירות מחדל ללוח ולהתראות ופרטים טכניים בדיווחי תקלה",
+    "תיקוני באגים בלוח השנה, בהשלמת פערים ובמצב לימוד אישי, רענון מדריך השימוש ושיפורי יציבות",
+    "תיקון הדגשת ציטוטי גמרא קצרים בשטיינזלץ אחרי מילות ציטוט (כגון דהכתיב)"
+   ]
   },
   {
    "id": "veshinantam",
@@ -8150,22 +8153,9 @@
   {
    "id": "az-kavanu",
    "name": "Az Kavanu",
-   "other": "אז קבענו",
    "maker": "joka-7",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Keeping track of learning"
-   ],
    "about": "Learning schedules: about 20 known cycles, or your own pace in any masechta. In English, Hebrew and French.",
-   "more": [
-    "Daf Yomi, Mishna Yomi, Rambam, Nach Yomi, Tehillim, Tanya and more",
-    "A Hebrew or English month with a tick for each day",
-    "Keeps its records in your own Google Drive if you want"
-   ],
-   "notes": [
-    "Its learning links open in a browser, if the phone has one"
-   ],
-   "released": "2026-12-31",
    "url": "https://github.com/joka-7/AzKavanu/releases/download/android-1.0.132/AzKavanu.apk",
    "package": "app.kavanu",
    "code": 132,
@@ -8196,7 +8186,20 @@
    ],
    "services": [],
    "scanned": "2026-12-31",
-   "cert": "beb6520490f4999834f9f3920c2a7f82efed7d3f7a6c4aa68d3feb89bf7afcac"
+   "cert": "beb6520490f4999834f9f3920c2a7f82efed7d3f7a6c4aa68d3feb89bf7afcac",
+   "other": "אז קבענו",
+   "kinds": [
+    "Keeping track of learning"
+   ],
+   "more": [
+    "Daf Yomi, Mishna Yomi, Rambam, Nach Yomi, Tehillim, Tanya and more",
+    "A Hebrew or English month with a tick for each day",
+    "Keeps its records in your own Google Drive if you want"
+   ],
+   "notes": [
+    "Its learning links open in a browser, if the phone has one"
+   ],
+   "released": "2026-12-31"
   },
   {
    "id": "zing",
@@ -12860,7 +12863,8 @@
    "scanned": "2026-12-30",
    "cert": "10c5a8bc471c4d7edf466d811edc063db403f48ffdba0086ecc9259dab1c85e8",
    "kinds": [
-    "Flashlights"
+    "Flashlights",
+    "Phone tools"
    ],
    "more": [
     "The arrow keys change how bright it is, and white, amber or red",
@@ -12947,36 +12951,9 @@
   {
    "id": "tefilat-haderech",
    "name": "Tefillas Haderech Reminder",
-   "other": "תפילת הדרך",
    "maker": "Zvi Dorsz-Zion",
    "section": "Maps and Travel",
-   "kinds": [
-    "Brochos and the Omer",
-    "Maps and journeys"
-   ],
    "about": "Reminds you to say Tefillas Haderech when you leave a town in Eretz Yisroel. In Hebrew. Does not use the internet.",
-   "more": [
-    "Nusach Ashkenaz, Sefard and Edot HaMizrach",
-    "Start it when you set out, or choose a time for it to start",
-    "Choose how far from the town it reminds you",
-    "Stops following the journey after the reminder, or after 12 hours",
-    "Keeps no record of where you were"
-   ],
-   "credit": "Words from Hebrew Wikisource and Sefaria; map data from OpenStreetMap",
-   "notes": [
-    "Works only in Eretz Yisroel",
-    "Follows your location on the journey, also when the screen is off",
-    "Near new buildings the reminder may come early or late"
-   ],
-   "released": "2026-12-24",
-   "news": [
-    "גרסה לאנדרואיד 8 ומעלה. אפשר להתקין ישירות מעל גרסה 1.0.",
-    "הודעה עם צליל כשהמעקב לא התחיל או כשהמיקום כבוי.",
-    "מעקב שנקטע בהפעלה מחדש של המכשיר נמשך, או מציע להמשיך בנגיעה.",
-    "תזכורת שלא נפתחה נשמעת פעם נוספת אחרי שתי דקות. ברירת המחדל היא צלצול ורטט.",
-    "פחות תזכורות מוקדמות בנסיעה בתוך עיר. התזכורת מגיעה מעט אחרי היציאה, לרוב כמה מאות מטרים.",
-    "פחות מדידות מיקום בזמן שהייה ביישוב, לחיסכון בסוללה."
-   ],
    "url": "https://github.com/Zvi-Dorsz-Zion/tefilat-haderech/releases/download/v1.1/Tefilat-Haderech.apk",
    "package": "il.derech.reminder",
    "code": 2,
@@ -13002,18 +12979,62 @@
    "services": [],
    "scanned": "2026-12-31",
    "cert": "299525f6188987842471ed2c96836034efdc9bbedbbf73d6c101044813a6cf0f",
+   "other": "תפילת הדרך",
+   "kinds": [
+    "Brochos and the Omer",
+    "Maps and journeys"
+   ],
+   "more": [
+    "Nusach Ashkenaz, Sefard and Edot HaMizrach",
+    "Start it when you set out, or choose a time for it to start",
+    "Choose how far from the town it reminds you",
+    "Stops following the journey after the reminder, or after 12 hours",
+    "Keeps no record of where you were"
+   ],
+   "credit": "Words from Hebrew Wikisource and Sefaria; map data from OpenStreetMap",
+   "notes": [
+    "Works only in Eretz Yisroel",
+    "Follows your location on the journey, also when the screen is off",
+    "Near new buildings the reminder may come early or late"
+   ],
+   "released": "2026-12-24",
+   "news": [
+    "גרסה לאנדרואיד 8 ומעלה. אפשר להתקין ישירות מעל גרסה 1.0.",
+    "הודעה עם צליל כשהמעקב לא התחיל או כשהמיקום כבוי.",
+    "מעקב שנקטע בהפעלה מחדש של המכשיר נמשך, או מציע להמשיך בנגיעה.",
+    "תזכורת שלא נפתחה נשמעת פעם נוספת אחרי שתי דקות. ברירת המחדל היא צלצול ורטט.",
+    "פחות תזכורות מוקדמות בנסיעה בתוך עיר. התזכורת מגיעה מעט אחרי היציאה, לרוב כמה מאות מטרים.",
+    "פחות מדידות מיקום בזמן שהייה ביישוב, לחיסכון בסוללה."
+   ],
    "added": "2026-12-31"
   },
   {
    "id": "talmud-formulas",
    "name": "Nuschaos HaTalmud",
-   "other": "נוסחאות התלמוד",
    "maker": "Zvi Dorsz-Zion",
    "section": "Torah and Shiurim",
+   "about": "Compares the wording of the Gemara in manuscripts, old printings and Genizah pieces, side by side. In Hebrew. Works without internet once its texts are on the phone.",
+   "url": "https://github.com/Zvi-Dorsz-Zion/GARCINAN2/releases/download/v3/TalmudFormulas.apk",
+   "package": "il.talmud.formulas",
+   "code": 15,
+   "version": "1.15",
+   "min": 22,
+   "target": 34,
+   "abis": [],
+   "size": 3423432,
+   "sha256": "ad075daaf7f68e5ee46f4dada218caf05f7cf067b42ee71c03f71a71fd498f83",
+   "permissions": [
+    "INTERNET"
+   ],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "6fcfe178f6c6d6c99c07871e6e611c110732a17e70e2147db12f686ab379a37c",
+   "other": "נוסחאות התלמוד",
    "kinds": [
     "Seforim"
    ],
-   "about": "Compares the wording of the Gemara in manuscripts, old printings and Genizah pieces, side by side. In Hebrew. Works without internet once its texts are on the phone.",
    "more": [
     "Choose which manuscripts and printings to see",
     "Can show only the places where they differ",
@@ -13033,48 +13054,14 @@
     "באפליקציה: הגדרות, החלפת מאגר הנתונים, ובוחרים את הקובץ.",
     "האפליקציה עובדת גם עם המאגר הישן, בלי התיקונים והסימונים."
    ],
-   "url": "https://github.com/Zvi-Dorsz-Zion/GARCINAN2/releases/download/v3/TalmudFormulas.apk",
-   "package": "il.talmud.formulas",
-   "code": 15,
-   "version": "1.15",
-   "min": 22,
-   "target": 34,
-   "abis": [],
-   "size": 3423432,
-   "sha256": "ad075daaf7f68e5ee46f4dada218caf05f7cf067b42ee71c03f71a71fd498f83",
-   "permissions": [
-    "INTERNET"
-   ],
-   "features": [],
-   "icon": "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",
-   "services": [],
-   "scanned": "2026-12-31",
-   "cert": "6fcfe178f6c6d6c99c07871e6e611c110732a17e70e2147db12f686ab379a37c",
    "added": "2026-12-31"
   },
   {
    "id": "otzar-haseforim",
    "name": "Ben's Otzar Haseforim",
-   "other": "אוצר הספרים",
    "maker": "BenHorowitzIT",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Seforim"
-   ],
    "about": "Thousands of seforim inside the app itself, for phones and players that never go online. In Hebrew and English.",
-   "more": [
-    "Tanach, Mishnah, Gemara, Midrash, halacha, mussar, Chassidus and more",
-    "Tap a line to see its commentaries",
-    "Search for a sefer by name",
-    "Hebrew and English text size, with or without nekudos and taamim",
-    "Has no internet permission at all"
-   ],
-   "credit": "Texts from Sefaria",
-   "notes": [
-    "Contains texts and translations of all kinds, not only heimish ones",
-    "Very large: a download of 1.1 GB, and about 3 GB must be free to install it"
-   ],
-   "released": "2026-12-09",
    "url": "https://github.com/BenHorowitzIT/Otzar-Haseforim/releases/download/v1.0.4/Bens-Otzar-Haseforim-1.0.4.apk",
    "package": "org.bensotzar.haseforim",
    "code": 4,
@@ -13090,25 +13077,31 @@
    "services": [],
    "scanned": "2026-12-31",
    "cert": "b7798a730cffd7f1bbaa3eb4a48670507ae33b7a889f172f636b29d3181e8b3a",
+   "other": "אוצר הספרים",
+   "kinds": [
+    "Seforim"
+   ],
+   "more": [
+    "Tanach, Mishnah, Gemara, Midrash, halacha, mussar, Chassidus and more",
+    "Tap a line to see its commentaries",
+    "Search for a sefer by name",
+    "Hebrew and English text size, with or without nekudos and taamim",
+    "Has no internet permission at all"
+   ],
+   "credit": "Texts from Sefaria",
+   "notes": [
+    "Contains texts and translations of all kinds, not only heimish ones",
+    "Very large: a download of 1.1 GB, and about 3 GB must be free to install it"
+   ],
+   "released": "2026-12-09",
    "added": "2026-12-31"
   },
   {
    "id": "saslow-luach",
    "name": "Luach and Planner",
-   "other": "לוח",
    "maker": "yaakovsaslow",
    "section": "Zmanim and Luach",
-   "kinds": [
-    "Hebrew calendars",
-    "Zmanim"
-   ],
    "about": "A Hebrew and English calendar with zmanim, the parsha, a planner, and reminders before Shabbos and Yom Tov.",
-   "more": [
-    "Zmanim by city, by American zip code or by where you are",
-    "Reminders by the Hebrew or English date, each week, month or year",
-    "A list of what to do before Shabbos and Yom Tov"
-   ],
-   "released": "2026-12-31",
    "url": "https://github.com/yaakovsaslow/luach/releases/download/build-6/Luach.apk",
    "package": "com.luach.app",
    "code": 6,
@@ -13131,6 +13124,17 @@
    "services": [],
    "scanned": "2026-12-31",
    "cert": "0a3711e2ba11db265e1fadadd85b244ac532436c4e0b535f2b8831158043ca09",
+   "other": "לוח",
+   "kinds": [
+    "Hebrew calendars",
+    "Zmanim"
+   ],
+   "more": [
+    "Zmanim by city, by American zip code or by where you are",
+    "Reminders by the Hebrew or English date, each week, month or year",
+    "A list of what to do before Shabbos and Yom Tov"
+   ],
+   "released": "2026-12-31",
    "added": "2026-12-31"
   },
   {
@@ -13138,30 +13142,7 @@
    "name": "flipcal2",
    "maker": "walleye001",
    "section": "Tools",
-   "kinds": [
-    "Calendars and clocks"
-   ],
    "about": "A calendar for Android flip phones, used with the keys. Keeps events on the phone, or shows your Google, iCloud and other calendars.",
-   "more": [
-    "Day, week, month and list views",
-    "Reminders, also for events that repeat",
-    "Can be used without any account",
-    "Imports and exports calendar files"
-   ],
-   "credit": "Built on Flip2Calendar by jevdemon",
-   "notes": [
-    "On a TCL Flip 2 it needs a changed system (AOSP)",
-    "Connecting Google needs a browser and some setting up. iCloud is still being tried out: keep another copy of your calendar",
-    "Can also fetch its own updates from the developer's page"
-   ],
-   "keypad": true,
-   "released": "2026-12-24",
-   "news": [
-    "Experimental iCloud Calendar support with offline caching, queued changes, and sync issue review.",
-    "Copy events between writable calendar types and edit overnight or multi-day events.",
-    "Add reusable text or emoji tags to event titles, and hide Feed alerts when no iCal feeds are configured.",
-    "ICloud remains experimental. Keep another copy of important calendars and verify remote changes."
-   ],
    "url": "https://github.com/walleye001/flipcal2/releases/download/v2.1.0/flipcal2-v2.1.0.apk",
    "package": "com.walleye001.flipcal2",
    "code": 32,
@@ -13190,6 +13171,29 @@
    "services": [],
    "scanned": "2026-12-31",
    "cert": "8e8625956fbf23ab00687200def41e809c13fe53b18188b82c41ae18542fa9eb",
+   "kinds": [
+    "Calendars and clocks"
+   ],
+   "more": [
+    "Day, week, month and list views",
+    "Reminders, also for events that repeat",
+    "Can be used without any account",
+    "Imports and exports calendar files"
+   ],
+   "credit": "Built on Flip2Calendar by jevdemon",
+   "notes": [
+    "On a TCL Flip 2 it needs a changed system (AOSP)",
+    "Connecting Google needs a browser and some setting up. iCloud is still being tried out: keep another copy of your calendar",
+    "Can also fetch its own updates from the developer's page"
+   ],
+   "keypad": true,
+   "released": "2026-12-24",
+   "news": [
+    "Experimental iCloud Calendar support with offline caching, queued changes, and sync issue review.",
+    "Copy events between writable calendar types and edit overnight or multi-day events.",
+    "Add reusable text or emoji tags to event titles, and hide Feed alerts when no iCal feeds are configured.",
+    "ICloud remains experimental. Keep another copy of important calendars and verify remote changes."
+   ],
    "added": "2026-12-31"
   },
   {
@@ -13197,21 +13201,7 @@
    "name": "FlipCalendar",
    "maker": "jevdemon",
    "section": "Tools",
-   "kinds": [
-    "Calendars and clocks"
-   ],
    "about": "Shows and changes your Google Calendar on a flip phone, with the keys. Needs no Google Play Services.",
-   "more": [
-    "Add, change and delete events, also ones that repeat",
-    "Reminders, even when the app is closed",
-    "Shows the next 60 days",
-    "First made for a TCL Flip 2 with a changed system (AOSP)"
-   ],
-   "notes": [
-    "Needs a Google account, and a long one-time setup with Google that is best done on a computer. The developer's page explains it"
-   ],
-   "keypad": true,
-   "released": "2026-09-11",
    "url": "https://github.com/jevdemon/flip2calendar/releases/download/v1.2/flipcalendar-v1.2.apk",
    "package": "com.evdeman.flip2calendar",
    "code": 1,
@@ -13237,6 +13227,23 @@
    "services": [],
    "scanned": "2026-12-31",
    "cert": "0e7285f25a1b3e99f505adeb6d5e87948e0f258292617e694550db964d9a3b8c",
+   "kinds": [
+    "Calendars and clocks"
+   ],
+   "more": [
+    "Add, change and delete events, also ones that repeat",
+    "Reminders, even when the app is closed",
+    "Shows the next 60 days",
+    "First made for a TCL Flip 2 with a changed system (AOSP)"
+   ],
+   "notes": [
+    "Needs a Google account, and a long one-time setup with Google that is best done on a computer. The developer's page explains it"
+   ],
+   "keypad": true,
+   "phones": [
+    "TCL Flip 2"
+   ],
+   "released": "2026-09-11",
    "added": "2026-12-31"
   },
   {
@@ -13244,20 +13251,7 @@
    "name": "Calendar for Qin",
    "maker": "stesweo",
    "section": "Tools",
-   "kinds": [
-    "Calendars and clocks"
-   ],
    "about": "A calendar used with the keys, made for the Qin F21 Pro. Events stay on the phone, and it does not use the internet.",
-   "more": [
-    "Month and year views, moved through with the number keys",
-    "Reminders, also after the phone is restarted",
-    "Events that repeat"
-   ],
-   "keypad": true,
-   "phones": [
-    "Qin F21"
-   ],
-   "released": "2026-12-28",
    "url": "https://github.com/stesweo/calendar/releases/download/v1.0.20/Calendar-v1.0.20.apk",
    "package": "app.qincalendar",
    "code": 20,
@@ -13276,6 +13270,19 @@
    "services": [],
    "scanned": "2026-12-31",
    "cert": "45206e01f7e8b3f8c9e63337caf21365cb9d86b36d5576c69c55a6baa276fd41",
+   "kinds": [
+    "Calendars and clocks"
+   ],
+   "more": [
+    "Month and year views, moved through with the number keys",
+    "Reminders, also after the phone is restarted",
+    "Events that repeat"
+   ],
+   "keypad": true,
+   "phones": [
+    "Qin F21"
+   ],
+   "released": "2026-12-28",
    "added": "2026-12-31"
   },
   {
@@ -13283,33 +13290,7 @@
    "name": "Grid3x3",
    "maker": "tern-tech",
    "section": "Phone and Keyboard",
-   "kinds": [
-    "Home screens"
-   ],
    "about": "A light home screen with nine numbered apps on a page, for flip phones without a touch screen. Tested on the Kyocera DuraXE Epic.",
-   "more": [
-    "Press 1 to 9 to open an app",
-    "Put any app in any place, or hide it",
-    "A quick panel for brightness, Wi-Fi, Bluetooth and more",
-    "Choose the size of the icons and words"
-   ],
-   "notes": [
-    "Brightness, notifications and making it the home screen may need a computer to set up",
-    "Some shortcuts work only on Kyocera phones"
-   ],
-   "keypad": true,
-   "phones": [
-    "Kyocera DuraXE Epic"
-   ],
-   "released": "2026-12-29",
-   "news": [
-    "Hold OK to move or pin apps",
-    "Press Up on the top row for quick settings and notifications",
-    "Pick-lists in Settings, with hidden apps listed first",
-    "Number keys no longer select items inside the opened app",
-    "Back no longer leaves the home screen",
-    "Wallpaper background now works"
-   ],
    "url": "https://github.com/tern-tech/Grid3x3/releases/download/v0.3.0/Grid3x3-v0.3.0.apk",
    "package": "io.github.tern_tech.grid3x3",
    "code": 4,
@@ -13336,6 +13317,32 @@
    ],
    "scanned": "2026-12-31",
    "cert": "55a28e3276e2c43ad3c68f6429eff27f93fb217764a1ab65928897a4744b0b12",
+   "kinds": [
+    "Home screens"
+   ],
+   "more": [
+    "Press 1 to 9 to open an app",
+    "Put any app in any place, or hide it",
+    "A quick panel for brightness, Wi-Fi, Bluetooth and more",
+    "Choose the size of the icons and words"
+   ],
+   "notes": [
+    "Brightness, notifications and making it the home screen may need a computer to set up",
+    "Some shortcuts work only on Kyocera phones"
+   ],
+   "keypad": true,
+   "phones": [
+    "Kyocera DuraXE Epic"
+   ],
+   "released": "2026-12-29",
+   "news": [
+    "Hold OK to move or pin apps",
+    "Press Up on the top row for quick settings and notifications",
+    "Pick-lists in Settings, with hidden apps listed first",
+    "Number keys no longer select items inside the opened app",
+    "Back no longer leaves the home screen",
+    "Wallpaper background now works"
+   ],
    "added": "2026-12-31"
   },
   {
@@ -13343,10 +13350,25 @@
    "name": "Littlefoot",
    "maker": "mamen",
    "section": "Phone and Keyboard",
+   "about": "A very small home screen: nine plain icons on a page, for keys or a touch screen. Asks for no permissions.",
+   "url": "https://github.com/mamen/littlefoot/releases/download/v1.0/littlefoot-1.0.apk",
+   "package": "at.mamen.littlefoot",
+   "code": 1,
+   "version": "1.0",
+   "min": 21,
+   "target": 36,
+   "abis": [],
+   "size": 25214,
+   "sha256": "09a25285854bf2d3dab807de5cd3d22d63cf94d040c292a35742560ecce5b69f",
+   "permissions": [],
+   "features": [],
+   "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAABmJLR0QA/wD/AP+gvaeTAAAC5klEQVR4nO2d3WoTURRG15xEawp6pd5p0VaMIL6AFEEk6gOIf8/Qp1GKFF+kl9KqxeJl26AIWt8gXrXSxouT2oDJ5M/JN5n5FmxKk850z145h2TOCTthdJaAh8BdoA4sAOeBM2Oca5b5DbSAfaAJbALrwLcs/lkVeAl8ANqO1HgPvAAqY1W6B4+ALzm4sFmLJtAYo95/mQfe5uBCZj3WgNqItecy8DkHyRcltoFLoxS/mYOkixbNYSTM41d+lrENnEsT4Dk/+3jTr/iNHCRXlnh8UvSk87MK7AI3+tkx/5UmcBs4Cp0HnuHiT5M68KT7gY/oh2XZYhPiFLQEfO0tanLa7+YmOj65d5B+/nY7/fgkSX1+0uMnoA0sBuKNNTN9EqARiHc1jYblANxSZ1Fi6gG4os6ixFwNxMUUo+FCAM6qsygxc2Hw35gsqaoTUJPh+/yh8AgQYwFiLECMBYixADEWIMYCxCTE+9JGhEeAGAsQYwFiLECMBYixADEWICbz9YBB+27UeD2g5FiAGAsQYwFiLECMBYixADEWIMYCxFiAGAsQYwFiLECMBYixADGZrwdM+j3douMRIMYCxFiAGAsQYwFiLECMBYgp/PeE1ft+BuERIMYCxFiAGAsQYwFiLECMBYixADEWIMYCxFiAGAsQYwFiLECMBYixADEWICYAh+okSsxBAH6psygxrQD8VGdRYvYDsX+Y0bAXiA2IjYbNBFgktrGS7N/Ient6jreltIHrJ7+4Vfn0YwNOPwe87mPJZMcrOJ12KsAOcFOWTrnYBe7Q1czzCFjR5VM6Vog1/4c19HNj0WO1t5NIjdh2W51kUWOLAS3NITaeb+Yg2aLFHnBxUPG7JXzKQdJFia1OTUeiRmxAr05+1mOVIaadNB4Qh4/6QmYtdoD7Y9S7JxXgObEN93EOLi6vcUz8hPuUIRe7xrlRcg1oAMvEXsQLxI6sZWsKegi0gB/ENy0bwDrwfZST/AHxwNQzi20TAAAAAABJRU5ErkJggg==",
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "0d335afba689bc93c7c0ebe0b710dfb8922d10db7dd0355053363f2711bf89e5",
    "kinds": [
     "Home screens"
    ],
-   "about": "A very small home screen: nine plain icons on a page, for keys or a touch screen. Asks for no permissions.",
    "more": [
     "Press 1 to 9 to open an app",
     "Search for an app by name",
@@ -13363,21 +13385,6 @@
     "Open apps with keys 1–9, search with or",
     "Move and hide apps"
    ],
-   "url": "https://github.com/mamen/littlefoot/releases/download/v1.0/littlefoot-1.0.apk",
-   "package": "at.mamen.littlefoot",
-   "code": 1,
-   "version": "1.0",
-   "min": 21,
-   "target": 36,
-   "abis": [],
-   "size": 25214,
-   "sha256": "09a25285854bf2d3dab807de5cd3d22d63cf94d040c292a35742560ecce5b69f",
-   "permissions": [],
-   "features": [],
-   "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAABmJLR0QA/wD/AP+gvaeTAAAC5klEQVR4nO2d3WoTURRG15xEawp6pd5p0VaMIL6AFEEk6gOIf8/Qp1GKFF+kl9KqxeJl26AIWt8gXrXSxouT2oDJ5M/JN5n5FmxKk850z145h2TOCTthdJaAh8BdoA4sAOeBM2Oca5b5DbSAfaAJbALrwLcs/lkVeAl8ANqO1HgPvAAqY1W6B4+ALzm4sFmLJtAYo95/mQfe5uBCZj3WgNqItecy8DkHyRcltoFLoxS/mYOkixbNYSTM41d+lrENnEsT4Dk/+3jTr/iNHCRXlnh8UvSk87MK7AI3+tkx/5UmcBs4Cp0HnuHiT5M68KT7gY/oh2XZYhPiFLQEfO0tanLa7+YmOj65d5B+/nY7/fgkSX1+0uMnoA0sBuKNNTN9EqARiHc1jYblANxSZ1Fi6gG4os6ixFwNxMUUo+FCAM6qsygxc2Hw35gsqaoTUJPh+/yh8AgQYwFiLECMBYixADEWIMYCxCTE+9JGhEeAGAsQYwFiLECMBYixADEWICbz9YBB+27UeD2g5FiAGAsQYwFiLECMBYixADEWIMYCxFiAGAsQYwFiLECMBYixADGZrwdM+j3douMRIMYCxFiAGAsQYwFiLECMBYgp/PeE1ft+BuERIMYCxFiAGAsQYwFiLECMBYixADEWIMYCxFiAGAsQYwFiLECMBYixADEWICYAh+okSsxBAH6psygxrQD8VGdRYvYDsX+Y0bAXiA2IjYbNBFgktrGS7N/Ient6jreltIHrJ7+4Vfn0YwNOPwe87mPJZMcrOJ12KsAOcFOWTrnYBe7Q1czzCFjR5VM6Vog1/4c19HNj0WO1t5NIjdh2W51kUWOLAS3NITaeb+Yg2aLFHnBxUPG7JXzKQdJFia1OTUeiRmxAr05+1mOVIaadNB4Qh4/6QmYtdoD7Y9S7JxXgObEN93EOLi6vcUz8hPuUIRe7xrlRcg1oAMvEXsQLxI6sZWsKegi0gB/ENy0bwDrwfZST/AHxwNQzi20TAAAAAABJRU5ErkJggg==",
-   "services": [],
-   "scanned": "2026-12-31",
-   "cert": "0d335afba689bc93c7c0ebe0b710dfb8922d10db7dd0355053363f2711bf89e5",
    "added": "2026-12-31"
   },
   {
@@ -13385,22 +13392,7 @@
    "name": "flip-launcher",
    "maker": "pfragman",
    "section": "Phone and Keyboard",
-   "kinds": [
-    "Home screens"
-   ],
    "about": "A home screen for flip phones that looks like an old computer. Every key can be given its own job. Does not use the internet.",
-   "more": [
-    "Favourite apps and contacts",
-    "Start typing a number to dial",
-    "Quick settings and notifications",
-    "Tested on a Kyocera DIGNO Keitai 4"
-   ],
-   "notes": [
-    "A first version: the developer asks to hear of faults",
-    "If you allow it, it reads your notifications, to show them"
-   ],
-   "keypad": true,
-   "released": "2026-12-31",
    "url": "https://github.com/pfragman/flip-launcher/releases/download/v0.1.0/flip-launcher-0.1.0.apk",
    "package": "com.pfragman.fliplauncher",
    "code": 1,
@@ -13441,6 +13433,24 @@
    ],
    "scanned": "2026-12-31",
    "cert": "7644b034371dd691a014f793f07a7329d3aab573ab7c898821b3329ad8068d14",
+   "kinds": [
+    "Home screens"
+   ],
+   "more": [
+    "Favourite apps and contacts",
+    "Start typing a number to dial",
+    "Quick settings and notifications",
+    "Tested on a Kyocera DIGNO Keitai 4"
+   ],
+   "notes": [
+    "A first version: the developer asks to hear of faults",
+    "If you allow it, it reads your notifications, to show them"
+   ],
+   "keypad": true,
+   "phones": [
+    "Kyocera DIGNO Keitai 4"
+   ],
+   "released": "2026-12-31",
    "added": "2026-12-31"
   },
   {
@@ -13448,23 +13458,7 @@
    "name": "Flip Phone Submenu",
    "maker": "rozeraize",
    "section": "Phone and Keyboard",
-   "kinds": [
-    "Home screens"
-   ],
    "about": "A page of nine apps that you choose, to open from the home screen of Kyocera flip phones.",
-   "more": [
-    "Shown as squares or as a list",
-    "Used with the keys"
-   ],
-   "credit": "Built on the TCL Flip 2 submenu by apps4flip",
-   "notes": [
-    "It takes the place of AT&T's \"Device Unlock\" app, so it can't be installed while that app is on the phone"
-   ],
-   "keypad": true,
-   "phones": [
-    "Kyocera DuraXV Extreme"
-   ],
-   "released": "2026-05-27",
    "url": "https://github.com/rozeraize/FlipPhone-SubMenu-App/releases/download/release/Apps_3x3.apk",
    "package": "com.att.deviceunlock",
    "code": 16,
@@ -13482,6 +13476,23 @@
    "services": [],
    "scanned": "2026-12-31",
    "cert": "7f06707545633ab74b865ccd9f73e8d3d8ca9f314a705a8a1bccc98ed1da8aca",
+   "kinds": [
+    "Home screens"
+   ],
+   "more": [
+    "Shown as squares or as a list",
+    "Used with the keys"
+   ],
+   "credit": "Built on the TCL Flip 2 submenu by apps4flip",
+   "notes": [
+    "It takes the place of AT&T's \"Device Unlock\" app, so it can't be installed while that app is on the phone"
+   ],
+   "keypad": true,
+   "phones": [
+    "Kyocera DuraXV Extreme",
+    "Kyocera DuraXE Epic"
+   ],
+   "released": "2026-05-27",
    "added": "2026-12-31"
   },
   {
@@ -13489,20 +13500,7 @@
    "name": "DPAD Music",
    "maker": "jbriones95",
    "section": "Music",
-   "kinds": [
-    "Players for your own music"
-   ],
    "about": "Plays the music on your phone, and is used with the keys. Has no internet permission.",
-   "more": [
-    "Songs, albums, singers, folders and playlists",
-    "Repeat, sleep timer, speed and equaliser",
-    "Three sizes, light or dark"
-   ],
-   "keypad": true,
-   "released": "2026-12-25",
-   "news": [
-    "Fixed a crash when opening songs, albums, or artists on devices running Android 10 or older."
-   ],
    "url": "https://github.com/jbriones95/D-PAD-Player/releases/download/v0.9.8/dpadmp3.apk",
    "package": "com.example.dpadplayer",
    "code": 17,
@@ -13526,6 +13524,19 @@
    "services": [],
    "scanned": "2026-12-31",
    "cert": "718ee271a49c40c4e72261bf0619f9592abb1c4dff56db3ab3b135944d7266bc",
+   "kinds": [
+    "Players for your own music"
+   ],
+   "more": [
+    "Songs, albums, singers, folders and playlists",
+    "Repeat, sleep timer, speed and equaliser",
+    "Three sizes, light or dark"
+   ],
+   "keypad": true,
+   "released": "2026-12-25",
+   "news": [
+    "Fixed a crash when opening songs, albums, or artists on devices running Android 10 or older."
+   ],
    "added": "2026-12-31"
   },
   {
@@ -13533,25 +13544,7 @@
    "name": "Soneme Recorder",
    "maker": "userexec",
    "section": "Tools",
-   "kinds": [
-    "Voice recorders"
-   ],
    "about": "A voice recorder for the Sonim XP3plus, good for a shiur that is given regularly: each series has its own folder.",
-   "more": [
-    "Records MP3 files, also with the phone closed",
-    "Shows whether the sound is too loud or too quiet",
-    "Pause and go on",
-    "Plays recordings, with speed and a sleep timer",
-    "No internet"
-   ],
-   "notes": [
-    "Made only for the Sonim XP3plus (XP3900). Its keys will not work on most other phones"
-   ],
-   "keypad": true,
-   "phones": [
-    "Sonim XP3plus"
-   ],
-   "released": "2026-08-16",
    "url": "https://github.com/userexec/soneme-recorder/releases/download/v1.0.0/soneme-recorder-1.0.0.apk",
    "package": "com.userexec.soneme.recorder",
    "code": 1,
@@ -13579,21 +13572,14 @@
    "services": [],
    "scanned": "2026-12-31",
    "cert": "b0239d4e4d1a790f05a6c63a559d3797857132bc2707e4c2bec113ab1f2c4acb",
-   "added": "2026-12-31"
-  },
-  {
-   "id": "soneme-audiobooks",
-   "name": "Soneme Audiobooks",
-   "maker": "userexec",
-   "section": "Music",
    "kinds": [
-    "Players for your own music"
+    "Voice recorders"
    ],
-   "about": "Plays long recordings, such as shiurim and spoken books, and remembers where you stopped. For the Sonim XP3plus.",
    "more": [
-    "Plays MP3 files from the phone or a memory card",
-    "Speed, sleep timer and a list of what plays next",
-    "Can be used without looking",
+    "Records MP3 files, also with the phone closed",
+    "Shows whether the sound is too loud or too quiet",
+    "Pause and go on",
+    "Plays recordings, with speed and a sleep timer",
     "No internet"
    ],
    "notes": [
@@ -13603,7 +13589,15 @@
    "phones": [
     "Sonim XP3plus"
    ],
-   "released": "2026-08-09",
+   "released": "2026-08-16",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "soneme-audiobooks",
+   "name": "Soneme Audiobooks",
+   "maker": "userexec",
+   "section": "Music",
+   "about": "Plays long recordings, such as shiurim and spoken books, and remembers where you stopped. For the Sonim XP3plus.",
    "url": "https://github.com/userexec/soneme-audiobooks/releases/download/v1.0.0/soneme-audiobooks-1.0.0.apk",
    "package": "com.userexec.soneme",
    "code": 1,
@@ -13624,6 +13618,23 @@
    "services": [],
    "scanned": "2026-12-31",
    "cert": "b0239d4e4d1a790f05a6c63a559d3797857132bc2707e4c2bec113ab1f2c4acb",
+   "kinds": [
+    "Players for your own music"
+   ],
+   "more": [
+    "Plays MP3 files from the phone or a memory card",
+    "Speed, sleep timer and a list of what plays next",
+    "Can be used without looking",
+    "No internet"
+   ],
+   "notes": [
+    "Made only for the Sonim XP3plus (XP3900). Its keys will not work on most other phones"
+   ],
+   "keypad": true,
+   "phones": [
+    "Sonim XP3plus"
+   ],
+   "released": "2026-08-09",
    "added": "2026-12-31"
   },
   {
@@ -13632,19 +13643,6 @@
    "maker": "userexec",
    "section": "Tools",
    "about": "Counts your steps with the Sonim XP3plus. No account and no internet.",
-   "more": [
-    "Steps today, and how near you are to your goal",
-    "Keeps the last 30 days",
-    "Choose when the day begins"
-   ],
-   "notes": [
-    "Works only on the Sonim XP3plus (XP3900): it needs that phone's step counter"
-   ],
-   "keypad": true,
-   "phones": [
-    "Sonim XP3plus"
-   ],
-   "released": "2026-08-22",
    "url": "https://github.com/userexec/soneme-step/releases/download/v1.0.1/soneme-step-1.0.1.apk",
    "package": "com.soneme.step",
    "code": 2,
@@ -13664,6 +13662,22 @@
    "services": [],
    "scanned": "2026-12-31",
    "cert": "b0239d4e4d1a790f05a6c63a559d3797857132bc2707e4c2bec113ab1f2c4acb",
+   "kinds": [
+    "Phone tools"
+   ],
+   "more": [
+    "Steps today, and how near you are to your goal",
+    "Keeps the last 30 days",
+    "Choose when the day begins"
+   ],
+   "notes": [
+    "Works only on the Sonim XP3plus (XP3900): it needs that phone's step counter"
+   ],
+   "keypad": true,
+   "phones": [
+    "Sonim XP3plus"
+   ],
+   "released": "2026-08-22",
    "added": "2026-12-31"
   },
   {
@@ -13671,25 +13685,7 @@
    "name": "Soneme Weather",
    "maker": "userexec",
    "section": "Tools",
-   "kinds": [
-    "Weather"
-   ],
    "about": "Weather for the Sonim XP3plus: now, by the hour, and for three days.",
-   "more": [
-    "Choose a place by the three letters of its airport",
-    "Fahrenheit or Celsius",
-    "Shows the last forecast when there is no internet",
-    "Does not ask for your location"
-   ],
-   "credit": "Weather from wttr.in",
-   "notes": [
-    "Made only for the Sonim XP3plus (XP3900). Its keys will not work on most other phones"
-   ],
-   "keypad": true,
-   "phones": [
-    "Sonim XP3plus"
-   ],
-   "released": "2026-08-16",
    "url": "https://github.com/userexec/soneme-weather/releases/download/v1.0.0/soneme-weather-1.0.0.apk",
    "package": "com.userexec.soneme.weather",
    "code": 1,
@@ -13708,6 +13704,24 @@
    "services": [],
    "scanned": "2026-12-31",
    "cert": "b0239d4e4d1a790f05a6c63a559d3797857132bc2707e4c2bec113ab1f2c4acb",
+   "kinds": [
+    "Weather"
+   ],
+   "more": [
+    "Choose a place by the three letters of its airport",
+    "Fahrenheit or Celsius",
+    "Shows the last forecast when there is no internet",
+    "Does not ask for your location"
+   ],
+   "credit": "Weather from wttr.in",
+   "notes": [
+    "Made only for the Sonim XP3plus (XP3900). Its keys will not work on most other phones"
+   ],
+   "keypad": true,
+   "phones": [
+    "Sonim XP3plus"
+   ],
+   "released": "2026-08-16",
    "added": "2026-12-31"
   },
   {
@@ -13715,22 +13729,7 @@
    "name": "Contacts for Qin",
    "maker": "stesweo",
    "section": "Phone and Keyboard",
-   "kinds": [
-    "Phoning"
-   ],
    "about": "Contacts used with the keys, made for the Qin F21 Pro. The green key calls whoever is selected.",
-   "more": [
-    "Add, change and find contacts",
-    "Works with contacts kept on the phone or in a Google account",
-    "Export contacts to a file",
-    "Does not use the internet itself"
-   ],
-   "credit": "Modelled on LineageOS Contacts",
-   "keypad": true,
-   "phones": [
-    "Qin F21"
-   ],
-   "released": "2026-12-28",
    "url": "https://github.com/stesweo/contacts/releases/download/v1.0.7/Contacts-v1.0.7.apk",
    "package": "app.qincontacts",
    "code": 7,
@@ -13753,14 +13752,47 @@
    "services": [],
    "scanned": "2026-12-31",
    "cert": "31b6f575a968b2d6921102bf6a7ff03abc9ba09fb85fec0f3a8a21fb320821f9",
+   "kinds": [
+    "Phoning"
+   ],
+   "more": [
+    "Add, change and find contacts",
+    "Works with contacts kept on the phone or in a Google account",
+    "Export contacts to a file",
+    "Does not use the internet itself"
+   ],
+   "credit": "Modelled on LineageOS Contacts",
+   "keypad": true,
+   "phones": [
+    "Qin F21"
+   ],
+   "released": "2026-12-28",
    "added": "2026-12-31"
   },
   {
    "id": "tcl-advanced-settings",
    "name": "Advanced Settings for TCL Flip 2",
-   "maker": "James Wagar",
+   "maker": "jameswagar",
    "section": "Tools",
    "about": "Opens settings of the TCL Flip 2 that are hidden or hard to find. It changes nothing itself and asks for no permissions.",
+   "url": "https://github.com/jameswagar/TCL-Flip-2-Advanced-Settings/releases/download/v1.0.5/Advanced-Phone-Settings-v1.0.5.apk",
+   "package": "com.dumbphone.advancedsettings",
+   "code": 6,
+   "version": "1.0.5",
+   "min": 24,
+   "target": 30,
+   "abis": [],
+   "size": 21130,
+   "sha256": "1ab1d0ff08fbeeae32cc372b457b8e06f359cdb0a401566fe0272620c9a61b48",
+   "permissions": [],
+   "features": [],
+   "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAABmJLR0QA/wD/AP+gvaeTAAABGUlEQVR4nO3bQU7CUABFUSTsQpcFU1wbTHFZug7ZAEGI/t6fes64aX5609FrNxsAAOC/efnpgtfj5XuJg6zV1/lw9xlvlzoItwkQEyAmQEyAmAAxAWICxASICRATICZATICYADEBYgLEBIjtRt3487R/6vq3948h9/0rj57vWd6AmAAxAWICxASICRATIObLuMF8GTc5AWICxASICRATICZATICYALFpFrHRfru4WcRWSoCYADEBYgLEBIgJELOIDWYRm5wAMQFiAsQEiAkQEyAmQEyA2PSL2Cz/jlnEVkqAmAAxAWICxASICRCziA1mEZucADEBYgLEBIgJEBMgJkBMgJgAMQFiAsQEiAkQEyAmQEwAAACAhV0B2JMio2Q+u9cAAAAASUVORK5CYII=",
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "8e3802fbbfa962fc6d62ae4c45563c15ddf3d2ace42d72c2d0b90a9081b5ac48",
+   "kinds": [
+    "Phone tools"
+   ],
    "more": [
     "Shows only the pages that this phone really has",
     "Marks the ones that the phone hides",
@@ -13781,21 +13813,6 @@
     "Adds a native 240×320 screenshot to the repository.",
     "Adds a regression test for the TCL window-geometry behavior."
    ],
-   "url": "https://github.com/jameswagar/TCL-Flip-2-Advanced-Settings/releases/download/v1.0.5/Advanced-Phone-Settings-v1.0.5.apk",
-   "package": "com.dumbphone.advancedsettings",
-   "code": 6,
-   "version": "1.0.5",
-   "min": 24,
-   "target": 30,
-   "abis": [],
-   "size": 21130,
-   "sha256": "1ab1d0ff08fbeeae32cc372b457b8e06f359cdb0a401566fe0272620c9a61b48",
-   "permissions": [],
-   "features": [],
-   "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAABmJLR0QA/wD/AP+gvaeTAAABGUlEQVR4nO3bQU7CUABFUSTsQpcFU1wbTHFZug7ZAEGI/t6fes64aX5609FrNxsAAOC/efnpgtfj5XuJg6zV1/lw9xlvlzoItwkQEyAmQEyAmAAxAWICxASICRATICZATICYADEBYgLEBIjtRt3487R/6vq3948h9/0rj57vWd6AmAAxAWICxASICRATIObLuMF8GTc5AWICxASICRATICZATICYALFpFrHRfru4WcRWSoCYADEBYgLEBIgJELOIDWYRm5wAMQFiAsQEiAkQEyAmQEyA2PSL2Cz/jlnEVkqAmAAxAWICxASICRCziA1mEZucADEBYgLEBIgJEBMgJkBMgJgAMQFiAsQEiAkQEyAmQEwAAACAhV0B2JMio2Q+u9cAAAAASUVORK5CYII=",
-   "services": [],
-   "scanned": "2026-12-31",
-   "cert": "8e3802fbbfa962fc6d62ae4c45563c15ddf3d2ace42d72c2d0b90a9081b5ac48",
    "added": "2026-12-31"
   },
   {
@@ -13803,10 +13820,25 @@
    "name": "SMS Backup Converter",
    "maker": "Felzy613",
    "section": "Tools",
+   "about": "Turns a backup of your text messages into the kind another phone can read, to move them to a new phone. No internet.",
+   "url": "https://github.com/Felzy613/FIg-SMS-to-SyncTech-SMS-Backup-and-Restore/releases/download/v1.1.0/SmsBackupConverter-1.1.0.apk",
+   "package": "com.smsconverter.sie2sbr",
+   "code": 2,
+   "version": "1.1.0",
+   "min": 26,
+   "target": 35,
+   "abis": [],
+   "size": 94652,
+   "sha256": "1e8c918d28c81f0da7382a3433daff8cc9c4f6da06b8f81f8ba61ef8f7c4235f",
+   "permissions": [],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "86178dd9526553c3d1592ad35ba072b2d8654443fcb4e51805d7c672390662e9",
    "kinds": [
     "Messages and mail"
    ],
-   "about": "Turns a backup of your text messages into the kind another phone can read, to move them to a new phone. No internet.",
    "more": [
     "Reads backups from SMS Backup & Restore, Fig, TAK, Wonder, Pom and Buggy Backup",
     "Makes backups for SMS Backup & Restore, Fig, TAK and Wonder",
@@ -13824,45 +13856,14 @@
     "Writes SMS Backup & Restore (any Android phone, including the MindPhone), Fig / TAK, or Wonder backups.",
     "What to keep: everything, only SMS, or only MMS; optionally without group chats or PDF files."
    ],
-   "url": "https://github.com/Felzy613/FIg-SMS-to-SyncTech-SMS-Backup-and-Restore/releases/download/v1.1.0/SmsBackupConverter-1.1.0.apk",
-   "package": "com.smsconverter.sie2sbr",
-   "code": 2,
-   "version": "1.1.0",
-   "min": 26,
-   "target": 35,
-   "abis": [],
-   "size": 94652,
-   "sha256": "1e8c918d28c81f0da7382a3433daff8cc9c4f6da06b8f81f8ba61ef8f7c4235f",
-   "permissions": [],
-   "features": [],
-   "icon": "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",
-   "services": [],
-   "scanned": "2026-12-31",
-   "cert": "86178dd9526553c3d1592ad35ba072b2d8654443fcb4e51805d7c672390662e9",
    "added": "2026-12-31"
   },
   {
    "id": "keypad-sender",
    "name": "Keypad Sender",
-   "other": "שולח מקשים",
    "maker": "Yair Daniel",
    "section": "Phone and Keyboard",
-   "kinds": [
-    "Phoning"
-   ],
    "about": "Types Hebrew words into phone lines that ask you to spell with the keys. You write the word, and it phones the line and presses the keys. In Hebrew.",
-   "more": [
-    "Up to nine buttons, each for its own line and menu",
-    "Works on phones with keys and with touch screens",
-    "Sends nothing during a call to another number",
-    "No internet"
-   ],
-   "notes": [
-    "Makes phone calls, and sees which number is being called",
-    "Sending during a call that has already begun needs a rooted phone"
-   ],
-   "keypad": true,
-   "released": "2026-11-30",
    "url": "https://github.com/YairDaniel11/KeypadSender/releases/download/v1.9/KeypadSender-v1.9.apk",
    "package": "com.meir.keypadsender",
    "code": 33,
@@ -13885,32 +13886,30 @@
    "services": [],
    "scanned": "2026-12-31",
    "cert": "bd93203da22ca9fc1be015d94d6f099fa4c7ab1cdca2547b9b31e60702fa4324",
+   "other": "שולח מקשים",
+   "kinds": [
+    "Phoning"
+   ],
+   "more": [
+    "Up to nine buttons, each for its own line and menu",
+    "Works on phones with keys and with touch screens",
+    "Sends nothing during a call to another number",
+    "No internet"
+   ],
+   "notes": [
+    "Makes phone calls, and sees which number is being called",
+    "Sending during a call that has already begun needs a rooted phone"
+   ],
+   "keypad": true,
+   "released": "2026-11-30",
    "added": "2026-12-31"
   },
   {
    "id": "budget-manager",
    "name": "Budget Manager",
-   "other": "ניהול תקציב",
    "maker": "avicp2023",
    "section": "Tools",
-   "kinds": [
-    "Money and maaser"
-   ],
    "about": "Keeps track of what you earn and spend, with a budget for each kind of expense. In Hebrew. No internet and no permissions.",
-   "more": [
-    "Regular payments",
-    "Your month can begin on any day",
-    "Compares with the month before",
-    "Locked with a PIN if you want",
-    "Backup, and reports for Excel"
-   ],
-   "released": "2026-12-30",
-   "news": [
-    "טעינה מדורגת של תנועות: רשימת התנועות נטענת בקבוצות של 50. אפשר לטעון קבוצות נוספות, בעוד שמספר התנועות וסיכומי ההכנסות, ההוצאות והמאזן מחושבים לפי כל התוצאות המתאימות לחיפוש...",
-    "איחוד קטגוריות בסטטיסטיקה: תנועות היסטוריות של קטגוריה שנמחקה משויכות בסטטיסטיקה לקטגוריה חדשה מאותו סוג ובאותו שם. שם וסמל הקטגוריה המוצגים הם של הקטגוריה הנוכחית. קטגוריות...",
-    "שמירת טפסים בעת שינוי תצורת המכשיר: שינויי תצוגה נפוצים, לרבות גודל גופן, מטופלים בלי לבנות מחדש את מסך האפליקציה. טופס פתוח והנתונים שטרם נשמרו נשארים במקומם.",
-    "נוספו בדיקות רגרסיה לעימוד התנועות, לסדר התוצאות ולסיכומים המלאים."
-   ],
    "url": "https://github.com/avicp2023/budget-manager/releases/download/v2.9/nihul-taktziv-v2.9.apk",
    "package": "com.avicp2023.budgetmanager",
    "code": 72,
@@ -13926,36 +13925,32 @@
    "services": [],
    "scanned": "2026-12-31",
    "cert": "3e0bfd3b5f86bda6292f9381ef59a1e43cfe81d35653537e88591c90c202598e",
+   "other": "ניהול תקציב",
+   "kinds": [
+    "Money and maaser"
+   ],
+   "more": [
+    "Regular payments",
+    "Your month can begin on any day",
+    "Compares with the month before",
+    "Locked with a PIN if you want",
+    "Backup, and reports for Excel"
+   ],
+   "released": "2026-12-30",
+   "news": [
+    "טעינה מדורגת של תנועות: רשימת התנועות נטענת בקבוצות של 50. אפשר לטעון קבוצות נוספות, בעוד שמספר התנועות וסיכומי ההכנסות, ההוצאות והמאזן מחושבים לפי כל התוצאות המתאימות לחיפוש...",
+    "איחוד קטגוריות בסטטיסטיקה: תנועות היסטוריות של קטגוריה שנמחקה משויכות בסטטיסטיקה לקטגוריה חדשה מאותו סוג ובאותו שם. שם וסמל הקטגוריה המוצגים הם של הקטגוריה הנוכחית. קטגוריות...",
+    "שמירת טפסים בעת שינוי תצורת המכשיר: שינויי תצוגה נפוצים, לרבות גודל גופן, מטופלים בלי לבנות מחדש את מסך האפליקציה. טופס פתוח והנתונים שטרם נשמרו נשארים במקומם.",
+    "נוספו בדיקות רגרסיה לעימוד התנועות, לסדר התוצאות ולסיכומים המלאים."
+   ],
    "added": "2026-12-31"
   },
   {
    "id": "maslul",
    "name": "Maslul",
-   "other": "מסלול",
    "maker": "Tom-stack3",
    "section": "Maps and Travel",
-   "kinds": [
-    "Maps and journeys"
-   ],
    "about": "Plans journeys by bus and train in Israel, with live times. In English, Hebrew and Russian. No adverts and no account.",
-   "more": [
-    "Warns when a change of bus is tight",
-    "Tells you when your bus is near, and wakes you before your stop",
-    "Shows when the last journey leaves before Shabbos",
-    "A simple page with large buttons",
-    "Also plans a journey that starts with a lift"
-   ],
-   "credit": "Routes by MOTIS; maps from OpenStreetMap",
-   "notes": [
-    "Uses your location, if you allow it, for the map and for telling you when to get off"
-   ],
-   "released": "2026-12-25",
-   "news": [
-    "A bigger map for a bus. On a bus's own screen, drag the stops down or tap the expand button to see the map on its own, with a small card saying when the bus last reported.",
-    "Your location on bus and line maps. The blue dot now shows there too, with a button that takes the map to you.",
-    "Searching for a line said \"No lines found\" when the public line data was a few days behind. Maslul now uses the newest day there is. Until the data catches up, a line that...",
-    "During a trip, the bar at the bottom covered buttons like \"Choose this location\" and \"Directions\"."
-   ],
    "url": "https://github.com/Tom-stack3/Maslul/releases/download/v1.3.3/Maslul-v1.3.3.apk",
    "package": "com.maslul.app",
    "code": 12,
@@ -13988,6 +13983,28 @@
    "services": [],
    "scanned": "2026-12-31",
    "cert": "118376802933020aec526bf36e3bf2aff10db0e27e801505e4fb60994e5cc9ee",
+   "other": "מסלול",
+   "kinds": [
+    "Maps and journeys"
+   ],
+   "more": [
+    "Warns when a change of bus is tight",
+    "Tells you when your bus is near, and wakes you before your stop",
+    "Shows when the last journey leaves before Shabbos",
+    "A simple page with large buttons",
+    "Also plans a journey that starts with a lift"
+   ],
+   "credit": "Routes by MOTIS; maps from OpenStreetMap",
+   "notes": [
+    "Uses your location, if you allow it, for the map and for telling you when to get off"
+   ],
+   "released": "2026-12-25",
+   "news": [
+    "A bigger map for a bus. On a bus's own screen, drag the stops down or tap the expand button to see the map on its own, with a small card saying when the bus last reported.",
+    "Your location on bus and line maps. The blue dot now shows there too, with a button that takes the map to you.",
+    "Searching for a line said \"No lines found\" when the public line data was a few days behind. Maslul now uses the newest day there is. Until the data catches up, a line that...",
+    "During a trip, the bar at the bottom covered buttons like \"Choose this location\" and \"Directions\"."
+   ],
    "added": "2026-12-31"
   }
  ],
