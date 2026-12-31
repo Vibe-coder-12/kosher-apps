@@ -3691,7 +3691,7 @@
     "Without Google Play: SoferBooks Library, Sefaria Reader and Zil Gmor in this list show the same texts"
    ],
    "notes": [
-    "Contains texts and translations of all kinds, not only heimish ones"
+    "Has a very wide range of texts and translations, not only heimish ones. They have not been checked"
    ],
    "play": true,
    "package": "org.sefaria.sefaria",
@@ -4521,32 +4521,6 @@
    "url": "https://github.com/a-true-man/MovitTop/releases/download/app-latest/app-release.apk",
    "repo": "a-true-man/MovitTop",
    "file": "app-release\\.apk"
-  },
-  {
-   "id": "shomer-calendar",
-   "phones": [
-    "TCL Flip 2"
-   ],
-   "name": "Shomer Calendar",
-   "other": "אידישער לוח",
-   "maker": "Shomer-TCL",
-   "section": "Zmanim and Luach",
-   "kinds": [
-    "Hebrew calendars"
-   ],
-   "about": "A Jewish calendar in Yiddish for keypad flip phones, first made for the TCL Flip 2. Does not use the internet.",
-   "more": [
-    "Hebrew dates, parsha and Yomim Tovim",
-    "Zmanim",
-    "Your own events, also in the phone's calendar"
-   ],
-   "credit": "Built on Yiddish Calendar by UsherK62",
-   "keypad": true,
-   "package": "com.shomer.calendar",
-   "cert": "10e9ff9c5eab7e2a12b56eb0a92a012848c3e1953c7ae1a9941cdde2809e3eda",
-   "url": "https://github.com/Shomer-TCL/Yiddish-Calendar-for-TCL/releases/download/v0.1.5/shomer-calendar-0.1.5.apk",
-   "repo": "Shomer-TCL/Yiddish-Calendar-for-TCL",
-   "file": "shomer-calendar-[\\d.]+\\.apk"
   },
   {
    "id": "nagan",
@@ -5862,7 +5836,7 @@
    ],
    "credit": "Texts from Hachi Garsinan, the Friedberg Project; built on Talmud-Formulas-Software",
    "notes": [
-    "Its texts are a separate file of about 1 GB from the developer's page, which you have to download and choose in the app",
+    "A large download: the app is small, but its texts are a separate file of about 1 GB. You have to download it from the developer's page and choose it in the app",
     "For personal use only, not for business"
    ],
    "package": "il.talmud.formulas",
@@ -5890,8 +5864,8 @@
    ],
    "credit": "Texts from Sefaria",
    "notes": [
-    "Contains texts and translations of all kinds, not only heimish ones",
-    "Very large: a download of 1.1 GB, and about 3 GB must be free to install it"
+    "Has a very wide range of texts and translations, not only heimish ones. They have not been checked",
+    "A very large download: 1.1 GB. About 3 GB must be free on the phone to install it"
    ],
    "package": "org.bensotzar.haseforim",
    "cert": "b7798a730cffd7f1bbaa3eb4a48670507ae33b7a889f172f636b29d3181e8b3a",
