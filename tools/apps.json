@@ -194,35 +194,6 @@
    "file": "Siddur\\.apk"
   },
   {
-   "id": "shomer-siddur",
-   "phones": [
-    "TCL Flip 2"
-   ],
-   "name": "Shomer Siddur",
-   "other": "סידור",
-   "maker": "Shomer-TCL",
-   "section": "Siddur and Tehillim",
-   "kinds": [
-    "Siddurim",
-    "Tehillim"
-   ],
-   "about": "A siddur made for keypad flip phones such as the TCL Flip 2, in four nuschaos. Opens at the tefillah for the time of day. No adverts and no internet.",
-   "more": [
-    "Nusach Ashkenaz, Sefard, Edot HaMizrach and Ari",
-    "Shacharis, Mincha, Maariv, Birkas Hamazon, brachos, Tehillim and Shema before sleep",
-    "Hides what is not said today, and lists what is added",
-    "Zmanim for the town you choose, offline",
-    "Bookmarks, ten colour themes and three text sizes"
-   ],
-   "credit": "Built on PureFlip Siddur by UsherK62",
-   "keypad": true,
-   "repo": "Shomer-TCL/Siddur-For-TCL",
-   "file": "shomer-siddur-[\\d.]+\\.apk",
-   "url": "https://github.com/Shomer-TCL/Siddur-For-TCL/releases/download/v0.1.0/shomer-siddur-0.1.0.apk",
-   "package": "com.shomer.siddur",
-   "cert": "10e9ff9c5eab7e2a12b56eb0a92a012848c3e1953c7ae1a9941cdde2809e3eda"
-  },
-  {
    "id": "hegyon-libi",
    "phones": [
     "Qin 1s"
@@ -5838,6 +5809,583 @@
    "url": "https://github.com/ImNoammm/Kav/releases/download/v5.5/kav-5.5.apk",
    "repo": "ImNoammm/Kav",
    "file": "kav-.*\\.apk"
+  },
+  {
+   "id": "tefilat-haderech",
+   "name": "Tefillas Haderech Reminder",
+   "other": "תפילת הדרך",
+   "maker": "Zvi Dorsz-Zion",
+   "section": "Maps and Travel",
+   "kinds": [
+    "Brochos and the Omer",
+    "Maps and journeys"
+   ],
+   "about": "Reminds you to say Tefillas Haderech when you leave a town in Eretz Yisroel. In Hebrew. Does not use the internet.",
+   "more": [
+    "Nusach Ashkenaz, Sefard and Edot HaMizrach",
+    "Start it when you set out, or choose a time for it to start",
+    "Choose how far from the town it reminds you",
+    "Stops following the journey after the reminder, or after 12 hours",
+    "Keeps no record of where you were"
+   ],
+   "credit": "Words from Hebrew Wikisource and Sefaria; map data from OpenStreetMap",
+   "notes": [
+    "Works only in Eretz Yisroel",
+    "Follows your location on the journey, also when the screen is off",
+    "Near new buildings the reminder may come early or late"
+   ],
+   "package": "il.derech.reminder",
+   "cert": "299525f6188987842471ed2c96836034efdc9bbedbbf73d6c101044813a6cf0f",
+   "url": "https://github.com/Zvi-Dorsz-Zion/tefilat-haderech/releases/download/v1.1/Tefilat-Haderech.apk",
+   "repo": "Zvi-Dorsz-Zion/tefilat-haderech",
+   "file": "Tefilat-Haderech\\.apk"
+  },
+  {
+   "id": "talmud-formulas",
+   "name": "Nuschaos HaTalmud",
+   "other": "נוסחאות התלמוד",
+   "maker": "Zvi Dorsz-Zion",
+   "section": "Torah and Shiurim",
+   "kinds": [
+    "Seforim"
+   ],
+   "about": "Compares the wording of the Gemara in manuscripts, old printings and Genizah pieces, side by side. In Hebrew. Works without internet once its texts are on the phone.",
+   "more": [
+    "Choose which manuscripts and printings to see",
+    "Can show only the places where they differ",
+    "Bookmarks and the last places you learned",
+    "Three Hebrew fonts, and a light or dark page"
+   ],
+   "credit": "Texts from Hachi Garsinan, the Friedberg Project; built on Talmud-Formulas-Software",
+   "notes": [
+    "Its texts are a separate file of about 1 GB from the developer's page, which you have to download and choose in the app",
+    "For personal use only, not for business"
+   ],
+   "package": "il.talmud.formulas",
+   "cert": "6fcfe178f6c6d6c99c07871e6e611c110732a17e70e2147db12f686ab379a37c",
+   "url": "https://github.com/Zvi-Dorsz-Zion/GARCINAN2/releases/download/v3/TalmudFormulas.apk",
+   "repo": "Zvi-Dorsz-Zion/GARCINAN2",
+   "file": "TalmudFormulas\\.apk"
+  },
+  {
+   "id": "otzar-haseforim",
+   "name": "Ben's Otzar Haseforim",
+   "other": "אוצר הספרים",
+   "maker": "BenHorowitzIT",
+   "section": "Torah and Shiurim",
+   "kinds": [
+    "Seforim"
+   ],
+   "about": "Thousands of seforim inside the app itself, for phones and players that never go online. In Hebrew and English.",
+   "more": [
+    "Tanach, Mishnah, Gemara, Midrash, halacha, mussar, Chassidus and more",
+    "Tap a line to see its commentaries",
+    "Search for a sefer by name",
+    "Hebrew and English text size, with or without nekudos and taamim",
+    "Has no internet permission at all"
+   ],
+   "credit": "Texts from Sefaria",
+   "notes": [
+    "Contains texts and translations of all kinds, not only heimish ones",
+    "Very large: a download of 1.1 GB, and about 3 GB must be free to install it"
+   ],
+   "package": "org.bensotzar.haseforim",
+   "cert": "b7798a730cffd7f1bbaa3eb4a48670507ae33b7a889f172f636b29d3181e8b3a",
+   "url": "https://github.com/BenHorowitzIT/Otzar-Haseforim/releases/download/v1.0.4/Bens-Otzar-Haseforim-1.0.4.apk",
+   "repo": "BenHorowitzIT/Otzar-Haseforim",
+   "file": "Bens-Otzar-Haseforim-[\\d.]+\\.apk"
+  },
+  {
+   "id": "saslow-luach",
+   "name": "Luach and Planner",
+   "other": "לוח",
+   "maker": "yaakovsaslow",
+   "section": "Zmanim and Luach",
+   "kinds": [
+    "Hebrew calendars",
+    "Zmanim"
+   ],
+   "about": "A Hebrew and English calendar with zmanim, the parsha, a planner, and reminders before Shabbos and Yom Tov.",
+   "more": [
+    "Zmanim by city, by American zip code or by where you are",
+    "Reminders by the Hebrew or English date, each week, month or year",
+    "A list of what to do before Shabbos and Yom Tov"
+   ],
+   "package": "com.luach.app",
+   "cert": "0a3711e2ba11db265e1fadadd85b244ac532436c4e0b535f2b8831158043ca09",
+   "url": "https://github.com/yaakovsaslow/luach/releases/download/build-6/Luach.apk",
+   "repo": "yaakovsaslow/luach",
+   "file": "Luach\\.apk"
+  },
+  {
+   "id": "flipcal2",
+   "name": "flipcal2",
+   "maker": "walleye001",
+   "section": "Tools",
+   "kinds": [
+    "Calendars and clocks"
+   ],
+   "about": "A calendar for Android flip phones, used with the keys. Keeps events on the phone, or shows your Google, iCloud and other calendars.",
+   "more": [
+    "Day, week, month and list views",
+    "Reminders, also for events that repeat",
+    "Can be used without any account",
+    "Imports and exports calendar files"
+   ],
+   "credit": "Built on Flip2Calendar by jevdemon",
+   "notes": [
+    "On a TCL Flip 2 it needs a changed system (AOSP)",
+    "Connecting Google needs a browser and some setting up. iCloud is still being tried out: keep another copy of your calendar",
+    "Can also fetch its own updates from the developer's page"
+   ],
+   "keypad": true,
+   "package": "com.walleye001.flipcal2",
+   "cert": "8e8625956fbf23ab00687200def41e809c13fe53b18188b82c41ae18542fa9eb",
+   "url": "https://github.com/walleye001/flipcal2/releases/download/v2.1.0/flipcal2-v2.1.0.apk",
+   "repo": "walleye001/flipcal2",
+   "file": "flipcal[\\d.]+-v[\\d.]+\\.apk"
+  },
+  {
+   "id": "flip2calendar",
+   "name": "FlipCalendar",
+   "maker": "jevdemon",
+   "section": "Tools",
+   "kinds": [
+    "Calendars and clocks"
+   ],
+   "about": "Shows and changes your Google Calendar on a flip phone, with the keys. Needs no Google Play Services.",
+   "more": [
+    "Add, change and delete events, also ones that repeat",
+    "Reminders, even when the app is closed",
+    "Shows the next 60 days",
+    "First made for a TCL Flip 2 with a changed system (AOSP)"
+   ],
+   "notes": [
+    "Needs a Google account, and a long one-time setup with Google that is best done on a computer. The developer's page explains it"
+   ],
+   "keypad": true,
+   "package": "com.evdeman.flip2calendar",
+   "cert": "0e7285f25a1b3e99f505adeb6d5e87948e0f258292617e694550db964d9a3b8c",
+   "url": "https://github.com/jevdemon/flip2calendar/releases/download/v1.2/flipcalendar-v1.2.apk",
+   "repo": "jevdemon/flip2calendar",
+   "file": "flipcalendar-v[\\d.]+\\.apk"
+  },
+  {
+   "id": "qin-calendar",
+   "phones": [
+    "Qin F21"
+   ],
+   "name": "Calendar for Qin",
+   "maker": "stesweo",
+   "section": "Tools",
+   "kinds": [
+    "Calendars and clocks"
+   ],
+   "about": "A calendar used with the keys, made for the Qin F21 Pro. Events stay on the phone, and it does not use the internet.",
+   "more": [
+    "Month and year views, moved through with the number keys",
+    "Reminders, also after the phone is restarted",
+    "Events that repeat"
+   ],
+   "keypad": true,
+   "package": "app.qincalendar",
+   "cert": "45206e01f7e8b3f8c9e63337caf21365cb9d86b36d5576c69c55a6baa276fd41",
+   "url": "https://github.com/stesweo/calendar/releases/download/v1.0.20/Calendar-v1.0.20.apk",
+   "repo": "stesweo/calendar",
+   "file": "Calendar-v[\\d.]+\\.apk"
+  },
+  {
+   "id": "grid3x3",
+   "phones": [
+    "Kyocera DuraXE Epic"
+   ],
+   "name": "Grid3x3",
+   "maker": "tern-tech",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Home screens"
+   ],
+   "about": "A light home screen with nine numbered apps on a page, for flip phones without a touch screen. Tested on the Kyocera DuraXE Epic.",
+   "more": [
+    "Press 1 to 9 to open an app",
+    "Put any app in any place, or hide it",
+    "A quick panel for brightness, Wi-Fi, Bluetooth and more",
+    "Choose the size of the icons and words"
+   ],
+   "notes": [
+    "Brightness, notifications and making it the home screen may need a computer to set up",
+    "Some shortcuts work only on Kyocera phones"
+   ],
+   "keypad": true,
+   "package": "io.github.tern_tech.grid3x3",
+   "cert": "55a28e3276e2c43ad3c68f6429eff27f93fb217764a1ab65928897a4744b0b12",
+   "url": "https://github.com/tern-tech/Grid3x3/releases/download/v0.3.0/Grid3x3-v0.3.0.apk",
+   "repo": "tern-tech/Grid3x3",
+   "file": "Grid[\\d.]+x[\\d.]+-v[\\d.]+\\.apk"
+  },
+  {
+   "id": "littlefoot",
+   "name": "Littlefoot",
+   "maker": "mamen",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Home screens"
+   ],
+   "about": "A very small home screen: nine plain icons on a page, for keys or a touch screen. Asks for no permissions.",
+   "more": [
+    "Press 1 to 9 to open an app",
+    "Search for an app by name",
+    "Move apps, or hide them",
+    "Uses very little memory, good for older phones"
+   ],
+   "notes": [
+    "The developer has tested it only on Android 14"
+   ],
+   "keypad": true,
+   "package": "at.mamen.littlefoot",
+   "cert": "0d335afba689bc93c7c0ebe0b710dfb8922d10db7dd0355053363f2711bf89e5",
+   "url": "https://github.com/mamen/littlefoot/releases/download/v1.0/littlefoot-1.0.apk",
+   "repo": "mamen/littlefoot",
+   "file": "littlefoot-[\\d.]+\\.apk"
+  },
+  {
+   "id": "flip-launcher",
+   "name": "flip-launcher",
+   "maker": "pfragman",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Home screens"
+   ],
+   "about": "A home screen for flip phones that looks like an old computer. Every key can be given its own job. Does not use the internet.",
+   "more": [
+    "Favourite apps and contacts",
+    "Start typing a number to dial",
+    "Quick settings and notifications",
+    "Tested on a Kyocera DIGNO Keitai 4"
+   ],
+   "notes": [
+    "A first version: the developer asks to hear of faults",
+    "If you allow it, it reads your notifications, to show them"
+   ],
+   "keypad": true,
+   "package": "com.pfragman.fliplauncher",
+   "cert": "7644b034371dd691a014f793f07a7329d3aab573ab7c898821b3329ad8068d14",
+   "url": "https://github.com/pfragman/flip-launcher/releases/download/v0.1.0/flip-launcher-0.1.0.apk",
+   "repo": "pfragman/flip-launcher",
+   "file": "flip-launcher-[\\d.]+\\.apk"
+  },
+  {
+   "id": "flip-submenu",
+   "phones": [
+    "Kyocera DuraXV Extreme"
+   ],
+   "name": "Flip Phone Submenu",
+   "maker": "rozeraize",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Home screens"
+   ],
+   "about": "A page of nine apps that you choose, to open from the home screen of Kyocera flip phones.",
+   "more": [
+    "Shown as squares or as a list",
+    "Used with the keys"
+   ],
+   "credit": "Built on the TCL Flip 2 submenu by apps4flip",
+   "notes": [
+    "It takes the place of AT&T's \"Device Unlock\" app, so it can't be installed while that app is on the phone"
+   ],
+   "keypad": true,
+   "package": "com.att.deviceunlock",
+   "cert": "7f06707545633ab74b865ccd9f73e8d3d8ca9f314a705a8a1bccc98ed1da8aca",
+   "url": "https://github.com/rozeraize/FlipPhone-SubMenu-App/releases/download/release/Apps_3x3.apk",
+   "repo": "rozeraize/FlipPhone-SubMenu-App",
+   "file": "Apps_[\\d.]+x[\\d.]+\\.apk"
+  },
+  {
+   "id": "dpad-music",
+   "name": "DPAD Music",
+   "maker": "jbriones95",
+   "section": "Music",
+   "kinds": [
+    "Players for your own music"
+   ],
+   "about": "Plays the music on your phone, and is used with the keys. Has no internet permission.",
+   "more": [
+    "Songs, albums, singers, folders and playlists",
+    "Repeat, sleep timer, speed and equaliser",
+    "Three sizes, light or dark"
+   ],
+   "keypad": true,
+   "package": "com.example.dpadplayer",
+   "cert": "718ee271a49c40c4e72261bf0619f9592abb1c4dff56db3ab3b135944d7266bc",
+   "url": "https://github.com/jbriones95/D-PAD-Player/releases/download/v0.9.8/dpadmp3.apk",
+   "repo": "jbriones95/D-PAD-Player",
+   "file": "dpadmp[\\d.]+\\.apk"
+  },
+  {
+   "id": "soneme-recorder",
+   "phones": [
+    "Sonim XP3plus"
+   ],
+   "name": "Soneme Recorder",
+   "maker": "userexec",
+   "section": "Tools",
+   "kinds": [
+    "Voice recorders"
+   ],
+   "about": "A voice recorder for the Sonim XP3plus, good for a shiur that is given regularly: each series has its own folder.",
+   "more": [
+    "Records MP3 files, also with the phone closed",
+    "Shows whether the sound is too loud or too quiet",
+    "Pause and go on",
+    "Plays recordings, with speed and a sleep timer",
+    "No internet"
+   ],
+   "notes": [
+    "Made only for the Sonim XP3plus (XP3900). Its keys will not work on most other phones"
+   ],
+   "keypad": true,
+   "package": "com.userexec.soneme.recorder",
+   "cert": "b0239d4e4d1a790f05a6c63a559d3797857132bc2707e4c2bec113ab1f2c4acb",
+   "url": "https://github.com/userexec/soneme-recorder/releases/download/v1.0.0/soneme-recorder-1.0.0.apk",
+   "repo": "userexec/soneme-recorder",
+   "file": "soneme-recorder-[\\d.]+\\.apk"
+  },
+  {
+   "id": "soneme-audiobooks",
+   "phones": [
+    "Sonim XP3plus"
+   ],
+   "name": "Soneme Audiobooks",
+   "maker": "userexec",
+   "section": "Music",
+   "kinds": [
+    "Players for your own music"
+   ],
+   "about": "Plays long recordings, such as shiurim and spoken books, and remembers where you stopped. For the Sonim XP3plus.",
+   "more": [
+    "Plays MP3 files from the phone or a memory card",
+    "Speed, sleep timer and a list of what plays next",
+    "Can be used without looking",
+    "No internet"
+   ],
+   "notes": [
+    "Made only for the Sonim XP3plus (XP3900). Its keys will not work on most other phones"
+   ],
+   "keypad": true,
+   "package": "com.userexec.soneme",
+   "cert": "b0239d4e4d1a790f05a6c63a559d3797857132bc2707e4c2bec113ab1f2c4acb",
+   "url": "https://github.com/userexec/soneme-audiobooks/releases/download/v1.0.0/soneme-audiobooks-1.0.0.apk",
+   "repo": "userexec/soneme-audiobooks",
+   "file": "soneme-audiobooks-[\\d.]+\\.apk"
+  },
+  {
+   "id": "soneme-step",
+   "phones": [
+    "Sonim XP3plus"
+   ],
+   "name": "Soneme Step",
+   "maker": "userexec",
+   "section": "Tools",
+   "about": "Counts your steps with the Sonim XP3plus. No account and no internet.",
+   "more": [
+    "Steps today, and how near you are to your goal",
+    "Keeps the last 30 days",
+    "Choose when the day begins"
+   ],
+   "notes": [
+    "Works only on the Sonim XP3plus (XP3900): it needs that phone's step counter"
+   ],
+   "keypad": true,
+   "package": "com.soneme.step",
+   "cert": "b0239d4e4d1a790f05a6c63a559d3797857132bc2707e4c2bec113ab1f2c4acb",
+   "url": "https://github.com/userexec/soneme-step/releases/download/v1.0.1/soneme-step-1.0.1.apk",
+   "repo": "userexec/soneme-step",
+   "file": "soneme-step-[\\d.]+\\.apk"
+  },
+  {
+   "id": "soneme-weather",
+   "phones": [
+    "Sonim XP3plus"
+   ],
+   "name": "Soneme Weather",
+   "maker": "userexec",
+   "section": "Tools",
+   "kinds": [
+    "Weather"
+   ],
+   "about": "Weather for the Sonim XP3plus: now, by the hour, and for three days.",
+   "more": [
+    "Choose a place by the three letters of its airport",
+    "Fahrenheit or Celsius",
+    "Shows the last forecast when there is no internet",
+    "Does not ask for your location"
+   ],
+   "credit": "Weather from wttr.in",
+   "notes": [
+    "Made only for the Sonim XP3plus (XP3900). Its keys will not work on most other phones"
+   ],
+   "keypad": true,
+   "package": "com.userexec.soneme.weather",
+   "cert": "b0239d4e4d1a790f05a6c63a559d3797857132bc2707e4c2bec113ab1f2c4acb",
+   "url": "https://github.com/userexec/soneme-weather/releases/download/v1.0.0/soneme-weather-1.0.0.apk",
+   "repo": "userexec/soneme-weather",
+   "file": "soneme-weather-[\\d.]+\\.apk"
+  },
+  {
+   "id": "qin-contacts",
+   "phones": [
+    "Qin F21"
+   ],
+   "name": "Contacts for Qin",
+   "maker": "stesweo",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Phoning"
+   ],
+   "about": "Contacts used with the keys, made for the Qin F21 Pro. The green key calls whoever is selected.",
+   "more": [
+    "Add, change and find contacts",
+    "Works with contacts kept on the phone or in a Google account",
+    "Export contacts to a file",
+    "Does not use the internet itself"
+   ],
+   "credit": "Modelled on LineageOS Contacts",
+   "keypad": true,
+   "package": "app.qincontacts",
+   "cert": "31b6f575a968b2d6921102bf6a7ff03abc9ba09fb85fec0f3a8a21fb320821f9",
+   "url": "https://github.com/stesweo/contacts/releases/download/v1.0.7/Contacts-v1.0.7.apk",
+   "repo": "stesweo/contacts",
+   "file": "Contacts-v[\\d.]+\\.apk"
+  },
+  {
+   "id": "tcl-advanced-settings",
+   "phones": [
+    "TCL Flip 2"
+   ],
+   "name": "Advanced Settings for TCL Flip 2",
+   "maker": "James Wagar",
+   "section": "Tools",
+   "about": "Opens settings of the TCL Flip 2 that are hidden or hard to find. It changes nothing itself and asks for no permissions.",
+   "more": [
+    "Shows only the pages that this phone really has",
+    "Marks the ones that the phone hides",
+    "Asks first before pages where a mistake matters"
+   ],
+   "notes": [
+    "Some of these pages can stop calls or internet from working. Change only what you understand"
+   ],
+   "keypad": true,
+   "package": "com.dumbphone.advancedsettings",
+   "cert": "8e3802fbbfa962fc6d62ae4c45563c15ddf3d2ace42d72c2d0b90a9081b5ac48",
+   "url": "https://github.com/jameswagar/TCL-Flip-2-Advanced-Settings/releases/download/v1.0.5/Advanced-Phone-Settings-v1.0.5.apk",
+   "repo": "jameswagar/TCL-Flip-2-Advanced-Settings",
+   "file": "Advanced-Phone-Settings-v[\\d.]+\\.apk"
+  },
+  {
+   "id": "sms-backup-converter",
+   "name": "SMS Backup Converter",
+   "maker": "Felzy613",
+   "section": "Tools",
+   "kinds": [
+    "Messages and mail"
+   ],
+   "about": "Turns a backup of your text messages into the kind another phone can read, to move them to a new phone. No internet.",
+   "more": [
+    "Reads backups from SMS Backup & Restore, Fig, TAK, Wonder, Pom and Buggy Backup",
+    "Makes backups for SMS Backup & Restore, Fig, TAK and Wonder",
+    "Also moves picture messages",
+    "Can split a large backup into parts",
+    "Checks each file it makes against the first"
+   ],
+   "notes": [
+    "It changes backup files only. Another app has to make the backup, and put it back"
+   ],
+   "package": "com.smsconverter.sie2sbr",
+   "cert": "86178dd9526553c3d1592ad35ba072b2d8654443fcb4e51805d7c672390662e9",
+   "url": "https://github.com/Felzy613/FIg-SMS-to-SyncTech-SMS-Backup-and-Restore/releases/download/v1.1.0/SmsBackupConverter-1.1.0.apk",
+   "repo": "Felzy613/FIg-SMS-to-SyncTech-SMS-Backup-and-Restore",
+   "file": "SmsBackupConverter-[\\d.]+\\.apk"
+  },
+  {
+   "id": "keypad-sender",
+   "name": "Keypad Sender",
+   "other": "שולח מקשים",
+   "maker": "Yair Daniel",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Phoning"
+   ],
+   "about": "Types Hebrew words into phone lines that ask you to spell with the keys. You write the word, and it phones the line and presses the keys. In Hebrew.",
+   "more": [
+    "Up to nine buttons, each for its own line and menu",
+    "Works on phones with keys and with touch screens",
+    "Sends nothing during a call to another number",
+    "No internet"
+   ],
+   "notes": [
+    "Makes phone calls, and sees which number is being called",
+    "Sending during a call that has already begun needs a rooted phone"
+   ],
+   "keypad": true,
+   "allow": [
+    "PROCESS_OUTGOING_CALLS"
+   ],
+   "package": "com.meir.keypadsender",
+   "cert": "bd93203da22ca9fc1be015d94d6f099fa4c7ab1cdca2547b9b31e60702fa4324",
+   "url": "https://github.com/YairDaniel11/KeypadSender/releases/download/v1.9/KeypadSender-v1.9.apk",
+   "repo": "YairDaniel11/KeypadSender",
+   "file": "KeypadSender-v[\\d.]+\\.apk"
+  },
+  {
+   "id": "budget-manager",
+   "name": "Budget Manager",
+   "other": "ניהול תקציב",
+   "maker": "avicp2023",
+   "section": "Tools",
+   "kinds": [
+    "Money and maaser"
+   ],
+   "about": "Keeps track of what you earn and spend, with a budget for each kind of expense. In Hebrew. No internet and no permissions.",
+   "more": [
+    "Regular payments",
+    "Your month can begin on any day",
+    "Compares with the month before",
+    "Locked with a PIN if you want",
+    "Backup, and reports for Excel"
+   ],
+   "package": "com.avicp2023.budgetmanager",
+   "cert": "3e0bfd3b5f86bda6292f9381ef59a1e43cfe81d35653537e88591c90c202598e",
+   "url": "https://github.com/avicp2023/budget-manager/releases/download/v2.9/nihul-taktziv-v2.9.apk",
+   "repo": "avicp2023/budget-manager",
+   "file": "nihul-taktziv-v[\\d.]+\\.apk"
+  },
+  {
+   "id": "maslul",
+   "name": "Maslul",
+   "other": "מסלול",
+   "maker": "Tom-stack3",
+   "section": "Maps and Travel",
+   "kinds": [
+    "Maps and journeys"
+   ],
+   "about": "Plans journeys by bus and train in Israel, with live times. In English, Hebrew and Russian. No adverts and no account.",
+   "more": [
+    "Warns when a change of bus is tight",
+    "Tells you when your bus is near, and wakes you before your stop",
+    "Shows when the last journey leaves before Shabbos",
+    "A simple page with large buttons",
+    "Also plans a journey that starts with a lift"
+   ],
+   "credit": "Routes by MOTIS; maps from OpenStreetMap",
+   "notes": [
+    "Uses your location, if you allow it, for the map and for telling you when to get off"
+   ],
+   "package": "com.maslul.app",
+   "cert": "118376802933020aec526bf36e3bf2aff10db0e27e801505e4fb60994e5cc9ee",
+   "url": "https://github.com/Tom-stack3/Maslul/releases/download/v1.3.3/Maslul-v1.3.3.apk",
+   "repo": "Tom-stack3/Maslul",
+   "file": "Maslul-v[\\d.]+\\.apk"
   }
  ]
 }
