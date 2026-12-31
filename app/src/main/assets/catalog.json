@@ -431,7 +431,7 @@
    "features": [],
    "icon": "UklGRpgFAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSBoBAAABgGRt2/HmGf1YR1jbbhfmjmxvwcYezDXEdvLGfIZFREwASlQn5s+/3TGp0aj763xuXEUFuw69QtBz0FmujgeheddWDn09IUTjq1pJ1jch+2IuodsmdJ0DRfX6hbC/pwiLQyjbTQW0ZyH9pudbF9oredoTvBKtOfdC/BpAhzBPtQEH1GQXqoebS5kQ8iOz7KbP2Z18sftwsrNH2UXk3/8/P0bZRZzsbJ/s3k/ZHU2zmxxjN6S6uTkV7HPbAdqppVoB3DC7AICmOK94Sw5WeC0gr/bI6kXPB5Odk82Awt1+Rv4uFNtl4+PsQ/GmZzaPBpSqLceZxBc1lLHlKsUiddGEMrftuhg4d1pRQWV46vjdEa2VqOPtaGpIQYlWUDggWAQAAPAZAJ0BKmAAYAA+USSORSOooSetUzgBEAoJZQC/MBcKJe5tz+eY9G28h7zJWkJ7LgPbAJIb/Tf9NOM/Kd+Q/5P/seq71dyV6L/3WtyPTk2M4Z7gCmd9Y3FPvxpn/sAZR04ECLFfKD8JkzGJvCEoL973YaP4IwubTvvzvYKS3f9N8fjFUE6EWUBOz5zceztZms49WzP3WO+cAvvUqoVuZnCavn1aKbJ+1Ur9FQNS1NSgEvTOH5aWJlv92nD/QeffH0Fo0UbJ0zAeknkjW2InNSWR0MrPUMZ5QAD++L8mH46n73j7Wz5pF7j/uvq9owCcOqUOFVS8D0bhStz6wHQEAKY9FdnnqYcg8vdX5ClX86PbnlBETtt1qOGGtB3g+e4s39VJbdjJnZA48+rNpJqext9yumB949E6m1I9oGO5KYITUn18mosfNU6hrQabu2ODpShS6XbZsepfaADmjnFxMUCm5ggg8J7SxW6hycyzFj6XN1lLS0fCAMhx3Fp3jyC1Z8qtJYwaQshkHg6BWs9RghhWmvAK3d6JINmNBJz6GzzdnO3fAfn1msa/KTPJ9km2IXenSR6RbaGXJePWkN1F7vAp01XUlVK8fyqGdj/PsZXwZFRWAEm23+Do/6vxSoAgu7dMadTM+UyLbJG/29V4NKoU3jPFAilDZfEaQS4XD81zYKqK5OeTDZdGL/eA3RaBjVl963TX0n++MpzyupqL/4i3PGY7KK/Ax7V80Zp1PjluP09OVR8Ds3m9SF5XQ2Vo7tSos7s3cm44ZXg3rz3Ib+xfvJTcdwtlfvvadZjBSFw2dZcQJAjVgZptg1En/ca/9hVrNpgVqUNQ3GwptqoZ82O7A33Z7PDWwkDeFj/nOVWcZbS89Ft4r3noGjo0cKpWcuClsdqAx+mRh56GF6q1NVMXrVIbpc/GIoMGOrrY0CmSdLy6NuLEvArmtNp7Gn+LOKkv+21MX/6rzmRcfUkEK7wpHV7o8533r5Do3mcKFmGU2JqQQJYM97bVttZURszzcI/xLEjv/2vCKrkS4fZWzBwzlZsPfriemcas3K41Fm5CNfOM447zhOy9B4DbXLtXlVolw5NAWOx9w1YRM0Kkzq8ZznsP/3DWlVbFb+b4ZwRA+EzV74fMLR0//wniZ7Gd8906MuVVacdv/jFzlpgJvEXrp43LUsLS6UKi69IpZvRYKv/e6A//B8wPPPXNM45nn58fp5DEeL6BCs9bPPQuOhUJv/8GcvZHrkAoh4C7UmvqwNQq2kZM1xD3v++QV3SducPc2F6Ngg+KyFjS5Ct0wto9YX+syQxyPTPdgrCOfROdJ7J6SbJFjoiGIOdut8pTKY/ds0UrmBYRZQlvsNPWKbsXBg+jJ+9WYh5LJbZ8uUX6ZfaVELx9E6EsUMleHDBnheNZ8Ge+aEiMFvsSvlB0mqJQYo6ZMpW52bRkYYjeqZxeyHOCsNoJADeKfRCHjF/mX+T11qJVTAAA",
    "services": [],
-   "scanned": "2026-12-30",
+   "scanned": "2026-12-31",
    "cert": "899be45d9cb796e825ec8520880f8ebdcdf8bfe25af904f8d878ba6d23db94de"
   },
   {
@@ -925,18 +925,30 @@
   {
    "id": "yoman-yehudi",
    "name": "Yoman Yehudi",
+   "other": "יומן יהודי",
    "maker": "rimon5624",
    "section": "Zmanim and Luach",
+   "kinds": [
+    "Zmanim",
+    "Hebrew calendars"
+   ],
    "about": "A Jewish calendar and diary: zmanim, tasks, yahrzeits, daily learning and a date converter. In Hebrew, works offline.",
+   "more": [
+    "All calculations are done on the phone",
+    "A compass for davening",
+    "Can also show events from the phone's own calendar",
+    "Year, month, week and day pages"
+   ],
+   "released": "2026-12-30",
    "url": "https://github.com/rimon5624/yoman-yehudi-app/releases/latest/download/yoman-yehudi.apk",
    "package": "com.rimon.yomanyehudi",
-   "code": 79,
-   "version": "1.5.79",
+   "code": 80,
+   "version": "1.5.80",
    "min": 24,
    "target": 36,
    "abis": [],
-   "size": 8200801,
-   "sha256": "f1dd04c450af712c535ae699fa0cf53ba572f7973575f930c0fcba3b6680af18",
+   "size": 8201577,
+   "sha256": "52150a808924bc875f2b3491c7ff8135543b8363bf2f9b921d8ebd6783ea8884",
    "permissions": [
     "ACCESS_COARSE_LOCATION",
     "ACCESS_FINE_LOCATION",
@@ -959,20 +971,8 @@
    ],
    "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAADDUlEQVR4nO2dPXIUMRCFe7e4Bwlcghs4gJSEiOIIPoaPQDkiITUBN+ASkPgkEGlKnh1pJc0b+vXqfZFdNavaeV93yzPen5MBeP3h4S9inWg8P92f9q4xvMCsoZcYldH9IAVfp1dE88EKvo9WEeeWgxR+P62ZVS0peAy1bih2gMLHUctyU4DCx1PKtGkPEMdxIUDVfxxb2Z6vHSCwrDPWCHJmEaDq/3/kWasDnDmbqfo9SJmrA5x55f0Ecn5//7L8/Pbj13Drj3BiGT95OAlkSEevP4pGkDMS4IwEOAPfhH9++jX4yMsZPb7WsevffXu398ksQDsAGxgvyPOECZgl/ATqfCECZgs/gThvbcLOSIAzNAL+/Phc/Z19/VGo7gUdHQpL6Dk0HTArEuCMBDgjAc5IgDMS4IwE7ODN+8fda0iAM5ALsbwSGC920CAqPwG/EkY+uRnQCHJGApwJL4DhtT17CC0ghR9ZQmgBt0BYAeuqj9oFYQUktl7zGYmQAtbVniRE7IJwAvKQo1e/WUABiXX4UbuA4p/yI6HVHtO6HkMHUXSARxAM4ZuRdMCaa+9muRZeOpb1XTE5FB1gVg8VtfHWxHhBIyCnVKWtwUXakKkEbL2LERUiY/WbkQkwKwfUG1yULqATkHPr1W9GKqB0kbV3HUYoBcwEpQDUrWb2+W9GKiCBGiHMGzKdgFJIveExb7w5VAK2rnhvvQuoBCRKobeGF6X6zYgE1MJFfc4PYxdQ3g29FlBvJzBD0QEeQbHIoeiAnlndcq8/wuxPUHTACKWLtUjhmwUUwPjBe3sIJ8DsssqjVr9ZUAE50bsgrADULWtvwgq4FUILQN8v8iC0ALPY4ZvdgIDoSIAzEuDMGfGVrNH/Fh9l73k/P92fYB0wmwTU+UJH0CwSkOe5jB+WL3KYhTT6tQk7swhAbMaijTxrdYAzLwSoC45nnfFFB0jCcWxlqxHkzKYAdQGeUqbFDpAEHLUsm0LWRdoYLUXctAeoG/ppzaw7WHVDnd5iHa5siXjJ6JSAjJZZZSBG8z+f+ysi+gNgYQAAAABJRU5ErkJggg==",
    "services": [],
-   "scanned": "2026-12-30",
-   "cert": "f440d94d79ef3bca097aa0abef54410d4d1f5bc2588e55c591bf8d00738ab8ba",
-   "other": "יומן יהודי",
-   "kinds": [
-    "Zmanim",
-    "Hebrew calendars"
-   ],
-   "more": [
-    "All calculations are done on the phone",
-    "A compass for davening",
-    "Can also show events from the phone's own calendar",
-    "Year, month, week and day pages"
-   ],
-   "released": "2026-12-27"
+   "scanned": "2026-12-31",
+   "cert": "f440d94d79ef3bca097aa0abef54410d4d1f5bc2588e55c591bf8d00738ab8ba"
   },
   {
    "id": "shul-widget",
@@ -1252,13 +1252,22 @@
   {
    "id": "ovadiah-yosef",
    "name": "Rabbi Ovadiah Yosef Calendar",
+   "other": "זמני יוסף",
    "maker": "Zemaneh Yosef",
    "section": "Zmanim and Luach",
+   "kinds": [
+    "Zmanim"
+   ],
    "about": "Zmanim and dates according to Rav Ovadiah Yosef zt\"l.",
-   "url": "https://github.com/Zemaneh-Yosef/RabbiOvadiahYosefCalendarAndroidApp/releases/download/28.9/app-release.apk",
+   "more": [
+    "An explanation of each zman inside the app",
+    "Widgets and alerts"
+   ],
+   "released": "2023-07-12",
+   "url": "https://github.com/Zemaneh-Yosef/RabbiOvadiahYosefCalendarAndroidApp/releases/download/29.3/app-release.apk",
    "package": "com.EJ.ROvadiahYosefCalendar",
-   "code": 276,
-   "version": "29.2",
+   "code": 277,
+   "version": "29.3",
    "min": 26,
    "target": 37,
    "abis": [
@@ -1268,7 +1277,7 @@
     "x86_64"
    ],
    "size": 36008383,
-   "sha256": "d8d9f2cd90f94842663f341e25836f8da1707120089d72bd7295e2977be51580",
+   "sha256": "8e3421cae251973ef1e3eb519b967d6b48315ae4b4021d1c5b4c68411642a6c2",
    "permissions": [
     "ACCESS_BACKGROUND_LOCATION",
     "ACCESS_COARSE_LOCATION",
@@ -1289,17 +1298,8 @@
    "features": [],
    "icon": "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",
    "services": [],
-   "scanned": "2026-12-30",
-   "cert": "f46710b75cd07c92c25da69f104477f6f7dc7c7c29fa02ab9a6908cfa01dff4c",
-   "other": "זמני יוסף",
-   "kinds": [
-    "Zmanim"
-   ],
-   "more": [
-    "An explanation of each zman inside the app",
-    "Widgets and alerts"
-   ],
-   "released": "2023-07-12"
+   "scanned": "2026-12-31",
+   "cert": "f46710b75cd07c92c25da69f104477f6f7dc7c7c29fa02ab9a6908cfa01dff4c"
   },
   {
    "id": "focused",
@@ -3554,26 +3554,9 @@
   {
    "id": "niggun",
    "name": "Niggun",
-   "other": "ניגון",
    "maker": "sh774",
    "section": "Music",
-   "kinds": [
-    "Music to stream"
-   ],
    "about": "Streams a selection of Jewish music. No adverts.",
-   "more": [
-    "Over 2,000 singers",
-    "A Kol Isha filter, which you have to turn on in the settings",
-    "Shuffle, repeat and a sleep timer",
-    "An account is only needed to keep songs on several devices"
-   ],
-   "notes": [
-    "Turn on its Kol Isha filter in the settings"
-   ],
-   "released": "2026-12-30",
-   "news": [
-    "Song playback follows the streaming order set by the Niggun team, with the same fallbacks as before; For you keeps its songs for the day."
-   ],
    "url": "https://github.com/adminsh774/niggun-android/releases/download/v2026.12.30.3/Niggun-2026.12.30.3.apk",
    "package": "uk.sh774.niggun",
    "code": 26123003,
@@ -3599,7 +3582,24 @@
    "icon": "UklGRiwDAABXRUJQVlA4ICADAABQEQCdASpgAGAAPlEmkEUjoiGWOkwwOAUEsROAMEFWqKGe+UhaNGY29HmO/WnJWvQA6VfycmZcG2fla+eCkPJg3oW1yuGSloO8ADHbsahT51g1qcjk2wyMOYeEvIg0OotRQ55o/RfzTVZ9TXHPZgCC3+sFIoauSmcFcmUeE868ejFixafIKEk3uH4plKB9XZlXvAAA/u2v24Nsf+5wP/cHH/uDj54gv71SVZSiRvFjX+WPKvrDZpxBVaU1ZjEPcyPNyl77XBkMO2KIe6EDpPl5g5+UhlnK1Ab9sCHqs+SvvNqUn2TL9sTCvhNNSGGwlAiUANDaTHao4uCzVwL/F35tP1f9BrQEEF/mnyO2SrRHkwfodvE7JxT++r8IWNO1TmhguZZkUAkfrnMOycZQliw0M9qwexZY3ooZ+XubiJ9wwfF5YHSXEZ8tgYsMPOqLjkH8htbQCjMJAyJfhoeUL76LP2Jtn/A8YjjzZ/Yow6DnbDWPWo97hvVPX11DMJuAXN4E/lPseS33I/49b9/8m6XXVrl3y1aetZLTL4awbuUa9COVemi1gDQf4edC5z/siMYo7NIHm+wGXgIjUPPV7WGg+OecbzvLGJ+ggpU6o0zWkqg17kRhO3UyxFpZbXEXQchYGTmDrmURt5dppnsa8Nb0WEKAiU6OXnziMopSG9GiqaTEBLQHHAAVGJpN2HN/n/9wt/HsXoADvbsgSO4J17v22AQTYCU4ehrS1jE7X1jrnSf3UykUR+rC9Db9CnTy2V2bdl4cynRWaXol32gn9IrVza/uCr9reoL+9Nfg7TYZX+xtZeY45vdEbDrG5P2K7iazQQQQOV/H+I4MJOo+IbfXc9oZPdF7nERZ+N9otjZqb+W+FmYoewSVMuSkFiNGbQBdjXa9B8RS7Vk1f0kPaj8db8/7hBl0M1VOqY38yEE3ht2CRT8kP1ed5i39xs/255/05KkDiBJuPMsG47/kk0Zam1NomG2te9IrJtKwvqCOrAsLSdI+sEyU2xTbWQBcIF9vDlWH8tt95RSERvXB0pZSEUVE6AiYR0SCO8I1sAAAAA==",
    "services": [],
    "scanned": "2026-12-30",
-   "cert": "814af59346c515a705820d097cfc1061d0008a0e5f3b9784621ac984e6ceb0f9"
+   "cert": "814af59346c515a705820d097cfc1061d0008a0e5f3b9784621ac984e6ceb0f9",
+   "other": "ניגון",
+   "kinds": [
+    "Music to stream"
+   ],
+   "more": [
+    "Over 2,000 singers",
+    "A Kol Isha filter, which you have to turn on in the settings",
+    "Shuffle, repeat and a sleep timer",
+    "An account is only needed to keep songs on several devices"
+   ],
+   "notes": [
+    "Turn on its Kol Isha filter in the settings"
+   ],
+   "released": "2026-12-30",
+   "news": [
+    "Song playback follows the streaming order set by the Niggun team, with the same fallbacks as before; For you keeps its songs for the day."
+   ]
   },
   {
    "id": "yiddish24",
@@ -3890,7 +3890,7 @@
    "features": [],
    "icon": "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",
    "services": [],
-   "scanned": "2026-12-30",
+   "scanned": "2026-12-31",
    "cert": "063525d936f3b593d491494a9508e147df778ac4483bc84eb4715aa4c2fdbffc"
   },
   {
@@ -4297,7 +4297,7 @@
    "features": [],
    "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAC2klEQVR4nO2dPY7qMBSFr51kBTQkWQMrQDRI9KyBMsvIbpAQoqShYgkIGhZAwxKAvGLE07yZ/NjGfoeg80lISElurPPFceAiocSRqqoq12M/EaWUcjrOZmeGboaNDKMdGbwbJiJ01w4M3x2T7FoFMPzX6cqwUQDD90dblrUCGL5/mjL9JYDhh6MuW921A/HLz4x10wYSju9Zdz6GkrBoEV79CJ6ZB5kBRVFIkiSitTZ6ZVkmh8Ohsd71epXRaCRRFBnVi6JIZrOZ3G632nqHw0GyLDMeX5IkUhRFiKi+qDwTRVGllLJ6lWXZWG+9XlvXU0pVp9Optl5Zlta14jj2HdPXDHi+8cnj8fB6jEu9tuNc6t3vd6cxtFFVVcVFGAwFgKEAMBQAhgLAUAAYCgBDAWAoAEwQAWmaej1mOByK7c9ukiSRwWBgfa62MYQgDlF0u93KZrMx/sifpqksFovG7ePxWJbLpRyPR+MxTCaTxtCe57pcLka1tNYyn8+Nz22DCvFdEDGHawAYCgBDAWCCdcTiODbuOOV5btQRM62nte7siOV5blwrjuNwHTHvbZ6KHTEbgswAdsTM4RoAhgLAUAAYCgBDAWAoAAwFgKEAMBQAhh0xQ9gRY0eMhIBrABgKAEMBYNgRY0eMHTHvsCNmDtcAMBQAhgLAUAAYCgBDAWAoAAwFgKEAMOyIGcKOGDtiJARcA8BQABgKANMLAb47Yu9ELwTs93urJyARkd1uJ+fzOdCI/NELAb47Yu9ELwR8MhQAhgLAUAAYCgBDAWAoAAwFgKEAML0Q4Lsj9k70piGzWq2sO2LT6TTgiPzQGwGfSi9uQZ+Mdv0naPI6SinFGQCGAsBoEfc/pCfuPDPnDADzVwBnwf/je9a6aQMJw8+Mf92CKCEcddnWrgGU4J+mTBsXYUrwR1uWrU9BlPA6XRl2PoZSgjsm2VmFy29OzbC5aJ2vbsr4F9c7xR8o6z4UxnviEgAAAABJRU5ErkJggg==",
    "services": [],
-   "scanned": "2026-12-30",
+   "scanned": "2026-12-31",
    "cert": "ef651a86f82ef026acfb08d012d93a607d6894b9855db84328b16cee2868e773"
   },
   {
@@ -5466,7 +5466,7 @@
    "features": [],
    "icon": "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",
    "services": [],
-   "scanned": "2026-12-30",
+   "scanned": "2026-12-31",
    "cert": "f46710b75cd07c92c25da69f104477f6f7dc7c7c29fa02ab9a6908cfa01dff4c"
   },
   {
@@ -5916,7 +5916,7 @@
    "features": [],
    "icon": "iVBORw0KGgoAAAANSUhEUgAAAGwAAABsCAMAAAC4uKf/AAABTVBMVEX5+vv+/v6Pe2yAaFfj393y8vI/PIWioaumdjw/PIh8epnv7u5rVG6MZ0xdS3pCPJSTa0bp6OfqoA2vrbSgc0JBO5ZHP5NmUXNcS3zr6eg7OaGeckC4gS/tog2MaFWTbE19fapNQonong5URoNjT3E8OaJOQ4lyWGfYlRjIix/poA49PJKxscBjT3Q7OaK7giamp7aXbkj3+PjQ0dNUR4RBP3xBPnqabz2fc0KwsMJQRIjGiSCsezbimw7XkxFAPnqacENpU3BKQIg7OaWKZlQ7OqI+PJLUkhR6XF07OJo7OaNNKxLVkhc+PZTsoQ3imw/GiRrx8vN2WmbEiSPd3uA7OaaTk59fTXm0tL47OaT4+fr8/f2wsb9oUnCuoJbIydE6OKH8/PyPjpU7OJ319vc8OZ/Y2dxQRIb8/P3////FiSOldj3blhOgc0FWR4FSTCcnAAAAAXRSTlP+GuMHfQAAATRJREFUaN7t2TdTw0AUhVGZbEQ00cAl55zBZDA5J5FsMDbRyPD/S4TY0aig0ZrVDMP9mve6U+zOFpKW9jGNGDFixIgRI0aMGDFpLKbJFvOOvd7IliRGTC2WiFgNPkfcTTjbedwe8cffwVoNq4NRw9XGhbNebdpj4IQYMWLEiBH7I9jDzr2DrUUVYwtYXLkW2NL8+lxUJTazBdwK7Bg4PJtUemZjMAU2fDkCrCrFPrC/Ky7IUH9vT7dKrKuzHW0Cq0aL0gtS+wbgVGBFaFaKvaOpEbP+YA0Z1Nehzx+sA0dPNaFQuS9YmVlqGBXmyze2bZbwISZGjBgxYpLYuP5VcdBqqjDoqiDlrFXT9liu1PX8rLC8PU/lEvsRC+d46o4fN/8Hlg7Ixh8/xIgRI0aMGDFixLLuEy7rTM90R0+SAAAAAElFTkSuQmCC",
    "services": [],
-   "scanned": "2026-12-30",
+   "scanned": "2026-12-31",
    "cert": "fac61745dc0903786fb9ede62a962b399f7348f0bb6f899b8332667591033b9c"
   },
   {
@@ -7172,7 +7172,7 @@
     "android.hardware.telephony"
    ],
    "services": [],
-   "scanned": "2026-12-30",
+   "scanned": "2026-12-31",
    "cert": "37ed78a9402e4ad837418318b4b056ab13d53cb136c872bfea02238a3529cc5f"
   },
   {
@@ -7212,7 +7212,7 @@
    "features": [],
    "icon": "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",
    "services": [],
-   "scanned": "2026-12-30",
+   "scanned": "2026-12-31",
    "cert": "158b716ad69565a2c3008f59774c9bdfdd3b6c17dc246999a027420d1acadd98"
   },
   {
@@ -7845,20 +7845,39 @@
   {
    "id": "mapsoffline",
    "name": "Maps Offline",
+   "other": "מפות אופליין",
    "maker": "yossi8765",
    "section": "Maps and Travel",
+   "kinds": [
+    "Maps and journeys"
+   ],
    "about": "Maps and directions for Israel offline, by car, on foot or by bicycle, with public transport. In Hebrew.",
-   "url": "https://github.com/yossi8765/MapsOffline/releases/download/v2.0.18/MapsOffline-android.apk",
+   "more": [
+    "Search for addresses",
+    "Can avoid toll roads, and areas A and B",
+    "Light, dark and night colours"
+   ],
+   "notes": [
+    "The maps are downloaded once after installing: about 0.6 GB"
+   ],
+   "released": "2026-12-30",
+   "news": [
+    "לחיפוש ולמפה נוספו כ-100,000 עסקים ובעלי מקצוע בכל הארץ, רובם עם טלפון, כתובת ואתר: עורכי דין, רואי חשבון, מתווכים, חנויות, מסעדות, מספרות, פאניות, קבלנים, נגרים ועוד. ליותר...",
+    "אפשר לחפש לפי שם העסק, לפי סוג (\"עורך דין\", \"מנעולן\", \"פאות\", \"משתלה\") או לפי מספר הטלפון.",
+    "מקור הנתונים: Overture Maps Foundation. נכנסו רק עסקים שהמקור בטוח בקיומם ושיש להם מיקום אמיתי, ולא נכנסו מקומות בילוי שאינם מתאימים.",
+    "המידע נאסף ממקורות ציבוריים ואינו מושלם: ייתכנו עסקים שנסגרו, וחלק מהשמות והכתובות כתובים באנגלית."
+   ],
+   "url": "https://github.com/yossi8765/MapsOffline/releases/download/v2.0.19/MapsOffline-android.apk",
    "package": "il.mapsoffline.app",
-   "code": 2000018,
-   "version": "2.0.18",
+   "code": 2000019,
+   "version": "2.0.19",
    "min": 24,
    "target": 37,
    "abis": [
     "arm64-v8a"
    ],
-   "size": 10059497,
-   "sha256": "5be4fe4d0d6b0c41e9143539896b2c5e28d984978360780cd33e91079cde2c6f",
+   "size": 10100457,
+   "sha256": "5d2822f30cae4398df2b3c136803588ab9881d58af12d5c264a0d07c5d4a4c7e",
    "permissions": [
     "ACCESS_COARSE_LOCATION",
     "ACCESS_FINE_LOCATION",
@@ -7872,28 +7891,8 @@
    ],
    "icon": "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",
    "services": [],
-   "scanned": "2026-12-30",
-   "cert": "0d11c5fcf9ab33a47e55e6629ab9818fa6254d74d2dfc3b0a332e631745d8ecb",
-   "other": "מפות אופליין",
-   "kinds": [
-    "Maps and journeys"
-   ],
-   "more": [
-    "Search for addresses",
-    "Can avoid toll roads, and areas A and B",
-    "Light, dark and night colours"
-   ],
-   "notes": [
-    "The maps are downloaded once after installing: about 0.6 GB"
-   ],
-   "released": "2026-12-19",
-   "news": [
-    "כשכמה בנקים שוכנים באותו בניין או באותה כיכר, הופיע בחיפוש ובמפה רק אחד מהם. עכשיו מוצגים כל הסניפים שברשימת בנק ישראל (data.gov.il). בביתר עילית, למשל, מוצגים 6 סניפים במקום...",
-    "לכל סניף מוצגים עכשיו גם הכתובת, הטלפון, מספר הסניף, יום הסגירה והנגישות.",
-    "סניפים דיגיטליים, שאין בהם קבלת קהל, כבר לא מופיעים במפה.",
-    "התיקון ייכנס בעדכון הבא של נתוני החיפוש (כרטיסיית \"נתונים\").",
-    "גם המפה מתעדכנת כך: בעדכון שבועי רגיל כ-32 מ\"ב במקום 188. אם עברו כמה שבועות מאז העדכון הקודם, ייתכן שהיא תרד במלואה."
-   ]
+   "scanned": "2026-12-31",
+   "cert": "0d11c5fcf9ab33a47e55e6629ab9818fa6254d74d2dfc3b0a332e631745d8ecb"
   },
   {
    "id": "nekudot-inyan",
@@ -12411,16 +12410,29 @@
    "name": "Phone for Qin",
    "maker": "stesweo",
    "section": "Phone and Keyboard",
+   "kinds": [
+    "Phoning"
+   ],
    "about": "Makes and answers calls with the keys, made for the Qin F21 Pro.",
-   "url": "https://github.com/stesweo/dialer/releases/download/v1.0.25/Dialer-v1.0.25.apk",
+   "more": [
+    "Finds a contact by number or name as you type",
+    "Back silences the ringing",
+    "Does not use the internet"
+   ],
+   "keypad": true,
+   "phones": [
+    "Qin F21"
+   ],
+   "released": "2026-12-31",
+   "url": "https://github.com/stesweo/dialer/releases/download/v1.0.27/Dialer-v1.0.27.apk",
    "package": "app.qindialer",
-   "code": 25,
-   "version": "1.0.25",
+   "code": 27,
+   "version": "1.0.27",
    "min": 30,
    "target": 30,
    "abis": [],
-   "size": 3271666,
-   "sha256": "551a7537526fb72fad1e0b929395488938edf50847ff1d60d42301488ac2bfcf",
+   "size": 3272078,
+   "sha256": "c57e01f9636f4cdc3ad3bf15c1b22a2a20c94e5d4e30b2207435c25d6e37daf9",
    "permissions": [
     "ACCESS_NOTIFICATION_POLICY",
     "CALL_PHONE",
@@ -12436,21 +12448,8 @@
    "features": [],
    "icon": "UklGRngDAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSJIBAAABkKNtkyI3f3WtLiAz2zHDHUShmelEuoGZmWJBZGamWDxyPFX1i7FCQ0RMAKZXACtOnOv6VHERV5+6zh5fDkAxaxFgz80Bpth/fQ8gMgsFWrtJhnksrnALkl2tgM6ogU0PSLdgimFO3l8HnYFi9y+6MVFzftsNnUbRUbFmsjWrDugUBVt+05iucXQzCgCRZZ9pTNj4cZkIUHCPNVOueQ8FinYakza2Q6XpGT0r51MVHKEzbecB4EFYXhYPsHKYkVdwaOUZOhN3nrlCy8x4oZeembP3CyOz4JeKyVeRXfC///98XWVXfWZkFvzcS8/M2XWOlpnx3ClGZsFTq4YYeQWHV+FxWF4WD4Fj9LychyDlKT0rj6cqinZaUmFsh6LgHuucjHdQAJFlH2kZGT80iwAo2FzR8jGObkbBZEXLEC0b43ALFFMrtr2neSZufLcdiukVy+6TbpFDmJP3l0ExUwUOPyFJM4/FFG5Gkk8PAoqZC1D2X+tjin3X9hdAMOsGgKWHOu++HFpMgy/udB5aCqCB6QFWUDggwAEAAPALAJ0BKmAAYAA+USaRRaOiIZK5XMw4BQS0gAZ1uaDwA0l+Lvz1s5+bFvoxEHZEPDdPN3ooD+MFbYwc5IMuTgo8m4NkO+FXhZ9TFIG3FObvLfXKa45v4gm3lWDp9JCUKUrNLnQespAAAP79bkiBUOAdTAZ32H2n7LSjjmHU673gffW78kRJkp+bCzsMbfrfARIl7f5fAs438pmbqA7ePBxqgA6rtO9CBy3pVpwcVrezjTkjS8H+7IcfZ8WgRp3zBnxcJuY+OcS4S5jiGmf0LUvYAL6k8A0Q1XHhUiW1wDMbdwcr7H/Day1AvKgmaf10pFvmKTATsCWUsdZXhyacU/UFMwTtcUN63GJR+F9MZ9fgZXCBgY/xcxil3VEqVwpmH8dbGO3am+H3dzUd/o9EP88Di8hwM4QyjptATKkkCnZKbVauMkO3ifafR/Wg29/VFnc8OVaQdHmJ6zK0RV38LdMl0PJAfMOV5knzMwjuVVlu/wopD1XDg0xMGzSpr8QvYcyxRhMMULTDpE3Xt4KqaJR7ABP6gnfWR0C1JuM8KNa3YvNVslodsp0nznosNDf2oEkCB2pbkUPUWdZyEhAAAAA=",
    "services": [],
-   "scanned": "2026-12-30",
-   "cert": "45206e01f7e8b3f8c9e63337caf21365cb9d86b36d5576c69c55a6baa276fd41",
-   "kinds": [
-    "Phoning"
-   ],
-   "more": [
-    "Finds a contact by number or name as you type",
-    "Back silences the ringing",
-    "Does not use the internet"
-   ],
-   "keypad": true,
-   "phones": [
-    "Qin F21"
-   ],
-   "released": "2026-12-28"
+   "scanned": "2026-12-31",
+   "cert": "45206e01f7e8b3f8c9e63337caf21365cb9d86b36d5576c69c55a6baa276fd41"
   },
   {
    "id": "qin-messages",
@@ -12987,5 +12986,5 @@
    ]
   }
  ],
- "made": "2026-12-30"
+ "made": "2026-12-31"
 }
