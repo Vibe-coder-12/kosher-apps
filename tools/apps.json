@@ -10,6 +10,120 @@
   "Maps and Travel",
   "Tools"
  ],
+ "groups": {
+  "Siddur and Tehillim": [
+   {
+    "name": "Siddurim"
+   },
+   {
+    "name": "Minyanim and shuls"
+   },
+   {
+    "name": "Tehillim"
+   },
+   {
+    "name": "Brochos and the Omer"
+   },
+   {
+    "name": "Tefillin"
+   }
+  ],
+  "Zmanim and Luach": [
+   {
+    "name": "Zmanim"
+   },
+   {
+    "name": "Hebrew calendars"
+   },
+   {
+    "name": "Alarm clocks"
+   },
+   {
+    "name": "Yahrzeits and birthdays"
+   },
+   {
+    "name": "Minyanim and shuls"
+   }
+  ],
+  "Torah and Shiurim": [
+   {
+    "name": "Seforim"
+   },
+   {
+    "name": "Shiurim"
+   },
+   {
+    "name": "Daf Yomi"
+   },
+   {
+    "name": "Keeping track of learning"
+   },
+   {
+    "name": "Mishnayos"
+   },
+   {
+    "name": "Parsha and leining"
+   },
+   {
+    "name": "Halacha"
+   },
+   {
+    "name": "Words and gematria"
+   }
+  ],
+  "Music": [
+   {
+    "name": "Live stations",
+    "say": "Play all day: you don't pick the song"
+   },
+   {
+    "name": "Choose your own songs",
+    "say": "Find a song or a singer, and play it from the internet"
+   },
+   {
+    "name": "Music on your phone",
+    "say": "Plays the files you already have"
+   }
+  ],
+  "Phone and Keyboard": [
+   {
+    "name": "Phoning and contacts"
+   },
+   {
+    "name": "Messages and mail"
+   },
+   {
+    "name": "Home screens"
+   },
+   {
+    "name": "Keyboards"
+   }
+  ],
+  "Tools": [
+   {
+    "name": "Calendars and clocks"
+   },
+   {
+    "name": "Money and maaser"
+   },
+   {
+    "name": "Notes and documents"
+   },
+   {
+    "name": "Weather"
+   },
+   {
+    "name": "Files"
+   },
+   {
+    "name": "Phone tools",
+    "say": "A flashlight, a step counter and such"
+   },
+   {
+    "name": "Communities"
+   }
+  ]
+ },
  "apps": [
   {
    "id": "amud",
@@ -1418,8 +1532,8 @@
    "maker": "Vibe-coder-12",
    "section": "Music",
    "kinds": [
-    "Radio",
-    "Music to stream"
+    "Live stations",
+    "Radio"
    ],
    "about": "Live Jewish music stations. Sound only.",
    "more": [
@@ -1438,8 +1552,8 @@
    "maker": "jlgoldberg",
    "section": "Music",
    "kinds": [
-    "Radio",
-    "Music to stream"
+    "Live stations",
+    "Radio"
    ],
    "about": "Plays a fixed list of Jewish music and radio stations. No adverts, no links, and no other stations can be added.",
    "more": [
@@ -1460,7 +1574,7 @@
    "maker": "sh774",
    "section": "Music",
    "kinds": [
-    "Music to stream"
+    "Choose your own songs"
    ],
    "about": "Streams a selection of Jewish music. No adverts.",
    "more": [
@@ -1517,7 +1631,7 @@
    "maker": "24Six",
    "section": "Music",
    "kinds": [
-    "Music to stream"
+    "Choose your own songs"
    ],
    "about": "Jewish music.",
    "play": true,
@@ -1870,7 +1984,7 @@
    "maker": "Zemer Team",
    "section": "Music",
    "kinds": [
-    "Music to stream"
+    "Choose your own songs"
    ],
    "about": "Jewish music to stream: over 80,000 songs by more than 1,600 singers, with albums, playlists and your own library.",
    "more": [
@@ -1893,8 +2007,8 @@
    "maker": "abaye123",
    "section": "Music",
    "kinds": [
-    "Radio",
-    "Music to stream"
+    "Live stations",
+    "Radio"
    ],
    "about": "Jewish radio from the internet: 16 stations, some of them with several channels.",
    "more": [
@@ -1916,7 +2030,7 @@
    "maker": "RSKosher",
    "section": "Music",
    "kinds": [
-    "Players for your own music"
+    "Music on your phone"
    ],
    "about": "Plays the music already on your phone. No account, no adverts, and it sends nothing to the internet.",
    "more": [
@@ -1938,7 +2052,7 @@
    "maker": "shmuel-sinay",
    "section": "Music",
    "kinds": [
-    "Players for your own music"
+    "Music on your phone"
    ],
    "about": "Sorts the music files on your phone into folders by singer, offline. In Hebrew.",
    "more": [
@@ -2817,7 +2931,8 @@
    "maker": "abegumbo",
    "section": "Torah and Shiurim",
    "kinds": [
-    "Voice recorders"
+    "Voice recorders",
+    "Parsha and leining"
    ],
    "about": "A voice recorder with a folder for every parsha, Yom Tov and daf.",
    "more": [
@@ -3153,7 +3268,7 @@
    "maker": "PureTech",
    "section": "Phone and Keyboard",
    "kinds": [
-    "Phoning"
+    "Phoning and contacts"
    ],
    "about": "A phone app for the TIQ Mini M5 and Qin F21, in place of the phone's own.",
    "more": [
@@ -3179,7 +3294,7 @@
    "maker": "BSDBSDBSDBSD",
    "section": "Phone and Keyboard",
    "kinds": [
-    "Phoning"
+    "Phoning and contacts"
    ],
    "about": "One screen with all the calls you missed, on Qin phones and others with keys. In Hebrew.",
    "more": [
@@ -3201,7 +3316,7 @@
    "maker": "shlomoraviv",
    "section": "Phone and Keyboard",
    "kinds": [
-    "Phoning"
+    "Phoning and contacts"
    ],
    "about": "Makes an Android 13 player work with a Q8 kosher phone by Bluetooth: dial, answer and see who is calling. In Hebrew.",
    "more": [
@@ -3224,7 +3339,7 @@
    "maker": "Yair Daniel",
    "section": "Phone and Keyboard",
    "kinds": [
-    "Phoning"
+    "Phoning and contacts"
    ],
    "about": "Listens in the children's room and phones you when it hears crying. In Hebrew.",
    "more": [
@@ -3606,7 +3721,7 @@
    "maker": "Zing Music Inc.",
    "section": "Music",
    "kinds": [
-    "Music to stream"
+    "Choose your own songs"
    ],
    "about": "Jewish music to stream, with stories, podcasts and shiurim, in Yiddish, Hebrew and English.",
    "more": [
@@ -3630,8 +3745,8 @@
    "maker": "Yossie's Apps",
    "section": "Music",
    "kinds": [
-    "Radio",
-    "Music to stream"
+    "Live stations",
+    "Radio"
    ],
    "about": "Jewish music and radio stations to listen to.",
    "notes": [
@@ -3646,8 +3761,8 @@
    "maker": "Levtec",
    "section": "Music",
    "kinds": [
-    "Radio",
-    "Music to stream"
+    "Live stations",
+    "Radio"
    ],
    "about": "Live Jewish music stations.",
    "more": [
@@ -4165,7 +4280,7 @@
    "maker": "Lionscribe",
    "section": "Tools",
    "kinds": [
-    "Phoning",
+    "Phoning and contacts",
     "Communities"
    ],
    "about": "The phone books of more than 20 heimish communities, searched offline. Shows who is calling.",
@@ -4363,8 +4478,9 @@
    "maker": "Kolbo Products",
    "section": "Music",
    "kinds": [
-    "Tehillim",
-    "Music to stream"
+    "Choose your own songs",
+    "Live stations",
+    "Tehillim"
    ],
    "about": "Jewish music, radio, shiurim, seforim, Tehillim and zmanim in one app.",
    "more": [
@@ -4529,7 +4645,7 @@
    "maker": "yedidyabc1000",
    "section": "Music",
    "kinds": [
-    "Players for your own music"
+    "Music on your phone"
    ],
    "about": "Plays the music already on your phone. Small and simple, in Hebrew, made for keypad phones. Does not use the internet.",
    "more": [
@@ -4642,7 +4758,7 @@
    "section": "Torah and Shiurim",
    "kinds": [
     "Shiurim",
-    "Players for your own music"
+    "Music on your phone"
    ],
    "about": "Plays the shiurim and recordings that are on your phone, and remembers where you stopped in each. In Hebrew.",
    "more": [
@@ -4686,7 +4802,7 @@
    "maker": "Radio Kol Chai",
    "section": "Music",
    "kinds": [
-    "Music to stream"
+    "Live stations"
    ],
    "about": "The Jewish music channels of Kol Chai Music: old and new songs, by style, singer and mood, also for children.",
    "more": [
@@ -4724,8 +4840,8 @@
    "maker": "Wizzo",
    "section": "Music",
    "kinds": [
-    "Radio",
-    "Music to stream"
+    "Live stations",
+    "Radio"
    ],
    "about": "Charedi music live all day, with playlists. In Hebrew.",
    "notes": [
@@ -5238,7 +5354,8 @@
    "maker": "bnayahu",
    "section": "Tools",
    "kinds": [
-    "Hebrew calendars"
+    "Hebrew calendars",
+    "Calendars and clocks"
    ],
    "about": "A clock for the home screen that writes the time in Hebrew words, with nekudos.",
    "more": [
@@ -5368,7 +5485,7 @@
    "maker": "lbockaj",
    "section": "Phone and Keyboard",
    "kinds": [
-    "Phoning"
+    "Phoning and contacts"
    ],
    "about": "Contacts for keypad phones: everything can be done with the keys.",
    "more": [
@@ -5449,7 +5566,7 @@
    "maker": "lbockaj",
    "section": "Phone and Keyboard",
    "kinds": [
-    "Phoning"
+    "Phoning and contacts"
    ],
    "about": "Makes and answers calls on keypad phones, with the call history and contacts.",
    "more": [
@@ -5521,7 +5638,7 @@
    "maker": "stesweo",
    "section": "Phone and Keyboard",
    "kinds": [
-    "Phoning"
+    "Phoning and contacts"
    ],
    "about": "Makes and answers calls with the keys, made for the Qin F21 Pro.",
    "more": [
@@ -6092,7 +6209,7 @@
    "maker": "jbriones95",
    "section": "Music",
    "kinds": [
-    "Players for your own music"
+    "Music on your phone"
    ],
    "about": "Plays the music on your phone, and is used with the keys. Has no internet permission.",
    "more": [
@@ -6145,7 +6262,7 @@
    "maker": "userexec",
    "section": "Music",
    "kinds": [
-    "Players for your own music"
+    "Music on your phone"
    ],
    "about": "Plays long recordings, such as shiurim and spoken books, and remembers where you stopped. For the Sonim XP3plus.",
    "more": [
@@ -6229,7 +6346,7 @@
    "maker": "stesweo",
    "section": "Phone and Keyboard",
    "kinds": [
-    "Phoning"
+    "Phoning and contacts"
    ],
    "about": "Contacts used with the keys, made for the Qin F21 Pro. The green key calls whoever is selected.",
    "more": [
@@ -6277,7 +6394,7 @@
    "id": "sms-backup-converter",
    "name": "SMS Backup Converter",
    "maker": "Felzy613",
-   "section": "Tools",
+   "section": "Phone and Keyboard",
    "kinds": [
     "Messages and mail"
    ],
@@ -6305,7 +6422,7 @@
    "maker": "Yair Daniel",
    "section": "Phone and Keyboard",
    "kinds": [
-    "Phoning"
+    "Phoning and contacts"
    ],
    "about": "Types Hebrew words into phone lines that ask you to spell with the keys. You write the word, and it phones the line and presses the keys. In Hebrew.",
    "more": [

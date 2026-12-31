@@ -390,7 +390,7 @@ def main():
                 a['added'] = old[a['id']]['added']
     listed = {(a['package'], a.get('code')) for a, _ in made if a}
     bad = {(b['package'], b['code']): b for b in saved.get('harmful', []) + BAD if (b['package'], b['code']) not in listed}
-    new = {'format': 1, 'sections': apps['sections'], 'apps': [a for a, _ in made if a]}
+    new = {'format': 1, 'sections': apps['sections'], 'groups': apps['groups'], 'apps': [a for a, _ in made if a]}
     if bad:
         new['harmful'] = list(bad.values())
     if {k: v for k, v in saved.items() if k != 'made'} == new:
