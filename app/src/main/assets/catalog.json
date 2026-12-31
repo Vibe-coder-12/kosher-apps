@@ -482,48 +482,6 @@
    ]
   },
   {
-   "id": "shomer-siddur",
-   "name": "Shomer Siddur",
-   "maker": "Shomer-TCL",
-   "section": "Siddur and Tehillim",
-   "about": "A siddur made for keypad flip phones such as the TCL Flip 2, in four nuschaos. Opens at the tefillah for the time of day. No adverts and no internet.",
-   "url": "https://github.com/Shomer-TCL/Siddur-For-TCL/releases/download/v0.1.0/shomer-siddur-0.1.0.apk",
-   "package": "com.shomer.siddur",
-   "code": 1,
-   "version": "0.1.0",
-   "min": 30,
-   "target": 30,
-   "abis": [],
-   "size": 1537192,
-   "sha256": "55d879ffe16c12b2501072502ec029e5002bddf38321abd467a6960873cdf855",
-   "permissions": [
-    "ACCESS_COARSE_LOCATION"
-   ],
-   "features": [],
-   "icon": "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",
-   "services": [],
-   "scanned": "2026-12-30",
-   "cert": "10e9ff9c5eab7e2a12b56eb0a92a012848c3e1953c7ae1a9941cdde2809e3eda",
-   "other": "סידור",
-   "kinds": [
-    "Siddurim",
-    "Tehillim"
-   ],
-   "more": [
-    "Nusach Ashkenaz, Sefard, Edot HaMizrach and Ari",
-    "Shacharis, Mincha, Maariv, Birkas Hamazon, brachos, Tehillim and Shema before sleep",
-    "Hides what is not said today, and lists what is added",
-    "Zmanim for the town you choose, offline",
-    "Bookmarks, ten colour themes and three text sizes"
-   ],
-   "credit": "Built on PureFlip Siddur by UsherK62",
-   "keypad": true,
-   "phones": [
-    "TCL Flip 2"
-   ],
-   "released": "2026-12-22"
-  },
-  {
    "id": "hegyon-libi",
    "name": "Hegyon Libi",
    "maker": "Yair Daniel",
@@ -939,20 +897,21 @@
     "Can also show events from the phone's own calendar",
     "Year, month, week and day pages"
    ],
-   "released": "2026-12-30",
+   "released": "2026-12-31",
    "url": "https://github.com/rimon5624/yoman-yehudi-app/releases/latest/download/yoman-yehudi.apk",
    "package": "com.rimon.yomanyehudi",
-   "code": 80,
-   "version": "1.5.80",
+   "code": 81,
+   "version": "1.5.81",
    "min": 24,
    "target": 36,
    "abis": [],
-   "size": 8201577,
-   "sha256": "52150a808924bc875f2b3491c7ff8135543b8363bf2f9b921d8ebd6783ea8884",
+   "size": 10973625,
+   "sha256": "7cdacc72164c468acc473cf55ff8608edc6b0ac30c837c5070153d23d8694b94",
    "permissions": [
     "ACCESS_COARSE_LOCATION",
     "ACCESS_FINE_LOCATION",
     "ACCESS_NETWORK_STATE",
+    "CAMERA",
     "INTERNET",
     "POST_NOTIFICATIONS",
     "READ_CALENDAR",
@@ -1252,18 +1211,9 @@
   {
    "id": "ovadiah-yosef",
    "name": "Rabbi Ovadiah Yosef Calendar",
-   "other": "זמני יוסף",
    "maker": "Zemaneh Yosef",
    "section": "Zmanim and Luach",
-   "kinds": [
-    "Zmanim"
-   ],
    "about": "Zmanim and dates according to Rav Ovadiah Yosef zt\"l.",
-   "more": [
-    "An explanation of each zman inside the app",
-    "Widgets and alerts"
-   ],
-   "released": "2023-07-12",
    "url": "https://github.com/Zemaneh-Yosef/RabbiOvadiahYosefCalendarAndroidApp/releases/download/29.3/app-release.apk",
    "package": "com.EJ.ROvadiahYosefCalendar",
    "code": 277,
@@ -1299,7 +1249,16 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-31",
-   "cert": "f46710b75cd07c92c25da69f104477f6f7dc7c7c29fa02ab9a6908cfa01dff4c"
+   "cert": "f46710b75cd07c92c25da69f104477f6f7dc7c7c29fa02ab9a6908cfa01dff4c",
+   "other": "זמני יוסף",
+   "kinds": [
+    "Zmanim"
+   ],
+   "more": [
+    "An explanation of each zman inside the app",
+    "Widgets and alerts"
+   ],
+   "released": "2023-07-12"
   },
   {
    "id": "focused",
@@ -5761,7 +5720,7 @@
    "notes": [
     "Follows your location while you drive, and appears on top of other apps"
    ],
-   "released": "2026-12-18"
+   "released": "2026-12-31"
   },
   {
    "id": "soferbooks",
@@ -6234,21 +6193,41 @@
   {
    "id": "masa-daf",
    "name": "Masa Daf",
+   "other": "מסע דף",
    "maker": "Shmuli2015",
    "section": "Torah and Shiurim",
+   "kinds": [
+    "Daf Yomi",
+    "Keeping track of learning"
+   ],
    "about": "Keeps track of your Daf Yomi through the whole of Shas. In Hebrew.",
-   "url": "https://github.com/Shmuli2015/daf-yomi-app/releases/download/v1.6.1/masa-daf-1.6.1.apk",
+   "more": [
+    "Today's daf with the Hebrew date; go back to days you missed",
+    "Go straight to any masechta and daf",
+    "Asks about yesterday's daf if it wasn't marked",
+    "Reminders"
+   ],
+   "released": "2026-12-31",
+   "news": [
+    "הקראה קולית של הגמרא בקול גברי, עם בחירת מהירות, סימון הקטע המוקרא ואפשרות \"הקרא מכאן\"",
+    "מסך פתיחה חדש בהפעלה ראשונה לבחירת מסלול לימוד והגדרת תזכורות",
+    "הרחבת השלמת פערים וסנכרון היסטוריית הלימוד האישי",
+    "שיפורי חיפוש מסכתות באנגלית, ברירות מחדל ללוח ולהתראות ופרטים טכניים בדיווחי תקלה",
+    "תיקוני באגים בלוח השנה, בהשלמת פערים ובמצב לימוד אישי, רענון מדריך השימוש ושיפורי יציבות",
+    "תיקון הדגשת ציטוטי גמרא קצרים בשטיינזלץ אחרי מילות ציטוט (כגון דהכתיב)"
+   ],
+   "url": "https://github.com/Shmuli2015/daf-yomi-app/releases/download/v1.7.0/masa-daf-1.7.0.apk",
    "package": "com.masadaf.app",
-   "code": 40,
-   "version": "1.6.1",
+   "code": 41,
+   "version": "1.7.0",
    "min": 24,
    "target": 36,
    "abis": [
     "arm64-v8a",
     "armeabi-v7a"
    ],
-   "size": 61164984,
-   "sha256": "732a2d7f23af2a59e1591d0c2e0a674c5855a2e9462210502f2113d4ef86ebcd",
+   "size": 61387648,
+   "sha256": "64491c66abd914ae73b85151d96c35d3bc5cc8ed287cfda9fd8bcf30e1b178f1",
    "permissions": [
     "ACCESS_NETWORK_STATE",
     "CAMERA",
@@ -6273,28 +6252,8 @@
     "Sentry"
    ],
    "services": [],
-   "scanned": "2026-12-30",
-   "cert": "5d3a1117312d891a06b79ef4e3dcc512edb778dcea78161dad1c0593135c7f6c",
-   "other": "מסע דף",
-   "kinds": [
-    "Daf Yomi",
-    "Keeping track of learning"
-   ],
-   "more": [
-    "Today's daf with the Hebrew date; go back to days you missed",
-    "Go straight to any masechta and daf",
-    "Asks about yesterday's daf if it wasn't marked",
-    "Reminders"
-   ],
-   "released": "2026-12-23",
-   "news": [
-    "תיקון הדגשת ציטוטי גמרא קצרים בשטיינזלץ אחרי מילות ציטוט (כגון דהכתיב)",
-    "דילוג על תזכורות לימוד ונודניק כשהדף כבר סומן כנלמד",
-    "עדכון מדריך השימוש באפליקציה, שיפור חיתוך תמונת התצוגה המקדימה וצילומי מסך מעודכנים",
-    "תמיכה במחזורי דף היומי מרובים, ספירת דפים ייחודית בש״ס וחגיגת סיום הש״ס",
-    "המשך קריאה אוטומטי מעמוד ב׳ כשיש התקדמות חלקית בדף",
-    "שיפורי ביצועים בלוח השנה, בכרטיסי ש״ס ובמטמון ההתקדמות"
-   ]
+   "scanned": "2026-12-31",
+   "cert": "5d3a1117312d891a06b79ef4e3dcc512edb778dcea78161dad1c0593135c7f6c"
   },
   {
    "id": "veshinantam",
@@ -7845,28 +7804,9 @@
   {
    "id": "mapsoffline",
    "name": "Maps Offline",
-   "other": "מפות אופליין",
    "maker": "yossi8765",
    "section": "Maps and Travel",
-   "kinds": [
-    "Maps and journeys"
-   ],
    "about": "Maps and directions for Israel offline, by car, on foot or by bicycle, with public transport. In Hebrew.",
-   "more": [
-    "Search for addresses",
-    "Can avoid toll roads, and areas A and B",
-    "Light, dark and night colours"
-   ],
-   "notes": [
-    "The maps are downloaded once after installing: about 0.6 GB"
-   ],
-   "released": "2026-12-30",
-   "news": [
-    "לחיפוש ולמפה נוספו כ-100,000 עסקים ובעלי מקצוע בכל הארץ, רובם עם טלפון, כתובת ואתר: עורכי דין, רואי חשבון, מתווכים, חנויות, מסעדות, מספרות, פאניות, קבלנים, נגרים ועוד. ליותר...",
-    "אפשר לחפש לפי שם העסק, לפי סוג (\"עורך דין\", \"מנעולן\", \"פאות\", \"משתלה\") או לפי מספר הטלפון.",
-    "מקור הנתונים: Overture Maps Foundation. נכנסו רק עסקים שהמקור בטוח בקיומם ושיש להם מיקום אמיתי, ולא נכנסו מקומות בילוי שאינם מתאימים.",
-    "המידע נאסף ממקורות ציבוריים ואינו מושלם: ייתכנו עסקים שנסגרו, וחלק מהשמות והכתובות כתובים באנגלית."
-   ],
    "url": "https://github.com/yossi8765/MapsOffline/releases/download/v2.0.19/MapsOffline-android.apk",
    "package": "il.mapsoffline.app",
    "code": 2000019,
@@ -7892,7 +7832,26 @@
    "icon": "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",
    "services": [],
    "scanned": "2026-12-31",
-   "cert": "0d11c5fcf9ab33a47e55e6629ab9818fa6254d74d2dfc3b0a332e631745d8ecb"
+   "cert": "0d11c5fcf9ab33a47e55e6629ab9818fa6254d74d2dfc3b0a332e631745d8ecb",
+   "other": "מפות אופליין",
+   "kinds": [
+    "Maps and journeys"
+   ],
+   "more": [
+    "Search for addresses",
+    "Can avoid toll roads, and areas A and B",
+    "Light, dark and night colours"
+   ],
+   "notes": [
+    "The maps are downloaded once after installing: about 0.6 GB"
+   ],
+   "released": "2026-12-30",
+   "news": [
+    "לחיפוש ולמפה נוספו כ-100,000 עסקים ובעלי מקצוע בכל הארץ, רובם עם טלפון, כתובת ואתר: עורכי דין, רואי חשבון, מתווכים, חנויות, מסעדות, מספרות, פאניות, קבלנים, נגרים ועוד. ליותר...",
+    "אפשר לחפש לפי שם העסק, לפי סוג (\"עורך דין\", \"מנעולן\", \"פאות\", \"משתלה\") או לפי מספר הטלפון.",
+    "מקור הנתונים: Overture Maps Foundation. נכנסו רק עסקים שהמקור בטוח בקיומם ושיש להם מיקום אמיתי, ולא נכנסו מקומות בילוי שאינם מתאימים.",
+    "המידע נאסף ממקורות ציבוריים ואינו מושלם: ייתכנו עסקים שנסגרו, וחלק מהשמות והכתובות כתובים באנגלית."
+   ]
   },
   {
    "id": "nekudot-inyan",
@@ -8191,18 +8150,31 @@
   {
    "id": "az-kavanu",
    "name": "Az Kavanu",
+   "other": "אז קבענו",
    "maker": "joka-7",
    "section": "Torah and Shiurim",
+   "kinds": [
+    "Keeping track of learning"
+   ],
    "about": "Learning schedules: about 20 known cycles, or your own pace in any masechta. In English, Hebrew and French.",
-   "url": "https://github.com/joka-7/AzKavanu/releases/download/android-1.0.131/AzKavanu.apk",
+   "more": [
+    "Daf Yomi, Mishna Yomi, Rambam, Nach Yomi, Tehillim, Tanya and more",
+    "A Hebrew or English month with a tick for each day",
+    "Keeps its records in your own Google Drive if you want"
+   ],
+   "notes": [
+    "Its learning links open in a browser, if the phone has one"
+   ],
+   "released": "2026-12-31",
+   "url": "https://github.com/joka-7/AzKavanu/releases/download/android-1.0.132/AzKavanu.apk",
    "package": "app.kavanu",
-   "code": 131,
-   "version": "1.0.131",
+   "code": 132,
+   "version": "1.0.132",
    "min": 24,
    "target": 36,
    "abis": [],
-   "size": 9717605,
-   "sha256": "c5873cd0769ef4ea56881a44fef18d9ac0e6e1e70814500a7c8276da4ade9f67",
+   "size": 9729893,
+   "sha256": "260941f1b2ffc64ecb249d9659b45bdd75b54061debffa9be31c5f96f20be674",
    "permissions": [
     "ACCESS_ADSERVICES_AD_ID",
     "ACCESS_ADSERVICES_ATTRIBUTION",
@@ -8223,21 +8195,8 @@
     "Facebook"
    ],
    "services": [],
-   "scanned": "2026-12-30",
-   "cert": "beb6520490f4999834f9f3920c2a7f82efed7d3f7a6c4aa68d3feb89bf7afcac",
-   "other": "אז קבענו",
-   "kinds": [
-    "Keeping track of learning"
-   ],
-   "more": [
-    "Daf Yomi, Mishna Yomi, Rambam, Nach Yomi, Tehillim, Tanya and more",
-    "A Hebrew or English month with a tick for each day",
-    "Keeps its records in your own Google Drive if you want"
-   ],
-   "notes": [
-    "Its learning links open in a browser, if the phone has one"
-   ],
-   "released": "2026-12-30"
+   "scanned": "2026-12-31",
+   "cert": "beb6520490f4999834f9f3920c2a7f82efed7d3f7a6c4aa68d3feb89bf7afcac"
   },
   {
    "id": "zing",
@@ -12410,20 +12369,7 @@
    "name": "Phone for Qin",
    "maker": "stesweo",
    "section": "Phone and Keyboard",
-   "kinds": [
-    "Phoning"
-   ],
    "about": "Makes and answers calls with the keys, made for the Qin F21 Pro.",
-   "more": [
-    "Finds a contact by number or name as you type",
-    "Back silences the ringing",
-    "Does not use the internet"
-   ],
-   "keypad": true,
-   "phones": [
-    "Qin F21"
-   ],
-   "released": "2026-12-31",
    "url": "https://github.com/stesweo/dialer/releases/download/v1.0.27/Dialer-v1.0.27.apk",
    "package": "app.qindialer",
    "code": 27,
@@ -12449,7 +12395,20 @@
    "icon": "UklGRngDAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSJIBAAABkKNtkyI3f3WtLiAz2zHDHUShmelEuoGZmWJBZGamWDxyPFX1i7FCQ0RMAKZXACtOnOv6VHERV5+6zh5fDkAxaxFgz80Bpth/fQ8gMgsFWrtJhnksrnALkl2tgM6ogU0PSLdgimFO3l8HnYFi9y+6MVFzftsNnUbRUbFmsjWrDugUBVt+05iucXQzCgCRZZ9pTNj4cZkIUHCPNVOueQ8FinYakza2Q6XpGT0r51MVHKEzbecB4EFYXhYPsHKYkVdwaOUZOhN3nrlCy8x4oZeembP3CyOz4JeKyVeRXfC///98XWVXfWZkFvzcS8/M2XWOlpnx3ClGZsFTq4YYeQWHV+FxWF4WD4Fj9LychyDlKT0rj6cqinZaUmFsh6LgHuucjHdQAJFlH2kZGT80iwAo2FzR8jGObkbBZEXLEC0b43ALFFMrtr2neSZufLcdiukVy+6TbpFDmJP3l0ExUwUOPyFJM4/FFG5Gkk8PAoqZC1D2X+tjin3X9hdAMOsGgKWHOu++HFpMgy/udB5aCqCB6QFWUDggwAEAAPALAJ0BKmAAYAA+USaRRaOiIZK5XMw4BQS0gAZ1uaDwA0l+Lvz1s5+bFvoxEHZEPDdPN3ooD+MFbYwc5IMuTgo8m4NkO+FXhZ9TFIG3FObvLfXKa45v4gm3lWDp9JCUKUrNLnQespAAAP79bkiBUOAdTAZ32H2n7LSjjmHU673gffW78kRJkp+bCzsMbfrfARIl7f5fAs438pmbqA7ePBxqgA6rtO9CBy3pVpwcVrezjTkjS8H+7IcfZ8WgRp3zBnxcJuY+OcS4S5jiGmf0LUvYAL6k8A0Q1XHhUiW1wDMbdwcr7H/Day1AvKgmaf10pFvmKTATsCWUsdZXhyacU/UFMwTtcUN63GJR+F9MZ9fgZXCBgY/xcxil3VEqVwpmH8dbGO3am+H3dzUd/o9EP88Di8hwM4QyjptATKkkCnZKbVauMkO3ifafR/Wg29/VFnc8OVaQdHmJ6zK0RV38LdMl0PJAfMOV5knzMwjuVVlu/wopD1XDg0xMGzSpr8QvYcyxRhMMULTDpE3Xt4KqaJR7ABP6gnfWR0C1JuM8KNa3YvNVslodsp0nznosNDf2oEkCB2pbkUPUWdZyEhAAAAA=",
    "services": [],
    "scanned": "2026-12-31",
-   "cert": "45206e01f7e8b3f8c9e63337caf21365cb9d86b36d5576c69c55a6baa276fd41"
+   "cert": "45206e01f7e8b3f8c9e63337caf21365cb9d86b36d5576c69c55a6baa276fd41",
+   "kinds": [
+    "Phoning"
+   ],
+   "more": [
+    "Finds a contact by number or name as you type",
+    "Back silences the ringing",
+    "Does not use the internet"
+   ],
+   "keypad": true,
+   "phones": [
+    "Qin F21"
+   ],
+   "released": "2026-12-31"
   },
   {
    "id": "qin-messages",
@@ -12984,6 +12943,1052 @@
     "A saved trip can remind you before it leaves: tap its bell on home, once or every sunday to thursday",
     "On a walk, the card counts down how far is left along the way, instead of the distance you started with"
    ]
+  },
+  {
+   "id": "tefilat-haderech",
+   "name": "Tefillas Haderech Reminder",
+   "other": "תפילת הדרך",
+   "maker": "Zvi Dorsz-Zion",
+   "section": "Maps and Travel",
+   "kinds": [
+    "Brochos and the Omer",
+    "Maps and journeys"
+   ],
+   "about": "Reminds you to say Tefillas Haderech when you leave a town in Eretz Yisroel. In Hebrew. Does not use the internet.",
+   "more": [
+    "Nusach Ashkenaz, Sefard and Edot HaMizrach",
+    "Start it when you set out, or choose a time for it to start",
+    "Choose how far from the town it reminds you",
+    "Stops following the journey after the reminder, or after 12 hours",
+    "Keeps no record of where you were"
+   ],
+   "credit": "Words from Hebrew Wikisource and Sefaria; map data from OpenStreetMap",
+   "notes": [
+    "Works only in Eretz Yisroel",
+    "Follows your location on the journey, also when the screen is off",
+    "Near new buildings the reminder may come early or late"
+   ],
+   "released": "2026-12-24",
+   "news": [
+    "גרסה לאנדרואיד 8 ומעלה. אפשר להתקין ישירות מעל גרסה 1.0.",
+    "הודעה עם צליל כשהמעקב לא התחיל או כשהמיקום כבוי.",
+    "מעקב שנקטע בהפעלה מחדש של המכשיר נמשך, או מציע להמשיך בנגיעה.",
+    "תזכורת שלא נפתחה נשמעת פעם נוספת אחרי שתי דקות. ברירת המחדל היא צלצול ורטט.",
+    "פחות תזכורות מוקדמות בנסיעה בתוך עיר. התזכורת מגיעה מעט אחרי היציאה, לרוב כמה מאות מטרים.",
+    "פחות מדידות מיקום בזמן שהייה ביישוב, לחיסכון בסוללה."
+   ],
+   "url": "https://github.com/Zvi-Dorsz-Zion/tefilat-haderech/releases/download/v1.1/Tefilat-Haderech.apk",
+   "package": "il.derech.reminder",
+   "code": 2,
+   "version": "1.1",
+   "min": 26,
+   "target": 35,
+   "abis": [],
+   "size": 594838,
+   "sha256": "18556a5c547d18e1fee0823f63503f15fc9c748ee2b908967c2754f08b21b269",
+   "permissions": [
+    "ACCESS_BACKGROUND_LOCATION",
+    "ACCESS_COARSE_LOCATION",
+    "ACCESS_FINE_LOCATION",
+    "FOREGROUND_SERVICE",
+    "FOREGROUND_SERVICE_LOCATION",
+    "POST_NOTIFICATIONS",
+    "RECEIVE_BOOT_COMPLETED",
+    "SCHEDULE_EXACT_ALARM",
+    "VIBRATE"
+   ],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "299525f6188987842471ed2c96836034efdc9bbedbbf73d6c101044813a6cf0f",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "talmud-formulas",
+   "name": "Nuschaos HaTalmud",
+   "other": "נוסחאות התלמוד",
+   "maker": "Zvi Dorsz-Zion",
+   "section": "Torah and Shiurim",
+   "kinds": [
+    "Seforim"
+   ],
+   "about": "Compares the wording of the Gemara in manuscripts, old printings and Genizah pieces, side by side. In Hebrew. Works without internet once its texts are on the phone.",
+   "more": [
+    "Choose which manuscripts and printings to see",
+    "Can show only the places where they differ",
+    "Bookmarks and the last places you learned",
+    "Three Hebrew fonts, and a light or dark page"
+   ],
+   "credit": "Texts from Hachi Garsinan, the Friedberg Project; built on Talmud-Formulas-Software",
+   "notes": [
+    "Its texts are a separate file of about 1 GB from the developer's page, which you have to download and choose in the app",
+    "For personal use only, not for business"
+   ],
+   "released": "2026-12-25",
+   "news": [
+    "סימון תיקונים: מילים שמוצגות באתר \"הכי גרסינן\" בטעות מסומנות בקו מנוקד. לחיצה על המילה מסבירה מה מוצג באתר ומה כתוב בהעתקה המקורית. הסימון מופיע רק עם המאגר המתוקן.",
+    "שמירת המקום: במעבר בין כתבי יד ודפוסים נשארים באותו מקום בטקסט, גם באמצע קטע וגם במצב קריאה.",
+    "מאגר נתונים מתוקן: תוקנו 638 מקומות שבהם נשמטו אותיות, ונוסף תענית דף כ שהיה חסר. פירוט",
+    "באפליקציה: הגדרות, החלפת מאגר הנתונים, ובוחרים את הקובץ.",
+    "האפליקציה עובדת גם עם המאגר הישן, בלי התיקונים והסימונים."
+   ],
+   "url": "https://github.com/Zvi-Dorsz-Zion/GARCINAN2/releases/download/v3/TalmudFormulas.apk",
+   "package": "il.talmud.formulas",
+   "code": 15,
+   "version": "1.15",
+   "min": 22,
+   "target": 34,
+   "abis": [],
+   "size": 3423432,
+   "sha256": "ad075daaf7f68e5ee46f4dada218caf05f7cf067b42ee71c03f71a71fd498f83",
+   "permissions": [
+    "INTERNET"
+   ],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "6fcfe178f6c6d6c99c07871e6e611c110732a17e70e2147db12f686ab379a37c",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "otzar-haseforim",
+   "name": "Ben's Otzar Haseforim",
+   "other": "אוצר הספרים",
+   "maker": "BenHorowitzIT",
+   "section": "Torah and Shiurim",
+   "kinds": [
+    "Seforim"
+   ],
+   "about": "Thousands of seforim inside the app itself, for phones and players that never go online. In Hebrew and English.",
+   "more": [
+    "Tanach, Mishnah, Gemara, Midrash, halacha, mussar, Chassidus and more",
+    "Tap a line to see its commentaries",
+    "Search for a sefer by name",
+    "Hebrew and English text size, with or without nekudos and taamim",
+    "Has no internet permission at all"
+   ],
+   "credit": "Texts from Sefaria",
+   "notes": [
+    "Contains texts and translations of all kinds, not only heimish ones",
+    "Very large: a download of 1.1 GB, and about 3 GB must be free to install it"
+   ],
+   "released": "2026-12-09",
+   "url": "https://github.com/BenHorowitzIT/Otzar-Haseforim/releases/download/v1.0.4/Bens-Otzar-Haseforim-1.0.4.apk",
+   "package": "org.bensotzar.haseforim",
+   "code": 4,
+   "version": "1.0.4",
+   "min": 21,
+   "target": 34,
+   "abis": [],
+   "size": 1114219386,
+   "sha256": "1cbbbae89ab766550801fae3e18c8ea943b08c0d862d142eed054d3422e53137",
+   "permissions": [],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "b7798a730cffd7f1bbaa3eb4a48670507ae33b7a889f172f636b29d3181e8b3a",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "saslow-luach",
+   "name": "Luach and Planner",
+   "other": "לוח",
+   "maker": "yaakovsaslow",
+   "section": "Zmanim and Luach",
+   "kinds": [
+    "Hebrew calendars",
+    "Zmanim"
+   ],
+   "about": "A Hebrew and English calendar with zmanim, the parsha, a planner, and reminders before Shabbos and Yom Tov.",
+   "more": [
+    "Zmanim by city, by American zip code or by where you are",
+    "Reminders by the Hebrew or English date, each week, month or year",
+    "A list of what to do before Shabbos and Yom Tov"
+   ],
+   "released": "2026-12-31",
+   "url": "https://github.com/yaakovsaslow/luach/releases/download/build-6/Luach.apk",
+   "package": "com.luach.app",
+   "code": 6,
+   "version": "1.0",
+   "min": 26,
+   "target": 34,
+   "abis": [],
+   "size": 703446,
+   "sha256": "9689ac66b3881a7f206356fc10df59576699991f34299c7726f4838f6a45aba6",
+   "permissions": [
+    "INTERNET",
+    "POST_NOTIFICATIONS",
+    "RECEIVE_BOOT_COMPLETED",
+    "SCHEDULE_EXACT_ALARM",
+    "USE_EXACT_ALARM",
+    "VIBRATE"
+   ],
+   "features": [],
+   "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAIAAABt+uBvAAAABmJLR0QA/wD/AP+gvaeTAAAD5klEQVR4nO2ayWsTURzH52WaZmkam7QudNPaRWnFtZa6HEQFRVCxKN5E9OJVPPgvKP4FglTwrgjiQa3eXLCg1Gqr1FqDCxWr6RKbpE0yHurSpjP5jjPvVYXv5xTezHxn5pP3e282UXX2qkas8fztA/jXoSAABQEoCEBBAAoCUBCAggAUBKAgAAUBKAhAQQAKAlAQgIIAFASgIAAFASgIsBCCWmr9Xl3IzfTqoqXWLzfTFOWCgj7P6QPlR7aF5cYe3b7ozMHyEr/y41e+g+M7y6Ih/VD7orqlXlmZtYu9B9tKy0r0YzvKZGVaoVZQU6Vv19qQpmm6Rzu5OyIr9tTeqK4LTdN2rws1VhbLijVFraDDW8Pi5+DTXONvrpEwaqxZ7l9d5Zv5LYTW0S65ePNQKKi63Luxfo6Rji2l7mM72ueEtDUGayqkFe98FAravznsEXMmrw11gcpokZvM6nLv+rrA7BYhtH2tErxboUqQEFprQ35BCaG1NgTdxG5uDMxvbGsICMlXEb9RJWjlsuJISJ/fvqne1TC0qd5EUCSkr1iiqspUCVpV6TNtX13lc/xvC6E1WcxZv4Zt6agSFC01T/YWiZDTq7twUC+yuCKPlroa2gqgSlCkxKS+fiwyKz17mZZH6zgTokpQJmtZSJms4TAzY7lo2mkmRJWgrwnLs/k6kXOW+aVA5njWWSZElaDhUfOTGf2WS007FJScMsYnzbe12p17VAl6MpjMmp1L98Ckm9ju1yabZ7PG06Gkm9gCqBI0kcw9j6Xmtz946UrQg36TzXti6UTSYa+EKLzVuPZoPK/lzaep3ljaTWbP2/Tg8FRe443u/B1JRKGg3ljq8cDvnm8YWmdXPGe4mm5yhtF5Jz4749GryZ4hk64qC7WPOy7fjf/q/F09ib53rrrPDP0f0nefJWZ+TyRzl++Nus8sgFpBn0Yz566NTGeMvnepS11xWbEXb8d7Y6ls1rhwfeTzmKr5awaxAF/atzUG+t5LHkdDAU9ztW92CStC1S3MbFScRiKZWwA7Gt+LQSgIILnEttUvPrunxc6aI4n0iSsPbcZ2HttSEbL1xOf8rRf3Bz/bjLWDZEGRYPHG2qidNYfH/2AEWVtdtixs8izR9ADsx9qBJQagIAAFASgIQEEACgJQEICCABQEoCAABQEoCEBBAAoCUBCAggAUBKAgAAUBKAhAQQAKAlAQgIIAFASgIIDkV88fx5I3ez/YWTM+mf+pYQG6+odtvlP+OCb5m5iF+IDqv4YlBqAgAAUBKAhAQQAKAlAQgIIAFASgIAAFASgIQEEACgJQEICCABQEoCAABQEoCPAdKV7nNfK2LbMAAAAASUVORK5CYII=",
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "0a3711e2ba11db265e1fadadd85b244ac532436c4e0b535f2b8831158043ca09",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "flipcal2",
+   "name": "flipcal2",
+   "maker": "walleye001",
+   "section": "Tools",
+   "kinds": [
+    "Calendars and clocks"
+   ],
+   "about": "A calendar for Android flip phones, used with the keys. Keeps events on the phone, or shows your Google, iCloud and other calendars.",
+   "more": [
+    "Day, week, month and list views",
+    "Reminders, also for events that repeat",
+    "Can be used without any account",
+    "Imports and exports calendar files"
+   ],
+   "credit": "Built on Flip2Calendar by jevdemon",
+   "notes": [
+    "On a TCL Flip 2 it needs a changed system (AOSP)",
+    "Connecting Google needs a browser and some setting up. iCloud is still being tried out: keep another copy of your calendar",
+    "Can also fetch its own updates from the developer's page"
+   ],
+   "keypad": true,
+   "released": "2026-12-24",
+   "news": [
+    "Experimental iCloud Calendar support with offline caching, queued changes, and sync issue review.",
+    "Copy events between writable calendar types and edit overnight or multi-day events.",
+    "Add reusable text or emoji tags to event titles, and hide Feed alerts when no iCal feeds are configured.",
+    "ICloud remains experimental. Keep another copy of important calendars and verify remote changes."
+   ],
+   "url": "https://github.com/walleye001/flipcal2/releases/download/v2.1.0/flipcal2-v2.1.0.apk",
+   "package": "com.walleye001.flipcal2",
+   "code": 32,
+   "version": "2.1.0",
+   "min": 29,
+   "target": 36,
+   "abis": [],
+   "size": 20062700,
+   "sha256": "67bef8aae1f4887d66e9e10341ed216498657843ad8a8d8139008d63f8f2461b",
+   "permissions": [
+    "ACCESS_NETWORK_STATE",
+    "ACCESS_WIFI_STATE",
+    "CHANGE_WIFI_MULTICAST_STATE",
+    "FOREGROUND_SERVICE",
+    "FOREGROUND_SERVICE_DATA_SYNC",
+    "INTERNET",
+    "POST_NOTIFICATIONS",
+    "RECEIVE_BOOT_COMPLETED",
+    "REQUEST_INSTALL_PACKAGES",
+    "SCHEDULE_EXACT_ALARM",
+    "USE_EXACT_ALARM",
+    "WAKE_LOCK"
+   ],
+   "features": [],
+   "icon": "UklGRmIFAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSNYAAAABgBxJkiKplhmkQjkG/wsakAT0ZNCFtCAZpq1/2bO2uXQYERMgH/Zyo90fb+943G/VSzfIeEelCaqDmwkn4l81zYsbCSG50lQXSaPISpNdREx8TdcxyFz5XDKYrwk72IHRDiorRqqENDTlKtLh1EIGnHrIhNMIWXNaI1tO23///aiy5rRGxpyGSJ9TF+lwaiF1ThWkGDAKSogcGO0EdhlZWOrE55LGxOFjiWFkwWYmxskFl2nSTCLOhcfZknDTzl4xCHZ2WsIv1pq90WZ7t5tRr1ktyocdVlA4IGYEAAAQGwCdASpgAGAAPlEgjUSjoiEVyT7EOAUEoAzJIuX16BEUtd/U3twvIM9Kr0c+f/1IG8+/6PBT/6r+Ffbf/Gnq2PBXsLk/Pyfgq+AO0v/Vfxu/JDkEeQfzn++8ZWkdmNeOX6L9gb+V/1D/ncCr+ySNMWwnJpz0Bw+Ow8sDCoAXq2upSa8cCd/3N9Npo7n1AH++zrg4AtsxPB8L2WfnI5NezIw+3YE1ZwYMxEJ4oXePnw7V5w5JQqzNyaxR44Mt8HqsAVjmnIpOVQi47K4Mk6UHSq3l2EiKI8r30O2DmRgco4AA/sotHL7tcwrXmqRYKj0pYDzQ55ADR/wa5aY0s/+urxf9pIsdpv1+nusTGLzARqnNWO5JMTaQtXKl46GsVQrOfw1FDrS/beXSY2JPBs17vFy1OhtxoRpuHOu3/qsLcGYU7QxdMn1LIz3A9CGs8utkofVSXI18AWWbfkqxiUuhHNjyiTdw5TG1+lluAj8rod6KAZG/jNTGTm/A/X5C+0MUVXHDaYa/VSXMpJF8vXNuxyF+xFb0N+FjfLnMVrc7c6E5ouJmshATI/DSTeC6Ex6ZXCZq8nOI3tOUlpvnQwQ3VeevIuopqAROvhMGc26J/sj/P6EsO695qC434HdWUL34z1r4kZj7hhA8ibHBOyCfw9Z3uv7v8j77pEh7sjrs3rad9LPfydWvcPd9JvI+Ee7QCCpSA33bK+Mfkb+68EcTdlg8ueF900X4NVwZLgHSS1W9SUFhQt/wk+H5Fyj//Sp5zCd4GQMyfRT8aiEX4VJv2og6YWl7U6m6iTn/1knoDKdvZuevDmIuTWOXXNsP+hFEuBBFNzhfw5HoSUkR10FHCnZAKwBgG3iTfd46uQ+sxi76G1xurLtD2C9CgVG0yZCgw2om3B05zPJnHvmV1tvt7hyXogmhzSzXCe4wPor/w42Z66BJ5sJdgn6kd5DCZ6n8DMwxF/zEQGunY3DDU/38nnmgfg+rlqaBoS6ISJ8BkAvm8aOu/PQ7MI7MlzSkgO33QUGPp+CJL+RbZv4gsfbWOKFC398LITvdCJCJO+CZAlcokLHawl6JMX3qu+lBSmMdkuDnDyRDYZazZY1Ng3nRJXGbHCHeXw/vWeU1/9VEojx1qgt+z74r5yRifOxurXd/jFfBNI/ErQpqk5VBsJaz9x2GnONewkOShtPr3gfIvaR3vkEfWWLfLwYU4YGDePy6SDYTqdGyXfHViJV29tIvN7R+SPN3PcX17kBRwrf6M4XvP1poginCSkuyXoi0IUNpE0g7K4fwkLe0x4u39MBYcVyL/0rQ7jf/J6WyfusM6DzK4dw6Mq+dcr7HtA5hkpceF+cOj2E/8AlS+7AP5X2k3rbBO84TAeqeqFX58OBrytmZGgdH7G3ljDI+OTHwaWR2ifPjriauQGyYRep7uQvFQ9PQNkmZhdDaB/eSVNUMBWtDxYgtX31dYRDfU5AAQHIA3rhywXwSkR8i2P2NQJ6iD/1KvgAA",
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "8e8625956fbf23ab00687200def41e809c13fe53b18188b82c41ae18542fa9eb",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "flip2calendar",
+   "name": "FlipCalendar",
+   "maker": "jevdemon",
+   "section": "Tools",
+   "kinds": [
+    "Calendars and clocks"
+   ],
+   "about": "Shows and changes your Google Calendar on a flip phone, with the keys. Needs no Google Play Services.",
+   "more": [
+    "Add, change and delete events, also ones that repeat",
+    "Reminders, even when the app is closed",
+    "Shows the next 60 days",
+    "First made for a TCL Flip 2 with a changed system (AOSP)"
+   ],
+   "notes": [
+    "Needs a Google account, and a long one-time setup with Google that is best done on a computer. The developer's page explains it"
+   ],
+   "keypad": true,
+   "released": "2026-09-11",
+   "url": "https://github.com/jevdemon/flip2calendar/releases/download/v1.2/flipcalendar-v1.2.apk",
+   "package": "com.evdeman.flip2calendar",
+   "code": 1,
+   "version": "1.0",
+   "min": 29,
+   "target": 36,
+   "abis": [],
+   "size": 20054885,
+   "sha256": "0b104e3541151651f8545b249b7968baa07528bc2081b90181082c45fc08ad3b",
+   "permissions": [
+    "ACCESS_NETWORK_STATE",
+    "FOREGROUND_SERVICE",
+    "FOREGROUND_SERVICE_DATA_SYNC",
+    "INTERNET",
+    "POST_NOTIFICATIONS",
+    "RECEIVE_BOOT_COMPLETED",
+    "SCHEDULE_EXACT_ALARM",
+    "USE_EXACT_ALARM",
+    "WAKE_LOCK"
+   ],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "0e7285f25a1b3e99f505adeb6d5e87948e0f258292617e694550db964d9a3b8c",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "qin-calendar",
+   "name": "Calendar for Qin",
+   "maker": "stesweo",
+   "section": "Tools",
+   "kinds": [
+    "Calendars and clocks"
+   ],
+   "about": "A calendar used with the keys, made for the Qin F21 Pro. Events stay on the phone, and it does not use the internet.",
+   "more": [
+    "Month and year views, moved through with the number keys",
+    "Reminders, also after the phone is restarted",
+    "Events that repeat"
+   ],
+   "keypad": true,
+   "phones": [
+    "Qin F21"
+   ],
+   "released": "2026-12-28",
+   "url": "https://github.com/stesweo/calendar/releases/download/v1.0.20/Calendar-v1.0.20.apk",
+   "package": "app.qincalendar",
+   "code": 20,
+   "version": "1.0.20",
+   "min": 30,
+   "target": 30,
+   "abis": [],
+   "size": 3224894,
+   "sha256": "6428c8fdde6ce964dbe2d7e64985d628c59724532f9831a4886af6b25c921e73",
+   "permissions": [
+    "POST_NOTIFICATIONS",
+    "RECEIVE_BOOT_COMPLETED"
+   ],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "45206e01f7e8b3f8c9e63337caf21365cb9d86b36d5576c69c55a6baa276fd41",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "grid3x3",
+   "name": "Grid3x3",
+   "maker": "tern-tech",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Home screens"
+   ],
+   "about": "A light home screen with nine numbered apps on a page, for flip phones without a touch screen. Tested on the Kyocera DuraXE Epic.",
+   "more": [
+    "Press 1 to 9 to open an app",
+    "Put any app in any place, or hide it",
+    "A quick panel for brightness, Wi-Fi, Bluetooth and more",
+    "Choose the size of the icons and words"
+   ],
+   "notes": [
+    "Brightness, notifications and making it the home screen may need a computer to set up",
+    "Some shortcuts work only on Kyocera phones"
+   ],
+   "keypad": true,
+   "phones": [
+    "Kyocera DuraXE Epic"
+   ],
+   "released": "2026-12-29",
+   "news": [
+    "Hold OK to move or pin apps",
+    "Press Up on the top row for quick settings and notifications",
+    "Pick-lists in Settings, with hidden apps listed first",
+    "Number keys no longer select items inside the opened app",
+    "Back no longer leaves the home screen",
+    "Wallpaper background now works"
+   ],
+   "url": "https://github.com/tern-tech/Grid3x3/releases/download/v0.3.0/Grid3x3-v0.3.0.apk",
+   "package": "io.github.tern_tech.grid3x3",
+   "code": 4,
+   "version": "0.3.0",
+   "min": 24,
+   "target": 28,
+   "abis": [],
+   "size": 700496,
+   "sha256": "dcd41963166ea3d52e381ff0404be75781450a4fd062cc3f5e5eba1a7811fc12",
+   "permissions": [
+    "ACCESS_WIFI_STATE",
+    "BLUETOOTH",
+    "BLUETOOTH_ADMIN",
+    "CHANGE_WIFI_STATE",
+    "EXPAND_STATUS_BAR",
+    "WRITE_SETTINGS"
+   ],
+   "features": [
+    "android.hardware.bluetooth"
+   ],
+   "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAIAAABt+uBvAAAABmJLR0QA/wD/AP+gvaeTAAADR0lEQVR4nO3cy0tUUQDHca/3Og7jmM6kiSa9sEJ7IPSSIqQgpCAie5CVVpta1SKICLLHf9CqP6AWBW1USuhBtWgVtoiQFiGWVpP0MJ3UpuF6WyiijjO/uXPOPecufp+dM+Odw5eZ8YeIRk/zyTxKL1/3AfyOgQAGAhgIYCCAgQAGAhgIYCCAgQAGAhgIYCCAgQAGAhgIYCCAgQAGAhgI8Fcg27Jsy9J9ijl8dJpkIPj00AXbtJoe3AokxnUfZ5pfXkETRSVdrVc/r9wQW1bb2dY+VhzVfaJpvgg0GlnS1db+s2L51JfD5dVdre0j0Uq9p5qiP9D3ylWdp26MRCpm3xgvLes4fW2oeo2uU83QHOjLinUPT1yZCBWn3pUIhh+1XB6oqVd/qtnMs7UbdT33h/U7njWft61AugdMmmZfXUNobKT820eF55pDW6B3W5pe7T3j5KOXsGEM1tTnGUbVwHsl55pPw495xzBe7zr2tmFf9o9/s/Pg31B4+5O7huN4erZUqgPZpvVy/7m+uga339i7ac94OLK747ZpJ704WDpKP6STgeDjoxdzqDOlf+3m7pZL/wpDck+VmbpAM1NQ5CLqZ6SiQPOmoAjFM1JFoAWnoIjpGbl0tawLZuB5oAxTUEQiGO4+rmJGeruD4BQUMWlaCmakh4GynYIivJ+Rnuwgt1NQ8Lk8nZHyA+U8BUV4NyMlv/4Fp6AIj2akzEBSpqAIL2aktEASp6AI6TNSTiDpU1CE3BkpIZBHU1CExBkpuoM8nYIiZM1IoUAqpqAIGTMyxx2kcgqKEJ+RuQTSMgVFiMxI14Ecw+hpPDIaqSiP9afe+7usKllQ6PaaEhUkE6U/vqbe/mfR4p7Gw1tf3Hf7OnIdyHCcbc/vpbu3s+36UHWN22tKFB0aPHDnpsQL+vXz1TcYCGAggIEABgJ0/oWZaSdD8WH4sPHiiG0WKDjPgnQGKot9yuZHst7pwLcYwEAAAwEMBDAQwEAAAwEMBDAQwEAAAwEMBDAQwEAAAwEMBEj+hVnVQG9R/FeWDy4Zjum6ZvYM/qvSzPgWAxgIYCCAgQAGAhgIYCCAgQAGAhgIYCCAgQAGAhgIYCCAgQAGAhgIYCCAgYD/XHIcthDp9l4AAAAASUVORK5CYII=",
+   "services": [
+    "notification-listener"
+   ],
+   "scanned": "2026-12-31",
+   "cert": "55a28e3276e2c43ad3c68f6429eff27f93fb217764a1ab65928897a4744b0b12",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "littlefoot",
+   "name": "Littlefoot",
+   "maker": "mamen",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Home screens"
+   ],
+   "about": "A very small home screen: nine plain icons on a page, for keys or a touch screen. Asks for no permissions.",
+   "more": [
+    "Press 1 to 9 to open an app",
+    "Search for an app by name",
+    "Move apps, or hide them",
+    "Uses very little memory, good for older phones"
+   ],
+   "notes": [
+    "The developer has tested it only on Android 14"
+   ],
+   "keypad": true,
+   "released": "2026-12-22",
+   "news": [
+    "3×3 grid of single-color icons, for keypad and touch",
+    "Open apps with keys 1–9, search with or",
+    "Move and hide apps"
+   ],
+   "url": "https://github.com/mamen/littlefoot/releases/download/v1.0/littlefoot-1.0.apk",
+   "package": "at.mamen.littlefoot",
+   "code": 1,
+   "version": "1.0",
+   "min": 21,
+   "target": 36,
+   "abis": [],
+   "size": 25214,
+   "sha256": "09a25285854bf2d3dab807de5cd3d22d63cf94d040c292a35742560ecce5b69f",
+   "permissions": [],
+   "features": [],
+   "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAABmJLR0QA/wD/AP+gvaeTAAAC5klEQVR4nO2d3WoTURRG15xEawp6pd5p0VaMIL6AFEEk6gOIf8/Qp1GKFF+kl9KqxeJl26AIWt8gXrXSxouT2oDJ5M/JN5n5FmxKk850z145h2TOCTthdJaAh8BdoA4sAOeBM2Oca5b5DbSAfaAJbALrwLcs/lkVeAl8ANqO1HgPvAAqY1W6B4+ALzm4sFmLJtAYo95/mQfe5uBCZj3WgNqItecy8DkHyRcltoFLoxS/mYOkixbNYSTM41d+lrENnEsT4Dk/+3jTr/iNHCRXlnh8UvSk87MK7AI3+tkx/5UmcBs4Cp0HnuHiT5M68KT7gY/oh2XZYhPiFLQEfO0tanLa7+YmOj65d5B+/nY7/fgkSX1+0uMnoA0sBuKNNTN9EqARiHc1jYblANxSZ1Fi6gG4os6ixFwNxMUUo+FCAM6qsygxc2Hw35gsqaoTUJPh+/yh8AgQYwFiLECMBYixADEWIMYCxCTE+9JGhEeAGAsQYwFiLECMBYixADEWICbz9YBB+27UeD2g5FiAGAsQYwFiLECMBYixADEWIMYCxFiAGAsQYwFiLECMBYixADGZrwdM+j3douMRIMYCxFiAGAsQYwFiLECMBYgp/PeE1ft+BuERIMYCxFiAGAsQYwFiLECMBYixADEWIMYCxFiAGAsQYwFiLECMBYixADEWICYAh+okSsxBAH6psygxrQD8VGdRYvYDsX+Y0bAXiA2IjYbNBFgktrGS7N/Ient6jreltIHrJ7+4Vfn0YwNOPwe87mPJZMcrOJ12KsAOcFOWTrnYBe7Q1czzCFjR5VM6Vog1/4c19HNj0WO1t5NIjdh2W51kUWOLAS3NITaeb+Yg2aLFHnBxUPG7JXzKQdJFia1OTUeiRmxAr05+1mOVIaadNB4Qh4/6QmYtdoD7Y9S7JxXgObEN93EOLi6vcUz8hPuUIRe7xrlRcg1oAMvEXsQLxI6sZWsKegi0gB/ENy0bwDrwfZST/AHxwNQzi20TAAAAAABJRU5ErkJggg==",
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "0d335afba689bc93c7c0ebe0b710dfb8922d10db7dd0355053363f2711bf89e5",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "flip-launcher",
+   "name": "flip-launcher",
+   "maker": "pfragman",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Home screens"
+   ],
+   "about": "A home screen for flip phones that looks like an old computer. Every key can be given its own job. Does not use the internet.",
+   "more": [
+    "Favourite apps and contacts",
+    "Start typing a number to dial",
+    "Quick settings and notifications",
+    "Tested on a Kyocera DIGNO Keitai 4"
+   ],
+   "notes": [
+    "A first version: the developer asks to hear of faults",
+    "If you allow it, it reads your notifications, to show them"
+   ],
+   "keypad": true,
+   "released": "2026-12-31",
+   "url": "https://github.com/pfragman/flip-launcher/releases/download/v0.1.0/flip-launcher-0.1.0.apk",
+   "package": "com.pfragman.fliplauncher",
+   "code": 1,
+   "version": "0.1.0",
+   "min": 27,
+   "target": 36,
+   "abis": [],
+   "size": 970219,
+   "sha256": "b7edc2b79ceb2179c12cd946f09e806532a77061bc00c97abf998f1c848d9e9c",
+   "permissions": [
+    "ACCESS_NETWORK_STATE",
+    "ACCESS_NOTIFICATION_POLICY",
+    "ACCESS_WIFI_STATE",
+    "BLUETOOTH",
+    "BLUETOOTH_ADMIN",
+    "BLUETOOTH_CONNECT",
+    "CALL_PHONE",
+    "FOREGROUND_SERVICE",
+    "FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+    "FOREGROUND_SERVICE_SPECIAL_USE",
+    "MODIFY_AUDIO_SETTINGS",
+    "POST_NOTIFICATIONS",
+    "REQUEST_DELETE_PACKAGES",
+    "SCHEDULE_EXACT_ALARM",
+    "SET_WALLPAPER",
+    "USE_EXACT_ALARM",
+    "USE_FULL_SCREEN_INTENT",
+    "VIBRATE",
+    "WAKE_LOCK",
+    "WRITE_SETTINGS"
+   ],
+   "features": [
+    "android.hardware.bluetooth"
+   ],
+   "icon": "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",
+   "services": [
+    "notification-listener"
+   ],
+   "scanned": "2026-12-31",
+   "cert": "7644b034371dd691a014f793f07a7329d3aab573ab7c898821b3329ad8068d14",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "flip-submenu",
+   "name": "Flip Phone Submenu",
+   "maker": "rozeraize",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Home screens"
+   ],
+   "about": "A page of nine apps that you choose, to open from the home screen of Kyocera flip phones.",
+   "more": [
+    "Shown as squares or as a list",
+    "Used with the keys"
+   ],
+   "credit": "Built on the TCL Flip 2 submenu by apps4flip",
+   "notes": [
+    "It takes the place of AT&T's \"Device Unlock\" app, so it can't be installed while that app is on the phone"
+   ],
+   "keypad": true,
+   "phones": [
+    "Kyocera DuraXV Extreme"
+   ],
+   "released": "2026-05-27",
+   "url": "https://github.com/rozeraize/FlipPhone-SubMenu-App/releases/download/release/Apps_3x3.apk",
+   "package": "com.att.deviceunlock",
+   "code": 16,
+   "version": "1.16",
+   "min": 23,
+   "target": 32,
+   "abis": [],
+   "size": 46717,
+   "sha256": "46c3dc4a6d104186f9b3a5e40ac6d9db6996af925ea2f52828e9b1e4d1c0a7c8",
+   "permissions": [
+    "QUERY_ALL_PACKAGES"
+   ],
+   "features": [],
+   "icon": "UklGRkANAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSCMFAAAB/8WgbSRH71zhz/k7g4jIw+f8jjGdw3VgYGqUwRpUGRkumV6ThbCdQQz5Fk1ngkEjSYqmd47Bv+B7dBDR/wmQJABd2gcpSf6EpHgS5xU/1AfRa0pXtmtKKT0pANs27Ni2rUiSdN77Zh6UDAHJWcwocreEUo+Ah9VdE2iQmJkZkpkzmBzN/nuCs9lfLUfEBPD/owgyxHFPjCoeGT0IZokQVYv0zx+Ync0oO539Fv1Bzbx2QaJD45mLi0uLhw8u5IIX+/s7q09Xb9/qgYRQrywAK+8+/+L5Wcbv3Ll2/W+PIWT1CQEOfvDO28cAooMggOMgAWDzH38/CCHUIwS4+JVPLgAREWFcdycAn3zlIoRQPZHIM1/44gW8DCJM2j1mQvNH37tFJhULJUc//ZkFYgzCdD1KoPXdb2+VoUoi8P6H85RkQgWjZ9z/FohURoylt89SaKCqFnPeWsKkIhJ57RUQpcplxsuvEaUSAmeXKAIV94Llc4JUgbAMIlReBJYD08+ZP4optVTj6AIyJSfMYUJNxZgL+HSIDkJtBdyYptNqU/tOE5+YE7fA6+WwXeITssATlNorTzzYZJR7qNfPlfvoRJxLTzAS6Dy9hE8gyuolEulceyxxvOD/IPNEZPzDwliB39zFSKRx/zeEsXZ/Q1J/tzFO4Of7wdJhofkrstEy+QFOQp2fyWgZ53eDpcTC3ovkowT5Esn9uoQRlAPf0JiWqN88ho4g7z0TPC0eLn4gwyTKu0QSG3lHowzxxTex1BivnHEdFOTdRTw1zol3JQwyeQ4jucYzEgdoDC+Q5OdmYxggF8+n6ezzon3wzEKa5i/ifS6LmKRHjBPSJ6Yn8RQ5S8EExHWJRJ/IXQBpHE7VwVkREBbmUzW/wMCFeSRFwtyhAdKYIdGNhvSRa6o0p1+EZIv0UVqqrGRg0U1VrxjUauMpctpNBNzbTRLdarqDU+6maq+HA2qrqdoq1MHF1lFPjytPoziAbSApEjZNANwe7JHk5iPzvuj376fp0W2Pfa7lzTTdbav1QXEH9dS4crMQBpbx8hOSY6xdjeWgaBuXsNSUXH9kQ/Def8k8LS78u8uI0nwdS4txoukyzHMOIp4SF+ZisGEIxaamRbcLU0a0vPtbEvvHfbVREPnjllo6THd+78rIlt37CUn95S2Jo0H717e1TEXUu79qM64VWz8iszRY4KdPSxuHkM++RtQUaOTV2SwwtjQaxy7gKXDOLTZmZTxkJj+/jNZPWTyX58okQ944kZHA7EQjVyYqmWZLmNRLjJVMc5kMkmt+AK+XM9/QTJi0hBAa1LyRhyBMTjINgnhdXJCgmUwBRMR6aF2UrokI0xURa4LVwaBVighTN7cnBWJVM6F4HN2ooBu2/pRg1SozVtcN8ypA6fboHmisThTl3iPzSEWtjOXepduomFfBHeXOz3fKWFhV3GNh5Y1/bqJiNi1zFTZ/84ddK6J7VcBjqyia//7jBhIs+uTcPIONP/91tdNtRafSRsjobbZmnwEMEBnDHVDg1u//3jsUOvtGxR1cg/dWn3/lmRX6zfsE7xOl/9HtSzdlIes2S/Gq9XsU8UZ2+Nz5M6cOKuPa7uMHd+/tlHPW2y+Fejpe+mwjz0PjyOLhxcPzc3NZIJbtdmt7bXttuxeLotdtlUJ93S3L52ZzyTLVkDW0oVgvFmU0K0svOu0iCjUX0ZA1ZrKgoioIuJu5xbLbK6M5SRRRDZoFDQJ4tFhaNHMnpYIgDMBxnKoCAFZQOCD2BwAAcCgAnQEqYABgAD5RIIxEo6IhFVqvVDgFBLYAYGn2wu/avyh/JnqWd4/CXRYGV7BP4voA/t3sV8wD9W+kx5gP19/bT3b/8z6p/8H/efYA/wH9w9aP/TexD6AH8S/vfpbfuH8Fv7c/uv7TP/s6wD//8R1/jfxa8Ev7X+OXRTH8H5nid9R3k33bLJPfBSIvG10AP4T/VP859yXx1/6v3R+2782/xP/a9xD+V/1z/cfcF4BP279jD9dHS4AskAX3fxh4saOD5l90QNwJEvHjzUKHufWuvfiS3eWx0ZiV1K0xNKCuz501jdFdjsnuVLnurx8Hu3DSml8jMpadtyawIFE0UWvcMJ9sPg21aqDys17aPzILIlLJmk7QDn4wTLLMa26GXqpdO+eJa160ho83Bz4hbjeZX8OOysYZcY7Nx18IsiFBE2O281E3pGGloAAA/v8nC5/9ZWXOUztywp+t5FcO4g0UfILhgM+GSmSVj4xmHXThi+dPUipDDz+C5uM0mPQIPewTVTybe5ib/NxjItlOCeknIv37RuAbL4QiLP1nIveLvZ/fuoh4goPJZMD60M7UYPlmSRe6WF15AVYhAZwE3wJBZFKOTUoF2R0O5CSAzTLEp/xPPj4pDXgNXHDw2iAbSFZrTmXZp7OCPt7f1gf4EzIhgrD2eYdz86nwR1zpM4i2qvJKX0lKhPW3rwzd8ohnDUD6q+RZIas9Bc0Zs3sjW3t8v7cBdZQnjKbA1unYvoiY5Lop6SliYZayvqHr24JWTO+P138lVltKOjc4Sn6gZHr2OO4C/qG5ZOnGS1iTtcBkRbyoWp4qdUrtMZw9LQ+cFmzk2G2hWofvSWuR2Kn+5VbBusgM12bUw48gN4Tmi9YHKp5ufNxErhvakQMjqjHTnoYG7Ylbx/0tNGl5VPOoWorQuj5SMP9haceavfPEFjwifNPOO1Uf6hEkTdR1yO29+cvjdhCYIGHgGIC50HcppAz3QL4qiXtvIzo0FonmzjN+LAmrN7zEMCgnkBu4gPfjABdTLsUw2b+o6ya7kOzawsnzN1oEqTdRDnyLrBCQuLK7347+myOhfo5kYk/i96c6GmqnqSCdGAlPFeAgIR7nOb+6r9hU/ZPDUWArbkIiinOSQhJL25REcv/g+plsqYimxx1L6uGKDYwoB2ia/w3pJnt3/FF3gV2d93iRiYaA2hD8zQe7fWM7zeFdjHO+mqNIW6SkGFZCLU86dKsb58RBNuRCqO+kWu4fsAjmHw88YuVSLWCh4On9XrZ88KcsPAjEM6Z1I4XRpwV/ejJFxNSq+L5uS4x2XjRl9VDQp4g7Cgjj63HVVFqqgrA9zdpp+FD/5XeoaA9JnAItIeB/8RTil5+kOW0ceJrHBbj+nh5fBlDE5INdz/NCnZdsanrqg/tnL10D638qk1H+hM0XXAL/xxGlzUp+7lJ1PFVMmSeko4w+WqwDOU5rXGMkJUq9h1fOr44F0uZiqbfpuJo6Uig74Cm9RC6fipPihlzoqh3rzzaONtjAV2giBrAOygOOy0F3c/lYUB0qMQKH81f0z+2W+KBdCCwWz41MltGJnBvX6Ig6R8EQNmTSURd/y4Pm/cvWe5ay/3FVLWQRyADw9bKs+Rs2NOyf04QD3q8nN/f+8igAcSdhJ6P6pFo2Lkmw8L3kQUpLfoR2oFZJjgseEm1gopy2j/1/gBng+HdlCLobDej+8mpgrMCvnfuSOr5itPhjQAs1whu6kAVSID+++UfB/cJfGip/mbSD+mrfmUGewd/0K+O/QF39Lsu6jOeGmw20zY3SrnpSb+Vi4XfhXGhvR7nhqTFRYxMt29V//pP+jcyF2v+rL3+jpqa/Ymb2hcb8LeUwVndcQlwWLc5l1FuRqgisJW3UzJ7NqqKkLvdTyDgo1ekl15DyV9HgFZHeS63DT7L/vwADtLXODhZ8cIXN5syH/jNY+d8gTnA86BuJF4Ati54Bv4kjIvo6u9a82Z9kGmgmM7NJEN4YZHxM0xT4M/VThlJyu2nI54gQ6kJbwfLetmJcQM1eBplB9KcfOtNVgRCTsa21jf6BD2k/otrZE+uaT7fEB9FzZ3AwNzeh+LvXtc867b3E8DSDIr8u04AQpOZ4iYNHQ60Q7QBtLjmFg2W8xYnacOx430RVIkXa03U0P126z1fSm9fsXJR51eNOeJAmSrm9M7fCl3UXduYUfhnSPWPDXxftP3wf9Uw8w3p6RdNS5Bf1wPaABd7o0Gdsy9w/cATDJQAW+S7eZfHpwfPOJWiOH8qZy5K3v2EmqRVh7iooPfmM/1sx2YIntSYhqWeh8/LB8or0MPy5fyzfoNbS3oV0Kn5dQaA9ffF/ANbmDMqkOymg5PmX3rwx+TnN9+5XVFSR0RiU2GZhAi4iroJklh6raTbYk7nbsf190PSsl7xGZirpQLyH04BZiK9O0maI9o7oiRet+Nq0B3aPMD+gvWlAOS0Oaw1NCtGIva9Gt5WUZceJjUxy3kxT5K+okxHlt/JLl2f7b1nHSbb6Vd+AYslEcVvjuynkUCPOOldJovo2dR/2j15K6xKBrS+Z6wDH94/JhldLsBQVuWb9b8FbqoBq/gCxTWlns7rXeH0zDB+NZWTHcCIYZNO2rSaDX5CGhmXSLcfn58hQaIVzuaY1crHQV6K7yzPUfNAXVoX09758ERVUt/Ba1CwlCTQp7yJNnLT8iBTJHQ2IKqruuuNXiAAAAA==",
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "7f06707545633ab74b865ccd9f73e8d3d8ca9f314a705a8a1bccc98ed1da8aca",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "dpad-music",
+   "name": "DPAD Music",
+   "maker": "jbriones95",
+   "section": "Music",
+   "kinds": [
+    "Players for your own music"
+   ],
+   "about": "Plays the music on your phone, and is used with the keys. Has no internet permission.",
+   "more": [
+    "Songs, albums, singers, folders and playlists",
+    "Repeat, sleep timer, speed and equaliser",
+    "Three sizes, light or dark"
+   ],
+   "keypad": true,
+   "released": "2026-12-25",
+   "news": [
+    "Fixed a crash when opening songs, albums, or artists on devices running Android 10 or older."
+   ],
+   "url": "https://github.com/jbriones95/D-PAD-Player/releases/download/v0.9.8/dpadmp3.apk",
+   "package": "com.example.dpadplayer",
+   "code": 17,
+   "version": "0.9.8",
+   "min": 21,
+   "target": 34,
+   "abis": [],
+   "size": 9460519,
+   "sha256": "54be459618d5a7168b5d90cdf051bc28261abc0c551a85c8966bee6eb4b77a07",
+   "permissions": [
+    "ACCESS_NETWORK_STATE",
+    "FOREGROUND_SERVICE",
+    "FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+    "POST_NOTIFICATIONS",
+    "READ_EXTERNAL_STORAGE",
+    "READ_MEDIA_AUDIO",
+    "WAKE_LOCK"
+   ],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "718ee271a49c40c4e72261bf0619f9592abb1c4dff56db3ab3b135944d7266bc",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "soneme-recorder",
+   "name": "Soneme Recorder",
+   "maker": "userexec",
+   "section": "Tools",
+   "kinds": [
+    "Voice recorders"
+   ],
+   "about": "A voice recorder for the Sonim XP3plus, good for a shiur that is given regularly: each series has its own folder.",
+   "more": [
+    "Records MP3 files, also with the phone closed",
+    "Shows whether the sound is too loud or too quiet",
+    "Pause and go on",
+    "Plays recordings, with speed and a sleep timer",
+    "No internet"
+   ],
+   "notes": [
+    "Made only for the Sonim XP3plus (XP3900). Its keys will not work on most other phones"
+   ],
+   "keypad": true,
+   "phones": [
+    "Sonim XP3plus"
+   ],
+   "released": "2026-08-16",
+   "url": "https://github.com/userexec/soneme-recorder/releases/download/v1.0.0/soneme-recorder-1.0.0.apk",
+   "package": "com.userexec.soneme.recorder",
+   "code": 1,
+   "version": "1.0.0",
+   "min": 30,
+   "target": 34,
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a"
+   ],
+   "size": 2666905,
+   "sha256": "cbb46621bd5ce004eba2c495af73eed8427f2c982ecab6fa6aa545a4583d860e",
+   "permissions": [
+    "FOREGROUND_SERVICE",
+    "FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+    "FOREGROUND_SERVICE_MICROPHONE",
+    "POST_NOTIFICATIONS",
+    "RECORD_AUDIO",
+    "VIBRATE"
+   ],
+   "features": [
+    "android.hardware.microphone"
+   ],
+   "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAAAAADH8yjkAAAEzklEQVRo3u2Yf0yUdRzH3+DdhRwYAhJrIIjKUcoAk7+af6T0YzP5I5axok2bhTq1tSLDtVak0WZja2NrrRibbVZOJ+ZwVovBRMTMRBTDA3/Ckd4dcnb4CN/Pc8+nP57nuB9yHPX9r+79x+37/XzuPq/7fr7P8/18ngeIKaaYYooppv+C4iLY40ui/fKvATnyUY6iu6lygCUT0QgfSiavIRrAkyKzB0DKQHq4STvZYZ+w5D35lAUA8P4euSVsCfvH1JhjeDI+UZiZXUlyANOFkPjXVgb5bL3MzDWSu1AWHP+PzBDfvFPMfCtRknAkEP9Obpgv/SYzvykJWDo5Bdj4gPM5Zh5+SJLw2VSC4nVD1hZssBnOdmbeKgl42GkA3jYu3dt38/q92fqkkplvWCQJ1QagAACwZtk+Zu4oeEmn+Zh5kyRgznlmZr6nZ6hb0W+IYX06yMyDpigR4md2+94CADg1AIg7dx0A0F+XAAC4BWDxy3IAtLUExvzVJQAAjbF+cgDArjmSSVrsFUJ49P/xqxBCCDE+rAdtF0IIsT5KkqMBxqylPl/8wVEAcJ0eKNG0M2V9FwEAVY9qmqblN7HcEpLtY2Nj242E/uApP+56zPAc93g8Ho9nnWxVfdXpdHYZe2Wrtb6wwu9odblcLperLU72Uv3J4XBUTuNocThGRkZGRp6WuYoA+D4gotqsMKsZUImEEEJskwSgu5Uo8esFoTuzB1BJ1+OrJAH49B7Rwv3Lgyx53ywLAKhaFjDUTEQZ+97z15y0Hd8tUgGfH1BY+m+KfrASD6cBgNZzdui+JbvkCRNwowJNRX7/b5sjF95ZAZTGWgBAYaF+ZhCgAir5/UXFPXIAtK6zhS2bggGo6pHaA0D7XFBAQghBQZtMVFIgCUBfO4VKBVT97BNERJWSKQKubGOAMfWRAOQUBKZpH/vkzou518L6vH6gM2haK5uinbkzut2NkoDsd6Lc617JPWiw6sXyvH08Mb/ogXbrzy8kT+zVzMx86bV5AABrVU/YHmyXjG+6wMyiJrDa+K1KMOCmbAe5g5m9q0NMpV1BgGrJ+AvuMKvPhhlzA4Crsv3jl8xcP429M2Ln/c+0wsfstBoTK5LCAXaTXPy4TmY2HvcyW+0YOpoaCnhFcgFVzMx6q5JuOuY9oBw0ZwQD+iR7xyQHM9/Xg7QcHmdmpe37YMCLkguoZ2Ye1Asn6Tnx9ulZP8HM3BMvF3/JOBFRrzH7loiImv2dN5Gqlksu4JCiKIpyVb9/D11XFEVRPAN6xs4qitIZrWuIcok9U0YAkJriAaC5+yczAef++T4AsGQR8JFca2057dalJyJtbp276fKPSWYAwCq3230saoiZt+j1hUYFrgAAjPoSRjd1/W7Su4kKIqqXeNsCIKPduIHjtOcvGqOplOT+Ykb3erkV1Fj8fYq622w8p039cDeI9kIKULw20KXY6sK+uXMlUceZWTxdzMBuSNcCys85EdSYmHdV+nzau7dnUawiu8rzKeTlztK9p/zjkhobAZ29Uq/Ukg/MDzfZfz437EnOKl6zHAB4w2XIrGBjEoWbFr1hDAgAOmYTPzIgZ62Y+RTgZkgBNjNNl8YJ1T86eWV29SqS/RGAJv0zIRBTTDHFFFNM/2/9DcUPbfsRTORYAAAAAElFTkSuQmCC",
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "b0239d4e4d1a790f05a6c63a559d3797857132bc2707e4c2bec113ab1f2c4acb",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "soneme-audiobooks",
+   "name": "Soneme Audiobooks",
+   "maker": "userexec",
+   "section": "Music",
+   "kinds": [
+    "Players for your own music"
+   ],
+   "about": "Plays long recordings, such as shiurim and spoken books, and remembers where you stopped. For the Sonim XP3plus.",
+   "more": [
+    "Plays MP3 files from the phone or a memory card",
+    "Speed, sleep timer and a list of what plays next",
+    "Can be used without looking",
+    "No internet"
+   ],
+   "notes": [
+    "Made only for the Sonim XP3plus (XP3900). Its keys will not work on most other phones"
+   ],
+   "keypad": true,
+   "phones": [
+    "Sonim XP3plus"
+   ],
+   "released": "2026-08-09",
+   "url": "https://github.com/userexec/soneme-audiobooks/releases/download/v1.0.0/soneme-audiobooks-1.0.0.apk",
+   "package": "com.userexec.soneme",
+   "code": 1,
+   "version": "1.0.0",
+   "min": 30,
+   "target": 34,
+   "abis": [],
+   "size": 2160533,
+   "sha256": "96b80cdb55d1f0336988342c9a7106b1a6f85ceade4bfdf0f0eec54141e4e487",
+   "permissions": [
+    "FOREGROUND_SERVICE",
+    "FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+    "POST_NOTIFICATIONS",
+    "VIBRATE"
+   ],
+   "features": [],
+   "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAAAAADH8yjkAAAEsklEQVRo3u2YbWxTVRjHf23Xlm2MdWXtlK1jsG7ODQQXBXkR0UhACAm6MIyvITEaY9AgiR9MNBq/qJEYg0FCCJFEY4hIFHwBMRgTZ1CmQHRjWwXmNmDrhHUb4nZPex8/3E4njHuTs+yDpv8P7dNzzzm/85xznnueU8goo4wyyiij/4Nc13pw0w1OTQ9fyCql/4IueaM4aRlBkXec+nFf60HMcQgBEiaBCQQUYCYo0AacSToDuDgOgNHhPEXjAnDSqWkIepmqD/jZqWkJdBHMmThABDqhZKIBEW1Aq+HQNC+fTijVBhgnnFyIEoMZ2gAanAA1dMWp1gd86wSYA8eZPYGAxXCMirA2oKfpqhfovyvUBmnEtdQe4LF5VrTAvEKp1OhftB3v2OB27dE7cIDab8aqMKrg0Br2Lh+a2a/rQffavCsHbZpm6p+S4l1/uFa6e4/qAgjMv3peRpeQOBJ7xB/dIbqAs4+ONfWjSkp3JqfePLmlTReQuHWaaYuY3BZre8g1831dAP33jDX1oxDRDwYLa4Itp/R2Ebg/jzjUfvZA+Et/y32i6YHIbTZxYJqmOWPPpWB1sKVdE8DpOo9piwicOdV6r7v8I9EEKN9s+2g2qz/pZ27g9xZNAK2rsuxCzTSz5adfluZW7VeaACNrtl2omaZZ9XXi/B2+5HFNALG7/LbRbFJxqKO0pPKry2O3z3ICTFoWMsUUGeMj/RWD7qlS3KuZZW92SrJ7CqlVsl8v0KC0dRIdvQD+WUjLZYDgDFRTCiAShvoPs76vTc5p1nRgp8hBa50qRF6xyh4WWWlZW0X2wiaRbbrXkIgSo8oy90l7NgA5v8nHVtGNhgyVMe2SDBTpAl4TedOyVojUW9ZLMlxuTe8BkTdgu8iLui+73M4CjrYDeO6ewsEBgNzlnuFPTYDihfxZFq9s9vSVDWg68JTTFtoCO0Re0L6DnnToP1VO8bD05dt0YRto86sYWn0awNMQiq0dBJh+mH3PKYA1mzl8isd9vNWv68AWkV2WdYvIk5a1QWSuZb0nsg5PpwwW6PbviYsssMwdMpBnWU3ynWWEhyThZ5XIVttO7KZoQQijrASg8EHOrrCSsWp61wKwzs+BYergbe0lft1pD92PJy4/6P+P0ezQfzLAIpFN6E5ROKpsI9LVnGBxii+00/d5SjVO9vl8Pl+NUtt9Xq/X612v1GNer9fr9W5TRiPUqO6T2h7MUxyxLoIhRYOVNhSqkZtVUHEMZqkfRRtQa7jSo6tQpLOGqDLaRyxOkFNiNKELcFcpbvcBUKeoXwjgvdNIPm0ABEoUvxJNpWLagOlZiiVLrNVVPDCSKPGMtd6pVDLONEWnNqBS2WwggHNJihTntAFRBT0GgD/sMs8JwJR8hqzsIZRNF4QV57UB5YqO1VadRtdnz1vr/i6v7gZg/UZXF4TUcEIbEPl7dLlJutOWoseyshVxKFDdogtwhxV9lpmvSI9ziiL97s9T9EGO6kMXcB0GNS9b92XFivKRhX8ibh0QFsC4qA2IKJi0yJXem0XpvMSgsnJkv47Tg+uV/SaFBNkox9PymmlLmdN/ZZwYzKmneRzHQUYZZZRRRhn9h/QXxePnubE+48MAAAAASUVORK5CYII=",
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "b0239d4e4d1a790f05a6c63a559d3797857132bc2707e4c2bec113ab1f2c4acb",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "soneme-step",
+   "name": "Soneme Step",
+   "maker": "userexec",
+   "section": "Tools",
+   "about": "Counts your steps with the Sonim XP3plus. No account and no internet.",
+   "more": [
+    "Steps today, and how near you are to your goal",
+    "Keeps the last 30 days",
+    "Choose when the day begins"
+   ],
+   "notes": [
+    "Works only on the Sonim XP3plus (XP3900): it needs that phone's step counter"
+   ],
+   "keypad": true,
+   "phones": [
+    "Sonim XP3plus"
+   ],
+   "released": "2026-08-22",
+   "url": "https://github.com/userexec/soneme-step/releases/download/v1.0.1/soneme-step-1.0.1.apk",
+   "package": "com.soneme.step",
+   "code": 2,
+   "version": "1.0.1",
+   "min": 30,
+   "target": 30,
+   "abis": [],
+   "size": 70004,
+   "sha256": "eec4b9c8683f90a5f3e2f07ad2c90478f6ab17d5e7bad0ab941c977d430bc7ba",
+   "permissions": [
+    "ACTIVITY_RECOGNITION",
+    "FOREGROUND_SERVICE",
+    "WAKE_LOCK"
+   ],
+   "features": [],
+   "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAAAAADH8yjkAAAENUlEQVRo3u1YbWhbVRh+32NawrpZ7NcGZQ7KKm6j0k3dQOiYTCyORgkiwjorg0UUf1hFjI7huh+iMkE2YTqLIqtQqUVB2zlp69xM1lVtV7pstilZdf1Yt8yunbnpbU7S1x/3Jj2Zd5fc7MRf9/l3zzm8z3me93y9F8CGDRs2bNiwkQHuMu+++6UvCoLRnLGj64fuOVLbHsPcxN/Qfv5szwUioqC3LOtJ3ranwOtRFSW6UAsAALG2lp6E1By4jm9PcM7jC5XauLUud+ElRRrB2tZ9hQnOeZxzjQDi3FnlXjM+Y5WAGTXmec8/DoCIDDHpITLEvG21lhU4DNq2HVkHAIAakgSIiFgsheCrlXpIhohJiQwRGRaBDIumxDnfqQIzAm3SiykChliMMgiupCmYEL/yCyQq0ATgOIgZKZKoQJ/0bJqee+QSMET8JXBHy8jEIkCGOLvv/aqaDiHLUgkQ/Tt9AD7XQy0JkGjRVf3YZAtNnjAAAPQ33H84hiyrjWCEaSIiot5KsXHVm8PBc76D6Yf9A6/tyeYyGiAiir+Xf0vziue7z3wufJc+13rqOPk2WCfoIKKxGoOO/CeOpLx9tHk08OvPnUSxQ5Z3XzNR83LT+6Oyaeyf6UuBvpOdREShWov3wVTY7YkYj08AgPOZrpH9qwmIgAgAoOJEW6klBVtWmXRWfDxLRBSfuxIaOvuTX1sPNLULLVyZkxETAs9bTgCARR7jPMbLSvR7ZfvmgZmMLTKFbobmDyWPDqKHv3ndKYWgJBmRiChFAESOZz9DiQp0CQ6RrpBkWrS0iFJsN3KQAxAZZkG+RSDqkaLAuXzJ9ZxYVCLMmeg6FxluyiAoEyKOfrD7kaCwirJQUPxGwFtsuA2Afnt55/f89+rD5jkwv+5cJ7qI5tMqnHptsvzrB5Mt7jCROjMxcs6/0WL89e1Dvd1zRETBpnuTjY1EROqx+4RxKztJ/Xt8ZMBXYcmiZXt/3ISIfwEAVO4PffekI7lKwwfKG4LiHV7XqFq3qO7PyNWxQN/JDv3QiVzre3U1AHwaemXZf0evO3X5j/7TjsxrtPKP3BCNKkpUUXZoLfOKEo34jw6vH1403B57n56frsvUIvbCRTcAS69wEJFt2goXDeOD+rYnfCPTAqT66Oal1ygT35Gs5PaenqnfkSlBT5EQUqzRGJoQwMyXVusDJlY42kep5bPRiGBScF3MAUMslVLhTKTmzBBZWHzL562QqoAhIl4WChAm5/k+mRZyWkyyaZatEuge+QdFQUUScwCIiMo7726s6aCUIKkKENlgfReAz1XdwnWPpOTguqoTLH64SyMbalhz4GaWG8EIIe0AvVCd9vvuxf7RQf8nUghOExHRsVtLhDz3t73tUghaiejaU0aGbj3kkEFwkKirPJc/UxtVL8tlfNhSBTZs2LBhw4aN/xf/AlS82BvzZy+iAAAAAElFTkSuQmCC",
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "b0239d4e4d1a790f05a6c63a559d3797857132bc2707e4c2bec113ab1f2c4acb",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "soneme-weather",
+   "name": "Soneme Weather",
+   "maker": "userexec",
+   "section": "Tools",
+   "kinds": [
+    "Weather"
+   ],
+   "about": "Weather for the Sonim XP3plus: now, by the hour, and for three days.",
+   "more": [
+    "Choose a place by the three letters of its airport",
+    "Fahrenheit or Celsius",
+    "Shows the last forecast when there is no internet",
+    "Does not ask for your location"
+   ],
+   "credit": "Weather from wttr.in",
+   "notes": [
+    "Made only for the Sonim XP3plus (XP3900). Its keys will not work on most other phones"
+   ],
+   "keypad": true,
+   "phones": [
+    "Sonim XP3plus"
+   ],
+   "released": "2026-08-16",
+   "url": "https://github.com/userexec/soneme-weather/releases/download/v1.0.0/soneme-weather-1.0.0.apk",
+   "package": "com.userexec.soneme.weather",
+   "code": 1,
+   "version": "1.0.0",
+   "min": 30,
+   "target": 34,
+   "abis": [],
+   "size": 65768,
+   "sha256": "a96087c12f95c5f2efb51db903706a463b5763c711d6167f83541649c1c00d67",
+   "permissions": [
+    "ACCESS_NETWORK_STATE",
+    "INTERNET"
+   ],
+   "features": [],
+   "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAAAAADH8yjkAAAFcklEQVRo3u1YaWxUVRT+7j7TaUthurE0WoyUlspqDbYitCxVEEQgro2NILggRH9ojLgQwISQ8AM1QQzEhBBcAi4ERAiggNaWGmwtpQ1gtKbK0lJKoaXTvnnXH68zXSj63vDiD53vz8y579z7nXPfeeece4Eooogiiiii+C+AONX3i75DnU3m30zgTi1aWhTsZZYmFxfWuulyQYvWRiCMDq31K25uEdS2Bdi7QYflZx9C6awmN12Y1apP3dotTr+ir81xNSx8X2n9WrcYu1/rrdxVhocD+sSwbvEpQ/8xylWChMPaXNYtDq7U+lV3v52Fhi5L6hbf1LrM7ypBcrnuLO4Ws+t1+1x3XVhu6kPxYYlu1nqbu695WEWwpYfNBReNuuwb6bJICFricrncY4TE8xPSvfUlbhLgbH584o+/hbMdCuDdc81Ngmb/eIED4SR6Ic8fV3nGTQJcmOL1Hzsbktric6hx0HSToCk1S3YcDae8pkneuO8uukmApjzpLw0n0UtDRqrzP7lTcLpQ+83suMdLaJdktl8VuTubXakHIYxZHQvdc6HONUcj8oDGJyXGK7O9ubHxas/xkxX5wV6KMVNKgs4JEkePu22Ql1FCdHtDbfnPl8NPxOi7utbr8oNXacdblFowaajQmlDGOeOcBU7v3hd6sTM/9fVWbpu3zyGBKngwjZggTHDOOWOMMW5WbLTi3bNtfh/1Q3OvOHsHKUWTpKkJE1yEGCij+eO3vHMZQN6MPurmJ1echWn686NME1QIISQXIRco9b2e8fJZoLMtrrf+qb3OUkX6iyNNgEvlUcqjlPUjpeCMjR7+bSvqjGm014QtnzkiSFqeaYIIpVRofY8SnBICAJmJBzpxIiuz54TGFX86IZCLck0Q3mW4RymlOO2OhztaStBR9wCpO1lZdaahQ0pg9/tBJ53dtKVSE66UVFJKKSXvY8e5eT+AT2v7pbnDpCpheG5h9pLPnbSOSW8NN8GVUl0U/DqtHU/2qi/xo6pbnFS0+/M1mApDXG/FLeVnAIDHxDBtAoH6gJP2PeFeahIupJRSKSX7s8FXtD+YkjMxK1kELtSUlDc6Ox9k3mKCCyGElEKK/sNgcv7YJzKV9b/9xPbt552078/NCVLlUR6PR3mU6H+e2ZDc8xRSuupr++/ANz9RM6mUkrLf/bcMi+35gKTd13pc2yVImeMlMgRqs/7ETGkp77+eXD800KcpZYxxzrnd9QHfypl2CeI4KKOMUcaYg4o6aOVQmwSCEkIppYwy+w4AuLPYJoEGKKGEUkqdtQSPDbFHcM0gIIQSQogzgow8ewTNHSCEgMDh+hD32CNoukyACNYHMr22CFrqidZaQ2unBKkxtgg6q00gIgYl7SW7iqYkI2gYhmE4CyMWMOwlO54dT5nVRDi76rl0uPPfv5C6QVfBC1utVndi4jnrSmLGuQAAkKnkEgBggf93AEDOlGodAW9h1RgAQFrZQmvgmdLBVj6oygcAjK22zrEJ+9ZG4pf/4BoCAHT93gQAwIiKRVZW3vGBAADPxx9aEfNSWVokBCu+TwUAzKidbPVJm3dYIb64cgQAoLjKarvGVD/6T+eL/gZjM9ZZO5/z0RGrBg1c2wYAYuyGU5aL62usT+vLLyK6ihzAIIszgFgPUDgdYAkEA5akAAME6CMTAE6AxfMByiIOr9knx1ld8PGnrYFlx6xsnFsz1fKu5qZu0pKPvGGF8Xu7rD49q6rIqne73mUA4Nu56aZuWFYdtq6cZtXebaWZrds9AIAXjqcDABZV3G5roRtY4fG+3QAAGLqp1Oo+Wze2AwAdtO5XqyytPn1TX7jsSlKhvpqEEqUgiCKKKKKIIor/If4CUR2M8VcvwSEAAAAASUVORK5CYII=",
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "b0239d4e4d1a790f05a6c63a559d3797857132bc2707e4c2bec113ab1f2c4acb",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "qin-contacts",
+   "name": "Contacts for Qin",
+   "maker": "stesweo",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Phoning"
+   ],
+   "about": "Contacts used with the keys, made for the Qin F21 Pro. The green key calls whoever is selected.",
+   "more": [
+    "Add, change and find contacts",
+    "Works with contacts kept on the phone or in a Google account",
+    "Export contacts to a file",
+    "Does not use the internet itself"
+   ],
+   "credit": "Modelled on LineageOS Contacts",
+   "keypad": true,
+   "phones": [
+    "Qin F21"
+   ],
+   "released": "2026-12-28",
+   "url": "https://github.com/stesweo/contacts/releases/download/v1.0.7/Contacts-v1.0.7.apk",
+   "package": "app.qincontacts",
+   "code": 7,
+   "version": "1.0.7",
+   "min": 30,
+   "target": 30,
+   "abis": [],
+   "size": 3263490,
+   "sha256": "61c5afbec59d247885e1acf45db69e279f0b19065b4117e3fc96cc2aa382860e",
+   "permissions": [
+    "CALL_PHONE",
+    "READ_CONTACTS",
+    "READ_SYNC_SETTINGS",
+    "WRITE_CONTACTS"
+   ],
+   "features": [
+    "android.hardware.telephony"
+   ],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "31b6f575a968b2d6921102bf6a7ff03abc9ba09fb85fec0f3a8a21fb320821f9",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "tcl-advanced-settings",
+   "name": "Advanced Settings for TCL Flip 2",
+   "maker": "James Wagar",
+   "section": "Tools",
+   "about": "Opens settings of the TCL Flip 2 that are hidden or hard to find. It changes nothing itself and asks for no permissions.",
+   "more": [
+    "Shows only the pages that this phone really has",
+    "Marks the ones that the phone hides",
+    "Asks first before pages where a mistake matters"
+   ],
+   "notes": [
+    "Some of these pages can stop calls or internet from working. Change only what you understand"
+   ],
+   "keypad": true,
+   "phones": [
+    "TCL Flip 2"
+   ],
+   "released": "2026-07-28",
+   "news": [
+    "Removes the blank 30-pixel TCL firmware menu-bar band.",
+    "Preserves the status-bar inset and uses the reclaimed area for the app footer.",
+    "Reapplies the layout behavior after focus changes and in warning dialogs.",
+    "Adds a native 240×320 screenshot to the repository.",
+    "Adds a regression test for the TCL window-geometry behavior."
+   ],
+   "url": "https://github.com/jameswagar/TCL-Flip-2-Advanced-Settings/releases/download/v1.0.5/Advanced-Phone-Settings-v1.0.5.apk",
+   "package": "com.dumbphone.advancedsettings",
+   "code": 6,
+   "version": "1.0.5",
+   "min": 24,
+   "target": 30,
+   "abis": [],
+   "size": 21130,
+   "sha256": "1ab1d0ff08fbeeae32cc372b457b8e06f359cdb0a401566fe0272620c9a61b48",
+   "permissions": [],
+   "features": [],
+   "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAABmJLR0QA/wD/AP+gvaeTAAABGUlEQVR4nO3bQU7CUABFUSTsQpcFU1wbTHFZug7ZAEGI/t6fes64aX5609FrNxsAAOC/efnpgtfj5XuJg6zV1/lw9xlvlzoItwkQEyAmQEyAmAAxAWICxASICRATICZATICYADEBYgLEBIjtRt3487R/6vq3948h9/0rj57vWd6AmAAxAWICxASICRATIObLuMF8GTc5AWICxASICRATICZATICYALFpFrHRfru4WcRWSoCYADEBYgLEBIgJELOIDWYRm5wAMQFiAsQEiAkQEyAmQEyA2PSL2Cz/jlnEVkqAmAAxAWICxASICRCziA1mEZucADEBYgLEBIgJEBMgJkBMgJgAMQFiAsQEiAkQEyAmQEwAAACAhV0B2JMio2Q+u9cAAAAASUVORK5CYII=",
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "8e3802fbbfa962fc6d62ae4c45563c15ddf3d2ace42d72c2d0b90a9081b5ac48",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "sms-backup-converter",
+   "name": "SMS Backup Converter",
+   "maker": "Felzy613",
+   "section": "Tools",
+   "kinds": [
+    "Messages and mail"
+   ],
+   "about": "Turns a backup of your text messages into the kind another phone can read, to move them to a new phone. No internet.",
+   "more": [
+    "Reads backups from SMS Backup & Restore, Fig, TAK, Wonder, Pom and Buggy Backup",
+    "Makes backups for SMS Backup & Restore, Fig, TAK and Wonder",
+    "Also moves picture messages",
+    "Can split a large backup into parts",
+    "Checks each file it makes against the first"
+   ],
+   "notes": [
+    "It changes backup files only. Another app has to make the backup, and put it back"
+   ],
+   "released": "2026-10-15",
+   "news": [
+    "Move text messages between more phones: the converter now reads and writes several backup formats, in the web page, the Android app and the command line alike.",
+    "Reads Fig / TAK (SMS Import / Export), SMS Backup & Restore (XML, plain or zipped), Wonder, Pom and Buggy Backup backups. The format is detected from the file.",
+    "Writes SMS Backup & Restore (any Android phone, including the MindPhone), Fig / TAK, or Wonder backups.",
+    "What to keep: everything, only SMS, or only MMS; optionally without group chats or PDF files."
+   ],
+   "url": "https://github.com/Felzy613/FIg-SMS-to-SyncTech-SMS-Backup-and-Restore/releases/download/v1.1.0/SmsBackupConverter-1.1.0.apk",
+   "package": "com.smsconverter.sie2sbr",
+   "code": 2,
+   "version": "1.1.0",
+   "min": 26,
+   "target": 35,
+   "abis": [],
+   "size": 94652,
+   "sha256": "1e8c918d28c81f0da7382a3433daff8cc9c4f6da06b8f81f8ba61ef8f7c4235f",
+   "permissions": [],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "86178dd9526553c3d1592ad35ba072b2d8654443fcb4e51805d7c672390662e9",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "keypad-sender",
+   "name": "Keypad Sender",
+   "other": "שולח מקשים",
+   "maker": "Yair Daniel",
+   "section": "Phone and Keyboard",
+   "kinds": [
+    "Phoning"
+   ],
+   "about": "Types Hebrew words into phone lines that ask you to spell with the keys. You write the word, and it phones the line and presses the keys. In Hebrew.",
+   "more": [
+    "Up to nine buttons, each for its own line and menu",
+    "Works on phones with keys and with touch screens",
+    "Sends nothing during a call to another number",
+    "No internet"
+   ],
+   "notes": [
+    "Makes phone calls, and sees which number is being called",
+    "Sending during a call that has already begun needs a rooted phone"
+   ],
+   "keypad": true,
+   "released": "2026-11-30",
+   "url": "https://github.com/YairDaniel11/KeypadSender/releases/download/v1.9/KeypadSender-v1.9.apk",
+   "package": "com.meir.keypadsender",
+   "code": 33,
+   "version": "1.9",
+   "min": 19,
+   "target": 34,
+   "abis": [],
+   "size": 93910,
+   "sha256": "014412b1fa47956d062bc0bfea0508a8ed88d8891829c95d9641aaf3b4958d2b",
+   "permissions": [
+    "CALL_PHONE",
+    "GET_TASKS",
+    "MODIFY_AUDIO_SETTINGS",
+    "PROCESS_OUTGOING_CALLS",
+    "READ_PHONE_STATE",
+    "REORDER_TASKS",
+    "WAKE_LOCK"
+   ],
+   "features": [],
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "bd93203da22ca9fc1be015d94d6f099fa4c7ab1cdca2547b9b31e60702fa4324",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "budget-manager",
+   "name": "Budget Manager",
+   "other": "ניהול תקציב",
+   "maker": "avicp2023",
+   "section": "Tools",
+   "kinds": [
+    "Money and maaser"
+   ],
+   "about": "Keeps track of what you earn and spend, with a budget for each kind of expense. In Hebrew. No internet and no permissions.",
+   "more": [
+    "Regular payments",
+    "Your month can begin on any day",
+    "Compares with the month before",
+    "Locked with a PIN if you want",
+    "Backup, and reports for Excel"
+   ],
+   "released": "2026-12-30",
+   "news": [
+    "טעינה מדורגת של תנועות: רשימת התנועות נטענת בקבוצות של 50. אפשר לטעון קבוצות נוספות, בעוד שמספר התנועות וסיכומי ההכנסות, ההוצאות והמאזן מחושבים לפי כל התוצאות המתאימות לחיפוש...",
+    "איחוד קטגוריות בסטטיסטיקה: תנועות היסטוריות של קטגוריה שנמחקה משויכות בסטטיסטיקה לקטגוריה חדשה מאותו סוג ובאותו שם. שם וסמל הקטגוריה המוצגים הם של הקטגוריה הנוכחית. קטגוריות...",
+    "שמירת טפסים בעת שינוי תצורת המכשיר: שינויי תצוגה נפוצים, לרבות גודל גופן, מטופלים בלי לבנות מחדש את מסך האפליקציה. טופס פתוח והנתונים שטרם נשמרו נשארים במקומם.",
+    "נוספו בדיקות רגרסיה לעימוד התנועות, לסדר התוצאות ולסיכומים המלאים."
+   ],
+   "url": "https://github.com/avicp2023/budget-manager/releases/download/v2.9/nihul-taktziv-v2.9.apk",
+   "package": "com.avicp2023.budgetmanager",
+   "code": 72,
+   "version": "2.9",
+   "min": 26,
+   "target": 35,
+   "abis": [],
+   "size": 191924,
+   "sha256": "9040102e713230acdfec4f673aebb7f97e3f99a25082cc4b9d1c6e3477960bad",
+   "permissions": [],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "3e0bfd3b5f86bda6292f9381ef59a1e43cfe81d35653537e88591c90c202598e",
+   "added": "2026-12-31"
+  },
+  {
+   "id": "maslul",
+   "name": "Maslul",
+   "other": "מסלול",
+   "maker": "Tom-stack3",
+   "section": "Maps and Travel",
+   "kinds": [
+    "Maps and journeys"
+   ],
+   "about": "Plans journeys by bus and train in Israel, with live times. In English, Hebrew and Russian. No adverts and no account.",
+   "more": [
+    "Warns when a change of bus is tight",
+    "Tells you when your bus is near, and wakes you before your stop",
+    "Shows when the last journey leaves before Shabbos",
+    "A simple page with large buttons",
+    "Also plans a journey that starts with a lift"
+   ],
+   "credit": "Routes by MOTIS; maps from OpenStreetMap",
+   "notes": [
+    "Uses your location, if you allow it, for the map and for telling you when to get off"
+   ],
+   "released": "2026-12-25",
+   "news": [
+    "A bigger map for a bus. On a bus's own screen, drag the stops down or tap the expand button to see the map on its own, with a small card saying when the bus last reported.",
+    "Your location on bus and line maps. The blue dot now shows there too, with a button that takes the map to you.",
+    "Searching for a line said \"No lines found\" when the public line data was a few days behind. Maslul now uses the newest day there is. Until the data catches up, a line that...",
+    "During a trip, the bar at the bottom covered buttons like \"Choose this location\" and \"Directions\"."
+   ],
+   "url": "https://github.com/Tom-stack3/Maslul/releases/download/v1.3.3/Maslul-v1.3.3.apk",
+   "package": "com.maslul.app",
+   "code": 12,
+   "version": "1.3.3",
+   "min": 26,
+   "target": 36,
+   "abis": [
+    "arm64-v8a",
+    "x86_64"
+   ],
+   "size": 41430301,
+   "sha256": "ee44a579e73aecbe67b59913444e04bba7007e4a47dd2b5a0f8af7e18f8aef47",
+   "permissions": [
+    "ACCESS_COARSE_LOCATION",
+    "ACCESS_FINE_LOCATION",
+    "ACCESS_NETWORK_STATE",
+    "ACCESS_WIFI_STATE",
+    "FOREGROUND_SERVICE",
+    "FOREGROUND_SERVICE_DATA_SYNC",
+    "FOREGROUND_SERVICE_LOCATION",
+    "INTERNET",
+    "POST_NOTIFICATIONS",
+    "RECEIVE_BOOT_COMPLETED",
+    "SCHEDULE_EXACT_ALARM",
+    "VIBRATE",
+    "WAKE_LOCK"
+   ],
+   "features": [],
+   "icon": "UklGRvoFAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSO4AAAABgBvbturmiCHWU4yVmN0AOxf1Y84EjTAr4hIoN37mf1KPI2ICYLlQbU4PX7Kvv/bTZiUPZ8P3XZlm5y7kwMVGpro6s5N8l+m+JiylJzLhkbCQXsmUV8IkOZFJj+JG7zLtZ4MzmfglgPCG2TIEPMjUb4AetzYKMncpWyUnF5vs6jN24z277Se7D/nf/39/frL72LPbztiNG+xqFXbFvMRNyqDLrQXccbsCQitm8xCAU2ZH0L/yeoRhYsSqHzeCWHFapmAuhoz6AlYTz3we47B5suQyP4L90G1bYiG1roNwNlusT/af/vrcjevFDCwDVlA4IOYEAABQGgCdASpgAGAAPlEkj0UjoiESvAWYOAUEtQQ4AMbAyH6f+R3cCVs6l+NP4m9Wduj3z5NQ3/p37Q/rvvA+m/oA8wD+AfzP/P/1zrAeYD9meoP/efUA/yn+H6yD0APK//bL4M/3P9H3//5yJ2FcjIfHxAjgVx2qCGP+Lv6M9gf9bfSO9ivozfscXrP1mN2s9LPvgJx+JDCQG4STNSwypozRqLBw+EQ4eyj+B8qXL50jRL1972PPGE/zIs9jb1sOdfVvOYq1n1/Szl2JYenCT9vOTAOn4gENwN6YD6AA/hu5HvdkovH1kVjO3o8H+rz61BF4+S9Ojy0Js0UQ2NBOEJQX92Zo7rijurDnd48N3Q8sa524TOzf/47eBFCRdDj/Mv3P5qIjMMX7c098yHdK7KIWBEzCkJCPwAP6Of9yZzcLdMGDhQqpegQdcD1Ey9iNWT2MzX5pdVu/0PiMUy6omCG/lTVog/CRrZrM8Qa/EqSMNoo0b7dj95rJYcq/mfuQ39qqoxaXcEWOsM35d3OdfMPsGqqUwn6EfYxs+i2T3Dkeajdu1DeHEPvt4136AZHnCgmQzIcne6pj81ibVoQdMQJEtOA1g1qusOH+8W7znkBXDTUPhS2gCoAFno+ANpqw25C8zjKZHxLwczYTlfmDFPr3XLcHw8TLs6/DpW+PvenO0xAlbq75ZIIkgbUO6MU+gWwtMtuBdw8f2xrc5uFASgGHs7oXP4teoVNBfxEAMwkshhliEongF+abaADOjclt8pk7SLq7bMmwx45BBE/Uxtc2/lGIV2tqUdGF8nnyQvtemk/WeZe234E1AOR+iP7+1e9Laqb7NCSETuzleg4e/RT+mWo9aQSFzRw3g4U4jU5jm4f+gE/2PcVV/yvrXiB2IMgWferTvUB1IPR2GDNtB+4nQciJGcOj03aDO+dZ9KdgBw4jXZpxVQXR2tqfBb2imx4zX5vztCcnh9Piou093fLlk+wk49d+3AVn/WLP1beed/2qH3Lod4D/FIKIFMnHbuXR6kpmIXyu1VIaQMyWtgdGE95AhStw1NqiHL5dFSmff1l/ehQfdnMLAHtTWJz/VeVSHUy62MpZvsgYt31m2sWvEqo8/9ZnWbCsXZCH57vWzmZ1ifs4+yn40waBdsMHvbFr/tGY8PhpOuagDIKTr+ek6Wu5xaPt4ckC9L8FAvMJuh5QW6k8ZEPH/VpV7eVC7kv6ibysBdwxq+vFi4Ib5AInxxm3UPR84QcJLSWKFiftMS6xZ0A+tefbPbqTxS82MHCWgbMMLspvHFuIQHVdYmaJHf26oeHh/PYilHKhPF8m5O76SnuCznKf7i21BwzVorKlqesrNA3leK1soTOWT0QD4iKjJWVqLmqgCrpSRGmyJx37696qcftwpXA1XrCqPKxNWa72nfk0wcgxG4K0xGRvWgGS/aD2LH0c775POnK1jK4fGaJdySxDY12nKjPToJS95G2fRT7HqDgMKhoOHFLeHJU0wlb/11HLBtnhPIn4HR/MhEK5sBf0UdnusoDQvyHSM8AG3TlXoq6WFPNumO9p0azGk5gWRfgb+wINANIdoAi+KhwjRkleGwVNO4E6lCfF0zl40LugWeGpYCdXn8zkLcBsBXQBXR9BAFB0VrCZyd1opvqfnr6M8TuyYLv8SVaC/lA8gAA=",
+   "services": [],
+   "scanned": "2026-12-31",
+   "cert": "118376802933020aec526bf36e3bf2aff10db0e27e801505e4fb60994e5cc9ee",
+   "added": "2026-12-31"
   }
  ],
  "made": "2026-12-31"
