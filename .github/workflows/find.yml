@@ -19,7 +19,7 @@ concurrency:
 jobs:
   find:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - name: Find
@@ -29,8 +29,9 @@ jobs:
           git fetch -q origin new-apps && git worktree add -q --detach ../found FETCH_HEAD || mkdir -p ../found
           python3 -I tools/find.py ../found
       - name: Save it
+        if: always()     # also what an incomplete search found
         run: |
-          cd ../found
+          cd ../found || exit 0
           [ -f new.txt ] || exit 0
           rm -rf .git && git init -q -b new-apps && git add new.txt seen.txt
           git -c user.name='build bot' -c user.email='build@users.noreply.github.com' commit -q -m 'Apps that were found'
