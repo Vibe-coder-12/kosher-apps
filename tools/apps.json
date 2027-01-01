@@ -6494,6 +6494,56 @@
    "url": "https://github.com/Tom-stack3/Maslul/releases/download/v1.3.3/Maslul-v1.3.3.apk",
    "repo": "Tom-stack3/Maslul",
    "file": "Maslul-v[\\d.]+\\.apk"
+  },
+  {
+   "id": "shul-gabbai",
+   "name": "Pocket Shul Gabbai",
+   "other": "גבאי כיס",
+   "maker": "office212",
+   "section": "Zmanim and Luach",
+   "kinds": [
+    "Minyanim and shuls",
+    "Zmanim"
+   ],
+   "about": "For the gabbai of a shul: zmanim, davening times, notices, and a private record of aliyos and pledges. Works without the internet.",
+   "more": [
+    "Zmanim for where you are, or any of 65,000 places",
+    "Davening times at a fixed hour, or that move with a zman",
+    "Shabbos screen: one still screen that stays on",
+    "Shows the times and notices on a television",
+    "Yahrzeits by the Hebrew date",
+    "Hebrew and English. Has no internet permission",
+    "Its developer worked out the zmanim; ask your rov which to follow"
+   ],
+   "package": "com.aistudio.pocketshulgabbai.kqrxwv",
+   "cert": "0c0486110f514d4b3abc4136f4a0702e75edcbeac91eb3e4374bafee7dbf2cf2",
+   "url": "https://github.com/office212/Gabbai_pocket/releases/download/v2.0.0/gabbai-pocket-v2.0.0-debug.apk",
+   "repo": "office212/Gabbai_pocket",
+   "file": "gabbai-pocket-v[\\d.]+-debug\\.apk"
+  },
+  {
+   "id": "qin-gallery",
+   "phones": [
+    "Qin F21"
+   ],
+   "name": "Gallery for Qin",
+   "maker": "stesweo",
+   "section": "Tools",
+   "kinds": [
+    "Files"
+   ],
+   "about": "Shows the photos and videos on your phone, and is used with the keys. Made for the Qin F21 Pro.",
+   "more": [
+    "Photos and folders, with screenshots and videos apart",
+    "Does not use the internet"
+   ],
+   "credit": "Built on Simplify my Gallery",
+   "keypad": true,
+   "package": "app.qingallery",
+   "cert": "d67d092a4dc5d8df716de2ec3b8a1c09fbfd007aaadd962fcd57f48603c494a6",
+   "url": "https://github.com/stesweo/gallery/releases/download/v2.0.7/Gallery-v2.0.7.apk",
+   "repo": "stesweo/gallery",
+   "file": "Gallery-v[\\d.]+\\.apk"
   }
  ]
 }
