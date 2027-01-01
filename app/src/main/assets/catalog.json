@@ -699,29 +699,9 @@
   {
    "id": "imrei-pi",
    "name": "Imrei Pi",
-   "other": "אמרי פי",
    "maker": "tp-yp",
    "section": "Siddur and Tehillim",
-   "kinds": [
-    "Siddurim"
-   ],
    "about": "A quick siddur for small screens and keypad phones. Opens at the tefillah for the time of day and shows what is special today. In Hebrew, works offline.",
-   "more": [
-    "Says what is added that day, and until when Kiddush Levana can be said",
-    "Scrolls automatically, at the speed you like",
-    "Can change the screen brightness while you daven",
-    "Shows Sefiras HaOmer and Selichos in their season"
-   ],
-   "keypad": true,
-   "released": "2026-12-31",
-   "news": [
-    "חזרה לאפליקציה באמצע תפילה: התפילה נשארת פתוחה (עד חצי שעה), והגלילה האוטומטית ממשיכה מאותו מקום. שמירת ערנות פועלת גם בזמן גלילה אוטומטית. אפשר לכבות בהגדרות < בזמן התפילה.",
-    "שמירת הקטע הנוכחי מסרגל התפילה וקפיצה אליו, גם מהתפריט הראשי.",
-    "כפתורים בכל תזכורת: פתיחת התפילה, נודניק וזמן אחר.",
-    "\"המשך מהמקום שעצרת\" עובד. צבע טקסט שנבחר לערכה הכהה לא מוצג יותר על הרקע הבהיר, ולהפך.",
-    "תודה ל־Zvi-Dorsz-Zion על התיקונים ועל שורת המצב ( 4, 5).",
-    "פרשיות התורה, ישעיה, איכה ואסתר עם טעמים: \"מקרא על פי המסורה\", דרך ספריית אוצריא (CC-BY-SA)."
-   ],
    "url": "https://github.com/tp-yp/Imrei-Pi/releases/download/v0.16.0/imrei-pi-0.16.0.apk",
    "package": "com.siduri.app",
    "code": 27,
@@ -752,7 +732,27 @@
    "icon": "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",
    "services": [],
    "scanned": "2027-01-01",
-   "cert": "9a8cbe548d2641732a715a78bf030716e894aaeb309cb76944994c1077b7343a"
+   "cert": "9a8cbe548d2641732a715a78bf030716e894aaeb309cb76944994c1077b7343a",
+   "other": "אמרי פי",
+   "kinds": [
+    "Siddurim"
+   ],
+   "more": [
+    "Says what is added that day, and until when Kiddush Levana can be said",
+    "Scrolls automatically, at the speed you like",
+    "Can change the screen brightness while you daven",
+    "Shows Sefiras HaOmer and Selichos in their season"
+   ],
+   "keypad": true,
+   "released": "2026-12-31",
+   "news": [
+    "חזרה לאפליקציה באמצע תפילה: התפילה נשארת פתוחה (עד חצי שעה), והגלילה האוטומטית ממשיכה מאותו מקום. שמירת ערנות פועלת גם בזמן גלילה אוטומטית. אפשר לכבות בהגדרות < בזמן התפילה.",
+    "שמירת הקטע הנוכחי מסרגל התפילה וקפיצה אליו, גם מהתפריט הראשי.",
+    "כפתורים בכל תזכורת: פתיחת התפילה, נודניק וזמן אחר.",
+    "\"המשך מהמקום שעצרת\" עובד. צבע טקסט שנבחר לערכה הכהה לא מוצג יותר על הרקע הבהיר, ולהפך.",
+    "תודה ל־Zvi-Dorsz-Zion על התיקונים ועל שורת המצב ( 4, 5).",
+    "פרשיות התורה, ישעיה, איכה ואסתר עם טעמים: \"מקרא על פי המסורה\", דרך ספריית אוצריא (CC-BY-SA)."
+   ]
   },
   {
    "id": "efrul-minyanim",
@@ -2705,32 +2705,9 @@
   {
    "id": "ner-leragli",
    "name": "Ner Leragli",
-   "other": "נר לרגלי",
    "maker": "Yair Daniel",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Seforim"
-   ],
    "about": "Reads the seforim of the Otzaria library, made for keypad phones: search, bookmarks and meforshim beside the text. In Hebrew. The seforim have to be downloaded separately.",
-   "more": [
-    "Choose which folders or seforim to search",
-    "Type the number of a perek to go there",
-    "Continues from where you left off"
-   ],
-   "credit": "Seforim from Otzaria",
-   "keypad": true,
-   "phones": [
-    "Qin 1s"
-   ],
-   "released": "2026-12-31",
-   "news": [
-    "אפליקציה לקריאה רציפה בספרי קודש, מתוך הטלפון ובלי אינטרנט. היא בנויה קודם כל למכשירי מקשים (מסך 240 על 320), ויש בה גם מסכים למגע. עובדת מאנדרואיד 4.4 ומעלה.",
-    "פירושים בהרבה יותר ספרים: המקש 3 (או נגיעה בקטע) מוצא עכשיו פירושים גם כשיש בשם הספר סוגריים, \"מסכת\" או מקף, למשל על \"משלי (כתאב אלתאג')\".",
-    "פירושים על כל התורה נפתחים בפסוק שקוראים.",
-    "הערות: בספרים שההערות שלהם בקובץ נפרד, המקש 3 פותח את ההערות של הקטע.",
-    "תיקון: בספרים שכל פסוק או הלכה בהם הוא כותרת, הפירוש נפתח בפרק הנכון.",
-    "דף אחרי דף: הספר מוצג בעמודים שלמים, והחצים מדפדפים. במגע מחליקים."
-   ],
    "url": "https://github.com/YairDaniel11/ner-leragli/releases/download/v1.1/ner-leragli.apk",
    "package": "il.ozerishi.seforim",
    "code": 42,
@@ -2755,7 +2732,30 @@
    "icon": "UklGRkoFAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSM4AAAABgFBbb9tMED4IgmAGNYMGQpnUTCJGCROJQadHm6//HhExAfIhm3YbTU+B/eynDfu8x2N0PhGcdRyOfqLoRwzS5URz0SHZT0Q9DcgnsqlLnY1rB5YT3QVt5US4NKkzcrTYibI14EQatQOrqWasrOasvHaiXUm89F7mlf/9920u8dJ7wkuqwSpqxspqB1ZTDaxQE+Nk0qjBKNAihVGRZqx8VrSJBptQ6c1skvSnYBJJRurKY1UZixIcokCGqzEwyEMxWWwpbII8o+aNqnzIAlZQOCBWBAAAsBYAnQEqYABgAD5RII9Fo6GhE5kF2DgFBLGWYBJADBAfgB+gH8A1QD8AP0A/gECAfgBa7yAwe8Sd0vh7iYZvbd+ZbzjPSB/oN9P9ADpSv9bW0q8D/K5yTddsef4DuVeKH1Jf+l9N//J84v0l+sXsl/8gw7C2dVuoDgyKShhWhcjq++BTr0HDVK0czJPA9puzQI04uOe6dc8qemYscp9agLNX/xeg8mmV98DXFXr+rmVSlOgeZXrfeUnObqhbwAD+Jr+GRu22XfeH4GBQyziuTRrn7Uv8ZCfkck6cNmuI8YNBYbU96Qzs4CFbVKdXDZu/6n3SV8fopnWy4gzP+/1c+BYQtTpRUsV94fPoMShCcZxuz+n/AapACUdCE9U1f2P6YzVgUla8t6uHlBgCG+fGg3Zj1olfhUUResLWV5KwEHQp/jxwTf4mPbaM8jtx7Nn7xP/4ziR//VIAn9r0MeI+Ze/Zf/gC+8H1W/Jf3UPmNlj/FX7e3ptcT1uiUO1/njAi4nAMZV/gO4YI6ynANTQIseQJ+wpF2ln8f8i2tNMCfLLHJG+aCuP79tP4WeOlNL03XbqXtP2RBe/Xy0yEu78x5Pj8VvyfJMGuY/DV7EimbfYJcAd5n4iS7GxC32vR9z3/FSm96y6hX2IQBPyn5G/Pl1ohqCZLoOiyJtEE1OpLoMlazCBvXwOZ/J8HJRDZVyrF2mlsWMnTI1pC+k7PeWPst8LkOJz6UPY7n4Tnhn1KHBlMV9X9Y5oKHK/+exLzKruUxhWlH7Emv6c94gq+aQveZnfe7meoJluwgbKKK2D1+yEBVg6ZL7r37EOohRd2rZHNII+przfgwAnIPlHQFmqg5e8DbKjv/XJYz8XmRhTuLIIH4PSruQZf64NOH9hd+HVOXwgtA1XcyiC1lfdQ9DPa2wJUukMa7GHfQb0bSCv8GUTO9PDMXJeF5ql84Vxn1ww9Nxhd17ynt7SAT/BK+7evyAMUgxNa0G6jn4hgu/Yj3qxFwF66mxh6IM3kAmCthmRY2DYRn9zkCFTIOpOq91scybXsL0sENd35CRuO8uzLZnuwVwRQHv/+4WEH3WZFntJNxlOGXo5lSFGKNd/XxTTsmhgfv/AaTuBC2hLhTxbbGssnD59Cnud7bBnOgIRk2cqxbDXJei8g4/ppp7XqS9l3beKWKjcU0vN3WNRNDRt//8sWSi5yGh2aQPsnE7Nos/2QbL0GIGebt/PLLKn2wCZMEsQZ5irAHZRyIObGytm1CpYOYMEC8iAco68IOcGGSQ2odi5f7ZaoITh6lN0N6nPBmu/Q/r6k2dycwncuINK8rOT5lpwQ6S/FOKIMbUDVS/8gnt039hh67Hjnj7/Kbtc44ZeEm1kjkRw7CsBLeCQK9E0W0v5NeA5hz/8IMoW9e3Ot5f05SlTwFHjfxv+P+VnQwwHpfMwyvO26brn5B8vd5utdaGWeRR3SNjYPJfDKDy1Je39lAAAA",
    "services": [],
    "scanned": "2027-01-01",
-   "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a"
+   "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a",
+   "other": "נר לרגלי",
+   "kinds": [
+    "Seforim"
+   ],
+   "more": [
+    "Choose which folders or seforim to search",
+    "Type the number of a perek to go there",
+    "Continues from where you left off"
+   ],
+   "credit": "Seforim from Otzaria",
+   "keypad": true,
+   "phones": [
+    "Qin 1s"
+   ],
+   "released": "2026-12-31",
+   "news": [
+    "אפליקציה לקריאה רציפה בספרי קודש, מתוך הטלפון ובלי אינטרנט. היא בנויה קודם כל למכשירי מקשים (מסך 240 על 320), ויש בה גם מסכים למגע. עובדת מאנדרואיד 4.4 ומעלה.",
+    "פירושים בהרבה יותר ספרים: המקש 3 (או נגיעה בקטע) מוצא עכשיו פירושים גם כשיש בשם הספר סוגריים, \"מסכת\" או מקף, למשל על \"משלי (כתאב אלתאג')\".",
+    "פירושים על כל התורה נפתחים בפסוק שקוראים.",
+    "הערות: בספרים שההערות שלהם בקובץ נפרד, המקש 3 פותח את ההערות של הקטע.",
+    "תיקון: בספרים שכל פסוק או הלכה בהם הוא כותרת, הפירוש נפתח בפרק הנכון.",
+    "דף אחרי דף: הספר מוצג בעמודים שלמים, והחצים מדפדפים. במגע מחליקים."
+   ]
   },
   {
    "id": "mishna-berura-qa",
@@ -2846,18 +2846,36 @@
   {
    "id": "shmirat-sedarim",
    "name": "Shmiras Sedarim",
+   "other": "שמירת סדרים",
    "maker": "Yair Daniel",
    "section": "Torah and Shiurim",
+   "kinds": [
+    "Keeping track of learning"
+   ],
    "about": "Records when you came to seder and when you left, and adds up the hours of the month for the kollel. In Hebrew, works offline.",
-   "url": "https://github.com/YairDaniel11/shmirat-sedarim-android/releases/download/v1.3/shmirat-sedarim.apk",
+   "more": [
+    "One button to mark when you arrive and leave",
+    "Correct any day, or fill in several days together",
+    "Hours, lateness and missed sedarim, sent as a message or an Excel file",
+    "Calculates what the kollel should pay"
+   ],
+   "keypad": true,
+   "released": "2027-01-01",
+   "news": [
+    "מחיקת סדר: עד עכשיו האפשרות נעלמה ברגע שנרשם בסדר משהו. מעכשיו אפשר למחוק כל סדר, גמיש או רגיל, גם אם יש בו רישומים.",
+    "אזהרה לפני המחיקה: מוצג כמה רישומים יימחקו יחד עם הסדר.",
+    "ביטול: אם מחקת בטעות, אפשר להחזיר את הסדר ואת הרישומים שלו בתפריט של ההגדרות, כל עוד האפליקציה פתוחה.",
+    "בהגדרות, בוחרים את הסדר, ובתחתית המסך \"מחיקת הסדר\". מי שרוצה לשמור את הרישומים בוחר \"הפסקת הסדר\"."
+   ],
+   "url": "https://github.com/YairDaniel11/shmirat-sedarim-android/releases/download/v1.4/shmirat-sedarim.apk",
    "package": "il.ozerishi.sedarim",
-   "code": 36,
-   "version": "1.3",
+   "code": 41,
+   "version": "1.4",
    "min": 19,
    "target": 36,
    "abis": [],
-   "size": 265343,
-   "sha256": "650317feeb73d535e8c0ed5a8dd7d630937e845f014157776cfa002fd91e1d37",
+   "size": 265653,
+   "sha256": "234da8b327297027ef487fb3269ceb2fcdb48ae21e39a2ef89fb1485163a0f52",
    "permissions": [
     "POST_NOTIFICATIONS",
     "READ_EXTERNAL_STORAGE",
@@ -2872,28 +2890,8 @@
    "features": [],
    "icon": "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",
    "services": [],
-   "scanned": "2026-12-30",
-   "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a",
-   "other": "שמירת סדרים",
-   "kinds": [
-    "Keeping track of learning"
-   ],
-   "more": [
-    "One button to mark when you arrive and leave",
-    "Correct any day, or fill in several days together",
-    "Hours, lateness and missed sedarim, sent as a message or an Excel file",
-    "Calculates what the kollel should pay"
-   ],
-   "keypad": true,
-   "released": "2026-12-28",
-   "news": [
-    "סדר גמיש: לסדר ג', ללימוד של שישי ושבת, ולכל סדר שלומדים בו מתי שרוצים. נספר זמן הלימוד עצמו, ואין בו איחורים.",
-    "רישום: \"התחלתי\" ו\"סיימתי\", גם כמה פעמים ביום, או רק כמה זמן למדת. כך רושמים אחרי צאת השבת את מה שלמדת בשבת.",
-    "יעד, למי שרוצה: ליום או לשבוע. בשבוע שיש בו חג היעד קטן בהתאם.",
-    "תזכורת: ב-21:30, אם עוד לא נרשם לימוד. אפשר לשנות את השעה או לכבות. אין תזכורות בשבת ובחג.",
-    "סיכום וצפי תשלום: מציגים גם זמן שחסר ליעד.",
-    "עוזר אישי 1.5 רושם גם זמן לימוד בלי שעות, למשל \"למדתי שעתיים סדר ג'\"."
-   ]
+   "scanned": "2027-01-01",
+   "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a"
   },
   {
    "id": "rav-tzadok",
@@ -3626,18 +3624,35 @@
   {
    "id": "niggun",
    "name": "Niggun",
+   "other": "ניגון",
    "maker": "sh774",
    "section": "Music",
+   "kinds": [
+    "Choose your own songs"
+   ],
    "about": "Streams a selection of Jewish music. No adverts.",
-   "url": "https://github.com/adminsh774/niggun-android/releases/download/v2026.12.30.3/Niggun-2026.12.30.3.apk",
+   "more": [
+    "Over 2,000 singers",
+    "A Kol Isha filter, which you have to turn on in the settings",
+    "Shuffle, repeat and a sleep timer",
+    "An account is only needed to keep songs on several devices"
+   ],
+   "notes": [
+    "Turn on its Kol Isha filter in the settings"
+   ],
+   "released": "2027-01-01",
+   "news": [
+    "Home, albums and search load faster and use less data behind the scenes. Everything else works as before."
+   ],
+   "url": "https://github.com/adminsh774/niggun-android/releases/download/v2027.01.01/Niggun-2027.01.01.apk",
    "package": "uk.sh774.niggun",
-   "code": 26123003,
-   "version": "2026.12.30.3",
+   "code": 27010100,
+   "version": "2027.01.01",
    "min": 24,
    "target": 34,
    "abis": [],
-   "size": 2147775,
-   "sha256": "02cd684afc922cadfeb878c32754a8ed253d56c396f32b53e5fa09e0921dff43",
+   "size": 2147783,
+   "sha256": "4f2acca6ac84bbc0d9b7fcd9085ea36acb9aa7107990b63e19d72d2128f36971",
    "permissions": [
     "ACCESS_COARSE_LOCATION",
     "ACCESS_FINE_LOCATION",
@@ -3653,25 +3668,8 @@
    "features": [],
    "icon": "UklGRiwDAABXRUJQVlA4ICADAABQEQCdASpgAGAAPlEmkEUjoiGWOkwwOAUEsROAMEFWqKGe+UhaNGY29HmO/WnJWvQA6VfycmZcG2fla+eCkPJg3oW1yuGSloO8ADHbsahT51g1qcjk2wyMOYeEvIg0OotRQ55o/RfzTVZ9TXHPZgCC3+sFIoauSmcFcmUeE868ejFixafIKEk3uH4plKB9XZlXvAAA/u2v24Nsf+5wP/cHH/uDj54gv71SVZSiRvFjX+WPKvrDZpxBVaU1ZjEPcyPNyl77XBkMO2KIe6EDpPl5g5+UhlnK1Ab9sCHqs+SvvNqUn2TL9sTCvhNNSGGwlAiUANDaTHao4uCzVwL/F35tP1f9BrQEEF/mnyO2SrRHkwfodvE7JxT++r8IWNO1TmhguZZkUAkfrnMOycZQliw0M9qwexZY3ooZ+XubiJ9wwfF5YHSXEZ8tgYsMPOqLjkH8htbQCjMJAyJfhoeUL76LP2Jtn/A8YjjzZ/Yow6DnbDWPWo97hvVPX11DMJuAXN4E/lPseS33I/49b9/8m6XXVrl3y1aetZLTL4awbuUa9COVemi1gDQf4edC5z/siMYo7NIHm+wGXgIjUPPV7WGg+OecbzvLGJ+ggpU6o0zWkqg17kRhO3UyxFpZbXEXQchYGTmDrmURt5dppnsa8Nb0WEKAiU6OXnziMopSG9GiqaTEBLQHHAAVGJpN2HN/n/9wt/HsXoADvbsgSO4J17v22AQTYCU4ehrS1jE7X1jrnSf3UykUR+rC9Db9CnTy2V2bdl4cynRWaXol32gn9IrVza/uCr9reoL+9Nfg7TYZX+xtZeY45vdEbDrG5P2K7iazQQQQOV/H+I4MJOo+IbfXc9oZPdF7nERZ+N9otjZqb+W+FmYoewSVMuSkFiNGbQBdjXa9B8RS7Vk1f0kPaj8db8/7hBl0M1VOqY38yEE3ht2CRT8kP1ed5i39xs/255/05KkDiBJuPMsG47/kk0Zam1NomG2te9IrJtKwvqCOrAsLSdI+sEyU2xTbWQBcIF9vDlWH8tt95RSERvXB0pZSEUVE6AiYR0SCO8I1sAAAAA==",
    "services": [],
-   "scanned": "2026-12-30",
-   "cert": "814af59346c515a705820d097cfc1061d0008a0e5f3b9784621ac984e6ceb0f9",
-   "other": "ניגון",
-   "kinds": [
-    "Choose your own songs"
-   ],
-   "more": [
-    "Over 2,000 singers",
-    "A Kol Isha filter, which you have to turn on in the settings",
-    "Shuffle, repeat and a sleep timer",
-    "An account is only needed to keep songs on several devices"
-   ],
-   "notes": [
-    "Turn on its Kol Isha filter in the settings"
-   ],
-   "released": "2026-12-30",
-   "news": [
-    "Song playback follows the streaming order set by the Niggun team, with the same fallbacks as before; For you keeps its songs for the day."
-   ]
+   "scanned": "2027-01-01",
+   "cert": "814af59346c515a705820d097cfc1061d0008a0e5f3b9784621ac984e6ceb0f9"
   },
   {
    "id": "yiddish24",
@@ -5215,15 +5213,16 @@
     "Also works with a touch screen"
    ],
    "keypad": true,
+   "released": "2026-12-31",
    "url": "https://github.com/bachur205-glitch/hebrew-calendar/releases/download/latest/HebrewCalendar.apk",
    "package": "com.example.hebrewcalendar",
-   "code": 1,
-   "version": "1.0",
+   "code": 6,
+   "version": "1.5",
    "min": 21,
    "target": 34,
    "abis": [],
-   "size": 58476,
-   "sha256": "77c178682d24151947e96fd1b4d31ac99b33e119c00cfb23553bbc88504a0582",
+   "size": 174769,
+   "sha256": "171498674663bb482770249de8d5c38371d38d102e33536fb4d67eb4831f38b3",
    "permissions": [
     "POST_NOTIFICATIONS",
     "RECEIVE_BOOT_COMPLETED",
@@ -5233,9 +5232,8 @@
    "features": [],
    "icon": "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",
    "services": [],
-   "scanned": "2026-12-30",
-   "cert": "748ce849c0c3ae7d14c4bd672d24ceb0305e4d997d84a6ec0026792a0f66db52",
-   "released": "2026-12-16"
+   "scanned": "2027-01-01",
+   "cert": "abcea2c961d3703804bc7c22b3dbf5e5bbee58676ae13acfc863b9e9d44ffd09"
   },
   {
    "id": "zmanimgo",
@@ -5785,13 +5783,29 @@
   {
    "id": "tefilas-haderech-car",
    "name": "Tefillas Haderech for the Car",
+   "other": "תפילת הדרך",
    "maker": "as0583210-blip",
    "section": "Maps and Travel",
+   "kinds": [
+    "Brochos and the Omer",
+    "Maps and journeys"
+   ],
    "about": "Reminds you to say Tefillas Haderech when you drive out of town. For Android screens in cars. In Hebrew.",
-   "url": "https://github.com/as0583210-blip/derech/releases/download/v0.19/derech.apk",
+   "more": [
+    "Shows the words on the screen",
+    "Tells you of zmanim that come up while you drive"
+   ],
+   "notes": [
+    "Follows your location while you drive, and appears on top of other apps"
+   ],
+   "released": "2027-01-01",
+   "news": [
+    "גרסה 0.20: העוצמה שנבחרה להקראה פועלת גם בכפתורי הדוגמה, ומשתנה מיד כשבוחרים אחרת בזמן השמעה. במערכת שלא מאפשרת להנמיך, ההקלטה עצמה מונמכת. עוצמה ששינו ביד באמצע ההקראה נשארת."
+   ],
+   "url": "https://github.com/as0583210-blip/derech/releases/download/v0.20/derech.apk",
    "package": "com.derech.poc",
-   "code": 19,
-   "version": "0.19",
+   "code": 20,
+   "version": "0.20",
    "min": 29,
    "target": 35,
    "abis": [
@@ -5801,7 +5815,7 @@
     "x86_64"
    ],
    "size": 11301078,
-   "sha256": "ebec01feefd4e9cda3580c74f501c2ed6d0ac87d26de3e33b9f57d8808f94f66",
+   "sha256": "b2e994c75795fd9f34e770cd321fbe44faad622e997d966ab1fe8905aa12fbf4",
    "permissions": [
     "ACCESS_BACKGROUND_LOCATION",
     "ACCESS_COARSE_LOCATION",
@@ -5822,29 +5836,8 @@
     "accessibility",
     "notification-listener"
    ],
-   "scanned": "2026-12-31",
-   "cert": "73f4b0ebea83dd0159b0b8b78141d2eb40317a91b00149fb3bbcd328b4c481ce",
-   "other": "תפילת הדרך",
-   "kinds": [
-    "Brochos and the Omer",
-    "Maps and journeys"
-   ],
-   "more": [
-    "Shows the words on the screen",
-    "Tells you of zmanim that come up while you drive"
-   ],
-   "notes": [
-    "Follows your location while you drive, and appears on top of other apps"
-   ],
-   "released": "2026-12-31",
-   "news": [
-    "הקראה חדשה וברורה לתפילת הדרך, בשלושה קולות לבחירה, לכל אחד מהנוסחים.",
-    "הטקסט מתקדם יחד עם הקול, שורה אחר שורה.",
-    "אפשר להוסיף נוסח אישי, עם הקלטה או בלי, ולתקן את הסנכרון בנגיעות.",
-    "מסך ההגדרות מסודר מחדש לפי נושאים, ונוח יותר לקריאה.",
-    "התראות הזמנים אומרות בקול מה הזמן (אפשר לכבות), והבועה נשארת 20 שניות.",
-    "בקריאת שמע ובתפילה אפשר לסמן את שתי השיטות יחד, גר\"א ומג\"א."
-   ]
+   "scanned": "2027-01-01",
+   "cert": "73f4b0ebea83dd0159b0b8b78141d2eb40317a91b00149fb3bbcd328b4c481ce"
   },
   {
    "id": "soferbooks",
@@ -8290,15 +8283,15 @@
     "Its learning links open in a browser, if the phone has one"
    ],
    "released": "2027-01-01",
-   "url": "https://github.com/joka-7/AzKavanu/releases/download/android-1.0.135/AzKavanu.apk",
+   "url": "https://github.com/joka-7/AzKavanu/releases/download/android-1.0.136/AzKavanu.apk",
    "package": "app.kavanu",
-   "code": 135,
-   "version": "1.0.135",
+   "code": 136,
+   "version": "1.0.136",
    "min": 24,
    "target": 36,
    "abis": [],
    "size": 9738013,
-   "sha256": "d39832484d2811d558dc348b2a3eaaf0f5fda5d5438554d5a5252d7cf381d4a2",
+   "sha256": "da135f1cd28b82dab62bbaf908d58f388b6a239c11f288f45480e0b61d934bf0",
    "permissions": [
     "ACCESS_ADSERVICES_AD_ID",
     "ACCESS_ADSERVICES_ATTRIBUTION",
@@ -13961,13 +13954,28 @@
   {
    "id": "budget-manager",
    "name": "Budget Manager",
-   "other": "ניהול תקציב",
    "maker": "avicp2023",
    "section": "Tools",
+   "about": "Keeps track of what you earn and spend, with a budget for each kind of expense. In Hebrew. No internet and no permissions.",
+   "url": "https://github.com/avicp2023/budget-manager/releases/download/v2.9.3/nihul-taktziv-v2.9.3.apk",
+   "package": "com.avicp2023.budgetmanager",
+   "code": 75,
+   "version": "2.9.3",
+   "min": 26,
+   "target": 35,
+   "abis": [],
+   "size": 194516,
+   "sha256": "89107b5909cd394a651c138333c04338af588ea76e3e27caad37daf93d3787a5",
+   "permissions": [],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2027-01-01",
+   "cert": "3e0bfd3b5f86bda6292f9381ef59a1e43cfe81d35653537e88591c90c202598e",
+   "other": "ניהול תקציב",
    "kinds": [
     "Money and maaser"
    ],
-   "about": "Keeps track of what you earn and spend, with a budget for each kind of expense. In Hebrew. No internet and no permissions.",
    "more": [
     "Regular payments",
     "Your month can begin on any day",
@@ -13983,22 +13991,7 @@
     "בראש המסך מופיעים מספר החיובים שטרם נרשמו, הסכום המצטבר ומועד החיוב האחרון ברשימה.",
     "בהוראה עם תאריך סיום מוצגים כל המועדים שנותרו עד תאריך הסיום. בהוראה ללא תאריך סיום מוצגים 12 החודשים הקרובים.",
     "הוראה מושהית או שהסתיימה אינה מוצגת כאילו היא צפויה לחייב."
-   ],
-   "url": "https://github.com/avicp2023/budget-manager/releases/download/v2.9.3/nihul-taktziv-v2.9.3.apk",
-   "package": "com.avicp2023.budgetmanager",
-   "code": 75,
-   "version": "2.9.3",
-   "min": 26,
-   "target": 35,
-   "abis": [],
-   "size": 194516,
-   "sha256": "89107b5909cd394a651c138333c04338af588ea76e3e27caad37daf93d3787a5",
-   "permissions": [],
-   "features": [],
-   "icon": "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",
-   "services": [],
-   "scanned": "2027-01-01",
-   "cert": "3e0bfd3b5f86bda6292f9381ef59a1e43cfe81d35653537e88591c90c202598e"
+   ]
   },
   {
    "id": "maslul",
