@@ -14057,27 +14057,9 @@
   {
    "id": "shul-gabbai",
    "name": "Pocket Shul Gabbai",
-   "other": "גבאי כיס",
    "maker": "office212",
    "section": "Zmanim and Luach",
-   "kinds": [
-    "Minyanim and shuls",
-    "Zmanim"
-   ],
    "about": "For the gabbai of a shul: zmanim, davening times, notices, and a private record of aliyos and pledges. Works without the internet.",
-   "more": [
-    "Zmanim for where you are, or any of 65,000 places",
-    "Davening times at a fixed hour, or that move with a zman",
-    "Shabbos screen: one still screen that stays on",
-    "Shows the times and notices on a television",
-    "Yahrzeits by the Hebrew date",
-    "Hebrew and English. Has no internet permission",
-    "Its developer worked out the zmanim; ask your rov which to follow"
-   ],
-   "released": "2027-01-01",
-   "news": [
-    "Rebuild Pocket Shul Gabbai: exact times anywhere, personal designs, Shabbat Mode, TV, widgets and a safe ledger"
-   ],
    "url": "https://github.com/office212/Gabbai_pocket/releases/download/v2.0.0/gabbai-pocket-v2.0.0-debug.apk",
    "package": "com.aistudio.pocketshulgabbai.kqrxwv",
    "code": 20000,
@@ -14103,6 +14085,24 @@
    "services": [],
    "scanned": "2027-01-01",
    "cert": "0c0486110f514d4b3abc4136f4a0702e75edcbeac91eb3e4374bafee7dbf2cf2",
+   "other": "גבאי כיס",
+   "kinds": [
+    "Minyanim and shuls",
+    "Zmanim"
+   ],
+   "more": [
+    "Zmanim for where you are, or any of 65,000 places",
+    "Davening times at a fixed hour, or that move with a zman",
+    "Shabbos screen: one still screen that stays on",
+    "Shows the times and notices on a television",
+    "Yahrzeits by the Hebrew date",
+    "Hebrew and English. Has no internet permission",
+    "Its developer worked out the zmanim; ask your rov which to follow"
+   ],
+   "released": "2027-01-01",
+   "news": [
+    "Rebuild Pocket Shul Gabbai: exact times anywhere, personal designs, Shabbat Mode, TV, widgets and a safe ledger"
+   ],
    "added": "2027-01-01"
   },
   {
@@ -14110,23 +14110,7 @@
    "name": "Gallery for Qin",
    "maker": "stesweo",
    "section": "Tools",
-   "kinds": [
-    "Files"
-   ],
    "about": "Shows the photos and videos on your phone, and is used with the keys. Made for the Qin F21 Pro.",
-   "more": [
-    "Photos and folders, with screenshots and videos apart",
-    "Does not use the internet"
-   ],
-   "credit": "Built on Simplify my Gallery",
-   "keypad": true,
-   "phones": [
-    "Qin F21"
-   ],
-   "released": "2027-01-01",
-   "news": [
-    "Build 7 from 00aa67a."
-   ],
    "url": "https://github.com/stesweo/gallery/releases/download/v2.0.7/Gallery-v2.0.7.apk",
    "package": "app.qingallery",
    "code": 7,
@@ -14159,6 +14143,117 @@
    "services": [],
    "scanned": "2027-01-01",
    "cert": "d67d092a4dc5d8df716de2ec3b8a1c09fbfd007aaadd962fcd57f48603c494a6",
+   "kinds": [
+    "Files"
+   ],
+   "more": [
+    "Photos and folders, with screenshots and videos apart",
+    "Does not use the internet"
+   ],
+   "credit": "Built on Simplify my Gallery",
+   "keypad": true,
+   "phones": [
+    "Qin F21"
+   ],
+   "released": "2027-01-01",
+   "news": [
+    "Build 7 from 00aa67a."
+   ],
+   "added": "2027-01-01"
+  },
+  {
+   "id": "dafdaf",
+   "name": "Dafdaf",
+   "other": "דפדף",
+   "maker": "Itzko",
+   "section": "Torah and Shiurim",
+   "kinds": [
+    "Keeping track of learning"
+   ],
+   "about": "Keeps track of your learning through all of Shas, daf by daf, in tables. In Hebrew. Works offline.",
+   "more": [
+    "How many times each daf was learnt, and when",
+    "Notes on a daf",
+    "A goal, and reminders that are quiet on Shabbos and Yom Tov",
+    "Daf Yomi, and summaries of the week and the Hebrew month",
+    "Backup and restore",
+    "Gets its newer versions by itself, from its developer's page"
+   ],
+   "released": "2026-12-31",
+   "news": [
+    "הגרסה הראשונה של דפדף: כל 40 המסכתות ו-2,711 הדפים בטבלאות",
+    "סימון כמה פעמים למדתי כל דף, והכחול מעמיק בכל חזרה",
+    "מקום להערות ולנקודות לעיון בכל דף, עם חיפוש",
+    "הודעה ברבע, בחצי ובשלושה רבעים של מסכת, ומסך סיום לשיתוף",
+    "יעד אישי ומתי מסיימים, ותזכורת בשעה שבוחרים",
+    "הדף היומי, סיכום שבועי וסיכום של כל חודש עברי"
+   ],
+   "url": "https://github.com/luach-sport/dafdaf/releases/download/v1.0-build1/dafdaf.apk",
+   "package": "com.luachsport.dafdaf",
+   "code": 1,
+   "version": "1.0",
+   "min": 23,
+   "target": 34,
+   "abis": [],
+   "size": 4643949,
+   "sha256": "47aa508e79739fc307d9832b15196780c9ca9b16a3f05bacb4223818f717117f",
+   "permissions": [
+    "ACCESS_NETWORK_STATE",
+    "FOREGROUND_SERVICE",
+    "INTERNET",
+    "POST_NOTIFICATIONS",
+    "RECEIVE_BOOT_COMPLETED",
+    "SCHEDULE_EXACT_ALARM",
+    "VIBRATE",
+    "WAKE_LOCK"
+   ],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2027-01-01",
+   "cert": "bcce2deb00fb4b34dbbaab1b3f7316b931f5f4592b1adc0bc77fe824c94989d9",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "daily-sicha-flip",
+   "name": "Daily Sicha for TCL Flip 2",
+   "other": "השיחה היומית",
+   "maker": "shlomo1383",
+   "section": "Torah and Shiurim",
+   "kinds": [
+    "Shiurim"
+   ],
+   "about": "The Daily Sicha of the Lubavitcher Rebbe, to hear and to read, made for the TCL Flip 2.",
+   "more": [
+    "Shows the website The Daily Sicha, and opens no other",
+    "Follows the words while the sicha plays, and goes on where you stopped",
+    "Needs the internet"
+   ],
+   "keypad": true,
+   "phones": [
+    "TCL Flip 2"
+   ],
+   "released": "2026-12-31",
+   "news": [
+    "The page now follows the highlighted words and keeps them in the center while the audio plays. The screen stays on during playback."
+   ],
+   "url": "https://github.com/shlomo1383/sicha-yomis-for-tcl-flip-2/releases/download/v1.1/sicha-yomis-v1.1.apk",
+   "package": "com.kosherflip.sichayomis",
+   "code": 2,
+   "version": "1.1",
+   "min": 30,
+   "target": 36,
+   "abis": [],
+   "size": 35284,
+   "sha256": "a1a48cc69a3ce5005fdf83f712592bc46fd8f0cc8642bb3cee0d2c7978072478",
+   "permissions": [
+    "INTERNET"
+   ],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2027-01-01",
+   "cert": "7eac29b280a8b29d5c4dadc75a2cd6a76f2b53b1ab49673b0a9ca8f461409b03",
    "added": "2027-01-01"
   }
  ],
