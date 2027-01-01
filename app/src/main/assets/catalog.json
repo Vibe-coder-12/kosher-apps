@@ -13162,19 +13162,32 @@
   {
    "id": "saslow-luach",
    "name": "Luach and Planner",
+   "other": "לוח",
    "maker": "yaakovsaslow",
    "section": "Zmanim and Luach",
+   "kinds": [
+    "Hebrew calendars",
+    "Zmanim"
+   ],
    "about": "A Hebrew and English calendar with zmanim, the parsha, a planner, and reminders before Shabbos and Yom Tov.",
-   "url": "https://github.com/yaakovsaslow/luach/releases/download/build-9/Luach.apk",
+   "more": [
+    "Zmanim by city, by American zip code or by where you are",
+    "Reminders by the Hebrew or English date, each week, month or year",
+    "A list of what to do before Shabbos and Yom Tov"
+   ],
+   "released": "2027-01-01",
+   "url": "https://github.com/yaakovsaslow/luach/releases/download/build-33/Luach.apk",
    "package": "com.luach.app",
-   "code": 9,
+   "code": 33,
    "version": "1.0",
    "min": 26,
    "target": 34,
    "abis": [],
-   "size": 704442,
-   "sha256": "9b0907da8e21fa240df9269f4bf01356d1d3e24d37fdf83c42148d2a81290519",
+   "size": 739877,
+   "sha256": "55fa8385a99b89e23c03933ec9ed864de33cef1fd4e261b5df45b0ec9a41c65c",
    "permissions": [
+    "ACCESS_COARSE_LOCATION",
+    "ACCESS_FINE_LOCATION",
     "INTERNET",
     "POST_NOTIFICATIONS",
     "RECEIVE_BOOT_COMPLETED",
@@ -13183,21 +13196,10 @@
     "VIBRATE"
    ],
    "features": [],
-   "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAIAAABt+uBvAAAABmJLR0QA/wD/AP+gvaeTAAAD5klEQVR4nO2ayWsTURzH52WaZmkam7QudNPaRWnFtZa6HEQFRVCxKN5E9OJVPPgvKP4FglTwrgjiQa3eXLCg1Gqr1FqDCxWr6RKbpE0yHurSpjP5jjPvVYXv5xTezHxn5pP3e282UXX2qkas8fztA/jXoSAABQEoCEBBAAoCUBCAggAUBKAgAAUBKAhAQQAKAlAQgIIAFASgIAAFASgIsBCCWmr9Xl3IzfTqoqXWLzfTFOWCgj7P6QPlR7aF5cYe3b7ozMHyEr/y41e+g+M7y6Ih/VD7orqlXlmZtYu9B9tKy0r0YzvKZGVaoVZQU6Vv19qQpmm6Rzu5OyIr9tTeqK4LTdN2rws1VhbLijVFraDDW8Pi5+DTXONvrpEwaqxZ7l9d5Zv5LYTW0S65ePNQKKi63Luxfo6Rji2l7mM72ueEtDUGayqkFe98FAravznsEXMmrw11gcpokZvM6nLv+rrA7BYhtH2tErxboUqQEFprQ35BCaG1NgTdxG5uDMxvbGsICMlXEb9RJWjlsuJISJ/fvqne1TC0qd5EUCSkr1iiqspUCVpV6TNtX13lc/xvC6E1WcxZv4Zt6agSFC01T/YWiZDTq7twUC+yuCKPlroa2gqgSlCkxKS+fiwyKz17mZZH6zgTokpQJmtZSJms4TAzY7lo2mkmRJWgrwnLs/k6kXOW+aVA5njWWSZElaDhUfOTGf2WS007FJScMsYnzbe12p17VAl6MpjMmp1L98Ckm9ju1yabZ7PG06Gkm9gCqBI0kcw9j6Xmtz946UrQg36TzXti6UTSYa+EKLzVuPZoPK/lzaep3ljaTWbP2/Tg8FRe443u/B1JRKGg3ljq8cDvnm8YWmdXPGe4mm5yhtF5Jz4749GryZ4hk64qC7WPOy7fjf/q/F09ib53rrrPDP0f0nefJWZ+TyRzl++Nus8sgFpBn0Yz566NTGeMvnepS11xWbEXb8d7Y6ls1rhwfeTzmKr5awaxAF/atzUG+t5LHkdDAU9ztW92CStC1S3MbFScRiKZWwA7Gt+LQSgIILnEttUvPrunxc6aI4n0iSsPbcZ2HttSEbL1xOf8rRf3Bz/bjLWDZEGRYPHG2qidNYfH/2AEWVtdtixs8izR9ADsx9qBJQagIAAFASgIQEEACgJQEICCABQEoCAABQEoCEBBAAoCUBCAggAUBKAgAAUBKAhAQQAKAlAQgIIAFASgIIDkV88fx5I3ez/YWTM+mf+pYQG6+odtvlP+OCb5m5iF+IDqv4YlBqAgAAUBKAhAQQAKAlAQgIIAFASgIAAFASgIQEEACgJQEICCABQEoCAABQEoCPAdKV7nNfK2LbMAAAAASUVORK5CYII=",
+   "icon": "UklGRkIFAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSO4AAAABgBvbturmiCHWU4yVmN0AOxf1Y84EjTAr4hIoN37mf1KPI2ICYLlQbU4PX7Kvv/bTZiUPZ8P3XZlm5y7kwMVGpro6s5N8l+m+JiylJzLhkbCQXsmUV8IkOZFJj+JG7zLtZ4MzmfglgPCG2TIEPMjUb4AetzYKMncpWyUnF5vs6jN24z277Se7D/nf/39/frL72LPbztiNG+xqFXbFvMRNyqDLrQXccbsCQitm8xCAU2ZH0L/yeoRhYsSqHzeCWHFapmAuhoz6AlYTz3we47B5suQyP4L90G1bYiG1roNwNlusT/af/vrcjevFDCwDVlA4IC4EAABwFwCdASpgAGAAPlEijUQjoiEhMPQ5aHAKCUAYOI/weRHPVhtn/Mb+wHq7+kr/C+lB1GfoAdK/XhX3vha8oN9w/Jf8jucHXq3u7iv8t/zekYf3bUx/6L038/n097Bv8m/rX+84Cv9ZjPuCM8Qg5ahcUP+iPuaHJl+PbhM6rHvDKTA9M7IXGT+yAV04w4eoE9QdxJ3WG7vaeRPzak1U8+Pp09yixRpljdO+03B5y7kwPk5gPRK4AbUdLwmthJKr0CUS+YAAAP76YXB7Nnsyr3sVDd4r97fmtxnagNy8nXPKnlPvpU3zdANhLWKjR4T2itYeMWgmlhPozf8xjb9qYMaIxpBRjMT5F1fHzupyGM75bDJvyJ8vAop4v5Z/H8jXN+fsKxQ0d5kbRJrjJoy7Aw6ywzSUP+UBrhG6sjeIytYD47LMoCxVON9yyWdUbgel4HAss43/Zd1LwxLssJ0GW9HzS3P3clkX/u0rPNBEWwTP3MkH9SYEzYU9KCR7DNb6I5O4A1+uDJ5z/yf75AAOfrJtT/MU+BPu92AEys+6KnNzO/dhECGwslQJ8lnkfny8THR6LjbZGbUK3DU7zlkrggjm6GtcnJpw3GEddGqPMepmXiPWYeEJqJGC2VQgkrNbHXQKwFamfYyIeB/o4xf841iunO91FZE8nngNoOuDxNNft2u4Pve6HlBGrM2kTIWa3N+/ALoJP5IWHD3f8G/2WcvVZoU56zirdGkRB631eP9q/tZqyZWEkDir7qKcHeJ8kA8zUHusEkFmpXtqEbVdniuF8dOnezxzH9+Bwfpl//qMOX/T0ej5gKnq2cwaAisnT1yqTsbG1S7nRljvYEVtdNJfAEzOnfSN/l+25wx/6wD3z5o7OohQBVxBUP7VW6j2DS0//sSdFV0TGLPGAi9yN0Mm0fKwV8CTGrW0Pt6XjsihZqVDdxYal8MzFZ1B6opY46Sv7g7BBDRfwEz7xQS/tvLLoTHTtEjmxi+u+582Z+/AXMnDf6O3BPLBWwBZuvLcgXnXKXbw9ZlSgeT0jL4KeusIhg5u+r45Y/nCeY5yHDjuW9I9s920nPfi1igCo/ntkKso/czgvNVZQ3i8Bt3peuQLcK6YQjQQ3p8h2/ZYZ3ZvFeqFwW+qmdOIGPKhM1s/oU2/V1HchDGPsIbwkrkx/TW64T+9aoLd624+TqYvitz4CwIvTFxxpFJw/E/L4Le0uWIxZ19Zh/lHXJj2NAjyAOjkKmzO6JPPSJxatMRBMwZqPuIdrevw25JLUybgKblAHSoQq1ytZczyg5XqTmqHKxkfBLrNdvbC522lNQAWfuIJ+fEE42dbtuVdKTVeEMw3UiDhb15JQm1cEI4Ik4FsZ3y5g+MgKYMtFlrQriJhw0ZGkLCdrSM2HukFod52xnuv/nAHsX97BmZRcO9wgAAAAA==",
    "services": [],
-   "scanned": "2026-12-31",
-   "cert": "0a3711e2ba11db265e1fadadd85b244ac532436c4e0b535f2b8831158043ca09",
-   "other": "לוח",
-   "kinds": [
-    "Hebrew calendars",
-    "Zmanim"
-   ],
-   "more": [
-    "Zmanim by city, by American zip code or by where you are",
-    "Reminders by the Hebrew or English date, each week, month or year",
-    "A list of what to do before Shabbos and Yom Tov"
-   ],
-   "released": "2026-12-31"
+   "scanned": "2027-01-01",
+   "cert": "0a3711e2ba11db265e1fadadd85b244ac532436c4e0b535f2b8831158043ca09"
   },
   {
    "id": "flipcal2",
@@ -14164,30 +14166,9 @@
   {
    "id": "dafdaf",
    "name": "Dafdaf",
-   "other": "דפדף",
    "maker": "Itzko",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Keeping track of learning"
-   ],
    "about": "Keeps track of your learning through all of Shas, daf by daf, in tables. In Hebrew. Works offline.",
-   "more": [
-    "How many times each daf was learnt, and when",
-    "Notes on a daf",
-    "A goal, and reminders that are quiet on Shabbos and Yom Tov",
-    "Daf Yomi, and summaries of the week and the Hebrew month",
-    "Backup and restore",
-    "Gets its newer versions by itself, from its developer's page"
-   ],
-   "released": "2026-12-31",
-   "news": [
-    "הגרסה הראשונה של דפדף: כל 40 המסכתות ו-2,711 הדפים בטבלאות",
-    "סימון כמה פעמים למדתי כל דף, והכחול מעמיק בכל חזרה",
-    "מקום להערות ולנקודות לעיון בכל דף, עם חיפוש",
-    "הודעה ברבע, בחצי ובשלושה רבעים של מסכת, ומסך סיום לשיתוף",
-    "יעד אישי ומתי מסיימים, ותזכורת בשעה שבוחרים",
-    "הדף היומי, סיכום שבועי וסיכום של כל חודש עברי"
-   ],
    "url": "https://github.com/luach-sport/dafdaf/releases/download/v1.0-build1/dafdaf.apk",
    "package": "com.luachsport.dafdaf",
    "code": 1,
@@ -14212,31 +14193,35 @@
    "services": [],
    "scanned": "2027-01-01",
    "cert": "bcce2deb00fb4b34dbbaab1b3f7316b931f5f4592b1adc0bc77fe824c94989d9",
+   "other": "דפדף",
+   "kinds": [
+    "Keeping track of learning"
+   ],
+   "more": [
+    "How many times each daf was learnt, and when",
+    "Notes on a daf",
+    "A goal, and reminders that are quiet on Shabbos and Yom Tov",
+    "Daf Yomi, and summaries of the week and the Hebrew month",
+    "Backup and restore",
+    "Gets its newer versions by itself, from its developer's page"
+   ],
+   "released": "2026-12-31",
+   "news": [
+    "הגרסה הראשונה של דפדף: כל 40 המסכתות ו-2,711 הדפים בטבלאות",
+    "סימון כמה פעמים למדתי כל דף, והכחול מעמיק בכל חזרה",
+    "מקום להערות ולנקודות לעיון בכל דף, עם חיפוש",
+    "הודעה ברבע, בחצי ובשלושה רבעים של מסכת, ומסך סיום לשיתוף",
+    "יעד אישי ומתי מסיימים, ותזכורת בשעה שבוחרים",
+    "הדף היומי, סיכום שבועי וסיכום של כל חודש עברי"
+   ],
    "added": "2027-01-01"
   },
   {
    "id": "daily-sicha-flip",
    "name": "Daily Sicha for TCL Flip 2",
-   "other": "השיחה היומית",
    "maker": "shlomo1383",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Shiurim"
-   ],
    "about": "The Daily Sicha of the Lubavitcher Rebbe, to hear and to read, made for the TCL Flip 2.",
-   "more": [
-    "Shows the website The Daily Sicha, and opens no other",
-    "Follows the words while the sicha plays, and goes on where you stopped",
-    "Needs the internet"
-   ],
-   "keypad": true,
-   "phones": [
-    "TCL Flip 2"
-   ],
-   "released": "2026-12-31",
-   "news": [
-    "The page now follows the highlighted words and keeps them in the center while the audio plays. The screen stays on during playback."
-   ],
    "url": "https://github.com/shlomo1383/sicha-yomis-for-tcl-flip-2/releases/download/v1.1/sicha-yomis-v1.1.apk",
    "package": "com.kosherflip.sichayomis",
    "code": 2,
@@ -14254,6 +14239,23 @@
    "services": [],
    "scanned": "2027-01-01",
    "cert": "7eac29b280a8b29d5c4dadc75a2cd6a76f2b53b1ab49673b0a9ca8f461409b03",
+   "other": "השיחה היומית",
+   "kinds": [
+    "Shiurim"
+   ],
+   "more": [
+    "Shows the website The Daily Sicha, and opens no other",
+    "Follows the words while the sicha plays, and goes on where you stopped",
+    "Needs the internet"
+   ],
+   "keypad": true,
+   "phones": [
+    "TCL Flip 2"
+   ],
+   "released": "2026-12-31",
+   "news": [
+    "The page now follows the highlighted words and keeps them in the center while the audio plays. The screen stays on during playback."
+   ],
    "added": "2027-01-01"
   }
  ],
