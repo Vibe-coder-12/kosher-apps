@@ -2304,7 +2304,7 @@
    ],
    "keypad": true,
    "package": "com.example.hebrewcalendar",
-   "cert": "748ce849c0c3ae7d14c4bd672d24ceb0305e4d997d84a6ec0026792a0f66db52",
+   "cert": "abcea2c961d3703804bc7c22b3dbf5e5bbee58676ae13acfc863b9e9d44ffd09",
    "url": "https://github.com/bachur205-glitch/hebrew-calendar/releases/download/latest/HebrewCalendar.apk",
    "repo": "bachur205-glitch/hebrew-calendar",
    "file": "HebrewCalendar\\.apk"
