@@ -6544,6 +6544,55 @@
    "url": "https://github.com/stesweo/gallery/releases/download/v2.0.7/Gallery-v2.0.7.apk",
    "repo": "stesweo/gallery",
    "file": "Gallery-v[\\d.]+\\.apk"
+  },
+  {
+   "id": "dafdaf",
+   "name": "Dafdaf",
+   "other": "דפדף",
+   "maker": "Itzko",
+   "section": "Torah and Shiurim",
+   "kinds": [
+    "Keeping track of learning"
+   ],
+   "about": "Keeps track of your learning through all of Shas, daf by daf, in tables. In Hebrew. Works offline.",
+   "more": [
+    "How many times each daf was learnt, and when",
+    "Notes on a daf",
+    "A goal, and reminders that are quiet on Shabbos and Yom Tov",
+    "Daf Yomi, and summaries of the week and the Hebrew month",
+    "Backup and restore",
+    "Gets its newer versions by itself, from its developer's page"
+   ],
+   "package": "com.luachsport.dafdaf",
+   "cert": "bcce2deb00fb4b34dbbaab1b3f7316b931f5f4592b1adc0bc77fe824c94989d9",
+   "url": "https://github.com/luach-sport/dafdaf/releases/download/v1.0-build1/dafdaf.apk",
+   "repo": "luach-sport/dafdaf",
+   "file": "dafdaf\\.apk"
+  },
+  {
+   "id": "daily-sicha-flip",
+   "phones": [
+    "TCL Flip 2"
+   ],
+   "name": "Daily Sicha for TCL Flip 2",
+   "other": "השיחה היומית",
+   "maker": "shlomo1383",
+   "section": "Torah and Shiurim",
+   "kinds": [
+    "Shiurim"
+   ],
+   "about": "The Daily Sicha of the Lubavitcher Rebbe, to hear and to read, made for the TCL Flip 2.",
+   "more": [
+    "Shows the website The Daily Sicha, and opens no other",
+    "Follows the words while the sicha plays, and goes on where you stopped",
+    "Needs the internet"
+   ],
+   "keypad": true,
+   "package": "com.kosherflip.sichayomis",
+   "cert": "7eac29b280a8b29d5c4dadc75a2cd6a76f2b53b1ab49673b0a9ca8f461409b03",
+   "url": "https://github.com/shlomo1383/sicha-yomis-for-tcl-flip-2/releases/download/v1.1/sicha-yomis-v1.1.apk",
+   "repo": "shlomo1383/sicha-yomis-for-tcl-flip-2",
+   "file": "sicha-yomis-v[\\d.]+\\.apk"
   }
  ]
 }
