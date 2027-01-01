@@ -2846,27 +2846,9 @@
   {
    "id": "shmirat-sedarim",
    "name": "Shmiras Sedarim",
-   "other": "שמירת סדרים",
    "maker": "Yair Daniel",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Keeping track of learning"
-   ],
    "about": "Records when you came to seder and when you left, and adds up the hours of the month for the kollel. In Hebrew, works offline.",
-   "more": [
-    "One button to mark when you arrive and leave",
-    "Correct any day, or fill in several days together",
-    "Hours, lateness and missed sedarim, sent as a message or an Excel file",
-    "Calculates what the kollel should pay"
-   ],
-   "keypad": true,
-   "released": "2027-01-01",
-   "news": [
-    "מחיקת סדר: עד עכשיו האפשרות נעלמה ברגע שנרשם בסדר משהו. מעכשיו אפשר למחוק כל סדר, גמיש או רגיל, גם אם יש בו רישומים.",
-    "אזהרה לפני המחיקה: מוצג כמה רישומים יימחקו יחד עם הסדר.",
-    "ביטול: אם מחקת בטעות, אפשר להחזיר את הסדר ואת הרישומים שלו בתפריט של ההגדרות, כל עוד האפליקציה פתוחה.",
-    "בהגדרות, בוחרים את הסדר, ובתחתית המסך \"מחיקת הסדר\". מי שרוצה לשמור את הרישומים בוחר \"הפסקת הסדר\"."
-   ],
    "url": "https://github.com/YairDaniel11/shmirat-sedarim-android/releases/download/v1.4/shmirat-sedarim.apk",
    "package": "il.ozerishi.sedarim",
    "code": 41,
@@ -2891,7 +2873,25 @@
    "icon": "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",
    "services": [],
    "scanned": "2027-01-01",
-   "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a"
+   "cert": "62d604327e965662d26730407bea848bcc5bd56ab2c9b84451b64c821c7e672a",
+   "other": "שמירת סדרים",
+   "kinds": [
+    "Keeping track of learning"
+   ],
+   "more": [
+    "One button to mark when you arrive and leave",
+    "Correct any day, or fill in several days together",
+    "Hours, lateness and missed sedarim, sent as a message or an Excel file",
+    "Calculates what the kollel should pay"
+   ],
+   "keypad": true,
+   "released": "2027-01-01",
+   "news": [
+    "מחיקת סדר: עד עכשיו האפשרות נעלמה ברגע שנרשם בסדר משהו. מעכשיו אפשר למחוק כל סדר, גמיש או רגיל, גם אם יש בו רישומים.",
+    "אזהרה לפני המחיקה: מוצג כמה רישומים יימחקו יחד עם הסדר.",
+    "ביטול: אם מחקת בטעות, אפשר להחזיר את הסדר ואת הרישומים שלו בתפריט של ההגדרות, כל עוד האפליקציה פתוחה.",
+    "בהגדרות, בוחרים את הסדר, ובתחתית המסך \"מחיקת הסדר\". מי שרוצה לשמור את הרישומים בוחר \"הפסקת הסדר\"."
+   ]
   },
   {
    "id": "rav-tzadok",
@@ -3624,26 +3624,9 @@
   {
    "id": "niggun",
    "name": "Niggun",
-   "other": "ניגון",
    "maker": "sh774",
    "section": "Music",
-   "kinds": [
-    "Choose your own songs"
-   ],
    "about": "Streams a selection of Jewish music. No adverts.",
-   "more": [
-    "Over 2,000 singers",
-    "A Kol Isha filter, which you have to turn on in the settings",
-    "Shuffle, repeat and a sleep timer",
-    "An account is only needed to keep songs on several devices"
-   ],
-   "notes": [
-    "Turn on its Kol Isha filter in the settings"
-   ],
-   "released": "2027-01-01",
-   "news": [
-    "Home, albums and search load faster and use less data behind the scenes. Everything else works as before."
-   ],
    "url": "https://github.com/adminsh774/niggun-android/releases/download/v2027.01.01/Niggun-2027.01.01.apk",
    "package": "uk.sh774.niggun",
    "code": 27010100,
@@ -3669,7 +3652,24 @@
    "icon": "UklGRiwDAABXRUJQVlA4ICADAABQEQCdASpgAGAAPlEmkEUjoiGWOkwwOAUEsROAMEFWqKGe+UhaNGY29HmO/WnJWvQA6VfycmZcG2fla+eCkPJg3oW1yuGSloO8ADHbsahT51g1qcjk2wyMOYeEvIg0OotRQ55o/RfzTVZ9TXHPZgCC3+sFIoauSmcFcmUeE868ejFixafIKEk3uH4plKB9XZlXvAAA/u2v24Nsf+5wP/cHH/uDj54gv71SVZSiRvFjX+WPKvrDZpxBVaU1ZjEPcyPNyl77XBkMO2KIe6EDpPl5g5+UhlnK1Ab9sCHqs+SvvNqUn2TL9sTCvhNNSGGwlAiUANDaTHao4uCzVwL/F35tP1f9BrQEEF/mnyO2SrRHkwfodvE7JxT++r8IWNO1TmhguZZkUAkfrnMOycZQliw0M9qwexZY3ooZ+XubiJ9wwfF5YHSXEZ8tgYsMPOqLjkH8htbQCjMJAyJfhoeUL76LP2Jtn/A8YjjzZ/Yow6DnbDWPWo97hvVPX11DMJuAXN4E/lPseS33I/49b9/8m6XXVrl3y1aetZLTL4awbuUa9COVemi1gDQf4edC5z/siMYo7NIHm+wGXgIjUPPV7WGg+OecbzvLGJ+ggpU6o0zWkqg17kRhO3UyxFpZbXEXQchYGTmDrmURt5dppnsa8Nb0WEKAiU6OXnziMopSG9GiqaTEBLQHHAAVGJpN2HN/n/9wt/HsXoADvbsgSO4J17v22AQTYCU4ehrS1jE7X1jrnSf3UykUR+rC9Db9CnTy2V2bdl4cynRWaXol32gn9IrVza/uCr9reoL+9Nfg7TYZX+xtZeY45vdEbDrG5P2K7iazQQQQOV/H+I4MJOo+IbfXc9oZPdF7nERZ+N9otjZqb+W+FmYoewSVMuSkFiNGbQBdjXa9B8RS7Vk1f0kPaj8db8/7hBl0M1VOqY38yEE3ht2CRT8kP1ed5i39xs/255/05KkDiBJuPMsG47/kk0Zam1NomG2te9IrJtKwvqCOrAsLSdI+sEyU2xTbWQBcIF9vDlWH8tt95RSERvXB0pZSEUVE6AiYR0SCO8I1sAAAAA==",
    "services": [],
    "scanned": "2027-01-01",
-   "cert": "814af59346c515a705820d097cfc1061d0008a0e5f3b9784621ac984e6ceb0f9"
+   "cert": "814af59346c515a705820d097cfc1061d0008a0e5f3b9784621ac984e6ceb0f9",
+   "other": "ניגון",
+   "kinds": [
+    "Choose your own songs"
+   ],
+   "more": [
+    "Over 2,000 singers",
+    "A Kol Isha filter, which you have to turn on in the settings",
+    "Shuffle, repeat and a sleep timer",
+    "An account is only needed to keep songs on several devices"
+   ],
+   "notes": [
+    "Turn on its Kol Isha filter in the settings"
+   ],
+   "released": "2027-01-01",
+   "news": [
+    "Home, albums and search load faster and use less data behind the scenes. Everything else works as before."
+   ]
   },
   {
    "id": "yiddish24",
@@ -5202,18 +5202,7 @@
    "name": "Hebrew Calendar",
    "maker": "bachur205",
    "section": "Zmanim and Luach",
-   "kinds": [
-    "Hebrew calendars"
-   ],
    "about": "A small, quick Hebrew calendar made for phones with keys. Under 100 KB.",
-   "more": [
-    "Add events, with reminders that repeat",
-    "Convert dates between Hebrew and English",
-    "Arrows change the month and year; the soft keys add an event and open the menu",
-    "Also works with a touch screen"
-   ],
-   "keypad": true,
-   "released": "2026-12-31",
    "url": "https://github.com/bachur205-glitch/hebrew-calendar/releases/download/latest/HebrewCalendar.apk",
    "package": "com.example.hebrewcalendar",
    "code": 6,
@@ -5233,7 +5222,18 @@
    "icon": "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",
    "services": [],
    "scanned": "2027-01-01",
-   "cert": "abcea2c961d3703804bc7c22b3dbf5e5bbee58676ae13acfc863b9e9d44ffd09"
+   "cert": "abcea2c961d3703804bc7c22b3dbf5e5bbee58676ae13acfc863b9e9d44ffd09",
+   "kinds": [
+    "Hebrew calendars"
+   ],
+   "more": [
+    "Add events, with reminders that repeat",
+    "Convert dates between Hebrew and English",
+    "Arrows change the month and year; the soft keys add an event and open the menu",
+    "Also works with a touch screen"
+   ],
+   "keypad": true,
+   "released": "2026-12-31"
   },
   {
    "id": "zmanimgo",
@@ -5783,25 +5783,9 @@
   {
    "id": "tefilas-haderech-car",
    "name": "Tefillas Haderech for the Car",
-   "other": "תפילת הדרך",
    "maker": "as0583210-blip",
    "section": "Maps and Travel",
-   "kinds": [
-    "Brochos and the Omer",
-    "Maps and journeys"
-   ],
    "about": "Reminds you to say Tefillas Haderech when you drive out of town. For Android screens in cars. In Hebrew.",
-   "more": [
-    "Shows the words on the screen",
-    "Tells you of zmanim that come up while you drive"
-   ],
-   "notes": [
-    "Follows your location while you drive, and appears on top of other apps"
-   ],
-   "released": "2027-01-01",
-   "news": [
-    "גרסה 0.20: העוצמה שנבחרה להקראה פועלת גם בכפתורי הדוגמה, ומשתנה מיד כשבוחרים אחרת בזמן השמעה. במערכת שלא מאפשרת להנמיך, ההקלטה עצמה מונמכת. עוצמה ששינו ביד באמצע ההקראה נשארת."
-   ],
    "url": "https://github.com/as0583210-blip/derech/releases/download/v0.20/derech.apk",
    "package": "com.derech.poc",
    "code": 20,
@@ -5837,7 +5821,23 @@
     "notification-listener"
    ],
    "scanned": "2027-01-01",
-   "cert": "73f4b0ebea83dd0159b0b8b78141d2eb40317a91b00149fb3bbcd328b4c481ce"
+   "cert": "73f4b0ebea83dd0159b0b8b78141d2eb40317a91b00149fb3bbcd328b4c481ce",
+   "other": "תפילת הדרך",
+   "kinds": [
+    "Brochos and the Omer",
+    "Maps and journeys"
+   ],
+   "more": [
+    "Shows the words on the screen",
+    "Tells you of zmanim that come up while you drive"
+   ],
+   "notes": [
+    "Follows your location while you drive, and appears on top of other apps"
+   ],
+   "released": "2027-01-01",
+   "news": [
+    "גרסה 0.20: העוצמה שנבחרה להקראה פועלת גם בכפתורי הדוגמה, ומשתנה מיד כשבוחרים אחרת בזמן השמעה. במערכת שלא מאפשרת להנמיך, ההקלטה עצמה מונמכת. עוצמה ששינו ביד באמצע ההקראה נשארת."
+   ]
   },
   {
    "id": "soferbooks",
@@ -8267,22 +8267,9 @@
   {
    "id": "az-kavanu",
    "name": "Az Kavanu",
-   "other": "אז קבענו",
    "maker": "joka-7",
    "section": "Torah and Shiurim",
-   "kinds": [
-    "Keeping track of learning"
-   ],
    "about": "Learning schedules: about 20 known cycles, or your own pace in any masechta. In English, Hebrew and French.",
-   "more": [
-    "Daf Yomi, Mishna Yomi, Rambam, Nach Yomi, Tehillim, Tanya and more",
-    "A Hebrew or English month with a tick for each day",
-    "Keeps its records in your own Google Drive if you want"
-   ],
-   "notes": [
-    "Its learning links open in a browser, if the phone has one"
-   ],
-   "released": "2027-01-01",
    "url": "https://github.com/joka-7/AzKavanu/releases/download/android-1.0.136/AzKavanu.apk",
    "package": "app.kavanu",
    "code": 136,
@@ -8313,7 +8300,20 @@
    ],
    "services": [],
    "scanned": "2027-01-01",
-   "cert": "beb6520490f4999834f9f3920c2a7f82efed7d3f7a6c4aa68d3feb89bf7afcac"
+   "cert": "beb6520490f4999834f9f3920c2a7f82efed7d3f7a6c4aa68d3feb89bf7afcac",
+   "other": "אז קבענו",
+   "kinds": [
+    "Keeping track of learning"
+   ],
+   "more": [
+    "Daf Yomi, Mishna Yomi, Rambam, Nach Yomi, Tehillim, Tanya and more",
+    "A Hebrew or English month with a tick for each day",
+    "Keeps its records in your own Google Drive if you want"
+   ],
+   "notes": [
+    "Its learning links open in a browser, if the phone has one"
+   ],
+   "released": "2027-01-01"
   },
   {
    "id": "zing",
@@ -14053,6 +14053,113 @@
     "Searching for a line said \"No lines found\" when the public line data was a few days behind. Maslul now uses the newest day there is. Until the data catches up, a line that...",
     "During a trip, the bar at the bottom covered buttons like \"Choose this location\" and \"Directions\"."
    ]
+  },
+  {
+   "id": "shul-gabbai",
+   "name": "Pocket Shul Gabbai",
+   "other": "גבאי כיס",
+   "maker": "office212",
+   "section": "Zmanim and Luach",
+   "kinds": [
+    "Minyanim and shuls",
+    "Zmanim"
+   ],
+   "about": "For the gabbai of a shul: zmanim, davening times, notices, and a private record of aliyos and pledges. Works without the internet.",
+   "more": [
+    "Zmanim for where you are, or any of 65,000 places",
+    "Davening times at a fixed hour, or that move with a zman",
+    "Shabbos screen: one still screen that stays on",
+    "Shows the times and notices on a television",
+    "Yahrzeits by the Hebrew date",
+    "Hebrew and English. Has no internet permission",
+    "Its developer worked out the zmanim; ask your rov which to follow"
+   ],
+   "released": "2027-01-01",
+   "news": [
+    "Rebuild Pocket Shul Gabbai: exact times anywhere, personal designs, Shabbat Mode, TV, widgets and a safe ledger"
+   ],
+   "url": "https://github.com/office212/Gabbai_pocket/releases/download/v2.0.0/gabbai-pocket-v2.0.0-debug.apk",
+   "package": "com.aistudio.pocketshulgabbai.kqrxwv",
+   "code": 20000,
+   "version": "2.0.0",
+   "min": 24,
+   "target": 37,
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+   ],
+   "size": 16478039,
+   "sha256": "e9096e4372b5f02b49f396f560fefa8e7469669a70ad08a6779a45b2b05ba3c8",
+   "permissions": [
+    "ACCESS_COARSE_LOCATION",
+    "ACCESS_FINE_LOCATION",
+    "POST_NOTIFICATIONS",
+    "RECEIVE_BOOT_COMPLETED"
+   ],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2027-01-01",
+   "cert": "0c0486110f514d4b3abc4136f4a0702e75edcbeac91eb3e4374bafee7dbf2cf2",
+   "added": "2027-01-01"
+  },
+  {
+   "id": "qin-gallery",
+   "name": "Gallery for Qin",
+   "maker": "stesweo",
+   "section": "Tools",
+   "kinds": [
+    "Files"
+   ],
+   "about": "Shows the photos and videos on your phone, and is used with the keys. Made for the Qin F21 Pro.",
+   "more": [
+    "Photos and folders, with screenshots and videos apart",
+    "Does not use the internet"
+   ],
+   "credit": "Built on Simplify my Gallery",
+   "keypad": true,
+   "phones": [
+    "Qin F21"
+   ],
+   "released": "2027-01-01",
+   "news": [
+    "Build 7 from 00aa67a."
+   ],
+   "url": "https://github.com/stesweo/gallery/releases/download/v2.0.7/Gallery-v2.0.7.apk",
+   "package": "app.qingallery",
+   "code": 7,
+   "version": "2.0.7",
+   "min": 30,
+   "target": 36,
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a"
+   ],
+   "size": 15175738,
+   "sha256": "34e47b1834b3c6210ace7c5722a36c4d23fcea84b7e1156808d1ef51a1f8fa87",
+   "permissions": [
+    "ACCESS_MEDIA_LOCATION",
+    "ACCESS_NETWORK_STATE",
+    "FOREGROUND_SERVICE",
+    "FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+    "MANAGE_MEDIA",
+    "READ_EXTERNAL_STORAGE",
+    "READ_MEDIA_IMAGES",
+    "READ_MEDIA_VIDEO",
+    "READ_MEDIA_VISUAL_USER_SELECTED",
+    "RECEIVE_BOOT_COMPLETED",
+    "SET_WALLPAPER",
+    "USE_BIOMETRIC",
+    "WAKE_LOCK"
+   ],
+   "features": [],
+   "icon": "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",
+   "services": [],
+   "scanned": "2027-01-01",
+   "cert": "d67d092a4dc5d8df716de2ec3b8a1c09fbfd007aaadd962fcd57f48603c494a6",
+   "added": "2027-01-01"
   }
  ],
  "made": "2027-01-01"
