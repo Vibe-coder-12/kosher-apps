@@ -12398,19 +12398,7 @@
    "name": "Clock for Qin",
    "maker": "stesweo",
    "section": "Tools",
-   "kinds": [
-    "Calendars and clocks"
-   ],
    "about": "Alarms, a timer, a stopwatch and the time in other places, made for the Qin F21 Pro.",
-   "more": [
-    "Worked with the arrow keys",
-    "Does not use the internet"
-   ],
-   "keypad": true,
-   "phones": [
-    "Qin F21"
-   ],
-   "released": "2027-01-02",
    "url": "https://github.com/stesweo/clock/releases/download/v1.0.30/Clock-v1.0.30.apk",
    "package": "app.qinclock",
    "code": 30,
@@ -12432,7 +12420,19 @@
    "icon": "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",
    "services": [],
    "scanned": "2027-01-02",
-   "cert": "45206e01f7e8b3f8c9e63337caf21365cb9d86b36d5576c69c55a6baa276fd41"
+   "cert": "45206e01f7e8b3f8c9e63337caf21365cb9d86b36d5576c69c55a6baa276fd41",
+   "kinds": [
+    "Calendars and clocks"
+   ],
+   "more": [
+    "Worked with the arrow keys",
+    "Does not use the internet"
+   ],
+   "keypad": true,
+   "phones": [
+    "Qin F21"
+   ],
+   "released": "2027-01-02"
   },
   {
    "id": "qin-dialer",
@@ -12741,25 +12741,7 @@
    "name": "MatChat",
    "maker": "SimFone",
    "section": "Phone and Keyboard",
-   "kinds": [
-    "Messages and mail"
-   ],
    "about": "Group messaging for keypad phones, using the Matrix network. Works with the d-pad only. End-to-end encryption.",
-   "more": [
-    "No room directory, no people search: join only by invitation or by typing an address you know",
-    "Encrypted messages that only the sender and receiver can read",
-    "Made for the Kyocera and similar small phones"
-   ],
-   "credit": "Uses the Matrix protocol. Licensed under GPL-2.0.",
-   "notes": [
-    "People can write to each other on the Matrix network. Nobody checks what is written there.",
-    "Pictures"
-   ],
-   "keypad": true,
-   "phones": [
-    "Kyocera DuraXV Extreme"
-   ],
-   "released": "2027-01-02",
    "url": "https://github.com/SimFone/MatChat/releases/download/v0.2.5-M4/app-arm64-v8a-release.apk",
    "package": "org.matchat.client",
    "code": 15,
@@ -12813,7 +12795,25 @@
     "size": 52239779,
     "sha256": "9081b180360c3296fca110a91ee501264e5be3eca253aac9d5dc983b163f6c86",
     "url": "https://github.com/SimFone/MatChat/releases/download/v0.2.5-M4/app-armeabi-v7a-release.apk"
-   }
+   },
+   "kinds": [
+    "Messages and mail"
+   ],
+   "more": [
+    "No room directory, no people search: join only by invitation or by typing an address you know",
+    "Encrypted messages that only the sender and receiver can read",
+    "Made for the Kyocera and similar small phones"
+   ],
+   "credit": "Uses the Matrix protocol. Licensed under GPL-2.0.",
+   "notes": [
+    "People can write to each other on the Matrix network. Nobody checks what is written there.",
+    "Pictures"
+   ],
+   "keypad": true,
+   "phones": [
+    "Kyocera DuraXV Extreme"
+   ],
+   "released": "2027-01-02"
   },
   {
    "id": "fiero-nav",
@@ -12953,30 +12953,9 @@
   {
    "id": "kav",
    "name": "Kav",
-   "other": "קו",
    "maker": "ImNoammm",
    "section": "Maps and Travel",
-   "kinds": [
-    "Maps and journeys"
-   ],
    "about": "Buses, trains and light rail in Israel, with live times. In Hebrew and English.",
-   "more": [
-    "Plans a journey, with the price of each way",
-    "Shows the buses on a map as they travel",
-    "The map and timetable also work offline",
-    "No adverts and no account"
-   ],
-   "notes": [
-    "Extra parts made by other people can be added to it. Nobody has checked those."
-   ],
-   "released": "2027-01-02",
-   "news": [
-    "6.0-hotfix fixes three things in 6.0. Everything new in 6.0 is here.",
-    "Swiping between a trip's cards is smoother, and the glass over the map moves with it instead of freezing or flickering",
-    "A bus's route is right on the road, also in a trip you planned or saved before",
-    "Weekend lines, the light rail and the Carmelit are on their own roads and tracks too",
-    "In the app it's called 6.0.1, so that Kav's updater sees it's newer. I checked it on emulators, not on my own phone yet."
-   ],
    "url": "https://github.com/ImNoammm/Kav/releases/download/v6.0.1/kav-6.0.1.apk",
    "package": "uk.noammm.kav",
    "code": 59,
@@ -13014,7 +12993,28 @@
     "accessibility"
    ],
    "scanned": "2027-01-02",
-   "cert": "9d183d4386584059f53376987ce0a5de4960cd7a9bf4495e2cf0e120f0580f44"
+   "cert": "9d183d4386584059f53376987ce0a5de4960cd7a9bf4495e2cf0e120f0580f44",
+   "other": "קו",
+   "kinds": [
+    "Maps and journeys"
+   ],
+   "more": [
+    "Plans a journey, with the price of each way",
+    "Shows the buses on a map as they travel",
+    "The map and timetable also work offline",
+    "No adverts and no account"
+   ],
+   "notes": [
+    "Extra parts made by other people can be added to it. Nobody has checked those."
+   ],
+   "released": "2027-01-02",
+   "news": [
+    "6.0-hotfix fixes three things in 6.0. Everything new in 6.0 is here.",
+    "Swiping between a trip's cards is smoother, and the glass over the map moves with it instead of freezing or flickering",
+    "A bus's route is right on the road, also in a trip you planned or saved before",
+    "Weekend lines, the light rail and the Carmelit are on their own roads and tracks too",
+    "In the app it's called 6.0.1, so that Kav's updater sees it's newer."
+   ]
   },
   {
    "id": "tefilat-haderech",
@@ -14129,20 +14129,20 @@
    ],
    "released": "2027-01-02",
    "news": [
-    "Build 9 from 7d3d5f2."
+    "Build 11 from c6a3ba3."
    ],
-   "url": "https://github.com/stesweo/gallery/releases/download/v2.0.9/Gallery-v2.0.9.apk",
+   "url": "https://github.com/stesweo/gallery/releases/download/v2.0.11/Gallery-v2.0.11.apk",
    "package": "app.qingallery",
-   "code": 9,
-   "version": "2.0.9",
+   "code": 11,
+   "version": "2.0.11",
    "min": 30,
    "target": 36,
    "abis": [
     "arm64-v8a",
     "armeabi-v7a"
    ],
-   "size": 15176758,
-   "sha256": "080dae71d3a646769f1d2663ed2430a6a58a772e9b70eb85cb4a5d40c6ea1e4a",
+   "size": 14862595,
+   "sha256": "82237209a777162ce8af490f90fe0357bccb9e7e1b5a243310871cee969c4605",
    "permissions": [
     "ACCESS_MEDIA_LOCATION",
     "ACCESS_NETWORK_STATE",
