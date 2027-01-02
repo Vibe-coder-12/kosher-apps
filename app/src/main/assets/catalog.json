@@ -545,7 +545,7 @@
    "features": [],
    "icon": "UklGRpgFAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSBoBAAABgGRt2/HmGf1YR1jbbhfmjmxvwcYezDXEdvLGfIZFREwASlQn5s+/3TGp0aj763xuXEUFuw69QtBz0FmujgeheddWDn09IUTjq1pJ1jch+2IuodsmdJ0DRfX6hbC/pwiLQyjbTQW0ZyH9pudbF9oredoTvBKtOfdC/BpAhzBPtQEH1GQXqoebS5kQ8iOz7KbP2Z18sftwsrNH2UXk3/8/P0bZRZzsbJ/s3k/ZHU2zmxxjN6S6uTkV7HPbAdqppVoB3DC7AICmOK94Sw5WeC0gr/bI6kXPB5Odk82Awt1+Rv4uFNtl4+PsQ/GmZzaPBpSqLceZxBc1lLHlKsUiddGEMrftuhg4d1pRQWV46vjdEa2VqOPtaGpIQYlWUDggWAQAAPAZAJ0BKmAAYAA+USSORSOooSetUzgBEAoJZQC/MBcKJe5tz+eY9G28h7zJWkJ7LgPbAJIb/Tf9NOM/Kd+Q/5P/seq71dyV6L/3WtyPTk2M4Z7gCmd9Y3FPvxpn/sAZR04ECLFfKD8JkzGJvCEoL973YaP4IwubTvvzvYKS3f9N8fjFUE6EWUBOz5zceztZms49WzP3WO+cAvvUqoVuZnCavn1aKbJ+1Ur9FQNS1NSgEvTOH5aWJlv92nD/QeffH0Fo0UbJ0zAeknkjW2InNSWR0MrPUMZ5QAD++L8mH46n73j7Wz5pF7j/uvq9owCcOqUOFVS8D0bhStz6wHQEAKY9FdnnqYcg8vdX5ClX86PbnlBETtt1qOGGtB3g+e4s39VJbdjJnZA48+rNpJqext9yumB949E6m1I9oGO5KYITUn18mosfNU6hrQabu2ODpShS6XbZsepfaADmjnFxMUCm5ggg8J7SxW6hycyzFj6XN1lLS0fCAMhx3Fp3jyC1Z8qtJYwaQshkHg6BWs9RghhWmvAK3d6JINmNBJz6GzzdnO3fAfn1msa/KTPJ9km2IXenSR6RbaGXJePWkN1F7vAp01XUlVK8fyqGdj/PsZXwZFRWAEm23+Do/6vxSoAgu7dMadTM+UyLbJG/29V4NKoU3jPFAilDZfEaQS4XD81zYKqK5OeTDZdGL/eA3RaBjVl963TX0n++MpzyupqL/4i3PGY7KK/Ax7V80Zp1PjluP09OVR8Ds3m9SF5XQ2Vo7tSos7s3cm44ZXg3rz3Ib+xfvJTcdwtlfvvadZjBSFw2dZcQJAjVgZptg1En/ca/9hVrNpgVqUNQ3GwptqoZ82O7A33Z7PDWwkDeFj/nOVWcZbS89Ft4r3noGjo0cKpWcuClsdqAx+mRh56GF6q1NVMXrVIbpc/GIoMGOrrY0CmSdLy6NuLEvArmtNp7Gn+LOKkv+21MX/6rzmRcfUkEK7wpHV7o8533r5Do3mcKFmGU2JqQQJYM97bVttZURszzcI/xLEjv/2vCKrkS4fZWzBwzlZsPfriemcas3K41Fm5CNfOM447zhOy9B4DbXLtXlVolw5NAWOx9w1YRM0Kkzq8ZznsP/3DWlVbFb+b4ZwRA+EzV74fMLR0//wniZ7Gd8906MuVVacdv/jFzlpgJvEXrp43LUsLS6UKi69IpZvRYKv/e6A//B8wPPPXNM45nn58fp5DEeL6BCs9bPPQuOhUJv/8GcvZHrkAoh4C7UmvqwNQq2kZM1xD3v++QV3SducPc2F6Ngg+KyFjS5Ct0wto9YX+syQxyPTPdgrCOfROdJ7J6SbJFjoiGIOdut8pTKY/ds0UrmBYRZQlvsNPWKbsXBg+jJ+9WYh5LJbZ8uUX6ZfaVELx9E6EsUMleHDBnheNZ8Ge+aEiMFvsSvlB0mqJQYo6ZMpW52bRkYYjeqZxeyHOCsNoJADeKfRCHjF/mX+T11qJVTAAA",
    "services": [],
-   "scanned": "2027-01-01",
+   "scanned": "2027-01-02",
    "cert": "899be45d9cb796e825ec8520880f8ebdcdf8bfe25af904f8d878ba6d23db94de"
   },
   {
@@ -3960,7 +3960,7 @@
    "features": [],
    "icon": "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",
    "services": [],
-   "scanned": "2027-01-01",
+   "scanned": "2027-01-02",
    "cert": "063525d936f3b593d491494a9508e147df778ac4483bc84eb4715aa4c2fdbffc"
   },
   {
@@ -4367,7 +4367,7 @@
    "features": [],
    "icon": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAC2klEQVR4nO2dPY7qMBSFr51kBTQkWQMrQDRI9KyBMsvIbpAQoqShYgkIGhZAwxKAvGLE07yZ/NjGfoeg80lISElurPPFceAiocSRqqoq12M/EaWUcjrOZmeGboaNDKMdGbwbJiJ01w4M3x2T7FoFMPzX6cqwUQDD90dblrUCGL5/mjL9JYDhh6MuW921A/HLz4x10wYSju9Zdz6GkrBoEV79CJ6ZB5kBRVFIkiSitTZ6ZVkmh8Ohsd71epXRaCRRFBnVi6JIZrOZ3G632nqHw0GyLDMeX5IkUhRFiKi+qDwTRVGllLJ6lWXZWG+9XlvXU0pVp9Optl5Zlta14jj2HdPXDHi+8cnj8fB6jEu9tuNc6t3vd6cxtFFVVcVFGAwFgKEAMBQAhgLAUAAYCgBDAWAoAEwQAWmaej1mOByK7c9ukiSRwWBgfa62MYQgDlF0u93KZrMx/sifpqksFovG7ePxWJbLpRyPR+MxTCaTxtCe57pcLka1tNYyn8+Nz22DCvFdEDGHawAYCgBDAWCCdcTiODbuOOV5btQRM62nte7siOV5blwrjuNwHTHvbZ6KHTEbgswAdsTM4RoAhgLAUAAYCgBDAWAoAAwFgKEAMBQAhh0xQ9gRY0eMhIBrABgKAEMBYNgRY0eMHTHvsCNmDtcAMBQAhgLAUAAYCgBDAWAoAAwFgKEAMOyIGcKOGDtiJARcA8BQABgKANMLAb47Yu9ELwTs93urJyARkd1uJ+fzOdCI/NELAb47Yu9ELwR8MhQAhgLAUAAYCgBDAWAoAAwFgKEAML0Q4Lsj9k70piGzWq2sO2LT6TTgiPzQGwGfSi9uQZ+Mdv0naPI6SinFGQCGAsBoEfc/pCfuPDPnDADzVwBnwf/je9a6aQMJw8+Mf92CKCEcddnWrgGU4J+mTBsXYUrwR1uWrU9BlPA6XRl2PoZSgjsm2VmFy29OzbC5aJ2vbsr4F9c7xR8o6z4UxnviEgAAAABJRU5ErkJggg==",
    "services": [],
-   "scanned": "2027-01-01",
+   "scanned": "2027-01-02",
    "cert": "ef651a86f82ef026acfb08d012d93a607d6894b9855db84328b16cee2868e773"
   },
   {
@@ -5539,7 +5539,7 @@
    "features": [],
    "icon": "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",
    "services": [],
-   "scanned": "2027-01-01",
+   "scanned": "2027-01-02",
    "cert": "f46710b75cd07c92c25da69f104477f6f7dc7c7c29fa02ab9a6908cfa01dff4c"
   },
   {
@@ -5992,7 +5992,7 @@
    "features": [],
    "icon": "iVBORw0KGgoAAAANSUhEUgAAAGwAAABsCAMAAAC4uKf/AAABTVBMVEX5+vv+/v6Pe2yAaFfj393y8vI/PIWioaumdjw/PIh8epnv7u5rVG6MZ0xdS3pCPJSTa0bp6OfqoA2vrbSgc0JBO5ZHP5NmUXNcS3zr6eg7OaGeckC4gS/tog2MaFWTbE19fapNQonong5URoNjT3E8OaJOQ4lyWGfYlRjIix/poA49PJKxscBjT3Q7OaK7giamp7aXbkj3+PjQ0dNUR4RBP3xBPnqabz2fc0KwsMJQRIjGiSCsezbimw7XkxFAPnqacENpU3BKQIg7OaWKZlQ7OqI+PJLUkhR6XF07OJo7OaNNKxLVkhc+PZTsoQ3imw/GiRrx8vN2WmbEiSPd3uA7OaaTk59fTXm0tL47OaT4+fr8/f2wsb9oUnCuoJbIydE6OKH8/PyPjpU7OJ319vc8OZ/Y2dxQRIb8/P3////FiSOldj3blhOgc0FWR4FSTCcnAAAAAXRSTlP+GuMHfQAAATRJREFUaN7t2TdTw0AUhVGZbEQ00cAl55zBZDA5J5FsMDbRyPD/S4TY0aig0ZrVDMP9mve6U+zOFpKW9jGNGDFixIgRI0aMGDFpLKbJFvOOvd7IliRGTC2WiFgNPkfcTTjbedwe8cffwVoNq4NRw9XGhbNebdpj4IQYMWLEiBH7I9jDzr2DrUUVYwtYXLkW2NL8+lxUJTazBdwK7Bg4PJtUemZjMAU2fDkCrCrFPrC/Ky7IUH9vT7dKrKuzHW0Cq0aL0gtS+wbgVGBFaFaKvaOpEbP+YA0Z1Nehzx+sA0dPNaFQuS9YmVlqGBXmyze2bZbwISZGjBgxYpLYuP5VcdBqqjDoqiDlrFXT9liu1PX8rLC8PU/lEvsRC+d46o4fN/8Hlg7Ixh8/xIgRI0aMGDFixLLuEy7rTM90R0+SAAAAAElFTkSuQmCC",
    "services": [],
-   "scanned": "2027-01-01",
+   "scanned": "2027-01-02",
    "cert": "fac61745dc0903786fb9ede62a962b399f7348f0bb6f899b8332667591033b9c"
   },
   {
@@ -7248,7 +7248,7 @@
     "android.hardware.telephony"
    ],
    "services": [],
-   "scanned": "2027-01-01",
+   "scanned": "2027-01-02",
    "cert": "37ed78a9402e4ad837418318b4b056ab13d53cb136c872bfea02238a3529cc5f"
   },
   {
@@ -7288,7 +7288,7 @@
    "features": [],
    "icon": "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",
    "services": [],
-   "scanned": "2027-01-01",
+   "scanned": "2027-01-02",
    "cert": "158b716ad69565a2c3008f59774c9bdfdd3b6c17dc246999a027420d1acadd98"
   },
   {
@@ -12398,16 +12398,28 @@
    "name": "Clock for Qin",
    "maker": "stesweo",
    "section": "Tools",
+   "kinds": [
+    "Calendars and clocks"
+   ],
    "about": "Alarms, a timer, a stopwatch and the time in other places, made for the Qin F21 Pro.",
-   "url": "https://github.com/stesweo/clock/releases/download/v1.0.29/Clock-v1.0.29.apk",
+   "more": [
+    "Worked with the arrow keys",
+    "Does not use the internet"
+   ],
+   "keypad": true,
+   "phones": [
+    "Qin F21"
+   ],
+   "released": "2027-01-02",
+   "url": "https://github.com/stesweo/clock/releases/download/v1.0.30/Clock-v1.0.30.apk",
    "package": "app.qinclock",
-   "code": 29,
-   "version": "1.0.29",
+   "code": 30,
+   "version": "1.0.30",
    "min": 30,
    "target": 30,
    "abis": [],
-   "size": 5402583,
-   "sha256": "b5e978e7f3288ef87c549ea6cf1f9dbbebd0e76c4785a20a113361244e4718cb",
+   "size": 5402947,
+   "sha256": "90abec03ce198a85a10945b8538b8db1df2cf92991310d8e93620f7cdccc3257",
    "permissions": [
     "FOREGROUND_SERVICE",
     "POST_NOTIFICATIONS",
@@ -12419,20 +12431,8 @@
    "features": [],
    "icon": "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",
    "services": [],
-   "scanned": "2026-12-30",
-   "cert": "45206e01f7e8b3f8c9e63337caf21365cb9d86b36d5576c69c55a6baa276fd41",
-   "kinds": [
-    "Calendars and clocks"
-   ],
-   "more": [
-    "Worked with the arrow keys",
-    "Does not use the internet"
-   ],
-   "keypad": true,
-   "phones": [
-    "Qin F21"
-   ],
-   "released": "2026-12-28"
+   "scanned": "2027-01-02",
+   "cert": "45206e01f7e8b3f8c9e63337caf21365cb9d86b36d5576c69c55a6baa276fd41"
   },
   {
    "id": "qin-dialer",
@@ -12741,18 +12741,36 @@
    "name": "MatChat",
    "maker": "SimFone",
    "section": "Phone and Keyboard",
+   "kinds": [
+    "Messages and mail"
+   ],
    "about": "Group messaging for keypad phones, using the Matrix network. Works with the d-pad only. End-to-end encryption.",
-   "url": "https://github.com/SimFone/MatChat/releases/download/v0.2.5-touch1/app-arm64-v8a-release.apk",
+   "more": [
+    "No room directory, no people search: join only by invitation or by typing an address you know",
+    "Encrypted messages that only the sender and receiver can read",
+    "Made for the Kyocera and similar small phones"
+   ],
+   "credit": "Uses the Matrix protocol. Licensed under GPL-2.0.",
+   "notes": [
+    "People can write to each other on the Matrix network. Nobody checks what is written there.",
+    "Pictures"
+   ],
+   "keypad": true,
+   "phones": [
+    "Kyocera DuraXV Extreme"
+   ],
+   "released": "2027-01-02",
+   "url": "https://github.com/SimFone/MatChat/releases/download/v0.2.5-M4/app-arm64-v8a-release.apk",
    "package": "org.matchat.client",
-   "code": 14,
-   "version": "0.2.5-touch1",
+   "code": 15,
+   "version": "0.2.5-M4",
    "min": 24,
    "target": 35,
    "abis": [
     "arm64-v8a"
    ],
-   "size": 79248797,
-   "sha256": "35079b13220334a11990f3c3528a4d5a9e2fd5293e53f9122fbd3c07e8ae09c3",
+   "size": 79281565,
+   "sha256": "1d4ffe0edcf1ee506027660031c998fb78d2b70f08482c951e85383e60bfdc75",
    "permissions": [
     "ACCESS_NETWORK_STATE",
     "BLUETOOTH",
@@ -12782,38 +12800,20 @@
    "services": [
     "accessibility"
    ],
-   "scanned": "2026-12-30",
+   "scanned": "2027-01-02",
    "cert": "f76df7253e87b8239e157773bc512cb43801211ec87095c3bad5d80dfeb7b127",
    "second": {
-    "code": 14,
-    "version": "0.2.5-touch1",
+    "code": 15,
+    "version": "0.2.5-M4",
     "min": 24,
     "target": 35,
     "abis": [
      "armeabi-v7a"
     ],
-    "size": 52202915,
-    "sha256": "c59c0c842be55f418ebe7b39683401a5cde466e60703ca94139141a8ff800ee4",
-    "url": "https://github.com/SimFone/MatChat/releases/download/v0.2.5-touch1/app-armeabi-v7a-release.apk"
-   },
-   "kinds": [
-    "Messages and mail"
-   ],
-   "more": [
-    "No room directory, no people search: join only by invitation or by typing an address you know",
-    "Encrypted messages that only the sender and receiver can read",
-    "Made for the Kyocera and similar small phones"
-   ],
-   "credit": "Uses the Matrix protocol. Licensed under GPL-2.0.",
-   "notes": [
-    "People can write to each other on the Matrix network. Nobody checks what is written there.",
-    "Pictures"
-   ],
-   "keypad": true,
-   "phones": [
-    "Kyocera DuraXV Extreme"
-   ],
-   "released": "2026-12-17"
+    "size": 52239779,
+    "sha256": "9081b180360c3296fca110a91ee501264e5be3eca253aac9d5dc983b163f6c86",
+    "url": "https://github.com/SimFone/MatChat/releases/download/v0.2.5-M4/app-armeabi-v7a-release.apk"
+   }
   },
   {
    "id": "fiero-nav",
@@ -12953,21 +12953,42 @@
   {
    "id": "kav",
    "name": "Kav",
+   "other": "קו",
    "maker": "ImNoammm",
    "section": "Maps and Travel",
+   "kinds": [
+    "Maps and journeys"
+   ],
    "about": "Buses, trains and light rail in Israel, with live times. In Hebrew and English.",
-   "url": "https://github.com/ImNoammm/Kav/releases/download/v5.5/kav-5.5.apk",
+   "more": [
+    "Plans a journey, with the price of each way",
+    "Shows the buses on a map as they travel",
+    "The map and timetable also work offline",
+    "No adverts and no account"
+   ],
+   "notes": [
+    "Extra parts made by other people can be added to it. Nobody has checked those."
+   ],
+   "released": "2027-01-02",
+   "news": [
+    "6.0-hotfix fixes three things in 6.0. Everything new in 6.0 is here.",
+    "Swiping between a trip's cards is smoother, and the glass over the map moves with it instead of freezing or flickering",
+    "A bus's route is right on the road, also in a trip you planned or saved before",
+    "Weekend lines, the light rail and the Carmelit are on their own roads and tracks too",
+    "In the app it's called 6.0.1, so that Kav's updater sees it's newer. I checked it on emulators, not on my own phone yet."
+   ],
+   "url": "https://github.com/ImNoammm/Kav/releases/download/v6.0.1/kav-6.0.1.apk",
    "package": "uk.noammm.kav",
-   "code": 57,
-   "version": "5.5",
+   "code": 59,
+   "version": "6.0.1",
    "min": 26,
    "target": 35,
    "abis": [
     "arm64-v8a",
     "x86_64"
    ],
-   "size": 58869366,
-   "sha256": "893b0d4a6a8b28f70ea37c75cd2d3ed4cac8472f87d349f8f02750609cff3c2c",
+   "size": 64108445,
+   "sha256": "3bb3b60221397ea2abd8a69243b09a9549440461d32a76f3769480357a421155",
    "permissions": [
     "ACCESS_COARSE_LOCATION",
     "ACCESS_FINE_LOCATION",
@@ -12984,35 +13005,16 @@
     "REQUEST_INSTALL_PACKAGES",
     "SCHEDULE_EXACT_ALARM",
     "SYSTEM_ALERT_WINDOW",
-    "UPDATE_PACKAGES_WITHOUT_USER_ACTION"
+    "UPDATE_PACKAGES_WITHOUT_USER_ACTION",
+    "WAKE_LOCK"
    ],
    "features": [],
    "icon": "UklGRioEAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSJIBAAABkKNtkyI3f3WtLiAz2zHDHUShmelEuoGZmWJBZGamWDxyPFX1i7FCQ0RMAKZXACtOnOv6VHERV5+6zh5fDkAxaxFgz80Bpth/fQ8gMgsFWrtJhnksrnALkl2tgM6ogU0PSLdgimFO3l8HnYFi9y+6MVFzftsNnUbRUbFmsjWrDugUBVt+05iucXQzCgCRZZ9pTNj4cZkIUHCPNVOueQ8FinYakza2Q6XpGT0r51MVHKEzbecB4EFYXhYPsHKYkVdwaOUZOhN3nrlCy8x4oZeembP3CyOz4JeKyVeRXfC///98XWVXfWZkFvzcS8/M2XWOlpnx3ClGZsFTq4YYeQWHV+FxWF4WD4Fj9LychyDlKT0rj6cqinZaUmFsh6LgHuucjHdQAJFlH2kZGT80iwAo2FzR8jGObkbBZEXLEC0b43ALFFMrtr2neSZufLcdiukVy+6TbpFDmJP3l0ExUwUOPyFJM4/FFG5Gkk8PAoqZC1D2X+tjin3X9hdAMOsGgKWHOu++HFpMgy/udB5aCqCB6QFWUDggcgIAAFAOAJ0BKmAAYAA+USaPRaOiIRTpdHw4BQS0gXDMB0MyxQYKYZ4uPpr9fvgG/VTrP+jcKxf1J+bgTDxNWary/MUgT+j32s4d0Ha3zWt3QRODP8ytF2PA5w2rQMZYBptMu/LvkJgMUrbINljqxX75uD7VQedY9TAV91yHaAD+/krQQMKn6rDpoWbsqoYb0tT5Z0WZ1guz1wQEOHkL4PrLpTjglzs1blGsH2BwuC+XLDQ9uDiiKWNeZmIf2Bwbop/Qhuf9MkNtvT96qa+oV7wZnsEIJMt/8uN/5TNkVMGXvXHLpkGUbx/7lASfOFetQRu4HKUEmrcTd91Dw+bNNsF/qyHyRykQ4MZPsUbDxCxSgi0DOjvI74AmkKtApz1JU9sMKjqOt3n7FzrctTQmisxpQBkNxNC/2pLtf8r/ma2iFB7mlxOxyLv+3iXRXsQesV1LlNYmpLakvqNeofDPscZ15CeyV79lAmlBmnVTKid+C62Iknb2t1pustOJhOuu6MLwt8qBICkiW86sI2PCOgcbXQMbK4N3U2H/YMQCUqDZvVvpNVSgQO6muam3CZiuhb4DGK4x8+eSh4cuoIk++iwWOqRo08aPtbT7zsfvP+/PWvdAlRv6k7EGCABRWlYdRXuKM1n5lBk9leFimnH5f+X2Qf9Dz6vW173pG/W/O/T37/xJ7eZA5HNPvcKJRVwEWJHCA0zdmYo7ua7B+STrQgYPieBwaI1vxXdThIrNg7Sxpw8GsdO/gFN5KtaqUt+X8meuGek0dt+GVMoPks4+LNWb2F/17PIkS00nUjMn3w5A7kH/KxE2bye2Pj3urwfI6DXQAAAA",
    "services": [
     "accessibility"
    ],
-   "scanned": "2026-12-30",
-   "cert": "9d183d4386584059f53376987ce0a5de4960cd7a9bf4495e2cf0e120f0580f44",
-   "other": "קו",
-   "kinds": [
-    "Maps and journeys"
-   ],
-   "more": [
-    "Plans a journey, with the price of each way",
-    "Shows the buses on a map as they travel",
-    "The map and timetable also work offline",
-    "No adverts and no account"
-   ],
-   "notes": [
-    "Extra parts made by other people can be added to it. Nobody has checked those."
-   ],
-   "released": "2026-12-16",
-   "news": [
-    "5.5 can show where a bus probably is between its reports (experimental, off until you turn it on in Settings › Map), and a saved trip can remind you before it leaves. A trip is...",
-    "Experimental: see where a bus probably is right now. between its reports, a faint bus moves along the road at the pace its line usually keeps there. turn it on in settings › map",
-    "A saved trip can remind you before it leaves: tap its bell on home, once or every sunday to thursday",
-    "On a walk, the card counts down how far is left along the way, instead of the distance you started with"
-   ]
+   "scanned": "2027-01-02",
+   "cert": "9d183d4386584059f53376987ce0a5de4960cd7a9bf4495e2cf0e120f0580f44"
   },
   {
    "id": "tefilat-haderech",
@@ -13162,20 +13164,9 @@
   {
    "id": "saslow-luach",
    "name": "Luach and Planner",
-   "other": "לוח",
    "maker": "yaakovsaslow",
    "section": "Zmanim and Luach",
-   "kinds": [
-    "Hebrew calendars",
-    "Zmanim"
-   ],
    "about": "A Hebrew and English calendar with zmanim, the parsha, a planner, and reminders before Shabbos and Yom Tov.",
-   "more": [
-    "Zmanim by city, by American zip code or by where you are",
-    "Reminders by the Hebrew or English date, each week, month or year",
-    "A list of what to do before Shabbos and Yom Tov"
-   ],
-   "released": "2027-01-01",
    "url": "https://github.com/yaakovsaslow/luach/releases/download/build-33/Luach.apk",
    "package": "com.luach.app",
    "code": 33,
@@ -13199,7 +13190,18 @@
    "icon": "UklGRkIFAABXRUJQVlA4WAoAAAAQAAAAXwAAXwAAQUxQSO4AAAABgBvbturmiCHWU4yVmN0AOxf1Y84EjTAr4hIoN37mf1KPI2ICYLlQbU4PX7Kvv/bTZiUPZ8P3XZlm5y7kwMVGpro6s5N8l+m+JiylJzLhkbCQXsmUV8IkOZFJj+JG7zLtZ4MzmfglgPCG2TIEPMjUb4AetzYKMncpWyUnF5vs6jN24z277Se7D/nf/39/frL72LPbztiNG+xqFXbFvMRNyqDLrQXccbsCQitm8xCAU2ZH0L/yeoRhYsSqHzeCWHFapmAuhoz6AlYTz3we47B5suQyP4L90G1bYiG1roNwNlusT/af/vrcjevFDCwDVlA4IC4EAABwFwCdASpgAGAAPlEijUQjoiEhMPQ5aHAKCUAYOI/weRHPVhtn/Mb+wHq7+kr/C+lB1GfoAdK/XhX3vha8oN9w/Jf8jucHXq3u7iv8t/zekYf3bUx/6L038/n097Bv8m/rX+84Cv9ZjPuCM8Qg5ahcUP+iPuaHJl+PbhM6rHvDKTA9M7IXGT+yAV04w4eoE9QdxJ3WG7vaeRPzak1U8+Pp09yixRpljdO+03B5y7kwPk5gPRK4AbUdLwmthJKr0CUS+YAAAP76YXB7Nnsyr3sVDd4r97fmtxnagNy8nXPKnlPvpU3zdANhLWKjR4T2itYeMWgmlhPozf8xjb9qYMaIxpBRjMT5F1fHzupyGM75bDJvyJ8vAop4v5Z/H8jXN+fsKxQ0d5kbRJrjJoy7Aw6ywzSUP+UBrhG6sjeIytYD47LMoCxVON9yyWdUbgel4HAss43/Zd1LwxLssJ0GW9HzS3P3clkX/u0rPNBEWwTP3MkH9SYEzYU9KCR7DNb6I5O4A1+uDJ5z/yf75AAOfrJtT/MU+BPu92AEys+6KnNzO/dhECGwslQJ8lnkfny8THR6LjbZGbUK3DU7zlkrggjm6GtcnJpw3GEddGqPMepmXiPWYeEJqJGC2VQgkrNbHXQKwFamfYyIeB/o4xf841iunO91FZE8nngNoOuDxNNft2u4Pve6HlBGrM2kTIWa3N+/ALoJP5IWHD3f8G/2WcvVZoU56zirdGkRB631eP9q/tZqyZWEkDir7qKcHeJ8kA8zUHusEkFmpXtqEbVdniuF8dOnezxzH9+Bwfpl//qMOX/T0ej5gKnq2cwaAisnT1yqTsbG1S7nRljvYEVtdNJfAEzOnfSN/l+25wx/6wD3z5o7OohQBVxBUP7VW6j2DS0//sSdFV0TGLPGAi9yN0Mm0fKwV8CTGrW0Pt6XjsihZqVDdxYal8MzFZ1B6opY46Sv7g7BBDRfwEz7xQS/tvLLoTHTtEjmxi+u+582Z+/AXMnDf6O3BPLBWwBZuvLcgXnXKXbw9ZlSgeT0jL4KeusIhg5u+r45Y/nCeY5yHDjuW9I9s920nPfi1igCo/ntkKso/czgvNVZQ3i8Bt3peuQLcK6YQjQQ3p8h2/ZYZ3ZvFeqFwW+qmdOIGPKhM1s/oU2/V1HchDGPsIbwkrkx/TW64T+9aoLd624+TqYvitz4CwIvTFxxpFJw/E/L4Le0uWIxZ19Zh/lHXJj2NAjyAOjkKmzO6JPPSJxatMRBMwZqPuIdrevw25JLUybgKblAHSoQq1ytZczyg5XqTmqHKxkfBLrNdvbC522lNQAWfuIJ+fEE42dbtuVdKTVeEMw3UiDhb15JQm1cEI4Ik4FsZ3y5g+MgKYMtFlrQriJhw0ZGkLCdrSM2HukFod52xnuv/nAHsX97BmZRcO9wgAAAAA==",
    "services": [],
    "scanned": "2027-01-01",
-   "cert": "0a3711e2ba11db265e1fadadd85b244ac532436c4e0b535f2b8831158043ca09"
+   "cert": "0a3711e2ba11db265e1fadadd85b244ac532436c4e0b535f2b8831158043ca09",
+   "other": "לוח",
+   "kinds": [
+    "Hebrew calendars",
+    "Zmanim"
+   ],
+   "more": [
+    "Zmanim by city, by American zip code or by where you are",
+    "Reminders by the Hebrew or English date, each week, month or year",
+    "A list of what to do before Shabbos and Yom Tov"
+   ],
+   "released": "2027-01-01"
   },
   {
    "id": "flipcal2",
@@ -14112,19 +14114,35 @@
    "name": "Gallery for Qin",
    "maker": "stesweo",
    "section": "Tools",
+   "kinds": [
+    "Files"
+   ],
    "about": "Shows the photos and videos on your phone, and is used with the keys. Made for the Qin F21 Pro.",
-   "url": "https://github.com/stesweo/gallery/releases/download/v2.0.7/Gallery-v2.0.7.apk",
+   "more": [
+    "Photos and folders, with screenshots and videos apart",
+    "Does not use the internet"
+   ],
+   "credit": "Built on Simplify my Gallery",
+   "keypad": true,
+   "phones": [
+    "Qin F21"
+   ],
+   "released": "2027-01-02",
+   "news": [
+    "Build 9 from 7d3d5f2."
+   ],
+   "url": "https://github.com/stesweo/gallery/releases/download/v2.0.9/Gallery-v2.0.9.apk",
    "package": "app.qingallery",
-   "code": 7,
-   "version": "2.0.7",
+   "code": 9,
+   "version": "2.0.9",
    "min": 30,
    "target": 36,
    "abis": [
     "arm64-v8a",
     "armeabi-v7a"
    ],
-   "size": 15175738,
-   "sha256": "34e47b1834b3c6210ace7c5722a36c4d23fcea84b7e1156808d1ef51a1f8fa87",
+   "size": 15176758,
+   "sha256": "080dae71d3a646769f1d2663ed2430a6a58a772e9b70eb85cb4a5d40c6ea1e4a",
    "permissions": [
     "ACCESS_MEDIA_LOCATION",
     "ACCESS_NETWORK_STATE",
@@ -14143,24 +14161,8 @@
    "features": [],
    "icon": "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",
    "services": [],
-   "scanned": "2027-01-01",
+   "scanned": "2027-01-02",
    "cert": "d67d092a4dc5d8df716de2ec3b8a1c09fbfd007aaadd962fcd57f48603c494a6",
-   "kinds": [
-    "Files"
-   ],
-   "more": [
-    "Photos and folders, with screenshots and videos apart",
-    "Does not use the internet"
-   ],
-   "credit": "Built on Simplify my Gallery",
-   "keypad": true,
-   "phones": [
-    "Qin F21"
-   ],
-   "released": "2027-01-01",
-   "news": [
-    "Build 7 from 00aa67a."
-   ],
    "added": "2027-01-01"
   },
   {
@@ -14259,5 +14261,5 @@
    "added": "2027-01-01"
   }
  ],
- "made": "2027-01-01"
+ "made": "2027-01-02"
 }
